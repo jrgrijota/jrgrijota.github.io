@@ -2,12 +2,12 @@
 
 ## Fitxa ràpida
 
-La simulació del principi d’Arquimedes deixa caure un bloc (o Arquimedes mateix) en un dipòsit de vidre i calcula a cada instant el seu pes, l’empenta i la força neta. Al costat del dipòsit dibuixa les forces a escala i el líquid que desplaça el bloc. A Catalunya el seu ús principal és a 4t d’ESO, on el currículum situa l’empenta i les forces en líquids i gasos, amb aplicació al bloc de 1r a 3r d’ESO per a l’estudi de les forces i de la seua resultant.
+La simulació del principi d’Arquimedes deixa caure un bloc (o Arquimedes mateix) en un dipòsit de vidre i calcula a cada instant el seu pes, l’empenta i la força neta. Al costat del dipòsit dibuixa les forces a escala i el líquid que desplaça el bloc. A la Comunitat Valenciana el seu ús principal és a 4t d’ESO, on el currículum situa l’empenta i les forces en líquids i gasos, amb aplicació a 2n i 3r d’ESO per a l’estudi de les forces i de la seua resultant.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-arquimedes](https://jrgrijota.github.io/simulacion-arquimedes/) |
-| Cursos | 4t d’ESO (ús principal), 1r a 3r d’ESO; ús puntual a Física de 1r de Batxillerat |
+| Cursos | 4t d’ESO (ús principal), 2n i 3r d’ESO; ús puntual a Física i Química de 1r de Batxillerat |
 | Matèria | Física i Química; Física al batxillerat |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res |
@@ -23,7 +23,7 @@ La pantalla és una escena amb tres parts: a l’esquerra, el dipòsit de vidre 
 | Valors lliures | «Massa del bloc» (10–200 kg, inicial 50 kg), «Volum del bloc» (50–150 L, inicial 100 L) i «Densitat del líquid» (0,50–13,60 kg/L, en passos de 0,01, inicial 1,00 kg/L) | Un cub massís que cau al líquid. La seua densitat surt de m / V i va de 0,07 a 4,00 kg/L. Amb els valors inicials el bloc sura |
 | Materials reals | Fila de blocs: «Suro» (0,24 kg/L), «Fusta» (0,60), «Gel» (0,917), «Plàstic» (0,95), «Alumini» (2,70), «Ferro» (7,87), «Plom» (11,34), «Or» (19,30) i «Arquimedes» (0,98). «Líquid del dipòsit»: «Gasolina» (0,740), «Etanol» (0,789), «Oli» (0,920), «Aigua dolça» (1,000), «Aigua de mar» (1,025), «Glicerina» (1,261) i «Mercuri» (13,534 kg/L) | El mateix, amb l’aspecte de cada material i de cada líquid. Els blocs fan sempre 100 L i la massa surt de m = ρ · V. Comença amb fusta en aigua dolça. En canviar de material el bloc es deixa caure de nou; en canviar de líquid, es mou des d’on és |
 | «Arquimedes» (a Materials reals) | «↑ Treu-lo de l'aigua» o «↓ Fica'l a l'aigua», i «↺ Omple fins a la vora» | Una figura de 70 L i 0,98 kg/L (68,6 kg) que salta a un dipòsit ple fins a la vora. L’aigua que vessa és el volum del seu cos que queda sota l’aigua. Ací «Deixa-la caure de nou» se substituïx per estos botons |
-| Interruptor «Forces» (en tots dos modes) | Encès en obrir; també amb la tecla F | Encès: el paper, les fletxes i els newtons. Apagat: el dipòsit creix, desaparixen el paper i els newtons i el tauler parla de densitats i de litres desplaçats. Està pensat per a 1r a 3r d’ESO i per començar sense càlculs |
+| Interruptor «Forces» (en tots dos modes) | Encès en obrir; també amb la tecla F | Encès: el paper, les fletxes i els newtons. Apagat: el dipòsit creix, desaparixen el paper i els newtons i el tauler parla de densitats i de litres desplaçats. Està pensat per a 2n i 3r d’ESO i per començar sense càlculs |
 
 Cinc elements sostenen l’explicació:
 
@@ -45,21 +45,19 @@ Amb «Materials reals» i «Arquimedes», el dipòsit comença ple fins a la vor
 
 ## Ús a cada curs
 
-A 4t d’ESO la simulació servix per presentar el principi d’Arquimedes i calcular l’empenta; al bloc de 1r a 3r d’ESO, per treballar l’empenta com una força més i la resultant de forces oposades.
+A 4t d’ESO la simulació servix per presentar el principi d’Arquimedes i calcular l’empenta; a 2n i 3r d’ESO, per treballar l’empenta com una força més i la resultant de forces oposades.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Al batxillerat, Física i Química són matèries separades des de 1r. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar l’apartat de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
-A Catalunya l’empenta i la pressió en fluids aparixen amb nom propi a 4t; el bloc de 1r a 3r tracta els efectes de les forces i les lleis de Newton, sense fluids. Per això la seqüència sobre l’empenta com a força va al bloc de 1r a 3r. No encaixa a 2n de Batxillerat.
+A la Comunitat Valenciana l’empenta i la pressió en fluids aparixen amb nom propi a 4t; a 2n i 3r es tracten les forces com a interacció, sense fluids. Per això la seqüència sobre l’empenta com a força és només una aproximació a 2n i 3r. No encaixa a 2n de Batxillerat.
 
 ### 4t d’ESO: principi d’Arquimedes i flotació
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** La interacció: «Valoració dels efectes de les forces aplicades en líquids i gasos, i especialment del concepte de pressió, i els seus efectes en diferents situacions», «Identificació i representació de les principals forces de l’entorn quotidià, com ara el pes, la normal, el fregament, la tensió o l’empenta, i el seu ús en l’explicació de fenòmens físics en diferents contextos» i «Ús de la representació vectorial en gràfics i operacions numèriques amb forces…». Les destreses científiques bàsiques: «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** Forces en els fluids: «Concepte de pressió», «El principi d’Arquímedes. La força d’empenyiment», «Flotació d’objectes en líquid i aire».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians argumentant-lo amb models, lleis i teories), 2.3 (portar a terme l’experimentació i interpretar-ne els resultats amb eines matemàtiques) i 3.2 (utilitzar adequadament les unitats de mesura i les eines matemàtiques).
-
-El currículum català no anomena el principi d’Arquimedes ni el de Pascal; formen part dels «efectes de les forces aplicades en líquids i gasos».
+**Criteris d’avaluació.** Competèncias específicas CE11 (identificar les interaccions com a causa de les transformacions que tenen lloc en l’entorn físic), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
 **Objectius.** Enunciar el principi d’Arquimedes. Calcular l’empenta amb E = ρlíquid · g · Vsubmergit. Predir si un cos sura comparant la seua densitat amb la del líquid. Explicar quina fracció queda submergida quan sura. Entendre d’on surt l’empenta.
 
@@ -73,13 +71,13 @@ El currículum català no anomena el principi d’Arquimedes ni el de Pascal; fo
 6. Sense tocar la massa, portar «Densitat del líquid» a 2,00 kg/L. El bloc puja i sura amb 75 L desplaçats: 75 · 2,00 · 9,8 = 1470 N. L’empenta depèn del líquid, no del bloc.
 7. Passar a «Materials reals». El ferro s’enfonsa en aigua dolça i sura en mercuri amb uns 58 L desplaçats (7,87 / 13,534). Tancar amb el gel: 92 L submergits en aigua dolça i 89 L en aigua de mar (el tauler arrodonix els litres a unitats a partir de 10 L). Relacionar-ho amb els icebergs i la línia de flotació dels vaixells.
 
-### 1r a 3r d’ESO: l’empenta com a força i la resultant
+### 2n i 3r d’ESO: l’empenta com a força i la resultant
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** Interacció: «Diferenciació dels efectes de les forces, com a agents del canvi tant a l’estat de moviment o de repòs d’un cos, així com productores de deformacions…», «Descripció dels efectes de les forces a partir d’observacions de fenòmens quotidians o de situacions simulades en el laboratori» i «Aplicació de les lleis de Newton per entendre com es comporten els sistemes materials davant l’acció de les forces…». Habilitats científiques bàsiques: «Ús del llenguatge científic, incloent-hi l’ús adequat de representacions, sistemes d’unitats i eines matemàtiques…».
+**Sabers.** Bloc 4, Moviment i interaccions: «Les forces com a interacció. Exemples de la vida diària», «Mesura de forces».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians relacionant-lo amb models, lleis i teories) i 3.2 (utilitzar adequadament les unitats de mesura i les eines matemàtiques).
+**Criteris d’avaluació.** Competèncias específicas CE11 (identificar les interaccions com a causa de les transformacions que tenen lloc en l’entorn físic), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
 A esta edat convé mantenir el càlcul senzill (P = m · g i restes de dues forces) i deixar el principi d’Arquimedes com a idea qualitativa: el líquid empeny cap amunt.
 
@@ -95,7 +93,7 @@ A esta edat convé mantenir el càlcul senzill (P = m · g i restes de dues forc
 6. El bloc queda surant amb 30 L desplaçats i E = P = 294 N. Resultant nul·la de nou: primera llei de Newton.
 7. Amb «Forces» apagat, el tauler mostra «Densitat del bloc» (0,30 kg/L). Canvi d’unitats: 30 kg / 100 L = 0,30 kg/L = 300 kg/m³. Recordar que 1 kg/L = 1 g/cm³ = 1000 kg/m³. Per introduir la densitat és millor la simulació de densitat.
 
-### Física de 1r de Batxillerat: repàs puntual
+### Física i Química de 1r de Batxillerat: repàs puntual
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
@@ -138,8 +136,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/arquimedes/) seguix
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
 | 4t d’ESO | Abans de començar, activitats 1 a 6, Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts, o dues si es fan a classe els problemes |
-| 1r a 3r d’ESO | Activitats 1, 2 i 3, centrades en el pes, l’empenta, la normal, la mà i la resultant | Una sessió |
-| Física de 1r de Batxillerat | Activitat 2 i Per ampliar, com a repàs de l’equilibri de translació | 20–25 minuts |
+| 2n i 3r d’ESO | Activitats 1, 2 i 3, centrades en el pes, l’empenta, la normal, la mà i la resultant | Una sessió |
+| Física i Química de 1r de Batxillerat | Activitat 2 i Per ampliar, com a repàs de l’equilibri de translació | 20–25 minuts |
 
 La taula d’«Abans de començar» recull cinc de les idees prèvies de la taula de concepcions alternatives. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». Amb el bloc ja quiet, els valors coincidixen amb els de les solucions; si encara es mou, diferixen uns quants newtons.
 

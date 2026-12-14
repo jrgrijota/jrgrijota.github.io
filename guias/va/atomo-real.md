@@ -2,12 +2,12 @@
 
 ## Fitxa ràpida
 
-«L'àtom per dins» permet construir àtoms amb protons, neutrons i electrons i veure què decidix cada partícula: l’element, l’isòtop o l’ió. A més, mostra com es transforma un nucli radioactiu i com n’és de petit el nucli a escala real. A Catalunya el seu ús principal és al bloc de 1r a 3r d’ESO, amb aplicació a 4t d’ESO i a Química de 1r de Batxillerat i Física de 2n de Batxillerat.
+«L'àtom per dins» permet construir àtoms amb protons, neutrons i electrons i veure què decidix cada partícula: l’element, l’isòtop o l’ió. A més, mostra com es transforma un nucli radioactiu i com n’és de petit el nucli a escala real. A la Comunitat Valenciana el seu ús principal és a 4t d’ESO, amb una aproximació a 2n i 3r d’ESO i amb aplicació a Física i Química de 1r de Batxillerat i Física de 2n de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-atomo-real](https://jrgrijota.github.io/simulacion-atomo-real/) |
-| Cursos | 1r a 3r d’ESO (ús principal), 4t d’ESO; repàs de propietats periòdiques a Química de 1r de Batxillerat i radioactivitat a Física de 2n de Batxillerat |
+| Cursos | 2n i 3r d’ESO (ús principal), 4t d’ESO; repàs de propietats periòdiques a Física i Química de 1r de Batxillerat i radioactivitat a Física de 2n de Batxillerat |
 | Matèria | Física i Química; Química i Física al batxillerat |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res |
@@ -98,21 +98,21 @@ Exemple: `?p=11&n=12&e=10` obre el sodi-23 amb 10 electrons, és a dir, l’ió 
 
 ## Ús a cada curs
 
-Al bloc de 1r a 3r d’ESO la simulació servix per presentar el model de Rutherford i la relació entre el nombre atòmic i l’element, i per treballar l’estructura atòmica, els isòtops, els ions i les mides amb notació científica. A 4t d’ESO dona suport a la comparació de models i a les capes electròniques. Al batxillerat servix de repàs de les propietats periòdiques (Química de 1r) i il·lustra la radioactivitat (Física de 2n).
+A 2n i 3r d’ESO la simulació servix per presentar el model de Rutherford i la relació entre el nombre atòmic i l’element, i per treballar l’estructura atòmica, els isòtops, els ions i les mides amb notació científica. A 4t d’ESO dona suport a la comparació de models i a les capes electròniques. Al batxillerat servix de repàs de les propietats periòdiques (Química de 1r) i il·lustra la radioactivitat (Física de 2n).
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Al batxillerat, Física i Química són matèries separades des de 1r. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar l’apartat de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
-A Catalunya l’estructura atòmica i el desenvolupament històric del model atòmic són al bloc de 1r a 3r, i 4t hi torna amb els models atòmics i la configuració electrònica. Per això la presentació del model de Rutherford i el treball amb isòtops, ions i escales van junts al bloc de 1r a 3r, en dues parts que es poden fer en una o en dues sessions.
+A la Comunitat Valenciana el model de Rutherford i els isòtops són a 4t d’ESO i a 2n i 3r només hi ha el model de Dalton. Per això la presentació del model de Rutherford i el treball amb isòtops, ions i escales van junts, en dues parts que es poden fer en una o en dues sessions, i són una aproximació anticipada a 2n i 3r.
 
-### 1r a 3r d’ESO: l’àtom de Rutherford, els isòtops i els ions
+### 2n i 3r d’ESO: l’àtom de Rutherford, els isòtops i els ions
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** La matèria: «Aplicació dels coneixements sobre l’estructura atòmica de la matèria per entendre la formació de ions, l’existència d’isòtops i les seues propietats, el desenvolupament històric del model atòmic i la seua contribució a l’ordenació dels elements a la taula periòdica». Habilitats científiques bàsiques: «Ús del llenguatge científic, incloent-hi l’ús adequat de representacions, sistemes d’unitats i eines matemàtiques…» i «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** Bloc 2, El món material i els seus canvis: «Model atòmic de Dalton».
 
-**Criteris d’avaluació.** 1.1 (analitzar conceptes i fenòmens interpretant informació en diferents formats, com models i esquemes), 3.2 (utilitzar adequadament les unitats de mesura i les eines matemàtiques) i 6.1 (interpretar la ciència com un procés en construcció a través de l’anàlisi amb perspectiva històrica).
+**Criteris d’avaluació.** Competèncias específicas CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE4 (justificar la validesa del model científic com a producte dinàmic que es revisa i es reconstrueix).
 
-El currículum català no anomena la notació científica; entra en les «eines matemàtiques».
+El currículum valencià situa el model de Rutherford, els isòtops, els cations i els anions a 4t d’ESO («Models atòmics, sistema periòdic i enllaç químic»); a 2n i 3r només nomena el model atòmic de Dalton. Esta seqüència és, doncs, una aproximació anticipada per al centre que vulga fer-la en 2n i 3r.
 
 **Objectius.** Reconèixer que l’àtom té un nucli central amb protons i neutrons i electrons al voltant. Comprendre que el nucli és molt petit comparat amb l’àtom. Relacionar el nombre atòmic amb el nombre de protons i amb l’element. Interpretar Z, A i la càrrega amb la notació ᴬ_Z X. Distingir element, isòtop i ió i calcular protons, neutrons i electrons. Expressar mides atòmiques i nuclears en notació científica i calcular quantes vegades és més gran l’àtom que el nucli.
 
@@ -137,9 +137,9 @@ El currículum català no anomena la notació científica; entra en les «eines 
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** La matèria: «Reconeixement dels principals models atòmics i dels constituents dels àtoms per establir la relació amb els avenços de la física i de la química més rellevants de la història recent» i «Relació, a partir de la seua configuració electrònica, de la distribució dels elements a la taula periòdica amb les seues propietats fisicoquímiques més importants, per trobar-hi generalitats».
+**Sabers.** Models atòmics, sistema periòdic i enllaç químic: «Les experiències de Thomson», «Model atòmic de Rutherford», «Limitacions del model de Rutherford», «El sistema periòdic actual. Criteri d’ordenació i periodicitat», «Famílies i electrons de valència».
 
-**Criteris d’avaluació.** 1.1 (analitzar conceptes i fenòmens interpretant informació en diferents formats, com models i esquemes) i 6.1 (interpretar la ciència com un procés en construcció a través de l’anàlisi amb perspectiva històrica).
+**Criteris d’avaluació.** Competèncias específicas CE4 (justificar la validesa del model científic com a producte dinàmic que es revisa i es reconstrueix), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
 **Objectius.** Situar el model de Rutherford i el de Bohr en el desenvolupament històric i contrastar-los amb el model actual. Descriure protons, neutrons i electrons per la seua localització. Relacionar el nombre de capes amb el període i reconèixer la capa de valència. Reconèixer els límits del dibuix d’òrbites.
 
@@ -151,7 +151,7 @@ El currículum català no anomena la notació científica; entra en les «eines 
 4. Amb carboni-12 i «A escala real», recordar l’experiment de Rutherford amb làmina d’or (casella «Au»): l’àtom és unes 25 000 vegades més ample que el nucli, així que gairebé totes les partícules alfa travessen la làmina.
 5. Assenyalar els límits del dibuix: «Nucli dibuixat enorme i capes no a escala» i els electrons com a punts «perquè puguis veure en quina capa són, no per indicar-ne la mida real».
 
-### Química de 1r de Batxillerat: repàs de propietats periòdiques
+### Física i Química de 1r de Batxillerat: repàs de propietats periòdiques
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
@@ -161,7 +161,7 @@ No hi ha un saber específic sobre la mida nuclear. La simulació pot servir de 
 
 *17–18 anys · 12th grade als EUA · Year 13 al Regne Unit*
 
-A Física relativista, quàntica, nuclear i de partícules, la simulació il·lustra «…l’estudi de les principals partícules involucrades en la física atòmica i nuclear: propietats i interaccions» i l’«Estudi de la radioactivitat natural: descripció dels processos i de les constants implicats que permeten el càlcul de la variació poblacional i l’activitat de mostres radioactives». El currículum català no anomena l’estabilitat dels nuclis ni les lleis de Soddy i Fajans; entren en l’estudi de la radioactivitat natural. Una seqüència de 30–40 minuts:
+A Física relativista, quàntica, nuclear i de partícules, la simulació il·lustra «…l’estudi de les principals partícules involucrades en la física atòmica i nuclear: propietats i interaccions» i l’«Estudi de la radioactivitat natural: descripció dels processos i de les constants implicats que permeten el càlcul de la variació poblacional i l’activitat de mostres radioactives». El currículum no anomena l’estabilitat dels nuclis ni les lleis de Soddy i Fajans; entren en l’estudi de la radioactivitat natural. Una seqüència de 30–40 minuts:
 
 1. Obrir el mapa de nuclis ampliat amb «⤢»: els estables formen una franja que es corba cap a N > Z en pujar Z.
 2. Posar carboni-11 i carboni-15 i prémer «▶ Espera» a cadascun. El primer és per sota de la franja (falten neutrons) i emet β⁺; el segon, per sobre (sobren), i emet β⁻. Escriure les reaccions: ¹¹₆C → ¹¹₅B + e⁺ + ν (la simulació no dibuixa el neutrí) i ¹⁵₆C → ¹⁵₇N + e⁻ + ν̄.
@@ -216,9 +216,9 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/atomo-real/) seguix
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 1r a 3r d’ESO | Abans de començar, activitats 1 a 5 (la 6 i la 7 com a ampliació), Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts, o dues si abans es fa la primera part de l’explicació |
+| 2n i 3r d’ESO | Abans de començar, activitats 1 a 5 (la 6 i la 7 com a ampliació), Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts, o dues si abans es fa la primera part de l’explicació |
 | 4t d’ESO | Activitats 3, 4 i 5 i Per ampliar 1 i 4 | 30 minuts |
-| Química de 1r de Batxillerat | Activitat 3 i Per ampliar 4, com a repàs | 20 minuts |
+| Física i Química de 1r de Batxillerat | Activitat 3 i Per ampliar 4, com a repàs | 20 minuts |
 | Física de 2n de Batxillerat | Activitats 6 i 7 i Per ampliar 3 | 30–40 minuts |
 
 La taula d’«Abans de començar» recull sis idees prèvies. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». Els temps de desintegració surten a l’atzar, així que cada alumne anotarà un valor diferent. Els enllaços només preparen el punt de partida: l’activitat es fa amb els botons.

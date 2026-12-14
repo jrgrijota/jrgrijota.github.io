@@ -2,12 +2,12 @@
 
 ## Fitxa ràpida
 
-La simulació d’energia mecànica deixa anar una vagoneta en una muntanya russa o un pèndol i mostra a cada instant l’energia cinètica, la potencial, la mecànica i la calor dissipada, amb fregament opcional. A Catalunya el seu ús principal és a 4t d’ESO i a Física de 1r de Batxillerat, amb aplicació al bloc de 1r a 3r d’ESO per a les transformacions de l’energia i ús puntual a Física de 2n de Batxillerat.
+La simulació d’energia mecànica deixa anar una vagoneta en una muntanya russa o un pèndol i mostra a cada instant l’energia cinètica, la potencial, la mecànica i la calor dissipada, amb fregament opcional. A la Comunitat Valenciana el seu ús principal és a 4t d’ESO i a Física i Química de 1r de Batxillerat, amb aplicació a 2n i 3r d’ESO per a les transformacions de l’energia i ús puntual a Física de 2n de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-energia-mecanica](https://jrgrijota.github.io/simulacion-energia-mecanica/) |
-| Cursos | 4t d’ESO i Física de 1r de Batxillerat (ús principal), 1r a 3r d’ESO; ús puntual a Física de 2n de Batxillerat |
+| Cursos | 4t d’ESO i Física i Química de 1r de Batxillerat (ús principal), 2n i 3r d’ESO; ús puntual a Física de 2n de Batxillerat |
 | Matèria | Física i Química; Física al batxillerat |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res. En pantalles estretes els controls passen a dalt i el llenç a sota; per explicar és millor una pantalla gran |
@@ -36,19 +36,17 @@ Set «Reptes» (★) proposen preguntes obertes (una cursa entre dues masses, un
 
 ## Ús a cada curs
 
-A 4t d’ESO la simulació servix per presentar l’energia cinètica, la potencial i la conservació de l’energia mecànica, i per introduir el treball de fregament. A Física de 1r de Batxillerat treballa els sistemes conservatius i no conservatius, el teorema del treball i l’energia i la degradació de l’energia. Al bloc de 1r a 3r d’ESO servix per descriure de manera qualitativa les transformacions de l’energia. A Física de 2n de Batxillerat el seu ús és puntual, per a l’energia del pèndol com a oscil·lador.
+A 4t d’ESO la simulació servix per presentar l’energia cinètica, la potencial i la conservació de l’energia mecànica, i per introduir el treball de fregament. A Física i Química de 1r de Batxillerat treballa els sistemes conservatius i no conservatius, el teorema del treball i l’energia i la degradació de l’energia. A 2n i 3r d’ESO servix per descriure de manera qualitativa les transformacions de l’energia. A Física de 2n de Batxillerat el seu ús és puntual, per a l’energia del pèndol com a oscil·lador.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Al batxillerat, Física i Química són matèries separades des de 1r. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar l’apartat de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
 ### 4t d’ESO: energia cinètica, potencial i la seua conservació
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** L’energia: «Formulació i comprovació d’hipòtesis sobre les diferents formes d’energia i les seues aplicacions a partir de les seues propietats i del principi de conservació, per a la resolució de problemes relacionats amb l’energia mecànica en situacions quotidianes i de rellevància social» i «Reconeixement dels diferents processos de transferència d’energia en què estan implicats forces o diferències de temperatura, com a base de la resolució de problemes quotidians». La interacció: «Identificació i representació de les principals forces de l’entorn quotidià, com ara el pes, la normal, el fregament…». Les destreses científiques bàsiques: «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** L’energia i la transferència: «Conservació de l’energia mecànica en la caiguda lliure».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians argumentant-lo amb models, lleis i teories), 2.3 (portar a terme l’experimentació i interpretar-ne els resultats amb eines matemàtiques) i 3.2 (utilitzar adequadament les unitats de mesura i les eines matemàtiques).
-
-El currículum català no anomena per separat l’energia cinètica i la potencial ni la potència; entren en la «resolució de problemes relacionats amb l’energia mecànica».
+**Criteris d’avaluació.** Competèncias específicas CE8 (distingir les manifestacions de l’energia i identificar-ne la transmissió, la conservació i la dissipació), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
 **Objectius.** Calcular l’energia cinètica i la potencial gravitatòria. Explicar que, sense fregament, l’energia mecànica es conserva encara que Ec i Ep canvien. Calcular velocitats a partir de diferències d’altura. Reconèixer que el fregament transforma energia mecànica en calor.
 
@@ -61,7 +59,7 @@ El currículum català no anomena per separat l’energia cinètica i la potenci
 5. Activar «Cursa»: l’altra vagoneta, de 1000 kg, té el doble d’energia (245,0 kJ), però les dues arriben juntes a la vall (EMPAT!, 22,1 m/s): la massa se simplifica a ½ · m · v² = m · g · h.
 6. Desactivar «Cursa» i activar «Fregament» amb μ = 0,05. A cada viatge la vagoneta queda més baixa (22,4 m, 20,0 m, 17,5 m…), la línia «altura que pot assolir» baixa i creix la barra taronja (tèrmica). Tancar amb el balanç: Em,inicial = Em,final + |Wfreg|, mentre el «Total» no canvia. L’energia no desaparix: es transforma en calor.
 
-### Física de 1r de Batxillerat: sistemes conservatius i no conservatius
+### Física i Química de 1r de Batxillerat: sistemes conservatius i no conservatius
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
@@ -83,13 +81,13 @@ El currículum no anomena el teorema del treball i l’energia, la força de fre
 6. Passar al pèndol amb fregament, b = 0,10 kg/s. L’amplitud i Em baixen cada vegada menys a cada oscil·lació: després de 5 s en queda el 62 % i després de 10 s, el 37 %. Pujar la massa a 2,0 kg: ara en queda el 79 % i el 61 %. Amb resistència de l’aire la pèrdua relativa depèn de b/m; amb el fregament de la via, en canvi, no depèn de la massa.
 7. Pèndol sense fregament i amb «Clau» (el fil s’enganxa a la meitat de la seua longitud). Preguntar fins on pujarà la bola per l’altre costat: una marca assenyala on arribaria sense clau. Puja fins a la mateixa altura tot i que l’arc siga menor: l’altura la fixa l’energia, no el camí.
 
-### 1r a 3r d’ESO: transformacions de l’energia
+### 2n i 3r d’ESO: transformacions de l’energia
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** L’energia: «Formulació de qüestions i hipòtesis sobre l’energia, les manifestacions i les propietats per a l’elaboració d’explicacions amb relació als processos de canvi» i «Disseny i comprovació experimental d’hipòtesis relacionades amb l’ús domèstic i industrial de l’energia en les diferents formes i les seues transferències i transformacions». Habilitats científiques bàsiques: «Interpretació i producció d’informació científica en diferents formats i amb diferents mitjans…».
+**Sabers.** Bloc 3, L’energia: «Transformacions i conservació de l’energia».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians relacionant-lo amb models, lleis i teories) i 3.1 (generar i usar dades de formats diversos per interpretar i comunicar informació sobre un procés físic).
+**Criteris d’avaluació.** Competèncias específicas CE8 (distingir les manifestacions de l’energia i identificar-ne la transmissió, la conservació i la dissipació), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
 **Objectius.** Reconèixer l’energia de moviment i l’energia deguda a l’altura. Descriure com es transforma l’una en l’altra. Entendre que l’energia no es perd, sinó que es transforma en altres formes menys útils.
 
@@ -142,9 +140,9 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/energia-mecanica/) 
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 1r a 3r d’ESO | Abans de començar, activitats 1 (sense les columnes d’energia), 4, 5 i 6, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts |
+| 2n i 3r d’ESO | Abans de començar, activitats 1 (sense les columnes d’energia), 4, 5 i 6, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts |
 | 4t d’ESO | Fitxa completa excepte Per ampliar | Dues sessions, o una si els problemes es fan com a tasca |
-| Física de 1r de Batxillerat | Activitats 3 i 5, Per ampliar i problema 4 d’Aplica el que has après | Una sessió |
+| Física i Química de 1r de Batxillerat | Activitats 3 i 5, Per ampliar i problema 4 d’Aplica el que has après | Una sessió |
 
 La taula d’«Abans de començar» recull cinc idees prèvies sobre l’energia. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». Fer pausa just en un punt costa: amb ×¼ és més fàcil, i les solucions admeten unes dècimes de diferència.
 

@@ -2,12 +2,12 @@
 
 ## Fitxa ràpida
 
-La simulació mostra que un àtom només absorbix i emet fotons d’energies concretes, quan rep llum o xocs d’electrons, i en construïx l’espectre. A Catalunya el seu ús principal és a Química de 1r de Batxillerat i a Química de 2n de Batxillerat, on el currículum anomena els espectres d’emissió i d’absorció, amb aplicació a 4t d’ESO.
+La simulació mostra que un àtom només absorbix i emet fotons d’energies concretes, quan rep llum o xocs d’electrons, i en construïx l’espectre. A la Comunitat Valenciana el seu ús principal és a Física i Química de 1r de Batxillerat i a Química de 2n de Batxillerat, on el currículum anomena els espectres d’emissió i d’absorció, amb aplicació a 4t d’ESO.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-espectros](https://jrgrijota.github.io/simulacion-espectros/) |
-| Cursos | Química de 1r de Batxillerat i Química de 2n de Batxillerat (ús principal), 4t d’ESO; repàs puntual a Física de 2n de Batxillerat |
+| Cursos | Física i Química de 1r de Batxillerat i Química de 2n de Batxillerat (ús principal), 4t d’ESO; repàs puntual a Física de 2n de Batxillerat |
 | Matèria | Física i Química; Química i Física al batxillerat |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res |
@@ -59,19 +59,17 @@ L’«Àlbum d'empremtes» (botó «Veure l'àlbum») té una tira per element a
 
 ## Ús a cada curs
 
-A 4t d’ESO la simulació servix per donar contingut als models atòmics. A Química de 1r de Batxillerat és l’eina central per relacionar la interacció amb la radiació i l’estructura electrònica. A Química de 2n de Batxillerat dona suport als espectres atòmics i al pas des del model de Bohr. Al bloc de 1r a 3r d’ESO no hi ha sabers on encaixi, més enllà de la llum com a transferència d’energia.
+A 4t d’ESO la simulació servix per donar contingut als models atòmics. A Física i Química de 1r de Batxillerat és l’eina central per relacionar la interacció amb la radiació i l’estructura electrònica. A Química de 2n de Batxillerat dona suport als espectres atòmics i al pas des del model de Bohr. A 2n i 3r d’ESO no hi ha sabers on encaixi, més enllà de la llum com a transferència d’energia.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Al batxillerat, Física i Química són matèries separades des de 1r. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar l’apartat de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
 ### 4t d’ESO: nivells d’energia i color de la llum
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** La matèria: «Reconeixement dels principals models atòmics i dels constituents dels àtoms per establir la relació amb els avenços de la física i de la química més rellevants de la història recent» i «Relació, a partir de la seua configuració electrònica, de la distribució dels elements a la taula periòdica amb les seues propietats fisicoquímiques més importants…». Les destreses científiques bàsiques: «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** L’energia i la transferència: «Estudi de la llum com a exemple de radiació», «Introducció a l’espectre d’ones electromagnètiques»; Models atòmics, sistema periòdic i enllaç químic: «Les experiències de Thomson», «Model atòmic de Rutherford», «Limitacions del model de Rutherford».
 
-**Criteris d’avaluació.** 1.1 (analitzar conceptes i fenòmens interpretant informació en diferents formats, com models i esquemes) i 6.1 (interpretar la ciència com un procés en construcció, tant amb perspectiva històrica com a través de les línies de recerca actuals).
-
-El currículum català de 4t no anomena els espectres ni els nivells d’energia; entren en el «reconeixement dels principals models atòmics». La llum com a transferència d’energia és al bloc de 1r a 3r («Experimentació amb materials d’ús quotidià de fenòmens de transferència d’energia en forma de llum i so»).
+**Criteris d’avaluació.** Competèncias específicas CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE6 (usar adequadament el llenguatge científic propi de la física i la química).
 
 **Objectius.** Reconèixer que l’electró només ocupa nivells d’energia concrets. Associar absorbir amb pujar de nivell i emetre amb baixar-ne. Relacionar el color de la llum amb l’energia del salt. Entendre l’espectre com l’empremta de cada element.
 
@@ -83,7 +81,7 @@ El currículum català de 4t no anomena els espectres ni els nivells d’energia
 4. Repetir-ho amb 486 nm (2,55 eV) i 434 nm (2,86 eV), esperant que l’àtom baixe abans de cada tret (o amb «Netejar»). Assenyalar que la llum més blava o violeta correspon a salts més grans. De vegades la baixada es fa en diversos passos: «EMET 1879 nm · IR» i després «EMET 656 nm»; el fotó infraroig no es veu, però es marca a la caixa «IR».
 5. Passar a «Gas ionitzat» a 5,0 eV. Aparixen les tres línies visibles de l’hidrogen i, al cap d’uns segons, el segell «EMPREMTA DE L'HIDROGEN!». Canviar l’element a sodi (línia groga de 589 nm, fanals antics) i a neó (vermells i taronges dels rètols lluminosos). Cada element dona un espectre diferent.
 
-### Química de 1r de Batxillerat: espectres i estructura electrònica
+### Física i Química de 1r de Batxillerat: espectres i estructura electrònica
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
@@ -91,7 +89,7 @@ El currículum català de 4t no anomena els espectres ni els nivells d’energia
 
 **Criteris d’avaluació.** 1.1 (aplicar els models, les lleis i les teories científiques en l’anàlisi de fenòmens fisicoquímics) i 3.3 (emprar diferents formats per interpretar i expressar informació sobre un procés fisicoquímic).
 
-El currículum català de 1r no anomena els espectres atòmics; entren en l’«anàlisi de la interacció amb la radiació electromagnètica». Aparixen amb nom propi a Química de 2n de Batxillerat.
+El currículum de 1r no anomena els espectres atòmics; entren en l’«anàlisi de la interacció amb la radiació electromagnètica». Aparixen amb nom propi a Química de 2n de Batxillerat.
 
 **Objectius.** Calcular l’energia d’un fotó amb E = h·c / λ. Relacionar cada línia amb una diferència d’energia entre nivells. Distingir l’excitació per fotons (energia exacta) de l’excitació per xoc (energia mínima). Aplicar la conservació de l’energia a les cascades.
 
@@ -112,7 +110,7 @@ El currículum català de 1r no anomena els espectres atòmics; entren en l’«
 
 **Criteris d’avaluació.** 5.5 (representar i visualitzar els conceptes de química que presentin més dificultats amb eines digitals, incloent-hi experiències de laboratori virtual) i 6.1 (explicar i raonar els conceptes fonamentals de la química aplicant conceptes, lleis i teories d’altres disciplines, especialment de la física).
 
-El currículum català no anomena els postulats de Bohr ni la sèrie de Balmer; entren en el pas «del model de Bohr als models mecano-quàntics».
+El currículum no anomena els postulats de Bohr ni la sèrie de Balmer; entren en el pas «del model de Bohr als models mecano-quàntics».
 
 **Objectius.** Interpretar l’espectre visible de l’hidrogen com la sèrie de Balmer. Lligar els postulats de Bohr amb el que es veu. Mostrar la quantització amb llindars d’energia. Reconèixer les limitacions del model en àtoms amb diversos electrons.
 
@@ -169,7 +167,7 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/espectros/) seguix 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
 | 4t d’ESO | Abans de començar, activitats 1 a 4, preguntes 3 i 4 d’Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió |
-| Química de 1r de Batxillerat | Abans de començar, activitats 1 a 6 (la 7 és opcional), Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts, o dues |
+| Física i Química de 1r de Batxillerat | Abans de començar, activitats 1 a 6 (la 7 és opcional), Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts, o dues |
 | Química de 2n de Batxillerat | Activitats 3, 5 i 6 i Per ampliar | Una sessió |
 
 La taula d’«Abans de començar» recull cinc idees prèvies sobre la llum i els àtoms. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». L’activitat 7 (el gas misteriós) servix de tancament o de tasca per a casa, després de l’activitat 4. Algunes activitats porten temps d’espera (l’àtom triga uns 5 s a tornar a baix i les ratlles del gas, de 10 a 40 s a sortir): convé avisar l’alumnat.

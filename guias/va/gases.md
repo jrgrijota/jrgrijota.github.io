@@ -2,12 +2,12 @@
 
 ## Fitxa ràpida
 
-La simulació de gasos mostra un globus de goma i un cilindre amb èmbol i, al costat, un model amb les molècules que xoquen contra la paret. Estos xocs són la pressió. A Catalunya el seu ús principal és a 4t d’ESO, on el currículum situa la pressió en líquids i gasos, i al bloc de 1r a 3r d’ESO per presentar la teoria cineticomolecular. Servix també de repàs qualitatiu a Química de 1r de Batxillerat.
+La simulació de gasos mostra un globus de goma i un cilindre amb èmbol i, al costat, un model amb les molècules que xoquen contra la paret. Estos xocs són la pressió. A la Comunitat Valenciana el seu ús principal és a 4t d’ESO, on el currículum situa la pressió en líquids i gasos, i a 2n i 3r d’ESO per presentar la teoria cineticomolecular. Servix també de repàs qualitatiu a Física i Química de 1r de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-gases](https://jrgrijota.github.io/simulacion-gases/) |
-| Cursos | 4t d’ESO (ús principal), 1r a 3r d’ESO; repàs qualitatiu a Química de 1r de Batxillerat |
+| Cursos | 4t d’ESO (ús principal), 2n i 3r d’ESO; repàs qualitatiu a Física i Química de 1r de Batxillerat |
 | Matèria | Física i Química; Química al batxillerat |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res |
@@ -78,21 +78,19 @@ Al globus, V / T ronda 0,0047 L/K. Al rígid d’1,20 L, P / T ronda 0,0037 atm/
 
 ## Ús a cada curs
 
-Al bloc de 1r a 3r d’ESO la simulació servix per presentar el model cinètic i les escales de temperatura; a 4t d’ESO, per al concepte de pressió i les lleis dels gasos.
+A 2n i 3r d’ESO la simulació servix per presentar el model cinètic i les escales de temperatura; a 4t d’ESO, per al concepte de pressió i les lleis dels gasos.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Al batxillerat, Física i Química són matèries separades des de 1r. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar l’apartat de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
-El currículum català d’ESO no anomena les lleis dels gasos. La pressió en gasos és a 4t, i les variables d’estat dels gasos ideals, a Química de 1r de Batxillerat. Per això la seqüència de lleis dels gasos va a 4t, de manera qualitativa i semiquantitativa.
+El currículum d’ESO no anomena les lleis dels gasos. La pressió en gasos és a 4t, i les variables d’estat dels gasos ideals, a Física i Química de 1r de Batxillerat. Per això la seqüència de lleis dels gasos va a 4t, de manera qualitativa i semiquantitativa.
 
-### 1r a 3r d’ESO: teoria cinètica i temperatura
+### 2n i 3r d’ESO: teoria cinètica i temperatura
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** La matèria: «Aplicació del model cinètic de la matèria i la teoria cineticomolecular a partir d’observacions sobre la matèria per explicar-ne les propietats, els estats d’agregació i els canvis d’estat, i la formació de barreges i dissolucions». L’energia: «Anàlisi i aplicació dels mecanismes i efectes de la transferència i conducció de calor sobre els sistemes materials (fluids i sòlids)…». Habilitats científiques bàsiques: «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** Bloc 2, El món material i els seus canvis: «Variables macroscòpiques que defineixen l’estat d’una certa massa de gas», «Model cineticocorpuscular per a explicar els estats de la matèria i els seus canvis. Limitacions del model», «Canvis d’estat i conservació de la massa», «Gràfics de calfament i refredament».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians relacionant-lo amb models i teories) i 3.2 (utilitzar adequadament les unitats de mesura).
-
-El currículum no anomena les escales de temperatura; la conversió entre K i °C encaixa en l’ús d’unitats del criteri 3.2.
+**Criteris d’avaluació.** Competèncias específicas CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE7 (interpretar la informació presentada en formats de representació gràfica i simbòlica).
 
 **Objectius.** Descriure un gas com a molècules en moviment amb espai buit entre elles. Relacionar la temperatura amb la rapidesa de les molècules. Convertir entre K i °C. Explicar la dilatació d’un gas en escalfar-lo.
 
@@ -108,11 +106,9 @@ El currículum no anomena les escales de temperatura; la conversió entre K i °
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** La interacció: «Valoració dels efectes de les forces aplicades en líquids i gasos, i especialment del concepte de pressió, i els seus efectes en diferents situacions». La matèria: «Realització d’activitats de naturalesa variada sobre els sistemes materials més comuns, incloent-hi dissolucions i sistemes dispersos, per a la resolució de problemes relacionats amb situacions quotidianes diverses». Les destreses científiques bàsiques: «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** Forces en els fluids: «Concepte de pressió», «Pressions en els gasos», «La pressió atmosfèrica».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians argumentant-lo amb models, lleis i teories), 2.3 (portar a terme l’experimentació i interpretar-ne els resultats amb eines matemàtiques) i 3.2 (utilitzar adequadament diversos sistemes d’unitats).
-
-El currículum no anomena les lleis de Boyle, Charles i Gay-Lussac ni la llei general dels gasos; entren en el concepte de pressió en gasos i en la resolució de problemes sobre sistemes materials comuns.
+**Criteris d’avaluació.** Competèncias específicas CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE7 (interpretar la informació presentada en formats de representació gràfica i simbòlica).
 
 **Objectius.** Interpretar la pressió com a efecte dels xocs de les molècules amb les parets, repartits per tota la paret. Predir com canvien la pressió i el volum en variar la temperatura, el volum i el nombre de molècules. Explicar cada llei dels gasos amb el model cinètic i relacionar alhora pressió, volum, temperatura i quantitat de gas. Distingir la pressió del gas de la força que fa una paret elàstica.
 
@@ -127,11 +123,11 @@ El currículum no anomena les lleis de Boyle, Charles i Gay-Lussac ni la llei ge
 7. Tornar al globus i pujar a 500 molècules. A partir d’unes 260, «LA GOMA ESTIRA»: la goma estirada fa una força cap a dins i per això la pressió de dins supera 1 atm (unes 2,1 atm amb 500). Escalfar este globus: a 400 K «AL LÍMIT» i a uns 450 K esclata. Relacionar-ho amb per què no s’han d’escalfar recipients tancats.
 8. Tancar amb una taula a la pissarra: quina variable es fixa, quina es canvia i què passa, i amb la idea comuna: més xocs, o xocs més forts, és més pressió.
 
-### Química de 1r de Batxillerat: repàs qualitatiu
+### Física i Química de 1r de Batxillerat: repàs qualitatiu
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
-La simulació pot servir de repàs en tractar el «Càlcul de quantitats de matèria en sistemes fisicoquímics concrets, com ara gasos ideals o dissolucions, i investigació i interpretació de les seues propietats i de les variables mesurables pròpies del seu estat…» (Reaccions químiques), que és on el currículum català situa les variables d’estat dels gasos. A Física de 1r encaixa amb l’«Anàlisi de les variables termodinàmiques d’un sistema en funció de les condicions…». Servix per lligar la temperatura amb l’energia cinètica mitjana de les molècules i la pressió amb els xocs, i per parlar de les fluctuacions: amb N molècules, el volum del globus oscil·la de l’ordre d’1/√N (amb 50, al voltant d’un 15 %). Però no servix per a P · V = n · R · T amb nombres: les seues unitats són d’escala.
+La simulació pot servir de repàs en tractar el «Càlcul de quantitats de matèria en sistemes fisicoquímics concrets, com ara gasos ideals o dissolucions, i investigació i interpretació de les seues propietats i de les variables mesurables pròpies del seu estat…» (Reaccions químiques), que és on el currículum situa les variables d’estat dels gasos. A Física de 1r encaixa amb l’«Anàlisi de les variables termodinàmiques d’un sistema en funció de les condicions…». Servix per lligar la temperatura amb l’energia cinètica mitjana de les molècules i la pressió amb els xocs, i per parlar de les fluctuacions: amb N molècules, el volum del globus oscil·la de l’ordre d’1/√N (amb 50, al voltant d’un 15 %). Però no servix per a P · V = n · R · T amb nombres: les seues unitats són d’escala.
 
 ## Concepcions alternatives que ajuda a corregir
 
@@ -170,8 +166,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/gases/) seguix l’
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
 | 4t d’ESO | Abans de començar, activitats 1 a 6, Aplica el que has après, Revisa les teues idees, Per ampliar i Autoavaluació; les activitats 7 i 8 com a ampliació | Una sessió de 50–55 minuts, o dues si es fan a classe els problemes i les activitats 7 i 8 |
-| 1r a 3r d’ESO | Abans de començar, activitats 1 a 3 i Revisa les teues idees | 25–30 minuts |
-| Química de 1r de Batxillerat | Activitats 5, 7 i 8 i Per ampliar, com a repàs qualitatiu | 20–25 minuts |
+| 2n i 3r d’ESO | Abans de començar, activitats 1 a 3 i Revisa les teues idees | 25–30 minuts |
+| Física i Química de 1r de Batxillerat | Activitats 5, 7 i 8 i Per ampliar, com a repàs qualitatiu | 20–25 minuts |
 
 La taula d’«Abans de començar» recull sis idees prèvies sobre els gasos. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». Els valors de la simulació varien unes centèsimes (al globus, alguna dècima) d’una vegada a una altra; les solucions donen valors aproximats.
 

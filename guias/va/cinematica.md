@@ -2,12 +2,12 @@
 
 ## Fitxa ràpida
 
-La simulació Gràfiques del moviment posa un cotxe o una persona en un carrer recte, amb una cinta mètrica a la vorera que fa d’eix x, i dibuixa alhora les seues gràfiques posició–temps (x‑t), velocitat–temps (v‑t) i acceleració–temps (a‑t), sempre a la vista. Servix per aprendre a llegir i construir gràfiques del moviment rectilini uniforme (MRU) i uniformement accelerat (MRUA): què vol dir el pendent, què vol dir l’àrea i què indica el signe. Té tres modes: «Explorar», amb exemples de la vida diària; «Copia la gràfica», amb 10 gràfiques que cal reproduir construint el moviment per trams, i «Mou-lo tu», per moure el mòbil amb la mà i veure la gràfica del propi moviment. El seu ús principal és al bloc de 1r a 3r d’ESO (gràfiques del MRU, posició, desplaçament i velocitat) i a 4t d’ESO (MRU i MRUA).
+La simulació Gràfiques del moviment posa un cotxe o una persona en un carrer recte, amb una cinta mètrica a la vorera que fa d’eix x, i dibuixa alhora les seues gràfiques posició–temps (x‑t), velocitat–temps (v‑t) i acceleració–temps (a‑t), sempre a la vista. Servix per aprendre a llegir i construir gràfiques del moviment rectilini uniforme (MRU) i uniformement accelerat (MRUA): què vol dir el pendent, què vol dir l’àrea i què indica el signe. Té tres modes: «Explorar», amb exemples de la vida diària; «Copia la gràfica», amb 10 gràfiques que cal reproduir construint el moviment per trams, i «Mou-lo tu», per moure el mòbil amb la mà i veure la gràfica del propi moviment. El seu ús principal és a 2n i 3r d’ESO (gràfiques del MRU, posició, desplaçament i velocitat) i a 4t d’ESO (MRU i MRUA).
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-cinematica](https://jrgrijota.github.io/simulacion-cinematica/?lang=va) |
-| Cursos | 1r a 3r d’ESO i 4t d’ESO |
+| Cursos | 2n i 3r d’ESO i 4t d’ESO |
 | Matèria | Física i Química |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada; «Copia la gràfica», una sessió sencera |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res. Per explicar és millor una pantalla gran, on es veuen alhora el carrer i les tres gràfiques. En pantalles estretes tot passa a una columna (escena, controls, tauler d’estat i gràfiques). «Mou-lo tu» funciona millor amb el dit en una tauleta o a la pissarra digital |
@@ -55,19 +55,19 @@ Per anar a poc a poc, «Ritme» ¼ o ½ és una càmera lenta; amb l’animació
 
 ## Ús a cada curs
 
-Al bloc de 1r a 3r d’ESO la simulació treballa les gràfiques x‑t i v‑t del MRU, la posició, el desplaçament, la distància recorreguda i la velocitat, i introduïx l’acceleració. A 4t d’ESO treballa les magnituds, les equacions i les gràfiques del MRU i del MRUA.
+A 2n i 3r d’ESO la simulació treballa les gràfiques x‑t i v‑t del MRU, la posició, el desplaçament, la distància recorreguda i la velocitat, i introduïx l’acceleració. A 4t d’ESO treballa les magnituds, les equacions i les gràfiques del MRU i del MRUA.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022). A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
-El currículum català no anomena el MRU ni el MRUA: a 1r a 3r parla de les «característiques fonamentals del moviment» i a 4t, de les «magnituds, equacions i gràfiques principals» del moviment d’un cos. Les dues sessions de 1r a 3r es poden fer al mateix curs o separar-les.
+A 2n i 3r el currículum parla d’«Interpretació i construcció de gràfics espai-temps» i de «gràfics velocitat-temps»; el MRU i el MRUA es nomenen a 4t («Estudi del moviment rectilini uniforme» i «Estudi del moviment rectilini uniformement accelerat»). Les dues sessions de 2n i 3r es poden fer al mateix curs o separar-les.
 
-### 1r a 3r d’ESO: gràfiques del MRU, posició i velocitat
+### 2n i 3r d’ESO: gràfiques del MRU, posició i velocitat
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** Interacció: «Predicció de les característiques fonamentals del moviment dels objectes a partir dels conceptes de la cinemàtica, per formular hipòtesis sobre valors futurs d’estes magnituds, mitjançant l’ús del càlcul numèric elemental, la interpretació de gràfiques i el disseny, muntatge i anàlisi d’activitats experimentals com a eines de contrast de les hipòtesis relacionades amb el moviment dels objectes».
+**Sabers.** Bloc 4, Moviment i interaccions: «Interpretació i construcció de gràfics espai-temps», «Interpretació i construcció de gràfics velocitat-temps en casos d’acceleració constant», «La caiguda lliure».
 
-**Criteris d’avaluació.** 1.1 (analitzar conceptes, fenòmens i processos interpretant informació en diferents formats, com gràfics i taules), 1.2 (interpretar i predir el comportament de fenòmens quotidians relacionant-lo amb models, lleis i teories) i 3.1 (generar i usar dades de fonts i formats diversos per interpretar, validar i comunicar informació).
+**Criteris d’avaluació.** Competèncias específicas CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE7 (interpretar la informació presentada en formats de representació gràfica i simbòlica).
 
 **Objectius.** Situar la posició respecte a un origen i un sentit positiu. Reconèixer que una gràfica x‑t no és el camí del mòbil. Llegir la velocitat d’un MRU com el pendent de la x‑t i com el valor d’una v‑t horitzontal. Interpretar els trams horitzontals (aturat) i descendents (torna, velocitat negativa). Distingir posició, desplaçament i distància recorreguda. Calcular la velocitat mitjana i comparar-la amb la instantània. Introduir l’acceleració com el canvi de velocitat a cada segon.
 
@@ -92,9 +92,9 @@ El currículum català no anomena el MRU ni el MRUA: a 1r a 3r parla de les «ca
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** La interacció: «Predicció i comprovació, utilitzant l’experimentació i el raonament logicomatemàtic, de les magnituds, equacions i gràfiques principals que descriuen el moviment d’un cos, per relacionar-lo amb situacions quotidianes i la millora de la qualitat de vida».
+**Sabers.** El moviment i les forces: «Estudi del moviment rectilini uniforme», «Estudi del moviment rectilini uniformement accelerat. La caiguda lliure».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians, argumentant-lo amb rigor d’acord amb models, lleis i teories), 2.2 (dissenyar procediments de recerca que impliquin la deducció, el treball experimental i el raonament logicomatemàtic), 3.1 (generar i usar dades de fonts i formats diversos, com taules i gràfiques) i 3.2 (utilitzar adequadament les unitats de mesura i les eines matemàtiques).
+**Criteris d’avaluació.** Competèncias específicas CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE7 (interpretar la informació presentada en formats de representació gràfica i simbòlica).
 
 **Objectius.** Escriure i interpretar x = x₀ + v₀ · t + ½ · a · t² i v = v₀ + a · t. Relacionar les tres gràfiques del MRUA: paràbola a la x‑t, recta inclinada a la v‑t i recta horitzontal a la a‑t. Obtenir l’acceleració com a pendent de la v‑t i el desplaçament com a àrea sota la v‑t. Distingir accelerar i frenar pels signes de v i a, no pel signe de a.
 
@@ -142,7 +142,7 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/cinematica/) seguix
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 1r a 3r d’ESO | Activitats 1 a 5, reptes 1 a 5 i problemes 1 a 3 d’Aplica el que has après | Una o dues sessions de 50–55 minuts |
+| 2n i 3r d’ESO | Activitats 1 a 5, reptes 1 a 5 i problemes 1 a 3 d’Aplica el que has après | Una o dues sessions de 50–55 minuts |
 | 4t d’ESO | Fitxa completa, amb els reptes 6 a 10, els reptes ★ i Per ampliar | Dues sessions |
 
 La taula d’«Abans de començar» recull cinc idees prèvies sobre les gràfiques del moviment. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». Els reptes de «Copia la gràfica» desen al navegador quins s’han superat (aparixen amb ✓ al desplegable de reptes) i el tauler «★ Reptes» desa els de l’escena, cosa que permet al professorat comprovar l’avanç a l’ordinador de cada alumne.

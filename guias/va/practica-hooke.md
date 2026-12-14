@@ -2,13 +2,13 @@
 
 ## Fitxa ràpida
 
-Pràctica de laboratori simulada en què l’alumnat penja pesos d’un moll, en llegix l’allargament en una regla mil·limetrada, representa la força davant de l’allargament i troba la constant elàstica k del seu moll. Al final fa servir el moll ja calibrat com a dinamòmetre per esbrinar la massa d’un objecte misteriós. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella: la simulació mai no dona la longitud ni la constant, i els errors de procediment tenen les mateixes conseqüències que al laboratori. A Catalunya el seu ús principal és el bloc de 1r a 3r d’ESO, amb un repàs a 4t i, a 1r de Batxillerat, el treball amb la incertesa i l’ajust per mínims quadrats.
+Pràctica de laboratori simulada en què l’alumnat penja pesos d’un moll, en llegix l’allargament en una regla mil·limetrada, representa la força davant de l’allargament i troba la constant elàstica k del seu moll. Al final fa servir el moll ja calibrat com a dinamòmetre per esbrinar la massa d’un objecte misteriós. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella: la simulació mai no dona la longitud ni la constant, i els errors de procediment tenen les mateixes conseqüències que al laboratori. A la Comunitat Valenciana el seu ús principal és el 2n i 3r d’ESO, amb un repàs a 4t i, a 1r de Batxillerat, el treball amb la incertesa i l’ajust per mínims quadrats.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [simulaciencia.es/va/simulacions/practica-hooke](https://simulaciencia.es/va/simulacions/practica-hooke/) |
 | Guió de l’alumnat | [simulaciencia.es/va/guions/practica-hooke](https://simulaciencia.es/va/guions/practica-hooke/), en Word i LibreOffice per adaptar-lo, i en PDF |
-| Cursos | 1r a 3r d’ESO (ús principal); repàs a 4t d’ESO; 1r de Batxillerat amb la incertesa i l’ajust per mínims quadrats |
+| Cursos | 2n i 3r d’ESO (ús principal); repàs a 4t d’ESO; 1r de Batxillerat amb la incertesa i l’ajust per mínims quadrats |
 | Matèria | Física i Química |
 | Durada orientativa | Una sessió de 50 minuts: 20 amb el nivell guiat i 25 amb el nivell lliure i el guió. També es pot partir en dues sessions |
 | Agrupament | Individual o per parelles, amb un ordinador, tauleta o mòbil per grup |
@@ -123,13 +123,13 @@ Els molls de pràctica del nivell guiat són A (k = 24,0 N/m, l₀ = 46,0 mm, ob
 
 ## Ús a cada curs
 
-Al bloc de 1r a 3r d’ESO la pràctica servix per relacionar força i deformació i per enunciar i aplicar la llei de Hooke amb una gràfica; a 4t, com a repàs abans de treballar les lleis de Newton; a 1r de Batxillerat, per treballar la incertesa i l’ajust. Els sabers citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022). A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Les dues parts de la proposta (guiat i lliure) es poden fer al mateix curs o en cursos diferents.
+A 2n i 3r d’ESO la pràctica servix per relacionar força i deformació i per enunciar i aplicar la llei de Hooke amb una gràfica; a 4t, com a repàs abans de treballar les lleis de Newton; a 1r de Batxillerat, per treballar la incertesa i l’ajust. Els sabers citats són els del currículum de la Comunitat Valenciana: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022). A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Les dues parts de la proposta (guiat i lliure) es poden fer al mateix curs o en cursos diferents.
 
-### 1r a 3r d’ESO: de la deformació a la llei de Hooke
+### 2n i 3r d’ESO: de la deformació a la llei de Hooke
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** Bloc «Interacció»: «Diferenciació dels efectes de les forces, com a agents del canvi tant a l’estat de moviment o de repòs d’un cos, així com productores de deformacions, amb els canvis que produïxen en els sistemes sobre els quals actuen», «Descripció dels efectes de les forces a partir d’observacions de fenòmens quotidians o de situacions simulades en el laboratori» i «Identificació i comparació de les propietats elàstiques dels materials i relació amb la seua utilització».
+**Sabers.** Bloc 4, Moviment i interaccions: «Les forces com a interacció. Exemples de la vida diària», «Mesura de forces».
 
 **Objectius.** Veure que una força deforma un moll i que a doble força, doble allargament. Distingir longitud i allargament. Entendre com funciona un dinamòmetre. Mesurar allargaments amb la precisió de la regla i sense paral·laxi, representar F davant de Δl i obtenir k del pendent amb les seues unitats.
 
@@ -146,13 +146,13 @@ Al bloc de 1r a 3r d’ESO la pràctica servix per relacionar força i deformaci
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** «Reconeixement de la força com a agent de canvis als cossos que s’aplica a altres camps com el disseny, l’esport o l’enginyeria, entre d’altres».
+**Sabers.** El moviment i les forces: «Investigació de la relació entre força i deformació d’un ressort: llei de Hooke», «Principis de la dinàmica».
 
 Com a activitat curta (20 minuts) al nivell lliure: calibrar el moll i fer-lo servir com a dinamòmetre amb l’objecte misteriós. Servix per repassar que el pes és una força i que el moll l’equilibra, abans d’estudiar les lleis de Newton.
 
 ### 1r de Batxillerat: incertesa i mínims quadrats
 
-El currículum de Física de 1r de Batxillerat no cita la llei de Hooke pel seu nom: la pràctica hi encaixa com a treball experimental amb forces (bloc «Estàtica i dinàmica») i com a ocasió per treballar la incertesa de la mesura i l’ajust d’una recta.
+El currículum de Física i Química de 1r de Batxillerat no cita la llei de Hooke pel seu nom: la pràctica hi encaixa com a treball experimental amb forces (bloc «Estàtica i dinàmica») i com a ocasió per treballar la incertesa de la mesura i l’ajust d’una recta.
 
 Amb `curso=bach` el quadern del nivell guiat:
 

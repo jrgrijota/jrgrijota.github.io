@@ -210,7 +210,7 @@ export function renderCatalog(root) {
         'Year groups, curriculum content (Spanish LOMLOE), a lesson sequence and the misconceptions it helps to address. And an activity worksheet for students, with links that open the simulation already set up.',
         'Cursos, sabers bàsics, una seqüència per a la classe i les concepcions alternatives que ajuda a corregir, segons el currículum de Catalunya. I una fitxa d’activitats per a l’alumnat, amb enllaços que obren la simulació ja preparada.',
         'Mailak, oinarrizko jakintzak, eskolarako sekuentzia bat eta zuzentzen laguntzen dituen ideia okerrak, Euskadiko curriculumaren arabera. Eta ikasleentzako jarduera-fitxa bat, simulazioa prestatuta irekitzen duten estekekin.',
-        'Cursos, saberes básicos, unha secuencia para a clase e as concepcións alternativas que axuda a corrixir, segundo o currículo de Galicia. E unha ficha de actividades para o alumnado, con ligazóns que abren a simulación xa preparada.', 'Cursos, sabers bàsics, una seqüència per a la classe i les concepcions alternatives que ajuda a corregir, segons el currículum de Catalunya. I una fitxa d’activitats per a l’alumnat, amb enllaços que obren la simulació ja preparada.',
+        'Cursos, saberes básicos, unha secuencia para a clase e as concepcións alternativas que axuda a corrixir, segundo o currículo de Galicia. E unha ficha de actividades para o alumnado, con ligazóns que abren a simulación xa preparada.', 'Cursos, sabers bàsics, una seqüència per a la classe i les concepcions alternatives que ajuda a corregir, segons el currículum de la Comunitat Valenciana. I una fitxa d’activitats per a l’alumnat, amb enllaços que obren la simulació ja preparada.',
       ),
     },
     {
@@ -229,10 +229,10 @@ export function renderCatalog(root) {
       title: L('Libre, abierto y en cinco idiomas', 'Free, open and in five languages', 'Lliure, obert i en cinc llengües', 'Librea, irekia eta bost hizkuntzatan', 'Libre, aberto e en cinco linguas', 'Lliure, obert i en cinc llengües'),
       text: L(
         'En castellano, catalán, euskera, gallego e inglés. Código con licencia MIT y contenidos CC BY-SA 4.0: úsalas, adáptalas y compártelas.',
-        'In Spanish, Catalan, Basque, Galician and English. MIT-licensed code and CC BY-SA 4.0 content: use them, adapt them and share them.',
-        'En castellà, català, euskera, gallec i anglès. Codi amb llicència MIT i continguts CC BY-SA 4.0: fes-les servir, adapta-les i comparteix-les.',
-        'Gaztelaniaz, katalanez, euskaraz, galegoz eta ingelesez. MIT lizentziako kodea eta CC BY-SA 4.0 edukiak: erabili, egokitu eta partekatu.',
-        'En castelán, catalán, éuscaro, galego e inglés. Código con licenza MIT e contidos CC BY-SA 4.0: úsaas, adáptaas e compárteas.', 'En castellà, català, euskera, gallec i anglès. Codi amb llicència MIT i continguts CC BY-SA 4.0: fes-les servir, adapta-les i compartix-les.',
+        'In Spanish, Catalan, Valencian, Basque, Galician and English. MIT-licensed code and CC BY-SA 4.0 content: use them, adapt them and share them.',
+        'En castellà, català, valencià, euskera, gallec i anglès. Codi amb llicència MIT i continguts CC BY-SA 4.0: fes-les servir, adapta-les i comparteix-les.',
+        'Gaztelaniaz, katalanez, valentzieraz, euskaraz, galegoz eta ingelesez. MIT lizentziako kodea eta CC BY-SA 4.0 edukiak: erabili, egokitu eta partekatu.',
+        'En castelán, catalán, valenciano, éuscaro, galego e inglés. Código con licenza MIT e contidos CC BY-SA 4.0: úsaas, adáptaas e compárteas.', 'En castellà, català, valencià, euskera, gallec i anglès. Codi amb llicència MIT i continguts CC BY-SA 4.0: fes-les servir, adapta-les i compartix-les.',
       ),
     },
   ]

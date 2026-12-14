@@ -2,14 +2,14 @@
 
 ## Fitxa ràpida
 
-La simulació de circuits elèctrics és una escena amb un tauler de fusta: una font d’alimentació, bombetes (o resistències), amperímetres, un voltímetre i un interruptor de ganivet, units amb cables pels quals es veuen moure els electrons. Mostra la tensió, la intensitat i la potència de cada receptor i, al costat, el cable «per dins», un gràfic o una taula, segells i reptes. Té tres modes: llei d’Ohm amb un receptor i aparells de mesura, receptors en sèrie i receptors en paral·lel. A Catalunya el seu ús principal és al bloc de 1r a 3r d’ESO, on el currículum demana el disseny, el muntatge i l’anàlisi de circuits elèctrics elementals «tant en un entorn físic com simulat», amb ús puntual a 4t d’ESO.
+La simulació de circuits elèctrics és una escena amb un tauler de fusta: una font d’alimentació, bombetes (o resistències), amperímetres, un voltímetre i un interruptor de ganivet, units amb cables pels quals es veuen moure els electrons. Mostra la tensió, la intensitat i la potència de cada receptor i, al costat, el cable «per dins», un gràfic o una taula, segells i reptes. Té tres modes: llei d’Ohm amb un receptor i aparells de mesura, receptors en sèrie i receptors en paral·lel. A la Comunitat Valenciana el seu ús principal és a 2n i 3r d’ESO, on el currículum demana el disseny, el muntatge i l’anàlisi de circuits elèctrics elementals «tant en un entorn físic com simulat», amb ús puntual a 4t d’ESO.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-circuitos](https://jrgrijota.github.io/simulacion-circuitos/) |
-| Cursos | 1r a 3r d’ESO (ús principal); ús puntual a 4t d’ESO i a Física de 1r de Batxillerat |
+| Cursos | 2n i 3r d’ESO (ús principal); ús puntual a 4t d’ESO i a Física i Química de 1r de Batxillerat |
 | Matèria | Física i Química; Física al batxillerat |
-| Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada (dues sessions al bloc de 1r a 3r) |
+| Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada (dues sessions a 2n i 3r) |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res. En pantalles estretes l’escena passa a una sola columna (tauler, comandaments, panell, cable per dins i gràfic, de dalt a baix); per explicar és millor una pantalla gran |
 | Coneixements previs | La matèria està formada per àtoms amb electrons. Per a la llei d’Ohm, aïllar en una fórmula de tres magnituds i llegir una gràfica |
 | Accessibilitat | Quatre temes a l’engranatge «Ajustos» (SimulaCiencia, Fosc, Clar i Contrast alt), pantalla completa, interruptor «Electrons» per amagar l’animació, teclat (barra espaiadora, Intro, 1, 2, 3, R i Esc) i missatges que llegixen els lectors de pantalla. Les bombetes i l’interruptor del tauler també es poden manejar amb el teclat |
@@ -54,21 +54,19 @@ Amb 6,0 V i receptors «Bombetes». L’escena mostra la R equivalent amb un dec
 
 ## Ús a cada curs
 
-Al bloc de 1r a 3r d’ESO la simulació servix per presentar el circuit elèctric, els seus elements i les magnituds elèctriques amb els seus aparells de mesura, i després per treballar la llei d’Ohm i l’associació de resistències en sèrie i en paral·lel. A 4t d’ESO i a Física de 1r de Batxillerat el seu ús és puntual.
+A 2n i 3r d’ESO la simulació servix per presentar el circuit elèctric, els seus elements i les magnituds elèctriques amb els seus aparells de mesura, i després per treballar la llei d’Ohm i l’associació de resistències en sèrie i en paral·lel. A 4t d’ESO i a Física i Química de 1r de Batxillerat el seu ús és puntual.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Al batxillerat, Física i Química són matèries separades des de 1r. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar l’apartat de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
-A Catalunya els circuits elèctrics són al bloc de 1r a 3r i el currículum preveu explícitament treballar-los en un entorn simulat. Les dues sessions es poden fer al mateix curs o separar-les: la primera en un curs i la segona, amb els càlculs, en un altre.
+A la Comunitat Valenciana els circuits elèctrics són a 2n i 3r i el currículum preveu explícitament treballar-los en un entorn simulat. Les dues sessions es poden fer al mateix curs o separar-les: la primera en un curs i la segona, amb els càlculs, en un altre.
 
-### 1r a 3r d’ESO: el circuit, les magnituds elèctriques i la llei d’Ohm
+### 2n i 3r d’ESO: el circuit, les magnituds elèctriques i la llei d’Ohm
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** L’energia: «Disseny, muntatge i anàlisi de circuits elèctrics elementals, tant en un entorn físic com simulat», «Realització d’experiments relacionats amb la naturalesa elèctrica de la matèria, i comprovació i interpretació de les propietats conductores dels materials» i «Anàlisi crítica dels diferents processos d’obtenció d’energia elèctrica, per desenvolupar consciència sobre la necessitat de l’estalvi energètic…». Habilitats científiques bàsiques: «Ús del llenguatge científic, incloent-hi l’ús adequat de representacions, sistemes d’unitats i eines matemàtiques…».
+**Sabers.** Bloc 3, L’energia: «Circuits elèctrics i els seus components. Llei d’Ohm», «Associació de resistències».
 
-**Criteris d’avaluació.** 1.1 (analitzar conceptes, fenòmens i processos interpretant informació en diferents formats, com esquemes, símbols i gràfics), 2.3 (portar a terme dissenys experimentals amb les eines adequades i interpretar-ne els resultats amb eines matemàtiques) i 3.2 (utilitzar adequadament les unitats de mesura i les eines matemàtiques).
-
-El currículum català no anomena la llei d’Ohm, el corrent continu ni l’associació de resistències; formen part de l’«anàlisi de circuits elèctrics elementals».
+**Criteris d’avaluació.** Competèncias específicas CE8 (distingir les manifestacions de l’energia i identificar-ne la transmissió, la conservació i la dissipació), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
 **Objectius.** Reconèixer els elements d’un circuit i els seus símbols. Distingir tensió, intensitat i resistència, amb les seues unitats. Saber com es connecten l’amperímetre i el voltímetre. Explicar el corrent continu com un moviment d’electrons en un sol sentit. Comprovar experimentalment la llei d’Ohm i representar-la en una gràfica. Calcular la resistència equivalent de dues o tres resistències en sèrie i en paral·lel.
 
@@ -97,7 +95,7 @@ El currículum català no anomena la llei d’Ohm, el corrent continu ni l’ass
 
 A L’energia hi ha l’«Estimació de valors d’energia i consums energètics en situacions quotidianes mitjançant l’aplicació de coneixements, la cerca d’informació contrastada, l’experimentació i el raonament científic…». La simulació dona la potència de cada receptor (P = V · I) i servix per estimar l’energia consumida amb E = P · t. Per exemple, la bombeta del mode «Llei d'Ohm» amb 6 V i 20 Ω consumix 1,80 W; en una hora són 1,80 W · 3600 s = 6480 J. Amb tres bombetes iguals de 20 Ω a 6 V, en paral·lel cadascuna consumix 1,80 W i en sèrie només 0,20 W: nou vegades menys, per això en sèrie brillen molt menys. No tracta l’energia en kWh ni el cost de la factura.
 
-### Física de 1r de Batxillerat: repàs puntual
+### Física i Química de 1r de Batxillerat: repàs puntual
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
@@ -138,8 +136,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/circuitos/) seguix 
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 1r a 3r d’ESO | Fitxa completa excepte Per ampliar | Dues sessions, o una si els problemes es fan com a tasca |
-| 1r a 3r d’ESO, només la 1a sessió | Abans de començar, activitats 1 i 6, i Revisa les teues idees | Una sessió |
+| 2n i 3r d’ESO | Fitxa completa excepte Per ampliar | Dues sessions, o una si els problemes es fan com a tasca |
+| 2n i 3r d’ESO, només la 1a sessió | Abans de començar, activitats 1 i 6, i Revisa les teues idees | Una sessió |
 | 4t d’ESO | Activitats 4 a 6 i Per ampliar, com a repàs amb potència i energia | Una sessió |
 
 La taula d’«Abans de començar» recull sis idees prèvies sobre el corrent elèctric. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». Els valors de la simulació són exactes, així que les solucions també; l’escena arrodonix la R equivalent a un decimal.

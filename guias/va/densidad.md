@@ -2,12 +2,12 @@
 
 ## Fitxa ràpida
 
-La simulació de densitat relaciona massa, volum i densitat (ρ = m / V) amb nou materials reals i un de personalitzat. Una balança mesura la massa d’una mostra cúbica, la mostra es deixa caure en una cubeta amb aigua per veure si sura o s’enfonsa i un regle de densitats situa cada material. Tot passa a escala macroscòpica: els volums van en litres i les masses en quilograms, la densitat es llegix com la massa d’un cub d’1 L i les masses es comparen amb una balança de braços. A Catalunya el seu ús principal és al bloc de 1r a 3r d’ESO, amb aplicació a 4t d’ESO, on el currículum anomena la densitat entre les propietats macroscòpiques de les substàncies.
+La simulació de densitat relaciona massa, volum i densitat (ρ = m / V) amb nou materials reals i un de personalitzat. Una balança mesura la massa d’una mostra cúbica, la mostra es deixa caure en una cubeta amb aigua per veure si sura o s’enfonsa i un regle de densitats situa cada material. Tot passa a escala macroscòpica: els volums van en litres i les masses en quilograms, la densitat es llegix com la massa d’un cub d’1 L i les masses es comparen amb una balança de braços. A la Comunitat Valenciana el seu ús principal és a 2n i 3r d’ESO, amb aplicació a 4t d’ESO, on el currículum anomena la densitat entre les propietats macroscòpiques de les substàncies.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-densidad](https://jrgrijota.github.io/simulacion-densidad/) |
-| Cursos | 1r a 3r d’ESO (ús principal), 4t d’ESO; repàs puntual a Química de 1r de Batxillerat |
+| Cursos | 2n i 3r d’ESO (ús principal), 4t d’ESO; repàs puntual a Física i Química de 1r de Batxillerat |
 | Matèria | Física i Química; Química al batxillerat |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res |
@@ -43,21 +43,19 @@ El botó «?» obre «Què és la densitat?», que resumix la fórmula, la idea 
 
 ## Ús a cada curs
 
-Al bloc de 1r a 3r d’ESO la simulació servix per introduir la densitat i per treballar-la després com a magnitud derivada i amb canvis d’unitats; a 4t d’ESO, com a base de l’estudi de les forces en líquids i de les propietats macroscòpiques de les substàncies.
+A 2n i 3r d’ESO la simulació servix per introduir la densitat i per treballar-la després com a magnitud derivada i amb canvis d’unitats; a 4t d’ESO, com a base de l’estudi de les forces en líquids i de les propietats macroscòpiques de les substàncies.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Al batxillerat, Física i Química són matèries separades des de 1r. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar l’apartat de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
-La seqüència de 1r a 3r té dues parts: la primera introduïx la densitat i la segona la tracta com a magnitud derivada, amb gràfiques i canvis d’unitats. El centre pot fer-les al mateix curs o en cursos diferents.
+La seqüència de 2n i 3r té dues parts: la primera introduïx la densitat i la segona la tracta com a magnitud derivada, amb gràfiques i canvis d’unitats. El centre pot fer-les al mateix curs o en cursos diferents.
 
-### 1r a 3r d’ESO: introduir la densitat i tractar-la com a magnitud derivada
+### 2n i 3r d’ESO: introduir la densitat i tractar-la com a magnitud derivada
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** La matèria: «Realització d’experiments relacionats amb els sistemes materials per conèixer-ne i descriure’n les propietats, la composició i la classificació» i «Diferenciació de substàncies i mescles per les seues propietats, i de substàncies elementals i compostes». Habilitats científiques bàsiques: «Ús del llenguatge científic, incloent-hi l’ús adequat de representacions, sistemes d’unitats i eines matemàtiques…» i «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** Bloc 2, El món material i els seus canvis: «Relació entre la massa i el volum en sòlids i líquids», «Definició de densitat. Caracterització de substàncies».
 
-**Criteris d’avaluació.** 1.1 (analitzar conceptes i fenòmens interpretant informació en diferents formats, com gràfics i taules), 2.3 (portar a terme dissenys experimentals i interpretar-ne els resultats amb eines matemàtiques) i 3.2 (utilitzar adequadament les unitats de mesura i les eines matemàtiques).
-
-El currículum català del bloc de 1r a 3r no anomena la densitat, els factors de conversió ni les xifres significatives; entren en les propietats dels sistemes materials i en l’ús de les unitats i les eines matemàtiques.
+**Criteris d’avaluació.** Competèncias específicas CE9 (identificar i caracteritzar substàncies a partir de les seues propietats físiques), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
 **Objectius.** Primera part: distingir massa, volum i densitat, calcular la densitat com a mesura indirecta, reconèixer que la densitat és pròpia del material i no de la mida de l’objecte i predir si un material sura en l’aigua. Segona part: tractar la densitat com a quocient de dues magnituds fonamentals, convertir kg/L a g/cm³ i a kg/m³ amb factors de conversió i interpretar la relació lineal entre la massa i el volum d’un mateix material.
 
@@ -82,11 +80,9 @@ El currículum català del bloc de 1r a 3r no anomena la densitat, els factors d
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** La matèria: «Argumentació i predicció de les propietats macroscòpiques de diverses substàncies (estat, conductivitat, densitat, temperatura d’ebullició i de fusió...) amb relació al tipus de substància i la seua estructura». La interacció: «Identificació i representació de les principals forces de l’entorn quotidià, com ara el pes, la normal, el fregament, la tensió o l’empenta…» i «Valoració dels efectes de les forces aplicades en líquids i gasos, i especialment del concepte de pressió…».
+**Sabers.** Forces en els fluids: «Concepte de pressió», «El principi d’Arquímedes. La força d’empenyiment», «Flotació d’objectes en líquid i aire».
 
-**Criteris d’avaluació.** 1.1 (analitzar conceptes i fenòmens interpretant informació en diferents formats) i 1.2 (interpretar i predir el comportament de fenòmens quotidians argumentant-lo amb models, lleis i teories).
-
-El currículum català no anomena el principi d’Arquimedes; forma part dels «efectes de les forces aplicades en líquids i gasos».
+**Criteris d’avaluació.** Competèncias específicas CE11 (identificar les interaccions com a causa de les transformacions que tenen lloc en l’entorn físic), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
 **Objectius.** Relacionar la condició de flotació amb la comparació entre la densitat de l’objecte i la del fluid. Explicar la densitat a partir de la massa de les partícules i de com estan de juntes, més enllà del que mostra la simulació.
 
@@ -98,7 +94,7 @@ El currículum català no anomena el principi d’Arquimedes; forma part dels «
 4. Fer notar que la cubeta només té aigua. Proposar en veu alta què passaria amb el ferro en mercuri (13,6 kg/L) o amb el gel en alcohol (0,79 kg/L), on s’enfonsa, i enllaçar amb la [simulació d’Arquimedes](https://jrgrijota.github.io/simulacion-arquimedes/), que sí que permet canviar el líquid.
 5. Sense la simulació, discutir amb plom davant d’alumini que la densitat depèn de la massa de cada àtom i no només de quants n’hi ha: el plom té uns 3,3 · 10²² àtoms/cm³, menys que l’alumini (6,0 · 10²²), i és més dens perquè cada àtom té molta més massa.
 
-### Química de 1r de Batxillerat: repàs puntual
+### Física i Química de 1r de Batxillerat: repàs puntual
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
@@ -137,8 +133,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/densidad/) seguix l
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 1r a 3r d’ESO, primera part | Abans de començar, activitats 1 a 6, Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts, o dues si es fan a classe els problemes |
-| 1r a 3r d’ESO, segona part | Abans de començar, activitats 2, 4 i 6, Aplica el que has après i Per ampliar | Una sessió |
+| 2n i 3r d’ESO, primera part | Abans de començar, activitats 1 a 6, Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts, o dues si es fan a classe els problemes |
+| 2n i 3r d’ESO, segona part | Abans de començar, activitats 2, 4 i 6, Aplica el que has après i Per ampliar | Una sessió |
 | 4t d’ESO | Activitats 3, 5 i 6 com a repàs abans de les forces en fluids | 20–25 minuts |
 
 La taula d’«Abans de començar» recull cinc de les idees prèvies de la taula de concepcions alternatives. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees», i el contrast entre la predicció i el que s’ha observat és el que fa canviar la idea.

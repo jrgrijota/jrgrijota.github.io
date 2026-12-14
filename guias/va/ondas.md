@@ -2,13 +2,13 @@
 
 ## Fitxa ràpida
 
-La simulació d’ones és una escena en què un vibrador fa vibrar una corda amb una cinta lligada o una molla d’acer, i l’ona avança cap a la dreta sobre una regla de 4 m amb un cronòmetre. Distingix les ones transversals de les longitudinals, mesura al mateix dibuix l’amplitud i la longitud d’ona, i relaciona període, freqüència i velocitat de propagació. La cinta P (o l’espira P) permet veure que l’ona transporta energia, però no matèria. A Catalunya s’usa al bloc de 1r a 3r d’ESO, amb la transferència d’energia en forma de llum i so; amb el botó «Batxillerat» servix també per al moviment ondulatori de Física de 2n de Batxillerat.
+La simulació d’ones és una escena en què un vibrador fa vibrar una corda amb una cinta lligada o una molla d’acer, i l’ona avança cap a la dreta sobre una regla de 4 m amb un cronòmetre. Distingix les ones transversals de les longitudinals, mesura al mateix dibuix l’amplitud i la longitud d’ona, i relaciona període, freqüència i velocitat de propagació. La cinta P (o l’espira P) permet veure que l’ona transporta energia, però no matèria. A la Comunitat Valenciana s’usa a 4t d’ESO (ones mecàniques i radiació) i, com a introducció, a 2n i 3r d’ESO; amb el botó «Batxillerat» servix també per al moviment ondulatori de Física de 2n de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-ondas](https://jrgrijota.github.io/simulacion-ondas/) |
-| Cursos | 1r a 3r d’ESO i 2n de Batxillerat (Física) |
-| Matèria | Física i Química (1r a 3r d’ESO) i Física (2n de Batxillerat) |
+| Cursos | 2n i 3r d’ESO i 2n de Batxillerat (Física) |
+| Matèria | Física i Química (2n i 3r d’ESO) i Física (2n de Batxillerat) |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res. En pantalles estretes l’escena queda a dalt i a sota, en una sola columna, els controls, el tauler d’estat i l’energia (o les gràfiques); per explicar és millor una pantalla gran |
 | Coneixements previs | Per a l’ESO, la velocitat com a espai entre temps i la idea que l’energia es transferix. Per a 2n de Batxillerat, el moviment harmònic simple i la funció sinus |
@@ -49,21 +49,21 @@ Elements de l’escena i del tauler que sostenen l’explicació:
 
 ## Ús a cada curs
 
-Al bloc de 1r a 3r d’ESO la simulació treballa les ones com a transport d’energia, els dos tipus d’ona i les magnituds que les descriuen. A Física de 2n de Batxillerat treballa les gràfiques d’oscil·lació en funció de la posició i del temps, l’equació d’ona, la diferència entre velocitat de propagació i de vibració i el desfasament.
+A 2n i 3r d’ESO la simulació treballa les ones com a transport d’energia, els dos tipus d’ona i les magnituds que les descriuen. A Física de 2n de Batxillerat treballa les gràfiques d’oscil·lació en funció de la posició i del temps, l’equació d’ona, la diferència entre velocitat de propagació i de vibració i el desfasament.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Al batxillerat, Física i Química són matèries separades des de 1r. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar l’apartat de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
-A Catalunya les ones només aparixen a l’ESO al bloc de 1r a 3r, dins de l’energia. Els sabers de 4t d’ESO i de Física de 1r de Batxillerat no les tracten; a 4t la simulació només servix de repàs si el centre no les ha treballat abans.
+A la Comunitat Valenciana les ones es tracten a 4t d’ESO, dins de l’energia i la transferència; els sabers de Física i Química de 1r de Batxillerat no les tracten. A 2n i 3r la simulació és una introducció.
 
-### 1r a 3r d’ESO: les ones transporten energia
+### 2n i 3r d’ESO: les ones transporten energia
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** L’energia: «Experimentació amb materials d’ús quotidià de fenòmens de transferència d’energia en forma de llum i so» i «Formulació de qüestions i hipòtesis sobre l’energia, les manifestacions i les propietats per a l’elaboració d’explicacions amb relació als processos de canvi». Habilitats científiques bàsiques: «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…» i «Ús del llenguatge científic, incloent-hi l’ús adequat de representacions, sistemes d’unitats i eines matemàtiques…».
+**Sabers.** Bloc 3, L’energia: «Transformacions i conservació de l’energia».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians relacionant-lo amb models, lleis i teories), 2.3 (portar a terme dissenys experimentals i interpretar-ne els resultats amb eines matemàtiques i tecnològiques) i 3.2 (utilitzar adequadament les unitats de mesura i les eines matemàtiques).
+**Criteris d’avaluació.** Competèncias específicas CE8 (distingir les manifestacions de l’energia i identificar-ne la transmissió, la conservació i la dissipació), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
-El currículum català no anomena l’amplitud, la longitud d’ona ni els tipus d’ona; entren en estudiar la «transferència d’energia en forma de llum i so». Si el grup encara no fa servir fórmules amb soltesa, els passos 3 a 5 es poden fer de manera qualitativa: més freqüència, ona més curta.
+El currículum valencià tracta les ones a 4t d’ESO («L’energia i la transferència»: «Producció i propietats d’ones mecàniques» i «Estudi de la llum com a exemple de radiació»); a 2n i 3r l’energia es treballa sense ones. La seqüència de 2n i 3r és una introducció que cal ajustar al que el centre haja programat.
 
 **Objectius.** Explicar que una ona és una pertorbació que transporta energia sense transportar matèria. Distingir ones transversals i longitudinals i posar-ne exemples. Identificar en un dibuix l’amplitud, la longitud d’ona, les crestes i les valls. Relacionar període, freqüència, longitud d’ona i velocitat amb T = 1 / f i v = λ · f.
 
@@ -85,7 +85,7 @@ El currículum català no anomena l’amplitud, la longitud d’ona ni els tipus
 
 **Criteris d’avaluació.** 1.2 (resoldre problemes plantejats a partir de situacions quotidianes de manera experimental i analítica), 2.1 (analitzar i comprendre l’evolució dels sistemes naturals amb models, lleis i teories de la física), 3.2 (utilitzar amb rigor les unitats del SI i elaborar i interpretar gràfiques que relacionin variables físiques) i 5.2 (reproduir en laboratoris, reals o virtuals, processos físics modificant les variables que els condicionen).
 
-El currículum català no anomena la velocitat de vibració ni el desfasament; entren en l’«equació d’ona» i en la seua «relació amb el moviment harmònic simple».
+El currículum no anomena la velocitat de vibració ni el desfasament; entren en l’«equació d’ona» i en la seua «relació amb el moviment harmònic simple».
 
 **Objectius.** Escriure l’equació d’una ona harmònica a partir d’A, f i v. Interpretar la gràfica y(x) com una foto de l’ona i la gràfica y(t) com el moviment harmònic simple d’un punt. Distingir la velocitat de propagació de la velocitat de vibració. Calcular el desfasament entre dos punts i reconèixer quan vibren en fase o en oposició.
 
@@ -133,7 +133,7 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/ondas/) seguix l’
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 1r a 3r d’ESO | Fitxa completa excepte Per ampliar | Una sessió de 50–55 minuts, o dues si es fan a classe els problemes |
+| 2n i 3r d’ESO | Fitxa completa excepte Per ampliar | Una sessió de 50–55 minuts, o dues si es fan a classe els problemes |
 | 2n de Batxillerat Física | Activitats 3 i 5 com a repàs i Per ampliar | Una sessió |
 
 La taula d’«Abans de començar» recull cinc idees prèvies sobre les ones. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». En canviar la freqüència, l’ona nova triga uns segons a omplir la corda: convé esperar que arribe al final abans de llegir λ al dibuix. Amb λ = 3,00 m (0,50 Hz, o 3,0 m/s amb 1,00 Hz) la cota de vegades no cap a la regla: el valor es llegix al tauler.

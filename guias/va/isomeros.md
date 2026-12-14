@@ -7,7 +7,7 @@
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-isomeros](https://jrgrijota.github.io/simulacion-isomeros/?lang=va) |
-| Cursos | Química de 2n de Batxillerat (aplicació a Química de 1r de Batxillerat) |
+| Cursos | Química de 2n de Batxillerat (aplicació a Física i Química de 1r de Batxillerat) |
 | Matèria | Química |
 | Durada orientativa | 15–20 minuts d’explicació amb el visor projectat; la fitxa d’activitats dona per a una sessió |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res. «Mode projecció» treu el tauler lateral i dona tota l’amplada a les dues finestres |
@@ -45,7 +45,7 @@ En passar el ratolí per un àtom o un grup es destaca a les quatre files alhora
 
 ## Ús a cada curs
 
-A Catalunya, la isomeria és un saber de la Química de 2n de Batxillerat; a la Química de 1r el visor servix per relacionar les propietats amb el grup funcional i practicar la formulació. Els sabers citats són els del currículum de Catalunya.
+A la Comunitat Valenciana, la isomeria és un saber de la Química de 2n de Batxillerat; a la Química de 1r el visor servix per relacionar les propietats amb el grup funcional i practicar la formulació. Els sabers citats són els del currículum de la Comunitat Valenciana.
 
 ### Química de 2n de Batxillerat: isomeria estructural i espacial
 
@@ -66,7 +66,7 @@ A Catalunya, la isomeria és un saber de la Química de 2n de Batxillerat; a la 
 7. C₃H₆O₃: àcid làctic (S) i (R). Encendre «Destaca la diferència» per veure el C* i els seus quatre substituents diferents. Amb ⇄ els models giren com a imatge especular. «Superposa B sobre A»: no coincidixen, com les dues mans. Les propietats físiques són iguals tret de la desviació de la llum polaritzada.
 8. Tancar amb «Són isòmers?»: projectar unes quantes parelles i votar a mà alçada abans de comprovar-ho.
 
-### Química de 1r de Batxillerat: propietats i grup funcional
+### Física i Química de 1r de Batxillerat: propietats i grup funcional
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
@@ -109,7 +109,7 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/isomeros/) seguix l
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
 | Química de 2n de Batxillerat | Activitats 1 a 7, «Són isòmers?» i Aplica el que has après | Una sessió de 50–55 minuts |
-| Química de 1r de Batxillerat | Activitats 1 a 3, 7 i Aplica el que has après (1 i 2) | Mitja sessió |
+| Física i Química de 1r de Batxillerat | Activitats 1 a 3, 7 i Aplica el que has après (1 i 2) | Mitja sessió |
 
 La taula «Abans de començar» recull sis idees prèvies. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees».
 

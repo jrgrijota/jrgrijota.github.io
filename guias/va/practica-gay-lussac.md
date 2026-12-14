@@ -2,13 +2,13 @@
 
 ## Fitxa ràpida
 
-Pràctica de laboratori simulada en què l’alumnat tanca aire en un matràs amb una clau de tres vies, el refreda en aigua amb gel i l’escalfa amb una placa calefactora fins a uns 80 °C. Llegix la temperatura en un termòmetre i la pressió en un manòmetre digital, comprova que, a volum constant, P / T no canvia si la temperatura és en kelvin i, en allargar la recta de P davant t fins a P = 0, arriba al zero absolut. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella: la temperatura mai no aparix escrita i cal llegir-la al termòmetre, i els errors de procediment tenen les mateixes conseqüències que al laboratori. A Catalunya el seu ús principal és 4t d’ESO, amb aplicació a Química de 1r de Batxillerat.
+Pràctica de laboratori simulada en què l’alumnat tanca aire en un matràs amb una clau de tres vies, el refreda en aigua amb gel i l’escalfa amb una placa calefactora fins a uns 80 °C. Llegix la temperatura en un termòmetre i la pressió en un manòmetre digital, comprova que, a volum constant, P / T no canvia si la temperatura és en kelvin i, en allargar la recta de P davant t fins a P = 0, arriba al zero absolut. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella: la temperatura mai no aparix escrita i cal llegir-la al termòmetre, i els errors de procediment tenen les mateixes conseqüències que al laboratori. A la Comunitat Valenciana el seu ús principal és 4t d’ESO, amb aplicació a Física i Química de 1r de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [simulaciencia.es/va/simulacions/practica-gay-lussac](https://simulaciencia.es/va/simulacions/practica-gay-lussac/) |
 | Guió de l’alumnat | [simulaciencia.es/va/guions/practica-gay-lussac](https://simulaciencia.es/va/guions/practica-gay-lussac/), en Word i LibreOffice per adaptar-lo, i en PDF |
-| Cursos | 4t d’ESO (ús principal), Química de 1r de Batxillerat |
+| Cursos | 4t d’ESO (ús principal), Física i Química de 1r de Batxillerat |
 | Matèria | Física i Química; Química |
 | Durada orientativa | Una sessió de 50 minuts: 20 amb el nivell guiat i 20 amb el nivell lliure i el guió |
 | Agrupament | Individual o per parelles, amb un ordinador, tauleta o mòbil per grup |
@@ -88,21 +88,19 @@ Amb lectures ben fetes, P / T es repetix amb menys d’un 1 % de diferència i l
 
 ## Ús a cada curs
 
-A 4t d’ESO la pràctica servix per descobrir la llei de Gay-Lussac i la necessitat de l’escala Kelvin a partir de mesures pròpies; a Química de 1r de Batxillerat, per treballar l’extrapolació, l’error i l’equació dels gasos ideals.
+A 4t d’ESO la pràctica servix per descobrir la llei de Gay-Lussac i la necessitat de l’escala Kelvin a partir de mesures pròpies; a Física i Química de 1r de Batxillerat, per treballar l’extrapolació, l’error i l’equació dels gasos ideals.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar l’apartat de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
-El currículum català d’ESO no anomena les lleis dels gasos. La pressió en gasos és a 4t, i les variables d’estat dels gasos ideals, a Química de 1r de Batxillerat. Per això l’ús principal va a 4t, i no al bloc de 1r a 3r.
+El currículum d’ESO no anomena les lleis dels gasos. La pressió en gasos és a 4t, i les variables d’estat dels gasos ideals, a Física i Química de 1r de Batxillerat. Per això l’ús principal va a 4t, i no a 2n i 3r.
 
 ### 4t d’ESO: descobrir la llei de Gay-Lussac i el zero absolut
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** La interacció: «Valoració dels efectes de les forces aplicades en líquids i gasos, i especialment del concepte de pressió, i els seus efectes en diferents situacions». La matèria: «Realització d’activitats de naturalesa variada sobre els sistemes materials més comuns […] per a la resolució de problemes relacionats amb situacions quotidianes diverses». Les destreses científiques bàsiques: «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** Forces en els fluids: «Concepte de pressió», «Pressions en els gasos», «La pressió atmosfèrica».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians argumentant-lo amb models, lleis i teories), 2.3 (portar a terme l’experimentació fent servir els instruments adequats amb correcció i interpretar-ne els resultats amb eines matemàtiques) i 2.5 (presentar els resultats i les conclusions en el format adequat, com taules i gràfics).
-
-El currículum no anomena la llei de Gay-Lussac ni l’escala Kelvin; entren en el concepte de pressió en gasos i en la resolució de problemes sobre sistemes materials comuns.
+**Criteris d’avaluació.** Competèncias específicas CE1 (resoldre problemes científics abordables en l’àmbit escolar a partir de treballs de recerca experimental), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE7 (interpretar la informació presentada en formats de representació gràfica i simbòlica).
 
 **Objectius.** Seguir un procediment de laboratori en l’ordre correcte. Llegir un termòmetre amb els ulls a l’altura del líquid. Comprovar que, a volum constant, la pressió d’un gas puja en pujar la temperatura. Veure que P / t no es repetix amb la temperatura en °C i P / T en kelvin sí. Arribar al zero absolut allargant una recta. Explicar la llei amb el model de partícules.
 
@@ -115,7 +113,7 @@ El currículum no anomena la llei de Gay-Lussac ni l’escala Kelvin; entren en 
 
 Si s’ha fet abans la [pràctica de Boyle-Mariotte](https://simulaciencia.es/va/simulacions/practica-boyle/), es pot tancar la sessió comparant les dues lleis: en una es manté la temperatura i en l’altra, el volum.
 
-### Química de 1r de Batxillerat: extrapolació, error i gasos ideals
+### Física i Química de 1r de Batxillerat: extrapolació, error i gasos ideals
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 

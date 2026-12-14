@@ -2,12 +2,12 @@
 
 ## Fitxa ràpida
 
-La simulació de caiguda lliure i tir parabòlic llança un objecte a prop del terra, a la Terra, la Lluna, Mart o Júpiter, i deixa una estela de punts a intervals iguals de temps. Mostra els vectors velocitat i acceleració, dues cintes mètriques amb les marques de l’altura i de la distància i, sempre a la vista, les gràfiques de posició–temps i de velocitat–temps. Mostra que la caiguda lliure, el tir vertical, el tir horitzontal i el tir oblic són el mateix moviment, amb l’acceleració de la gravetat sempre cap avall, i que només canvien l’altura i la velocitat amb què comencen. Un interruptor treu o posa l’aire per veure per què una ploma i una bola d’acer cauen diferent a l’aula i alhora a la Lluna. A Catalunya el seu ús principal és a 4t d’ESO i a Física de 1r de Batxillerat.
+La simulació de caiguda lliure i tir parabòlic llança un objecte a prop del terra, a la Terra, la Lluna, Mart o Júpiter, i deixa una estela de punts a intervals iguals de temps. Mostra els vectors velocitat i acceleració, dues cintes mètriques amb les marques de l’altura i de la distància i, sempre a la vista, les gràfiques de posició–temps i de velocitat–temps. Mostra que la caiguda lliure, el tir vertical, el tir horitzontal i el tir oblic són el mateix moviment, amb l’acceleració de la gravetat sempre cap avall, i que només canvien l’altura i la velocitat amb què comencen. Un interruptor treu o posa l’aire per veure per què una ploma i una bola d’acer cauen diferent a l’aula i alhora a la Lluna. A la Comunitat Valenciana el seu ús principal és a 4t d’ESO i a Física i Química de 1r de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-caida-libre](https://jrgrijota.github.io/simulacion-caida-libre/?lang=va) |
-| Cursos | 4t d’ESO i Física de 1r de Batxillerat |
+| Cursos | 4t d’ESO i Física i Química de 1r de Batxillerat |
 | Matèria | Física i Química; Física al batxillerat |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada; el mode «Calcula i comprova» dona per a una altra sessió de problemes |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res. En pantalles estretes tot s’apila en una columna (escena, controls, tauler d’estat i gràfiques); per explicar és millor una pantalla gran |
@@ -53,17 +53,17 @@ Sense aire, la simulació fa servir les equacions exactes, de manera que els seu
 
 ## Ús a cada curs
 
-A 4t d’ESO la simulació treballa la caiguda lliure i el tir vertical com a MRUA, la predicció de moviments a partir de les seues equacions i gràfiques i la idea que tots els cossos cauen igual quan no hi ha aire. A Física de 1r de Batxillerat treballa la composició de moviments: el tir horitzontal i el tir oblic com a suma d’un MRU i un MRUA independents. Al bloc de 1r a 3r d’ESO es pot fer servir de manera qualitativa (activitats 1 i 2 de la fitxa) per al saber «Predicció de les característiques fonamentals del moviment dels objectes a partir dels conceptes de la cinemàtica».
+A 4t d’ESO la simulació treballa la caiguda lliure i el tir vertical com a MRUA, la predicció de moviments a partir de les seues equacions i gràfiques i la idea que tots els cossos cauen igual quan no hi ha aire. A Física i Química de 1r de Batxillerat treballa la composició de moviments: el tir horitzontal i el tir oblic com a suma d’un MRU i un MRUA independents. A 2n i 3r d’ESO es pot fer servir de manera qualitativa (activitats 1 i 2 de la fitxa) per al saber «Predicció de les característiques fonamentals del moviment dels objectes a partir dels conceptes de la cinemàtica».
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Al batxillerat, Física i Química són matèries separades des de 1r. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar l’apartat de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
 ### 4t d’ESO: caiguda lliure i tir vertical
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** La interacció: «Predicció i comprovació, utilitzant l’experimentació i el raonament logicomatemàtic, de les magnituds, equacions i gràfiques principals que descriuen el moviment d’un cos, per relacionar-lo amb situacions quotidianes i la millora de la qualitat de vida» i «Identificació i representació de les principals forces de l’entorn quotidià, com ara el pes, la normal, el fregament, la tensió o l’empenta, i el seu ús en l’explicació de fenòmens físics en diferents contextos».
+**Sabers.** El moviment i les forces: «Estudi del moviment rectilini uniforme», «Estudi del moviment rectilini uniformement accelerat. La caiguda lliure».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians argumentant-lo amb models, lleis i teories), 2.2 (dissenyar procediments de recerca que impliquin la deducció, el treball experimental i el raonament logicomatemàtic), 3.1 (generar i usar dades de formats diversos, com taules i gràfiques, per interpretar i comunicar informació d’un procés físic) i 3.2 (utilitzar adequadament els sistemes d’unitats i les eines matemàtiques).
+**Criteris d’avaluació.** Competèncias específicas CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE7 (interpretar la informació presentada en formats de representació gràfica i simbòlica).
 
 **Objectius.** Reconèixer la caiguda lliure i el tir vertical com a moviments rectilinis uniformement accelerats amb a = g cap avall. Explicar que, sense aire, tots els cossos cauen amb la mateixa acceleració, siga quina siga la seua massa. Calcular el temps de caiguda, l’altura màxima i la rapidesa en arribar a terra. Interpretar les gràfiques posició-temps i velocitat-temps d’un llançament vertical.
 
@@ -77,7 +77,7 @@ Els sabers i els criteris d’avaluació citats són els del currículum de Cata
 6. Mirar les gràfiques, sempre a la vista. «Altura en funció del temps» és una paràbola amb el màxim als 2,04 s; «Velocitat en funció del temps» és una recta de pendent −9,8 m/s² que passa de +20 a −20 m/s i talla l’eix en el mateix instant. Amb ⤢ s’amplia una d’elles, i arrossegant la línia de l’instant es llegix el valor de v en qualsevol moment. El pendent és el mateix pujant i baixant: l’acceleració no canvia.
 7. Mode «Calcula i comprova», «Fins al balcó» i «Quant triga?». L’alumnat calcula a la llibreta, escriu el resultat i prem «Comprovar». Val la resposta amb un error de fins al 3 % o arrodonida a dues xifres significatives.
 
-### Física de 1r de Batxillerat: composició de moviments
+### Física i Química de 1r de Batxillerat: composició de moviments
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
@@ -130,9 +130,9 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/caida-libre/) segui
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 1r a 3r d’ESO | Abans de començar, activitats 1 i 2 (sense els càlculs), Revisa les teues idees | Mitja sessió |
+| 2n i 3r d’ESO | Abans de començar, activitats 1 i 2 (sense els càlculs), Revisa les teues idees | Mitja sessió |
 | 4t d’ESO | Activitats 1 a 4, Aplica el que has après (1 a 3) i els reptes «Fins al balcó» i «Quant triga?» | Una sessió de 50–55 minuts, o dues si es fan a classe els problemes |
-| Física de 1r de Batxillerat | Activitat 1 com a repàs, activitats 5 a 7, Aplica el que has après (4 i 5) i Per ampliar | Una o dues sessions |
+| Física i Química de 1r de Batxillerat | Activitat 1 com a repàs, activitats 5 a 7, Aplica el que has après (4 i 5) i Per ampliar | Una o dues sessions |
 
 La taula d’«Abans de començar» recull cinc idees prèvies sobre la caiguda dels cossos. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». Amb aire, la ploma triga gairebé un minut a caure des de 45 m: quan ja s’ha vist que la bola arriba molt abans, es pot fer clic a la gràfica, al final de l’eix del temps, per saltar al final, o prémer «Reiniciar».
 

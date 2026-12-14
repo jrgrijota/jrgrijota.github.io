@@ -2,12 +2,12 @@
 
 ## Fitxa ràpida
 
-La simulació representa les reaccions químiques amb àtoms i molècules: permet ajustar equacions veient com es reorganitzen els àtoms, comprovar amb una balança i un matràs tancat les lleis de Lavoisier i de Proust, i trobar el reactiu limitant i el rendiment. A Catalunya el seu ús principal és al bloc de 1r a 3r d’ESO i a 4t d’ESO, amb aplicacions a Química de 1r de Batxillerat.
+La simulació representa les reaccions químiques amb àtoms i molècules: permet ajustar equacions veient com es reorganitzen els àtoms, comprovar amb una balança i un matràs tancat les lleis de Lavoisier i de Proust, i trobar el reactiu limitant i el rendiment. A la Comunitat Valenciana el seu ús principal és a 2n i 3r d’ESO i a 4t d’ESO, amb aplicacions a Física i Química de 1r de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-ajuste-reaccion](https://jrgrijota.github.io/simulacion-ajuste-reaccion/) |
-| Cursos | 1r a 3r d’ESO i 4t d’ESO (ús principal), Química de 1r de Batxillerat; ús puntual a Química de 2n de Batxillerat |
+| Cursos | 2n i 3r d’ESO i 4t d’ESO (ús principal), Física i Química de 1r de Batxillerat; ús puntual a Química de 2n de Batxillerat |
 | Matèria | Física i Química; Química al batxillerat |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res |
@@ -38,21 +38,21 @@ Cinc elements sostenen l’explicació:
 
 ## Ús a cada curs
 
-Al bloc de 1r a 3r d’ESO la simulació és el suport de la interpretació submicroscòpica de les reaccions i de les lleis de Lavoisier i Proust com a evidències del model atomicomolecular. A 4t d’ESO servix per ajustar equacions, combustions incloses, i per als primers càlculs estequiomètrics amb mols. A Química de 1r de Batxillerat dona suport a les lleis fonamentals, la composició centesimal, el reactiu limitant i el rendiment.
+A 2n i 3r d’ESO la simulació és el suport de la interpretació submicroscòpica de les reaccions i de les lleis de Lavoisier i Proust com a evidències del model atomicomolecular. A 4t d’ESO servix per ajustar equacions, combustions incloses, i per als primers càlculs estequiomètrics amb mols. A Física i Química de 1r de Batxillerat dona suport a les lleis fonamentals, la composició centesimal, el reactiu limitant i el rendiment.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Al batxillerat, Física i Química són matèries separades des de 1r. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar els apartats de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
-A Catalunya l’ajust d’equacions aparix amb nom propi a 4t d’ESO («equació química ajustada»); al bloc de 1r a 3r el currículum parla de la interpretació submicroscòpica de les reaccions i de les lleis de conservació de la massa i de les proporcions definides. La seqüència de 1r a 3r introduïx l’ajust com a manera de veure que els àtoms es conserven; el centre pot deixar l’ajust sistemàtic per a 4t.
+A la Comunitat Valenciana l’ajust d’equacions aparix amb nom propi a 4t d’ESO («equació química ajustada»); a 2n i 3r el currículum parla de la interpretació submicroscòpica de les reaccions i de les lleis de conservació de la massa i de les proporcions definides. La seqüència de 2n i 3r introduïx l’ajust com a manera de veure que els àtoms es conserven; el centre pot deixar l’ajust sistemàtic per a 4t.
 
 Les masses que se citen són les que mostra la simulació, amb les masses atòmiques de la IUPAC arrodonides a dos decimals.
 
-### 1r a 3r d’ESO: conservació dels àtoms i lleis de Lavoisier i Proust
+### 2n i 3r d’ESO: conservació dels àtoms i lleis de Lavoisier i Proust
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** El canvi: «Interpretació de les reaccions químiques a escala macroscòpica i submicroscòpica per explicar les relacions de la química amb el medi ambient, la tecnologia i la societat» i «Aplicació de la llei de conservació de la massa i de la llei de les proporcions definides, per utilitzar-les com a evidències experimentals, i interpretació sobre la base del model atomicomolecular de la matèria». La matèria: «Valoració de les aplicacions dels principals compostos químics, la seua formació i les seues propietats físiques i químiques, així com l’expressió de la quantitat de matèria».
+**Sabers.** Bloc 2, El món material i els seus canvis: «Conservació de la massa en les reaccions químiques», «Reaccions ràpides i lentes».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians relacionant-lo amb models, lleis i teories) i 3.1 (generar i usar dades de formats diversos per interpretar, validar i comunicar informació sobre un procés químic).
+**Criteris d’avaluació.** Competèncias específicas CE10 (caracteritzar els canvis químics com a transformació d’unes substàncies en altres), CE6 (usar adequadament el llenguatge científic propi de la física i la química).
 
 **Objectius.** Ajustar equacions senzilles canviant només els coeficients. Explicar la conservació de la massa amb la conservació dels àtoms. Comprovar que un compost té sempre la mateixa proporció en massa dels seus elements.
 
@@ -69,11 +69,9 @@ Les masses que se citen són les que mostra la simulació, amb les masses atòmi
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** El canvi: «Utilització de la informació continguda en una equació química ajustada i de les lleis més rellevants de les reaccions químiques per fer prediccions qualitatives i quantitatives per mètodes experimentals i numèrics…» i «Descripció qualitativa de reaccions químiques de l’entorn quotidià, incloent-hi les combustions…». La matèria: «Càlculs senzills utilitzant la quantitat de matèria en situacions quotidianes i d’especial rellevància i interès…».
+**Sabers.** La reacció química: «Significat de l’ajust de les equacions químiques», «Càlculs massa-massa en les reaccions químiques», «Estudi experimental dels canvis d’energia en les reaccions químiques».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians argumentant-lo amb rigor d’acord amb models, lleis i teories) i 3.2 (utilitzar adequadament les unitats de mesura, les eines matemàtiques i la formulació IUPAC).
-
-El currículum català de 4t no anomena el rendiment d’una reacció; entra en les «prediccions qualitatives i quantitatives» a partir de l’equació ajustada.
+**Criteris d’avaluació.** Competèncias específicas CE10 (caracteritzar els canvis químics com a transformació d’unes substàncies en altres), CE6 (usar adequadament el llenguatge científic propi de la física i la química), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
 **Objectius.** Ajustar combustions d’hidrocarburs. Interpretar els coeficients com a proporció en mols. Calcular la quantitat de producte a partir de la d’un reactiu i aplicar el rendiment.
 
@@ -86,7 +84,7 @@ El currículum català de 4t no anomena el rendiment d’una reacció; entra en 
 5. Mode «Reactiu limitant», «Combustió del metà», amb 4 mol de CH₄ i 10 mol d’O₂. Demanar el CO₂ que es formarà: 4 mol, és a dir, 176,04 g. Prémer «Reacciona» i comprovar-ho a la taula.
 6. Baixar «Rendiment» al 75 % a «Formació d'aigua» (8 mol H₂ i 5 mol O₂). Es formen 6 mol H₂O (108,09 g) de 8 teòrics (144,12 g): el panell mostra «Teòric: 8 H₂O · real: 6 H₂O» i el rendiment és real / teòric · 100 = 75 %.
 
-### Química de 1r de Batxillerat: lleis fonamentals, limitant i rendiment
+### Física i Química de 1r de Batxillerat: lleis fonamentals, limitant i rendiment
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
@@ -94,7 +92,7 @@ El currículum català de 4t no anomena el rendiment d’una reacció; entra en 
 
 **Criteris d’avaluació.** 1.2 (resoldre problemes fisicoquímics aplicant els models, les lleis i les teories científiques i expressant adequadament els resultats) i 2.3 (integrar les lleis i les teories conegudes en el contrast d’hipòtesis, aplicant relacions qualitatives i quantitatives entre variables).
 
-El currículum català no anomena la llei de Dalton, el reactiu limitant ni el rendiment; entren en les «lleis fonamentals de la química» i en l’«estequiometria de les reaccions químiques».
+El currículum no anomena la llei de Dalton, el reactiu limitant ni el rendiment; entren en les «lleis fonamentals de la química» i en l’«estequiometria de les reaccions químiques».
 
 **Objectius.** Relacionar les lleis ponderals amb la teoria atòmica de Dalton. Calcular la composició centesimal. Identificar el reactiu limitant i calcular el producte teòric, l’excés i el rendiment.
 
@@ -148,9 +146,9 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/ajuste-reaccion/) s
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 1r a 3r d’ESO | Abans de començar, activitats 1 a 4, problemes 1 a 3 d’Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts |
+| 2n i 3r d’ESO | Abans de començar, activitats 1 a 4, problemes 1 a 3 d’Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts |
 | 4t d’ESO | Activitats 2, 5 i 6 i Aplica el que has après complet | Una sessió |
-| Química de 1r de Batxillerat | Activitats 4 a 6 i Per ampliar | Una sessió |
+| Física i Química de 1r de Batxillerat | Activitats 4 a 6 i Per ampliar | Una sessió |
 
 La taula d’«Abans de començar» recull cinc idees prèvies sobre les reaccions. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees».
 

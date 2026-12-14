@@ -42,13 +42,13 @@ Elements que sostenen l’explicació:
 
 ## Ús a cada curs
 
-A 4t d’ESO la simulació treballa la configuració electrònica i la seua relació amb la taula periòdica; a Química de 2n de Batxillerat servix per fixar l’ordre d’emplenament, les excepcions i els ions abans de les propietats periòdiques. A 1r a 3r d’ESO el currículum no inclou la configuració electrònica. Els sabers citats són els del currículum de Catalunya.
+A 4t d’ESO la simulació treballa la configuració electrònica i la seua relació amb la taula periòdica; a Química de 2n de Batxillerat servix per fixar l’ordre d’emplenament, les excepcions i els ions abans de les propietats periòdiques. A 2n i 3r d’ESO el currículum no inclou la configuració electrònica. Els sabers citats són els del currículum de la Comunitat Valenciana.
 
 ### 4t d’ESO: configuració electrònica i taula periòdica
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** Bloc «La matèria»: «Relació, a partir de la seua configuració electrònica, de la distribució dels elements a la taula periòdica amb les seues propietats fisicoquímiques més importants, per trobar-hi generalitats.»
+**Sabers.** Models atòmics, sistema periòdic i enllaç químic: «El sistema periòdic actual. Criteri d’ordenació i periodicitat», «Famílies i electrons de valència», «Explicació inicial de la formació de compostos iònics: principi d’electroneutralitat», «Formació de molècules simples entre no metalls: enllaç covalent. Estructures de Lewis».
 
 **Objectius.** Escriure la configuració electrònica dels primers elements amb l’ordre d’emplenament. Aplicar les regles de menor energia, Hund i Pauli. Relacionar l’última capa amb el grup i el període, i reconèixer els blocs de la taula. Explicar per què els gasos nobles són estables.
 

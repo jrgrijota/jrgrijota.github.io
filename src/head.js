@@ -83,7 +83,7 @@ const GUIDE_DESCRIPTION = {
     'sequence, misconceptions and simplifications. Download as PDF, Word or LibreOffice.',
   ca: (t) => `Guia per fer servir a classe la simulació «${t}» segons el currículum de Catalunya: cursos i sabers, ` +
     "seqüència d'explicació, concepcions alternatives i simplificacions. Descàrrega en PDF, Word i LibreOffice.",
-  va: (t) => `Guia per fer servir a classe la simulació «${t}» segons el currículum de Catalunya: cursos i sabers, ` +
+  va: (t) => `Guia per fer servir a classe la simulació «${t}» segons el currículum de la Comunitat Valenciana: cursos i sabers, ` +
     "seqüència d'explicació, concepcions alternatives i simplificacions. Descàrrega en PDF, Word i LibreOffice.",
   eu: (t) => `«${t}» simulazioa eskolan erabiltzeko gida, Euskadiko curriculumaren arabera: mailak eta ` +
     'jakintzak, azalpen-sekuentzia, ideia okerrak eta sinplifikazioak. PDF, Word eta LibreOffice formatuetan.',
@@ -104,7 +104,7 @@ const PRACTICAL_GUIDE_DESCRIPTION = {
   es: (t) => `Guía para usar en clase la práctica de laboratorio «${t}»: cursos y saberes básicos, propuesta de sesión, clave de respuestas, evaluación y concepciones alternativas. Descarga en PDF, Word y LibreOffice.`,
   en: (t) => `Guide to using the “${t}” lab practical in class: year groups and curriculum content, suggested lesson, answer key, assessment and misconceptions. Download as PDF, Word or LibreOffice.`,
   ca: (t) => `Guia per fer servir a classe la pràctica de laboratori «${t}» segons el currículum de Catalunya: cursos i sabers, proposta de sessió, clau de respostes, avaluació i concepcions alternatives. Descàrrega en PDF, Word i LibreOffice.`,
-  va: (t) => `Guia per fer servir a classe la pràctica de laboratori «${t}» segons el currículum de Catalunya: cursos i sabers, proposta de sessió, clau de respostes, avaluació i concepcions alternatives. Descàrrega en PDF, Word i LibreOffice.`,
+  va: (t) => `Guia per fer servir a classe la pràctica de laboratori «${t}» segons el currículum de la Comunitat Valenciana: cursos i sabers, proposta de sessió, clau de respostes, avaluació i concepcions alternatives. Descàrrega en PDF, Word i LibreOffice.`,
   eu: (t) => `«${t}» laborategiko praktika gelan erabiltzeko gida, Euskadiko curriculumaren arabera: mailak eta jakintzak, saio-proposamena, erantzunen gakoa, ebaluazioa eta ideia okerrak. Deskargatu PDF, Word eta LibreOffice formatuan.`,
   gl: (t) => `Guía para usar na aula a práctica de laboratorio «${t}» segundo o currículo de Galicia: cursos e saberes, proposta de sesión, clave de respostas, avaliación e concepcións alternativas. Descarga en PDF, Word e LibreOffice.`,
 };

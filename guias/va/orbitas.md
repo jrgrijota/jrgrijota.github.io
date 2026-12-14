@@ -2,12 +2,12 @@
 
 ## Fitxa ràpida
 
-La simulació reunix quatre escenaris de mecànica orbital: la bala de canó de Newton, el Sistema Solar, les lleis de Kepler i les estrelles binàries. A Catalunya el seu ús principal és a Física de 2n de Batxillerat, amb aplicacions a Física de 1r de Batxillerat, a 4t d’ESO i al bloc de 1r a 3r d’ESO.
+La simulació reunix quatre escenaris de mecànica orbital: la bala de canó de Newton, el Sistema Solar, les lleis de Kepler i les estrelles binàries. A la Comunitat Valenciana el seu ús principal és a Física de 2n de Batxillerat, amb aplicacions a Física i Química de 1r de Batxillerat, a 4t d’ESO i a 2n i 3r d’ESO.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-orbitas](https://jrgrijota.github.io/simulacion-orbitas/) |
-| Cursos | Física de 2n de Batxillerat (ús principal), Física de 1r de Batxillerat, 4t d’ESO, 1r a 3r d’ESO |
+| Cursos | Física de 2n de Batxillerat (ús principal), Física i Química de 1r de Batxillerat, 4t d’ESO, 2n i 3r d’ESO |
 | Matèria | Física i Química (ESO); Física (batxillerat) |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res. En pantalles estretes el llenç passa a dalt i els controls a sota; per explicar és millor una pantalla gran |
@@ -73,11 +73,11 @@ A les estrelles binàries (la separació en UA, les masses en M☉):
 
 ## Ús a cada curs
 
-Al bloc de 1r a 3r d’ESO la simulació introduïx la gravitació a partir de les lleis de Newton. A 4t d’ESO treballa el pes, el moviment circular i l’energia mecànica. A Física de 1r de Batxillerat servix per al moviment circular, el tir horitzontal i l’energia potencial. A Física de 2n de Batxillerat cobrix el camp gravitatori, les òrbites i les lleis de Kepler.
+A 2n i 3r d’ESO la simulació introduïx la gravitació a partir de les lleis de Newton. A 4t d’ESO treballa el pes, el moviment circular i l’energia mecànica. A Física i Química de 1r de Batxillerat servix per al moviment circular, el tir horitzontal i l’energia potencial. A Física de 2n de Batxillerat cobrix el camp gravitatori, les òrbites i les lleis de Kepler.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Al batxillerat, Física i Química són matèries separades des de 1r. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar l’apartat de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
-El currículum català d’ESO no anomena la llei de la gravitació universal en cap curs; a l’ESO la gravitació entra com a aplicació de les lleis de Newton i com a origen del pes.
+El currículum d’ESO no anomena la llei de la gravitació universal en cap curs; a l’ESO la gravitació entra com a aplicació de les lleis de Newton i com a origen del pes.
 
 ### Física de 2n de Batxillerat: camp gravitatori i lleis de Kepler
 
@@ -99,7 +99,7 @@ El currículum català d’ESO no anomena la llei de la gravitació universal en
 6. «Estrelles binàries» amb els valors inicials. Les estrelles giren en radis 0,53 i 1,07 UA, en raó inversa a les seues masses, amb el mateix període (1,17 anys). Les forces són iguals (9,2·10²⁷ N). A la gràfica «Energia», la cinètica és la meitat de la potencial amb el signe canviat: Ec = −E = −Ep/2.
 
 
-### Física de 1r de Batxillerat: moviment circular, tir horitzontal i energia potencial
+### Física i Química de 1r de Batxillerat: moviment circular, tir horitzontal i energia potencial
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
@@ -107,7 +107,7 @@ El currículum català d’ESO no anomena la llei de la gravitació universal en
 
 **Criteris d’avaluació.** 1.2 (resoldre problemes plantejats a partir de situacions quotidianes aplicant les lleis i les teories científiques), 2.3 (integrar els models, les teories i les lleis de la física en la validació de les hipòtesis) i 3.1 (utilitzar de manera rigorosa el Sistema Internacional d’Unitats).
 
-El currículum català de 1r no anomena la força centrípeta ni l’energia potencial gravitatòria −GMm/r; la seqüència les presenta com a pas cap al camp gravitatori de 2n.
+El currículum de 1r no anomena la força centrípeta ni l’energia potencial gravitatòria −GMm/r; la seqüència les presenta com a pas cap al camp gravitatori de 2n.
 
 **Objectius.** Deduir la rapidesa orbital igualant el pes a la força centrípeta. Veure el tir horitzontal com a cas límit d’una òrbita. Fer servir Ep = −GMm/r quan mgh deixa de valer. Introduir la rapidesa d’escapament.
 
@@ -124,11 +124,9 @@ El currículum català de 1r no anomena la força centrípeta ni l’energia pot
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** La interacció: «Identificació i representació de les principals forces de l’entorn quotidià, com ara el pes, la normal, el fregament, la tensió o l’empenta…» i «Predicció i comprovació, utilitzant l’experimentació i el raonament logicomatemàtic, de les magnituds, equacions i gràfiques principals que descriuen el moviment d’un cos…». L’energia: «Formulació i comprovació d’hipòtesis sobre les diferents formes d’energia i les seues aplicacions a partir de les seues propietats i del principi de conservació, per a la resolució de problemes relacionats amb l’energia mecànica en situacions quotidianes i de rellevància social».
+**Sabers.** El moviment i les forces: «Tipus de forces en la naturalesa: força d’atracció gravitatòria», «Distinció massa-pes», «Estudi del moviment rectilini uniforme», «Estudi del moviment rectilini uniformement accelerat. La caiguda lliure».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians argumentant-lo amb models, lleis i teories), 2.3 (portar a terme l’experimentació i interpretar-ne els resultats amb eines matemàtiques) i 3.2 (utilitzar adequadament les unitats de mesura i les eines matemàtiques).
-
-El currículum català de 4t no anomena el moviment circular uniforme ni la gravitació universal; entren en descriure «les magnituds, equacions i gràfiques principals que descriuen el moviment d’un cos» i en reconèixer el pes.
+**Criteris d’avaluació.** Competèncias específicas CE11 (identificar les interaccions com a causa de les transformacions que tenen lloc en l’entorn físic), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
 **Objectius.** Identificar el pes com la força que corba la trajectòria d’un satèl·lit. Descriure una òrbita circular com un moviment circular uniforme. Explicar amb l’energia mecànica per què el satèl·lit accelera en acostar-se a la Terra.
 
@@ -141,15 +139,13 @@ El currículum català de 4t no anomena el moviment circular uniforme ni la grav
 5. Prémer «Escapa» (10,20 km/s). L’energia/kg surt positiva (+4,5 MJ/kg), el tauler passa a «ESCAPA» i surt el segell «ESCAPA!». La bala ja no torna.
 
 
-### 1r a 3r d’ESO: introducció a la gravitació
+### 2n i 3r d’ESO: introducció a la gravitació
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** Interacció: «Aplicació de les lleis de Newton per entendre com es comporten els sistemes materials davant l’acció de les forces i predir-ne els efectes en situacions quotidianes i de seguretat viària» i «Descripció dels efectes de les forces a partir d’observacions de fenòmens quotidians o de situacions simulades en el laboratori».
+**Sabers.** Bloc 4, Moviment i interaccions: «Les forces com a interacció. Exemples de la vida diària», «Mesura de forces».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians relacionant-lo amb models, lleis i teories) i 2.1 (plantejar preguntes sobre fenòmens quotidians i formular hipòtesis que es puguen contrastar).
-
-El currículum català de 1r a 3r no anomena la gravitació ni les òrbites; entren com a exemple de les lleis de Newton i dels efectes d’una força sobre el moviment.
+**Criteris d’avaluació.** Competèncias específicas CE11 (identificar les interaccions com a causa de les transformacions que tenen lloc en l’entorn físic), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
 **Objectius.** Entendre que la gravetat que fa caure els objectes és la mateixa que manté la Lluna i els planetes en òrbita. Relacionar la rapidesa de llançament amb la trajectòria. Reconèixer que l’atracció gravitatòria és mútua.
 
@@ -197,9 +193,9 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/orbitas/) seguix l�
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 1r a 3r d’ESO | Abans de començar, activitats 1, 2, 4 i 6, problemes 1 i 4 d’Aplica el que has après i Autoavaluació | Una sessió de 50–55 minuts |
+| 2n i 3r d’ESO | Abans de començar, activitats 1, 2, 4 i 6, problemes 1 i 4 d’Aplica el que has après i Autoavaluació | Una sessió de 50–55 minuts |
 | 4t d’ESO | Fitxa completa excepte Per ampliar | Una sessió, o dues si es fan a classe els problemes |
-| Física de 1r de Batxillerat | Activitats 2 i 3, problema 3 i apartats 1 i 2 de Per ampliar | Una sessió |
+| Física i Química de 1r de Batxillerat | Activitats 2 i 3, problema 3 i apartats 1 i 2 de Per ampliar | Una sessió |
 | Física de 2n de Batxillerat | Activitats 3, 5 i 6 i Per ampliar complet | Una sessió |
 
 La taula d’«Abans de començar» recull sis idees prèvies sobre la gravitació. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». Les dades que llegix cada estudiant depenen del moment en què premi «Pausa» (per exemple, l’altura de l’òrbita circular és entre 2000 i 2017 km), així que les solucions donen els valors o els marges que surten a la simulació.

@@ -7,7 +7,7 @@
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-orbitales](https://jrgrijota.github.io/simulacion-orbitales/?lang=va) |
-| Cursos | Química de 2n de Batxillerat (aplicació a Química de 1r de Batxillerat i als primers cursos d’universitat) |
+| Cursos | Química de 2n de Batxillerat (aplicació a Física i Química de 1r de Batxillerat i als primers cursos d’universitat) |
 | Matèria | Química |
 | Durada orientativa | 15–20 minuts d’explicació amb el visor projectat; la fitxa d’activitats dona per a una sessió |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res. «Mode projecció» dona tota l’amplada al visor i desa els comandaments en un calaix «Controls» |
@@ -36,7 +36,7 @@ A dalt es tria la vista (**Orbital** o **Àtom**) i el nivell (**Batxillerat** o
 
 ## Ús a cada curs
 
-A Catalunya, el model mecanoquàntic i el concepte d’orbital són sabers de la Química de 2n de Batxillerat; a la Química de 1r el visor servix per passar de l’òrbita de Bohr a l’orbital. Els sabers citats són els del currículum de Catalunya.
+A la Comunitat Valenciana, el model mecanoquàntic i el concepte d’orbital són sabers de la Química de 2n de Batxillerat; a la Química de 1r el visor servix per passar de l’òrbita de Bohr a l’orbital. Els sabers citats són els del currículum de la Comunitat Valenciana.
 
 ### Química de 2n de Batxillerat: el model mecanoquàntic de l’àtom
 
@@ -56,7 +56,7 @@ A Catalunya, el model mecanoquàntic i el concepte d’orbital són sabers de la
 6. Pujar Z a 2 (He⁺): l’1s s’encongix a la meitat i l’energia es multiplica per quatre (−54,4 eV). El nucli atreu més.
 7. Tancar amb la vista **Àtom** al potassi: el 4s, amb una Z_ef baixa, s’estén molt més que els orbitals interns i marca la mida de l’àtom. Amb «Escala · H» es compara amb el 4s de l’hidrogen.
 
-### Química de 1r de Batxillerat: del model de Bohr a l’orbital
+### Física i Química de 1r de Batxillerat: del model de Bohr a l’orbital
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
@@ -97,7 +97,7 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/orbitales/) seguix 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
 | Química de 2n de Batxillerat | Activitats 1 a 6 i Aplica el que has après | Una sessió de 50–55 minuts |
-| Química de 1r de Batxillerat | Activitats 1, 2 i 4, i Aplica el que has après (1 i 2) | Mitja sessió |
+| Física i Química de 1r de Batxillerat | Activitats 1, 2 i 4, i Aplica el que has après (1 i 2) | Mitja sessió |
 
 La taula d’«Abans de començar» recull sis idees prèvies. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees».
 

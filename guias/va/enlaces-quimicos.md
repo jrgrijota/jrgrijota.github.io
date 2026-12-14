@@ -2,12 +2,12 @@
 
 ## Fitxa ràpida
 
-La simulació mostra com s’uneixen els àtoms i com es comporta la substància resultant. Al cercle central es formen enllaços iònics i covalents àtom a àtom amb el model de capes; a l’esquerra es veu la substància real i se la sotmet a proves, i a la dreta un panell explica què passa. També mostra l’enllaç metàl·lic i quatre sòlids covalents. A Catalunya el seu ús principal és a 4t d’ESO, amb aplicacions al bloc de 1r a 3r d’ESO i a Química de 1r de Batxillerat.
+La simulació mostra com s’uneixen els àtoms i com es comporta la substància resultant. Al cercle central es formen enllaços iònics i covalents àtom a àtom amb el model de capes; a l’esquerra es veu la substància real i se la sotmet a proves, i a la dreta un panell explica què passa. També mostra l’enllaç metàl·lic i quatre sòlids covalents. A la Comunitat Valenciana el seu ús principal és a 4t d’ESO, amb aplicacions a 2n i 3r d’ESO i a Física i Química de 1r de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-enlaces-quimicos](https://jrgrijota.github.io/simulacion-enlaces-quimicos/) |
-| Cursos | 4t d’ESO (ús principal), 1r a 3r d’ESO, Química de 1r de Batxillerat; repàs puntual a Química de 2n de Batxillerat |
+| Cursos | 4t d’ESO (ús principal), 2n i 3r d’ESO, Física i Química de 1r de Batxillerat; repàs puntual a Química de 2n de Batxillerat |
 | Matèria | Física i Química; Química al batxillerat |
 | Durada orientativa | 15–20 minuts per tipus d’enllaç amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res. En pantalles estretes l’escena passa a una sola columna i cal desplaçar-se; per explicar a classe és millor una pantalla gran |
@@ -71,21 +71,21 @@ Qualsevol muntatge es pot obrir ja preparat afegint ajustos a l’adreça de la 
 
 ## Ús a cada curs
 
-Al bloc de 1r a 3r d’ESO la simulació servix per introduir la formació d’ions i dels primers compostos; a 4t d’ESO, per comparar els tres enllaços i les seues propietats; a Química de 1r de Batxillerat, per a cristalls, coordinació i enllaç datiu.
+A 2n i 3r d’ESO la simulació servix per introduir la formació d’ions i dels primers compostos; a 4t d’ESO, per comparar els tres enllaços i les seues propietats; a Física i Química de 1r de Batxillerat, per a cristalls, coordinació i enllaç datiu.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Al batxillerat, Física i Química són matèries separades des de 1r. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar l’apartat de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
-Convé fer la seqüència de 1r a 3r després d’haver treballat l’estructura atòmica, que és al mateix bloc.
+Convé fer la seqüència de 2n i 3r després d’haver treballat l’estructura atòmica, que és al mateix bloc.
 
-### 1r a 3r d’ESO: ions i primers compostos
+### 2n i 3r d’ESO: ions i primers compostos
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** La matèria: «Aplicació dels coneixements sobre l’estructura atòmica de la matèria per entendre la formació de ions…», «Valoració de les aplicacions dels principals compostos químics, la seua formació i les seues propietats físiques i químiques…» i «Ús adequat d’un llenguatge científic comú i universal a través de la formulació i la nomenclatura de substàncies simples, ions monoatòmics i compostos binaris més freqüents mitjançant les regles de nomenclatura de la IUPAC». Habilitats científiques bàsiques: «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** Bloc 2, El món material i els seus canvis: «Model atòmic de Dalton».
 
-**Criteris d’avaluació.** 1.1 (analitzar conceptes i processos interpretant informació en diferents formats, com models, fórmules i símbols) i 3.2 (utilitzar adequadament la formulació i la nomenclatura IUPAC).
+**Criteris d’avaluació.** Competèncias específicas CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE6 (usar adequadament el llenguatge científic propi de la física i la química).
 
-El currículum català del bloc de 1r a 3r no anomena l’enllaç químic; entra per la «formació» dels «principals compostos químics» i per la formació d’ions.
+El currículum valencià situa la formació de compostos iònics i l’enllaç covalent a 4t d’ESO («Models atòmics, sistema periòdic i enllaç químic»); a 2n i 3r només hi ha el model atòmic de Dalton. La seqüència de 2n i 3r és una aproximació anticipada als ions i als primers compostos.
 
 **Objectius.** Explicar com es forma un catió i un anió. Relacionar la càrrega d’un ió amb els electrons guanyats o cedits. Distingir cedir electrons de compartir-los. Escriure la fórmula de compostos binaris senzills.
 
@@ -101,11 +101,9 @@ El currículum català del bloc de 1r a 3r no anomena l’enllaç químic; entra
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** La matèria: «Argumentació i predicció de les propietats macroscòpiques de diverses substàncies (estat, conductivitat, densitat, temperatura d’ebullició i de fusió...) amb relació al tipus de substància i la seua estructura», «Valoració de la utilitat dels compostos químics a partir de les seues propietats en relació amb com es combinen els àtoms…» i «Relació, a partir de la seua configuració electrònica, de la distribució dels elements a la taula periòdica amb les seues propietats fisicoquímiques més importants…».
+**Sabers.** Models atòmics, sistema periòdic i enllaç químic: «Explicació inicial de la formació de compostos iònics: principi d’electroneutralitat», «Formació de molècules simples entre no metalls: enllaç covalent. Estructures de Lewis».
 
-**Criteris d’avaluació.** 1.1 (analitzar conceptes i fenòmens interpretant informació en diferents formats i obtenint conclusions fonamentades) i 1.2 (interpretar i predir el comportament de fenòmens quotidians argumentant-lo amb models i teories).
-
-El currículum català no anomena els tres tipus d’enllaç a 4t; l’enllaç iònic, el covalent i el metàl·lic entren en «com es combinen els àtoms» i en la relació entre propietats i estructura.
+**Criteris d’avaluació.** Competèncias específicas CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE6 (usar adequadament el llenguatge científic propi de la física i la química).
 
 **Objectius.** Explicar l’enllaç iònic, covalent i metàl·lic amb el model de capes. Reconèixer que els compostos iònics formen xarxes, no molècules. Justificar la conductivitat, la fragilitat i la mal·leabilitat amb l’estructura. Distingir xarxes covalents de substàncies moleculars.
 
@@ -118,7 +116,7 @@ El currículum català no anomena els tres tipus d’enllaç a 4t; l’enllaç i
 5. Mode «Covalent», fila «Sòlids», «Diamant». Pujar «Escalfa» fins a uns 2000 °C: «VIBREN», i continua sòlid perquè fon a ≈ 3550 °C (el panell avisa que a pressió normal no arriba a fondre). Al «Gel sec», pujar de −100 °C a −75 °C: «SUBLIMA» i el segell «SUBLIMA!»; els enllaços de cada molècula no es trenquen.
 6. Prémer «⚡ Conduïx» al «Diamant» («NO Conduïx») i al «Grafit» («Conduïx» i el segell «Conduïx!»): el quart electró de cada C es mou per la làmina.
 
-### Química de 1r de Batxillerat: cristalls, coordinació i enllaç datiu
+### Física i Química de 1r de Batxillerat: cristalls, coordinació i enllaç datiu
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
@@ -126,7 +124,7 @@ El currículum català no anomena els tres tipus d’enllaç a 4t; l’enllaç i
 
 **Criteris d’avaluació.** 1.1 (aplicar els models, les lleis i les teories científiques en l’anàlisi de fenòmens fisicoquímics) i 3.3 (emprar diferents formats per interpretar i expressar informació sobre un procés fisicoquímic).
 
-El currículum català de 1r no detalla les estructures de Lewis, els cristalls ni les forces intermoleculars; queden dins de la «representació» dels enllaços i de la «relació propietats-estructura». Aparixen amb nom propi a Química de 2n de Batxillerat.
+El currículum de 1r no detalla les estructures de Lewis, els cristalls ni les forces intermoleculars; queden dins de la «representació» dels enllaços i de la «relació propietats-estructura». Aparixen amb nom propi a Química de 2n de Batxillerat.
 
 **Objectius.** Relacionar la proporció d’ions amb l’estructura i amb l’índex de coordinació. Construir enllaços simples, dobles, triples i datius amb el criteri de Lewis. Comparar xarxes covalents, cristalls moleculars i xarxes metàl·liques.
 
@@ -182,9 +180,9 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/enlaces-quimicos/) 
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 1r a 3r d’ESO | Abans de començar (a, b i c), activitats 1, 2 i 4, problemes 1, 2 i 4 d’Aplica el que has après i Autoavaluació | Una sessió de 50–55 minuts |
+| 2n i 3r d’ESO | Abans de començar (a, b i c), activitats 1, 2 i 4, problemes 1, 2 i 4 d’Aplica el que has après i Autoavaluació | Una sessió de 50–55 minuts |
 | 4t d’ESO | Fitxa completa excepte Per ampliar | Dues sessions, o una si les activitats 1 i 2 es fan com a tasca |
-| Química de 1r de Batxillerat | Activitats 3, 5 i 6, Per ampliar i problema 3 d’Aplica el que has après | Una sessió |
+| Física i Química de 1r de Batxillerat | Activitats 3, 5 i 6, Per ampliar i problema 3 d’Aplica el que has après | Una sessió |
 
 La taula d’«Abans de començar» recull sis idees prèvies sobre l’enllaç. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». A l’activitat 4 la simulació dibuixa totes les molècules en línia; si es treballa la geometria, cal avisar que l’H₂O és angular.
 

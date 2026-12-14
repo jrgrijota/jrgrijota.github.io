@@ -2,12 +2,12 @@
 
 ## Fitxa ràpida
 
-La simulació escalfa o refreda una substància i mostra alhora el recipient, un model de les seues partícules i la corba temperatura–temps, amb un segon mode per al diagrama de fases de l’aigua, del CO₂ i del iode. A Catalunya el seu ús principal és al bloc de 1r a 3r d’ESO, on el currículum situa la teoria cineticomolecular, els canvis d’estat i els gràfics de temperatura–temps. El diagrama de fases és un recurs per a 4t d’ESO.
+La simulació escalfa o refreda una substància i mostra alhora el recipient, un model de les seues partícules i la corba temperatura–temps, amb un segon mode per al diagrama de fases de l’aigua, del CO₂ i del iode. A la Comunitat Valenciana el seu ús principal és a 2n i 3r d’ESO, on el currículum situa la teoria cineticomolecular, els canvis d’estat i els gràfics de temperatura–temps. El diagrama de fases és un recurs per a 4t d’ESO.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-cambios-estado](https://jrgrijota.github.io/simulacion-cambios-estado/) |
-| Cursos | 1r a 3r d’ESO (ús principal), 4t d’ESO; repàs puntual a Física de 1r de Batxillerat i a Química de 2n de Batxillerat |
+| Cursos | 2n i 3r d’ESO (ús principal), 4t d’ESO; repàs puntual a Física i Química de 1r de Batxillerat i a Química de 2n de Batxillerat |
 | Matèria | Física i Química; Física i Química al batxillerat |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta (al mòbil l’escena es col·loca en vertical), sense instal·lar res. El punt del diagrama es pot arrossegar amb el dit |
@@ -44,19 +44,19 @@ El botó «?» obre «Què és un canvi d’estat?», amb «Conceptes clau»: el
 
 ## Ús a cada curs
 
-Al bloc de 1r a 3r d’ESO la simulació servix per introduir els estats i els canvis d’estat amb la teoria cineticomolecular i per analitzar l’energia dels canvis amb la gràfica temperatura–temps; a 4t d’ESO, per relacionar els canvis d’estat amb la pressió.
+A 2n i 3r d’ESO la simulació servix per introduir els estats i els canvis d’estat amb la teoria cineticomolecular i per analitzar l’energia dels canvis amb la gràfica temperatura–temps; a 4t d’ESO, per relacionar els canvis d’estat amb la pressió.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Al batxillerat, Física i Química són matèries separades des de 1r. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar l’apartat de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
-La seqüència de 1r a 3r té dues parts: la primera presenta els estats i els canvis, i la segona, l’energia. El centre pot fer-les al mateix curs o en cursos diferents.
+La seqüència de 2n i 3r té dues parts: la primera presenta els estats i els canvis, i la segona, l’energia. El centre pot fer-les al mateix curs o en cursos diferents.
 
-### 1r a 3r d’ESO: estats, canvis d’estat i energia dels canvis
+### 2n i 3r d’ESO: estats, canvis d’estat i energia dels canvis
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** La matèria: «Aplicació del model cinètic de la matèria i la teoria cineticomolecular a partir d’observacions sobre la matèria per explicar-ne les propietats, els estats d’agregació i els canvis d’estat, i la formació de barreges i dissolucions». L’energia: «Representació i interpretació de gràfics de temperatura, temps en processos d’escalfament i refredament i en els canvis d’estat», «Raonament dels aspectes energètics associats a canvis físics i els canvis químics i la seua identificació en fenòmens quotidians» i «Anàlisi i aplicació dels mecanismes i efectes de la transferència i conducció de calor sobre els sistemes materials (fluids i sòlids)…». Habilitats científiques bàsiques: «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** Bloc 2, El món material i els seus canvis: «Model cineticocorpuscular per a explicar els estats de la matèria i els seus canvis. Limitacions del model», «Canvis d’estat i conservació de la massa», «Gràfics de calfament i refredament».
 
-**Criteris d’avaluació.** 1.1 (analitzar conceptes, fenòmens i processos interpretant informació en diferents formats, com gràfics i models), 1.2 (interpretar i predir el comportament de fenòmens quotidians relacionant-lo amb models i teories) i 3.1 (generar i usar dades de formats diversos per interpretar i comunicar informació sobre un procés físic).
+**Criteris d’avaluació.** Competèncias específicas CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE9 (identificar i caracteritzar substàncies a partir de les seues propietats físiques), CE7 (interpretar la informació presentada en formats de representació gràfica i simbòlica).
 
 La sublimació no s’anomena: és un dels canvis d’estat.
 
@@ -85,11 +85,9 @@ La sublimació no s’anomena: és un dels canvis d’estat.
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** La matèria: «Argumentació i predicció de les propietats macroscòpiques de diverses substàncies (estat, conductivitat, densitat, temperatura d’ebullició i de fusió...) amb relació al tipus de substància i la seua estructura». La interacció: «Valoració dels efectes de les forces aplicades en líquids i gasos, i especialment del concepte de pressió, i els seus efectes en diferents situacions». L’energia: «Reconeixement dels diferents processos de transferència d’energia en què estan implicats forces o diferències de temperatura…».
+**Sabers.** Forces en els fluids: «Concepte de pressió», «Pressions en els gasos», «La pressió atmosfèrica».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians argumentant-lo amb models, lleis i teories) i 3.1 (generar i usar dades de formats diversos, com diagrames, per interpretar i comunicar informació).
-
-El currículum no anomena la pressió atmosfèrica ni els diagrames de fases; l’efecte de la pressió sobre els canvis d’estat encaixa en els efectes de la pressió en líquids i gasos.
+**Criteris d’avaluació.** Competèncias específicas CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE11 (identificar les interaccions com a causa de les transformacions que tenen lloc en l’entorn físic).
 
 **Objectius.** Llegir un diagrama de fases. Explicar que la temperatura d’ebullició depèn de la pressió. Justificar l’olla a pressió i la cocció a alta muntanya. Situar el punt triple i la sublimació del gel sec.
 
@@ -103,7 +101,7 @@ El currículum no anomena la pressió atmosfèrica ni els diagrames de fases; l�
 6. Canviar a CO₂. «Aire lliure» (1 atm, 20 °C) és gas. «Extintor» (65 atm) és líquid i bullirà a 26 °C. A 1 atm el CO₂ mai no és líquid.
 7. Canviar a Iode. «Laboratori» (1 atm, 80 °C) és sòlid i a 1 atm es fondria a 114 °C. «Poca pressió» (0,01 atm, 80 °C) és gas: per sota de 0,12 atm el iode sublima. Preguntar per què, en escalfar iode en un tub obert, es veuen vapors violetes sense líquid: el vapor es dispersa a l’aire i la pressió del iode es manté molt baixa.
 
-### Física de 1r de Batxillerat: repàs puntual
+### Física i Química de 1r de Batxillerat: repàs puntual
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
@@ -152,8 +150,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/cambios-estado/) se
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 1r a 3r d’ESO, primera part | Abans de començar, activitats 1, 2, 4 i 5, Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts |
-| 1r a 3r d’ESO, segona part | Activitats 1 a 6 (la 3 amb el plafó d’estat) i Aplica el que has après | Una o dues sessions |
+| 2n i 3r d’ESO, primera part | Abans de començar, activitats 1, 2, 4 i 5, Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts |
+| 2n i 3r d’ESO, segona part | Activitats 1 a 6 (la 3 amb el plafó d’estat) i Aplica el que has après | Una o dues sessions |
 | 4t d’ESO | Activitats 1 i 3 com a repàs i Per ampliar, amb el diagrama de fases | Una sessió |
 
 La taula d’«Abans de començar» recull sis de les idees prèvies de la taula de concepcions alternatives. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». Els temps es llegixen a l’eix de la gràfica i depenen de la potència i de quan es premi «Reinicia»; els de les solucions són amb la placa a +100 % (i a +50 % a l’activitat 3). Els enllaços obren la simulació ja en marxa, així que convé prémer «Reinicia» per començar des del principi.

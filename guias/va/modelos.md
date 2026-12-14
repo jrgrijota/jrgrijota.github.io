@@ -2,12 +2,12 @@
 
 ## Fitxa ràpida
 
-La simulació reproduïx l’experiment de Geiger i Marsden (1909) vist des de dalt: una font llança partícules α contra una làmina de metall i es comparen les prediccions de Thomson i Rutherford amb el que s’observa en una pantalla que espurneja. A Catalunya el seu ús principal és al bloc de 1r a 3r d’ESO, on el currículum situa el desenvolupament històric del model atòmic, amb aplicacions a 4t d’ESO i a Física de 2n de Batxillerat.
+La simulació reproduïx l’experiment de Geiger i Marsden (1909) vist des de dalt: una font llança partícules α contra una làmina de metall i es comparen les prediccions de Thomson i Rutherford amb el que s’observa en una pantalla que espurneja. A la Comunitat Valenciana el seu ús principal és a 4t d’ESO, on el currículum situa les experiències de Thomson i el model de Rutherford, amb una aproximació a 2n i 3r d’ESO i amb aplicacions a Física de 2n de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-modelos](https://jrgrijota.github.io/simulacion-modelos/) |
-| Cursos | 1r a 3r d’ESO (ús principal), 4t d’ESO, Física de 2n de Batxillerat; repàs puntual a Química de 2n de Batxillerat |
+| Cursos | 2n i 3r d’ESO (ús principal), 4t d’ESO, Física de 2n de Batxillerat; repàs puntual a Química de 2n de Batxillerat |
 | Matèria | Física i Química; Física i Química al batxillerat |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res |
@@ -63,21 +63,21 @@ A la làmina de «Rutherford» les α desviades no es repartixen per totes les b
 
 ## Ús a cada curs
 
-Al bloc de 1r a 3r d’ESO la simulació servix per presentar els models de Thomson i Rutherford i l’experiment que els separa, i per lligar l’estructura atòmica amb la naturalesa elèctrica de la matèria. A 4t d’ESO encaixa en el reconeixement dels principals models atòmics i en l’anàlisi de dades. A Física de 2n de Batxillerat servix per aplicar Coulomb, el flux del camp elèctric i la conservació de l’energia. A 1r de Batxillerat no hi ha un saber on encaixi.
+A 2n i 3r d’ESO la simulació servix per presentar els models de Thomson i Rutherford i l’experiment que els separa, i per lligar l’estructura atòmica amb la naturalesa elèctrica de la matèria. A 4t d’ESO encaixa en el reconeixement dels principals models atòmics i en l’anàlisi de dades. A Física de 2n de Batxillerat servix per aplicar Coulomb, el flux del camp elèctric i la conservació de l’energia. A 1r de Batxillerat no hi ha un saber on encaixi.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Al batxillerat, Física i Química són matèries separades des de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
-La presentació dels dos models i el treball amb la força elèctrica van junts al bloc de 1r a 3r, en dues parts que es poden fer en una o en dues sessions.
+La presentació dels dos models i el treball amb la força elèctrica van junts a 2n i 3r, en dues parts que es poden fer en una o en dues sessions.
 
-### 1r a 3r d’ESO: de Thomson a Rutherford, i la força elèctrica
+### 2n i 3r d’ESO: de Thomson a Rutherford, i la força elèctrica
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** La matèria: «Aplicació dels coneixements sobre l’estructura atòmica de la matèria per entendre la formació de ions, l’existència d’isòtops i les seues propietats, el desenvolupament històric del model atòmic i la seua contribució a l’ordenació dels elements a la taula periòdica». L’energia: «Realització d’experiments relacionats amb la naturalesa elèctrica de la matèria…». Habilitats científiques bàsiques: «Utilització de metodologies pròpies de la investigació científica per a la identificació i la formulació de qüestions, l’elaboració d’hipòtesis i el seu contrast experimental» i «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** Bloc 2, El món material i els seus canvis: «Model atòmic de Dalton».
 
-**Criteris d’avaluació.** 1.1 (analitzar conceptes i fenòmens interpretant informació en diferents formats, com models i gràfics), 2.1 (plantejar preguntes i formular hipòtesis que es puguen contrastar a través de l’experimentació) i 6.1 (interpretar la ciència com un procés en construcció a través de l’anàlisi amb perspectiva històrica).
+**Criteris d’avaluació.** Competèncias específicas CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE4 (justificar la validesa del model científic com a producte dinàmic que es revisa i es reconstrueix).
 
-El currículum català no anomena els models de Thomson i Rutherford ni compara la força elèctrica amb la gravitatòria; entren en el «desenvolupament històric del model atòmic» i en la «naturalesa elèctrica de la matèria».
+El currículum valencià situa les experiències de Thomson i el model de Rutherford a 4t d’ESO («Models atòmics, sistema periòdic i enllaç químic»); a 2n i 3r d’ESO hi ha la interacció elèctrica («Interacció elèctrica i magnètica»). La seqüència de 2n i 3r és, doncs, una aproximació anticipada per a la força elèctrica i la naturalesa elèctrica de la matèria.
 
 **Objectius.** Descriure els models de Thomson i Rutherford. Entendre que un experiment pot descartar un model. Reconèixer que l’àtom és gairebé buit i té un nucli petit amb càrrega positiva. Explicar la desviació de les α com a repulsió elèctrica a distància i relacionar-la amb la càrrega del nucli i amb la velocitat de la partícula.
 
@@ -102,9 +102,9 @@ El currículum català no anomena els models de Thomson i Rutherford ni compara 
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** La matèria: «Reconeixement dels principals models atòmics i dels constituents dels àtoms per establir la relació amb els avenços de la física i de la química més rellevants de la història recent». Les destreses científiques bàsiques: «Disseny del treball experimental i emprenedoria de projectes de recerca per a la resolució de problemes mitjançant l’ús de l’experimentació i el tractament de l’error…» i «Valoració de la cultura científica i del paper de científics i científiques en les principals fites històriques i actuals de la física i la química per a l’avenç i la millora de la societat».
+**Sabers.** Models atòmics, sistema periòdic i enllaç químic: «Les experiències de Thomson», «Model atòmic de Rutherford», «Limitacions del model de Rutherford».
 
-**Criteris d’avaluació.** 1.1 (analitzar conceptes i fenòmens interpretant informació en diferents formats i obtenint conclusions fonamentades), 2.1 (plantejar preguntes i formular hipòtesis que es puguen contrastar a través de l’experimentació) i 6.1 (interpretar la ciència com un procés en construcció, tant amb perspectiva històrica com a través de les línies de recerca actuals).
+**Criteris d’avaluació.** Competèncias específicas CE4 (justificar la validesa del model científic com a producte dinàmic que es revisa i es reconstrueix), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
 **Objectius.** Explicar l’experiment de Geiger i Marsden com la prova d’una hipòtesi. Interpretar una distribució d’angles. Justificar per què el model nuclear substituïx el de Thomson i quins problemes deixa oberts per a Bohr.
 
@@ -125,7 +125,7 @@ El currículum català no anomena els models de Thomson i Rutherford ni compara 
 
 **Criteris d’avaluació.** 1.2 (resoldre problemes de manera experimental i analítica fent servir principis, lleis i teories de la física), 2.1 (analitzar i comprendre l’evolució dels sistemes naturals amb models, lleis i teories de la física) i 5.2 (reproduir en laboratoris, reals o virtuals, processos físics modificant les variables que els condicionen).
 
-El currículum català no anomena el teorema de Gauss; entra en la «interpretació del flux de camp elèctric».
+El currículum no anomena el teorema de Gauss; entra en la «interpretació del flux de camp elèctric».
 
 **Objectius.** Aplicar el teorema de Gauss a l’esfera de Thomson i la llei de Coulomb al nucli. Calcular la distància de màxima aproximació amb la conservació de l’energia. Relacionar l’angle de desviació i el paràmetre d’impacte.
 
@@ -178,7 +178,7 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/modelos/) seguix l�
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 1r a 3r d’ESO | Abans de començar, activitats 1 a 5, Aplica el que has après, Revisa les teues idees i Autoavaluació | Una o dues sessions, segons si les dues parts de l’explicació es fan juntes o per separat |
+| 2n i 3r d’ESO | Abans de començar, activitats 1 a 5, Aplica el que has après, Revisa les teues idees i Autoavaluació | Una o dues sessions, segons si les dues parts de l’explicació es fan juntes o per separat |
 | 4t d’ESO | Abans de començar, activitats 1 a 6, Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts |
 | Física de 2n de Batxillerat | Activitats 3 i 5 i Per ampliar | 30 minuts |
 

@@ -2,12 +2,12 @@
 
 ## Fitxa ràpida
 
-La simulació és una escena de la reacció A + B → C: un matràs amb termòmetre i cronòmetre i, al costat, un model ampliat amb les molècules que xoquen. Permet variar la temperatura, la concentració, els catalitzadors i la forma de les molècules, i té un mode propi per veure un sol xoc. A Catalunya el seu ús principal és a 4t d’ESO i a Química de 2n de Batxillerat, amb aplicacions al bloc de 1r a 3r d’ESO.
+La simulació és una escena de la reacció A + B → C: un matràs amb termòmetre i cronòmetre i, al costat, un model ampliat amb les molècules que xoquen. Permet variar la temperatura, la concentració, els catalitzadors i la forma de les molècules, i té un mode propi per veure un sol xoc. A la Comunitat Valenciana el seu ús principal és a 4t d’ESO i a Química de 2n de Batxillerat, amb aplicacions a 2n i 3r d’ESO.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [jrgrijota.github.io/simulacion-velocidad-reaccion](https://jrgrijota.github.io/simulacion-velocidad-reaccion/) |
-| Cursos | 4t d’ESO i Química de 2n de Batxillerat (ús principal), 1r a 3r d’ESO; ús puntual a Química de 1r de Batxillerat |
+| Cursos | 4t d’ESO i Química de 2n de Batxillerat (ús principal), 2n i 3r d’ESO; ús puntual a Física i Química de 1r de Batxillerat |
 | Matèria | Física i Química (ESO); Química (batxillerat) |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res |
@@ -52,9 +52,9 @@ Els segells són «Xoc eficaç», «Poca energia», «Mal orientades» (els tres
 
 ## Ús a cada curs
 
-Al bloc de 1r a 3r d’ESO la simulació servix per interpretar les reaccions a escala submicroscòpica i per veure de forma qualitativa l’efecte de la temperatura i de la concentració. A 4t d’ESO és el suport de la teoria de col·lisions i dels factors que influïxen en la velocitat. A Química de 2n de Batxillerat lliga la teoria de col·lisions amb l’energia d’activació, la velocitat mitjana i instantània i els catalitzadors.
+A 2n i 3r d’ESO la simulació servix per interpretar les reaccions a escala submicroscòpica i per veure de forma qualitativa l’efecte de la temperatura i de la concentració. A 4t d’ESO és el suport de la teoria de col·lisions i dels factors que influïxen en la velocitat. A Química de 2n de Batxillerat lliga la teoria de col·lisions amb l’energia d’activació, la velocitat mitjana i instantània i els catalitzadors.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Al batxillerat, Física i Química són matèries separades des de 1r. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar l’apartat de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
 Les xifres són orientatives: la simulació és aleatòria i cada vegada surten valors diferents. S’han mesurat amb moltes repeticions i es donen els valors típics. Amb poques molècules, una sola cursa pot sortir al revés; convé repetir-la dues o tres vegades.
 
@@ -62,11 +62,9 @@ Les xifres són orientatives: la simulació és aleatòria i cada vegada surten 
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** El canvi: «Relació de les variables termodinàmiques i cinètiques bàsiques a les reaccions químiques, aplicant models com la teoria de col·lisions, per explicar la reordenació dels àtoms i realitzar prediccions aplicades als processos quotidians més importants». Les destreses científiques bàsiques: «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** La reacció química: «Significat de l’ajust de les equacions químiques», «Càlculs massa-massa en les reaccions químiques», «Estudi experimental dels canvis d’energia en les reaccions químiques».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians argumentant-lo amb models, lleis i teories) i 3.1 (generar i usar dades de formats diversos per interpretar i comunicar informació sobre un procés químic).
-
-El currículum català de 4t no anomena els catalitzadors ni la concentració; entren en fer «prediccions» amb la teoria de col·lisions.
+**Criteris d’avaluació.** Competèncias específicas CE10 (caracteritzar els canvis químics com a transformació d’unes substàncies en altres), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
 **Objectius.** Enunciar les dues condicions d’un xoc eficaç: prou energia i orientació adequada. Explicar l’efecte de la temperatura, de la concentració, de la forma de les molècules i del catalitzador amb estes condicions. Interpretar la velocitat de reacció com a reaccions per unitat de temps.
 
@@ -80,15 +78,13 @@ El currículum català de 4t no anomena els catalitzadors ni la concentració; e
 6. Mode «Comparació» amb «Catalitzador» (és la variable inicial: 0 davant de 4). El matràs amb 4 catalitzadors sol completar la reacció en uns 9 s (entre 5 i 25 s); en este moment l’altre sol anar pel 70 % (entre el 45 % i el 95 %). Tornar a «Reacció» amb 4 catalitzadors: el recompte «catalitzador» continua a 4 i el tauler diu «El catalitzador surt intacte.».
 7. Llegir la gràfica «Reactiu transformat (%)»: el pendent és la velocitat, gran al principi i gairebé nul al final, quan falten reactius.
 
-### 1r a 3r d’ESO: reaccions, temperatura i concentració
+### 2n i 3r d’ESO: reaccions, temperatura i concentració
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** El canvi: «Interpretació de les reaccions químiques a escala macroscòpica i submicroscòpica per explicar les relacions de la química amb el medi ambient, la tecnologia i la societat» i «Anàlisi dels factors que afecten les reaccions químiques per predir-ne l’evolució de forma qualitativa…». Habilitats científiques bàsiques: «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** Bloc 2, El món material i els seus canvis: «Conservació de la massa en les reaccions químiques», «Reaccions ràpides i lentes».
 
-**Criteris d’avaluació.** 1.1 (analitzar fenòmens i processos interpretant informació en diferents formats, com models i gràfics) i 2.1 (plantejar preguntes sobre fenòmens quotidians i formular hipòtesis que es puguen contrastar).
-
-El currículum català de 1r a 3r no anomena la temperatura i la concentració com a factors; entren en l’«anàlisi dels factors que afecten les reaccions químiques». Si el centre treballa primer la reacció química com a reorganització d’àtoms, n’hi ha prou amb el pas 1 i amb el mode «Xoc»: es gira cada molècula arrossegant-la fins que els extrems clars es miren de cara i, amb «Energia del xoc» 5, «▶ Llança» dona «XOC EFICAÇ!» i aparix C, format pels àtoms d’A i de B.
+**Criteris d’avaluació.** Competèncias específicas CE10 (caracteritzar els canvis químics com a transformació d’unes substàncies en altres), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
 **Objectius.** Interpretar una reacció com a xocs entre partícules que reorganitzen els seus àtoms. Predir de forma qualitativa l’efecte de la temperatura i de la concentració. Relacionar la temperatura amb la rapidesa de les partícules.
 
@@ -109,7 +105,7 @@ El currículum català de 1r a 3r no anomena la temperatura i la concentració c
 
 **Criteris d’avaluació.** 1.2 (descriure els principals processos químics a partir dels coneixements de la química), 5.5 (representar i visualitzar els conceptes de química que presentin més dificultats amb eines digitals i recursos variats) i 6.3 (solucionar problemes característics de la química amb les eines de les matemàtiques i la tecnologia).
 
-El currículum català no anomena l’equació d’Arrhenius ni els catalitzadors; entren en la «influència de les condicions de reacció sobre la seua velocitat».
+El currículum no anomena l’equació d’Arrhenius ni els catalitzadors; entren en la «influència de les condicions de reacció sobre la seua velocitat».
 
 **Objectius.** Distingir velocitat mitjana i instantània sobre una gràfica concentració-temps i calcular-les amb secants i tangents. Interpretar els factors de l’equació d’Arrhenius, k = A · e^(−Eₐ/RT), amb la teoria de col·lisions. Relacionar la velocitat amb la concentració de reactius. Explicar l’acció d’un catalitzador com un mecanisme alternatiu amb menor energia d’activació.
 
@@ -123,7 +119,7 @@ El currículum català no anomena l’equació d’Arrhenius ni els catalitzador
 6. Mode «Xoc»: amb «Simples» i «Energia del xoc» 10, girar A de costat i llançar. «MAL ORIENTADES» encara que «Energia suficient» sorte bé. Presentar el factor estèric, inclòs en el factor preexponencial A. La barra «Energia suficient» mostra Eₐ ≈ 4.
 7. «Comparació» amb «Catalitzador»: el catalitzador oferix un altre camí amb menor energia d’activació i en surt intacte. L’escena no dibuixa el diagrama d’energia: dibuixar-lo a la pissarra, amb el perfil amb catalitzador i sense, i assenyalar que l’Eₐ de la via catalitzada és la meitat (2,9 davant de 5,8). Matisar que un catalitzador real no sol reduir-la a la meitat. Citar la síntesi de Haber-Bosch.
 
-### Química de 1r de Batxillerat: repàs puntual
+### Física i Química de 1r de Batxillerat: repàs puntual
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
@@ -165,7 +161,7 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/velocidad-reaccion/
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 1r a 3r d’ESO | Abans de començar, activitats 1, 3 i 4, preguntes 1 a 3 d’Aplica el que has après i Revisa les teues idees | Una sessió |
+| 2n i 3r d’ESO | Abans de començar, activitats 1, 3 i 4, preguntes 1 a 3 d’Aplica el que has après i Revisa les teues idees | Una sessió |
 | 4t d’ESO | Abans de començar, activitats 1 a 7, Aplica el que has après, Revisa les teues idees i Autoavaluació; l’activitat 8 és opcional | Una sessió de 50–55 minuts |
 | Química de 2n de Batxillerat | Activitats 3, 5 i 7 i Per ampliar (velocitat mitjana i instantània amb tangents) | Una sessió |
 

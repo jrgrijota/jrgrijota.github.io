@@ -2,13 +2,13 @@
 
 ## Fitxa ràpida
 
-Pràctica de laboratori simulada en què l’alumnat tanca aire en una xeringa amb una clau de tres vies, en canvia el volum amb l’èmbol, llegix la pressió en un manòmetre d’agulla i comprova que, a temperatura constant, el producte P · V no canvia. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella: la simulació mai no dona la pressió ni el volum i cal llegir-los a les escales, i els errors de procediment tenen les mateixes conseqüències que al laboratori. A Catalunya el seu ús principal és 4t d’ESO, amb aplicació a Química de 1r de Batxillerat.
+Pràctica de laboratori simulada en què l’alumnat tanca aire en una xeringa amb una clau de tres vies, en canvia el volum amb l’èmbol, llegix la pressió en un manòmetre d’agulla i comprova que, a temperatura constant, el producte P · V no canvia. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella: la simulació mai no dona la pressió ni el volum i cal llegir-los a les escales, i els errors de procediment tenen les mateixes conseqüències que al laboratori. A la Comunitat Valenciana el seu ús principal és 4t d’ESO, amb aplicació a Física i Química de 1r de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [simulaciencia.es/va/simulacions/practica-boyle](https://simulaciencia.es/va/simulacions/practica-boyle/) |
 | Guió de l’alumnat | [simulaciencia.es/va/guions/practica-boyle](https://simulaciencia.es/va/guions/practica-boyle/), en Word i LibreOffice per adaptar-lo, i en PDF |
-| Cursos | 4t d’ESO (ús principal), Química de 1r de Batxillerat |
+| Cursos | 4t d’ESO (ús principal), Física i Química de 1r de Batxillerat |
 | Matèria | Física i Química; Química |
 | Durada orientativa | Una sessió de 50 minuts: 20 amb el nivell guiat i 20 amb el nivell lliure i el guió |
 | Agrupament | Individual o per parelles, amb un ordinador, tauleta o mòbil per grup |
@@ -98,21 +98,19 @@ Amb el manòmetre d’agulla, la pressió es llegix a 1 kPa com a molt, així qu
 
 ## Ús a cada curs
 
-A 4t d’ESO la pràctica servix per descobrir la llei de Boyle a partir de mesures pròpies; a Química de 1r de Batxillerat, per treballar la pressió absoluta i relativa, l’error de la mesura i l’anàlisi de dades.
+A 4t d’ESO la pràctica servix per descobrir la llei de Boyle a partir de mesures pròpies; a Física i Química de 1r de Batxillerat, per treballar la pressió absoluta i relativa, l’error de la mesura i l’anàlisi de dades.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022) per a l’ESO i Decret 171/2022 (DOGC núm. 8758, de 22 de setembre de 2022) per al batxillerat. Està previst que a partir del curs 2026-27 la Física i la Química de 1r de Batxillerat es fusionin en una sola matèria, «Física i Química»; quan se’n publiqui el currículum caldrà revisar l’apartat de 1r.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
-El currículum català d’ESO no anomena les lleis dels gasos. La pressió en gasos és a 4t, i les variables d’estat dels gasos ideals, a Química de 1r de Batxillerat. Per això l’ús principal va a 4t, i no al bloc de 1r a 3r.
+El currículum d’ESO no anomena les lleis dels gasos. La pressió en gasos és a 4t, i les variables d’estat dels gasos ideals, a Física i Química de 1r de Batxillerat. Per això l’ús principal va a 4t, i no a 2n i 3r.
 
 ### 4t d’ESO: descobrir la llei de Boyle
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** La interacció: «Valoració dels efectes de les forces aplicades en líquids i gasos, i especialment del concepte de pressió, i els seus efectes en diferents situacions». La matèria: «Realització d’activitats de naturalesa variada sobre els sistemes materials més comuns […] per a la resolució de problemes relacionats amb situacions quotidianes diverses». Les destreses científiques bàsiques: «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** Forces en els fluids: «Concepte de pressió», «Pressions en els gasos», «La pressió atmosfèrica».
 
-**Criteris d’avaluació.** 1.2 (interpretar i predir el comportament de fenòmens quotidians argumentant-lo amb models, lleis i teories), 2.3 (portar a terme l’experimentació fent servir els instruments adequats amb correcció i interpretar-ne els resultats amb eines matemàtiques) i 2.5 (presentar els resultats i les conclusions en el format adequat, com taules i gràfics).
-
-El currículum no anomena la llei de Boyle; entra en el concepte de pressió en gasos i en la resolució de problemes sobre sistemes materials comuns.
+**Criteris d’avaluació.** Competèncias específicas CE1 (resoldre problemes científics abordables en l’àmbit escolar a partir de treballs de recerca experimental), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE7 (interpretar la informació presentada en formats de representació gràfica i simbòlica).
 
 **Objectius.** Seguir un procediment de laboratori en l’ordre correcte. Llegir un manòmetre d’agulla i l’escala d’una xeringa. Comprovar que, a temperatura constant, P · V no canvia. Reconèixer en una gràfica una relació de proporcionalitat inversa i convertir-la en una recta amb P davant 1/V. Explicar la llei amb el model de partícules.
 
@@ -123,7 +121,7 @@ El currículum no anomena la llei de Boyle; entra en el concepte de pressió en 
 3. **Nivell lliure amb el guió (15 min).** Repartir muntatges diferents amb el paràmetre `montaje=N`. Les parelles tanquen a 40 mL, mesuren als volums que triïn i calculen P · V.
 4. **Posada en comú (10 min).** Cada parella diu el seu P · V. No surt el mateix nombre a tota la classe, perquè cada muntatge és un dia amb una altra pressió atmosfèrica, però dins de cada parella es repetix. Tancar amb la pregunta de partícules: la meitat de volum, el doble de xocs contra les parets, el doble de pressió.
 
-### Química de 1r de Batxillerat: pressió absoluta i relativa, i error de la mesura
+### Física i Química de 1r de Batxillerat: pressió absoluta i relativa, i error de la mesura
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 

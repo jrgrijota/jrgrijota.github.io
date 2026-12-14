@@ -2,13 +2,13 @@
 
 ## Fitxa ràpida
 
-Pràctica de laboratori simulada en què l’alumnat rep una mostra desconeguda, la pesa en una balança electrònica, en mesura el volum per immersió en una proveta, en calcula la densitat i identifica el material amb una taula. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella: la simulació mai no dona el volum i cal llegir-lo a l’escala, i els errors de procediment tenen les mateixes conseqüències que al laboratori. A Catalunya el seu ús principal és el bloc de 1r a 3r d’ESO, amb un repàs a 4t.
+Pràctica de laboratori simulada en què l’alumnat rep una mostra desconeguda, la pesa en una balança electrònica, en mesura el volum per immersió en una proveta, en calcula la densitat i identifica el material amb una taula. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella: la simulació mai no dona el volum i cal llegir-lo a l’escala, i els errors de procediment tenen les mateixes conseqüències que al laboratori. A la Comunitat Valenciana el seu ús principal és el 2n i 3r d’ESO, amb un repàs a 4t.
 
 | Dada | Detall |
 | --- | --- |
 | Enllaç | [simulaciencia.es/va/simulacions/practica-densidad](https://simulaciencia.es/va/simulacions/practica-densidad/) |
 | Guió de l’alumnat | [simulaciencia.es/va/guions/practica-densidad](https://simulaciencia.es/va/guions/practica-densidad/), en Word i LibreOffice per adaptar-lo, i en PDF |
-| Cursos | 1r a 3r d’ESO (ús principal); repàs a 4t d’ESO abans de l’empenta en fluids |
+| Cursos | 2n i 3r d’ESO (ús principal); repàs a 4t d’ESO abans de l’empenta en fluids |
 | Matèria | Física i Química |
 | Durada orientativa | Una sessió de 50 minuts: 15 amb el nivell guiat i 20 amb el nivell lliure i el guió |
 | Agrupament | Individual o per parelles, amb un ordinador, tauleta o mòbil per grup |
@@ -90,19 +90,17 @@ Les mostres de pràctica del nivell guiat són, per ordre, P1 titani, P2 PVC, P3
 
 ## Ús a cada curs
 
-Al bloc de 1r a 3r d’ESO la pràctica servix primer per aprendre el procediment i la densitat com a propietat característica, i després per treballar la precisió dels instruments i l’error; a 4t, com a repàs abans de les forces en fluids.
+A 2n i 3r d’ESO la pràctica servix primer per aprendre el procediment i la densitat com a propietat característica, i després per treballar la precisió dels instruments i l’error; a 4t, com a repàs abans de les forces en fluids.
 
-Els sabers i els criteris d’avaluació citats són els del currículum de Catalunya: Decret 175/2022 (DOGC núm. 8762, de 29 de setembre de 2022). A l’ESO, els sabers de 1r, 2n i 3r formen un sol bloc i cada centre decidix en quin curs treballa cada saber; 4t té el seu propi bloc. Les dues sessions de 1r a 3r es poden fer al mateix curs o en cursos diferents.
+Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
-### 1r a 3r d’ESO, primera sessió: mesurar una densitat i identificar una substància
+### 2n i 3r d’ESO, primera sessió: mesurar una densitat i identificar una substància
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** La matèria: «Realització d’experiments relacionats amb els sistemes materials per conèixer-ne i descriure’n les propietats, la composició i la classificació» i «Diferenciació de substàncies i mescles per les seues propietats, i de substàncies elementals i compostes». Habilitats científiques bàsiques: «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** Bloc 2, El món material i els seus canvis: «Relació entre la massa i el volum en sòlids i líquids», «Definició de densitat. Caracterització de substàncies».
 
-**Criteris d’avaluació.** 2.3 (portar a terme dissenys experimentals fent servir els instruments, les eines o les tècniques adequades amb correcció i interpretar-ne els resultats) i 3.2 (utilitzar adequadament les unitats de mesura i les eines matemàtiques).
-
-El currículum català del bloc de 1r a 3r no anomena la densitat; entra en les propietats dels sistemes materials i en la diferenciació de substàncies per les seues propietats.
+**Criteris d’avaluació.** Competèncias específicas CE1 (resoldre problemes científics abordables en l’àmbit escolar a partir de treballs de recerca experimental), CE9 (identificar i caracteritzar substàncies a partir de les seues propietats físiques).
 
 **Objectius.** Seguir un procediment de laboratori en l’ordre correcte. Tarar una balança i llegir una proveta amb els ulls a l’altura del menisc. Mesurar el volum d’un sòlid irregular per immersió. Calcular la densitat com a mesura indirecta i identificar-hi un material. Comprovar que la densitat no depèn de la mida de la mostra.
 
@@ -113,15 +111,13 @@ El currículum català del bloc de 1r a 3r no anomena la densitat; entra en les 
 3. **Nivell lliure amb el guió (20 min).** Repartir a cada alumne (o a cada parella) un número de mostra diferent amb el paràmetre `muestra=N`. N’hi ha 30, una per alumne, i cada material es repetix en tres o quatre, de manera que diversos alumnes tindran el mateix material (per exemple, les mostres 1, 7 i 15 són d’alumini).
 4. **Posada en comú (10 min).** A la pissarra, una taula amb mostra, massa, volum, densitat i material. Les parelles que tenen el mateix material comparen: masses i volums diferents, la mateixa densitat. Ací es tanca la idea central que la densitat és pròpia del material i no de la mida.
 
-### 1r a 3r d’ESO, segona sessió: precisió de la mesura i error
+### 2n i 3r d’ESO, segona sessió: precisió de la mesura i error
 
-*12–15 anys · 7th–9th grade als EUA · Year 8–10 al Regne Unit*
+*13–15 anys · 8th–9th grade als EUA · Year 9–10 al Regne Unit*
 
-**Sabers.** Habilitats científiques bàsiques: «Ús del llenguatge científic, incloent-hi l’ús adequat de representacions, sistemes d’unitats i eines matemàtiques…» i «Ús de diversos entorns i recursos d’aprenentatge científic, com ara el laboratori o els entorns virtuals…».
+**Sabers.** Bloc 2, El món material i els seus canvis: «Relació entre la massa i el volum en sòlids i líquids», «Definició de densitat. Caracterització de substàncies».
 
-**Criteris d’avaluació.** 2.3 (portar a terme dissenys experimentals i interpretar-ne els resultats amb eines matemàtiques), 2.5 (presentar els resultats i les conclusions en el format adequat, com taules i gràfics) i 3.2 (utilitzar adequadament les unitats de mesura).
-
-El currículum no anomena l’error relatiu, els factors de conversió ni les xifres significatives; entren en l’ús de les unitats i les eines matemàtiques i en la interpretació dels resultats experimentals.
+**Criteris d’avaluació.** Competèncias específicas CE1 (resoldre problemes científics abordables en l’àmbit escolar a partir de treballs de recerca experimental), CE9 (identificar i caracteritzar substàncies a partir de les seues propietats físiques).
 
 **Objectius.** Relacionar la precisió d’un instrument amb l’error de la mesura. Triar la proveta adequada abans de mesurar. Calcular l’error relatiu. Expressar la densitat en g/cm³ i en kg/m³ amb factors de conversió.
 
@@ -136,7 +132,7 @@ El currículum no anomena l’error relatiu, els factors de conversió ni les xi
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers.** La matèria: «Argumentació i predicció de les propietats macroscòpiques de diverses substàncies (estat, conductivitat, densitat, temperatura d’ebullició i de fusió...) amb relació al tipus de substància i la seua estructura». La interacció: «Valoració dels efectes de les forces aplicades en líquids i gasos…».
+**Sabers.** Forces en els fluids: «Concepte de pressió», «El principi d’Arquímedes. La força d’empenyiment», «Flotació d’objectes en líquid i aire».
 
 Com a activitat prèvia a l’empenta, al nivell lliure i en uns 20 minuts. Amb les dades de tota la classe d’un mateix material es pot fer la gràfica massa–volum: surt una recta per l’origen el pendent de la qual és la densitat. La mida a l’atzar de les mostres encaixa justament amb esta activitat. Després, la pregunta «i si la mostra surés?» porta a la [simulació d’Arquimedes](https://jrgrijota.github.io/simulacion-arquimedes/).
 
