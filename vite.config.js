@@ -6,6 +6,7 @@ import { simulationsIn, simTitle, simDescription, courseLabel, isPractical } fro
 import { guideIdFromFile, guideSummary, guideMisconceptions } from './src/guides/shared.js';
 import { collectionInfo } from './src/data/collections.js';
 import { newsIn } from './src/data/news.js';
+import { htmlLang } from './src/i18n.js';
 import { simPath, guidePath, guionPath, homePath, PAGE_PATHS, pagePaths, LANGS, GUIDE_LANGS, FICHA_LANGS, parsePath, translatedPath, absoluteUrl, STUDENT_DOC_DIRS, collectionPaths } from './src/paths.js';
 
 // Fecha de última modificación de cada página (<lastmod>), sacada del historial de git
@@ -128,7 +129,7 @@ function sitemap() {
           const alt = LANGS.map((l) => [l, translatedPath(parsePath(path), l)]).filter(([, p]) => p);
           const links = alt.length > 1
             ? [...alt, ['x-default', alt[0][1]]]
-                .map(([l, p]) => `\n    <xhtml:link rel="alternate" hreflang="${l}" href="${absoluteUrl(p)}"/>`)
+                .map(([l, p]) => `\n    <xhtml:link rel="alternate" hreflang="${l === 'x-default' ? l : htmlLang(l)}" href="${absoluteUrl(p)}"/>`)
                 .join('')
             : '';
           return `  <url><loc>${absoluteUrl(path)}</loc>${lastmod(path)}${links}${links && '\n  '}</url>`;
@@ -208,9 +209,9 @@ function llmsTxt() {
         '',
         '## Otros idiomas',
         '',
-        'La interfaz de las simulaciones está también en inglés, catalán, euskera y gallego; las guías docentes, en español e inglés.',
+        'La interfaz de las simulaciones está también en inglés, catalán, valenciano, euskera y gallego; las guías docentes, en español e inglés.',
         '',
-        ...others.map((l) => `- [${{ en: 'English', ca: 'Català', eu: 'Euskara', gl: 'Galego' }[l]}](${absoluteUrl(homePath(l))})`),
+        ...others.map((l) => `- [${{ en: 'English', ca: 'Català', va: 'Valencià', eu: 'Euskara', gl: 'Galego' }[l]}](${absoluteUrl(homePath(l))})`),
         '',
         '## Optional',
         '',

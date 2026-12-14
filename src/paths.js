@@ -30,12 +30,12 @@
 import { getSimulationById, availableIn, isPractical, simulationsIn, COURSES, TOPICS } from './data/simulations.js';
 
 export const SITE_URL = 'https://simulaciencia.es/';
-export const LANGS = ['es', 'en', 'ca', 'eu', 'gl'];
+export const LANGS = ['es', 'en', 'ca', 'va', 'eu', 'gl'];
 
 const slug = (simId) => simId.replace(/^sim-/, '');
 
-const HOME = { es: '/', en: '/en/', ca: '/ca/', eu: '/eu/', gl: '/gl/' };
-const SIM_DIR = { es: '/simulaciones/', en: '/en/simulations/', ca: '/ca/simulacions/', eu: '/eu/simulazioak/', gl: '/gl/simulacions/' };
+const HOME = { es: '/', en: '/en/', ca: '/ca/', va: '/va/', eu: '/eu/', gl: '/gl/' };
+const SIM_DIR = { es: '/simulaciones/', en: '/en/simulations/', ca: '/ca/simulacions/', va: '/va/simulacions/', eu: '/eu/simulazioak/', gl: '/gl/simulacions/' };
 
 export const homePath = (lang = 'es') => HOME[lang];
 export const simPath = (simId, lang = 'es') => `${SIM_DIR[lang]}${slug(simId)}/`;
@@ -43,7 +43,7 @@ export const simPath = (simId, lang = 'es') => `${SIM_DIR[lang]}${slug(simId)}/`
 // Idiomas con guías docentes (guias/*.md en español y guias/<idioma>/*.md en los demás).
 // Cada guía tiene que existir en todos.
 export const GUIDE_LANGS = LANGS;
-const GUIDE_DIR = { es: '/guias/', en: '/en/guides/', ca: '/ca/guies/', eu: '/eu/gidak/', gl: '/gl/guias/' };
+const GUIDE_DIR = { es: '/guias/', en: '/en/guides/', ca: '/ca/guies/', va: '/va/guies/', eu: '/eu/gidak/', gl: '/gl/guias/' };
 // Idioma de la guía que se enlaza desde una página: la suya si existe, si no la española.
 export const guideLang = (lang) => (GUIDE_DIR[lang] ? lang : 'es');
 export const guidePath = (simId, lang = 'es') => `${GUIDE_DIR[guideLang(lang)]}${slug(simId)}/`;
@@ -54,12 +54,12 @@ export const guidePath = (simId, lang = 'es') => `${GUIDE_DIR[guideLang(lang)]}$
 export const STUDENT_DOC_DIRS = ['guiones', 'fichas'];
 // Idiomas con fichas de actividades y guiones. Cada uno tiene que existir en todos.
 export const FICHA_LANGS = LANGS;
-const FICHA_DIR = { es: '/fichas/', en: '/en/worksheets/', ca: '/ca/fitxes/', eu: '/eu/fitxak/', gl: '/gl/fichas/' };
+const FICHA_DIR = { es: '/fichas/', en: '/en/worksheets/', ca: '/ca/fitxes/', va: '/va/fitxes/', eu: '/eu/fitxak/', gl: '/gl/fichas/' };
 const isPracticalId = (simId) => {
   const sim = getSimulationById(simId);
   return !sim || isPractical(sim);
 };
-const GUION_DIR = { es: '/guiones/', en: '/en/lab-sheets/', ca: '/ca/guions/', eu: '/eu/gidoiak/', gl: '/gl/guions/' };
+const GUION_DIR = { es: '/guiones/', en: '/en/lab-sheets/', ca: '/ca/guions/', va: '/va/guions/', eu: '/eu/gidoiak/', gl: '/gl/guions/' };
 export const guionPath = (simId, lang = 'es') => {
   const dir = isPracticalId(simId) ? GUION_DIR : FICHA_DIR;
   return `${dir[lang] || dir.es}${slug(simId)}/`;
@@ -68,23 +68,23 @@ export const guionPath = (simId, lang = 'es') => {
 // un bloque temático (TOPICS), para que quien busca «simulaciones de 3.º ESO» o
 // «simulaciones del átomo» llegue a una página que responde a eso. Solo existen en
 // un idioma si tienen algo que enseñar en él.
-const COURSE_DIR = { es: '/cursos/', en: '/en/year-groups/', ca: '/ca/cursos/', eu: '/eu/mailak/', gl: '/gl/cursos/' };
-const TOPIC_DIR = { es: '/temas/', en: '/en/topics/', ca: '/ca/temes/', eu: '/eu/gaiak/', gl: '/gl/temas/' };
+const COURSE_DIR = { es: '/cursos/', en: '/en/year-groups/', ca: '/ca/cursos/', va: '/va/cursos/', eu: '/eu/mailak/', gl: '/gl/cursos/' };
+const TOPIC_DIR = { es: '/temas/', en: '/en/topics/', ca: '/ca/temes/', va: '/va/temes/', eu: '/eu/gaiak/', gl: '/gl/temas/' };
 export const COURSE_SLUGS = {
-  '2ESO': { es: '2-eso', en: 'year-9', ca: '2n-eso', eu: 'dbh-2', gl: '2-eso' },
-  '3ESO': { es: '3-eso', en: 'year-10', ca: '3r-eso', eu: 'dbh-3', gl: '3-eso' },
-  '4ESO': { es: '4-eso', en: 'year-11', ca: '4t-eso', eu: 'dbh-4', gl: '4-eso' },
-  '1BACH': { es: '1-bachillerato', en: 'year-12', ca: '1r-batxillerat', eu: 'batxilergoa-1', gl: '1-bacharelato' },
-  '2BACH': { es: '2-bachillerato', en: 'year-13', ca: '2n-batxillerat', eu: 'batxilergoa-2', gl: '2-bacharelato' },
+  '2ESO': { es: '2-eso', en: 'year-9', ca: '2n-eso', va: '2n-eso', eu: 'dbh-2', gl: '2-eso' },
+  '3ESO': { es: '3-eso', en: 'year-10', ca: '3r-eso', va: '3r-eso', eu: 'dbh-3', gl: '3-eso' },
+  '4ESO': { es: '4-eso', en: 'year-11', ca: '4t-eso', va: '4t-eso', eu: 'dbh-4', gl: '4-eso' },
+  '1BACH': { es: '1-bachillerato', en: 'year-12', ca: '1r-batxillerat', va: '1r-batxillerat', eu: 'batxilergoa-1', gl: '1-bacharelato' },
+  '2BACH': { es: '2-bachillerato', en: 'year-13', ca: '2n-batxillerat', va: '2n-batxillerat', eu: 'batxilergoa-2', gl: '2-bacharelato' },
 };
 export const TOPIC_SLUGS = {
-  movimiento: { es: 'movimiento', en: 'motion', ca: 'moviment', eu: 'mugimendua', gl: 'movemento' },
-  fuerzas: { es: 'fuerzas-y-gravitacion', en: 'forces-and-gravity', ca: 'forces-i-gravitacio', eu: 'indarrak-eta-grabitazioa', gl: 'forzas-e-gravitacion' },
-  energia: { es: 'energia-y-electricidad', en: 'energy-and-electricity', ca: 'energia-i-electricitat', eu: 'energia-eta-elektrizitatea', gl: 'enerxia-e-electricidade' },
-  ondas: { es: 'ondas-y-luz', en: 'waves-and-light', ca: 'ones-i-llum', eu: 'uhinak-eta-argia', gl: 'ondas-e-luz' },
-  materia: { es: 'materia-y-estados', en: 'matter-and-states', ca: 'materia-i-estats', eu: 'materia-eta-egoerak', gl: 'materia-e-estados' },
-  atomo: { es: 'el-atomo', en: 'the-atom', ca: 'l-atom', eu: 'atomoa', gl: 'o-atomo' },
-  reacciones: { es: 'enlaces-y-reacciones', en: 'bonds-and-reactions', ca: 'enllacos-i-reaccions', eu: 'loturak-eta-erreakzioak', gl: 'enlaces-e-reaccions' },
+  movimiento: { es: 'movimiento', en: 'motion', ca: 'moviment', va: 'moviment', eu: 'mugimendua', gl: 'movemento' },
+  fuerzas: { es: 'fuerzas-y-gravitacion', en: 'forces-and-gravity', ca: 'forces-i-gravitacio', va: 'forces-i-gravitacio', eu: 'indarrak-eta-grabitazioa', gl: 'forzas-e-gravitacion' },
+  energia: { es: 'energia-y-electricidad', en: 'energy-and-electricity', ca: 'energia-i-electricitat', va: 'energia-i-electricitat', eu: 'energia-eta-elektrizitatea', gl: 'enerxia-e-electricidade' },
+  ondas: { es: 'ondas-y-luz', en: 'waves-and-light', ca: 'ones-i-llum', va: 'ones-i-llum', eu: 'uhinak-eta-argia', gl: 'ondas-e-luz' },
+  materia: { es: 'materia-y-estados', en: 'matter-and-states', ca: 'materia-i-estats', va: 'materia-i-estats', eu: 'materia-eta-egoerak', gl: 'materia-e-estados' },
+  atomo: { es: 'el-atomo', en: 'the-atom', ca: 'l-atom', va: 'l-atom', eu: 'atomoa', gl: 'o-atomo' },
+  reacciones: { es: 'enlaces-y-reacciones', en: 'bonds-and-reactions', ca: 'enllacos-i-reaccions', va: 'enllacos-i-reaccions', eu: 'loturak-eta-erreakzioak', gl: 'enlaces-e-reaccions' },
 };
 // Simulaciones y prácticas de una página por curso o por tema, en ese idioma.
 export const courseSims = (courseId, lang = 'es') => simulationsIn(lang).filter((s) => s.courses.includes(courseId));
@@ -106,6 +106,7 @@ const PAGES = {
   es: PAGE_PATHS,
   en: { about: '/en/about/', news: '/en/news/' },
   ca: { about: '/ca/sobre-el-projecte/', news: '/ca/novetats/' },
+  va: { about: '/va/sobre-el-projecte/', news: '/va/novetats/' },
   eu: { about: '/eu/proiektuari-buruz/', news: '/eu/berriak/' },
   gl: { about: '/gl/sobre-o-proxecto/', news: '/gl/novidades/' },
 };

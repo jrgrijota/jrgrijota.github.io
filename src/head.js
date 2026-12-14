@@ -5,6 +5,7 @@
 // Además, el <head> enlaza la versión de cada idioma (hreflang).
 import { simPath, guidePath, guionPath, homePath, pagePath, absoluteUrl, translatedPath, coursePath, topicPath, LANGS, GUIDE_LANGS } from './paths.js';
 import { collectionInfo } from './data/collections.js';
+import { htmlLang } from './i18n.js';
 import { thumbSvgMarkup as thumbMarkup } from './components/thumbs.js';
 import { simSeo } from './data/seo.js';
 import { simulationsIn, courseLabel, simTitle, simDescription, tagLabel, isPractical, studentDoc, TOPICS } from './data/simulations.js';
@@ -18,6 +19,7 @@ const LICENSE = {
   es: 'https://creativecommons.org/licenses/by-sa/4.0/deed.es',
   en: 'https://creativecommons.org/licenses/by-sa/4.0/deed.en',
   ca: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ca',
+  va: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ca',
   eu: 'https://creativecommons.org/licenses/by-sa/4.0/deed.eu',
   gl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.gl',
 };
@@ -28,6 +30,7 @@ const DEFAULT_TITLE = {
   es: `${SITE} · Simulaciones de Física y Química`,
   en: `Free Interactive Physics and Chemistry Simulations · ${SITE}`,
   ca: `${SITE} · Simulacions de Física i Química`,
+  va: `${SITE} · Simulacions de Física i Química`,
   eu: `${SITE} · Fisika eta Kimikako simulazioak`,
   gl: `${SITE} · Simulacións de Física e Química`,
 };
@@ -35,6 +38,7 @@ const DEFAULT_DESCRIPTION = {
   es: 'Catálogo de simulaciones interactivas de Física y Química para el aula. Acceso inmediato, sin instalación.',
   en: 'Free interactive simulations for ages 13–18: atomic spectra, changes of state, density, buoyancy, chemical bonding and orbits, with teacher guides. No sign-up.',
   ca: "Catàleg de simulacions interactives de Física i Química per a l'aula. Accés immediat, sense instal·lació.",
+  va: "Catàleg de simulacions interactives de Física i Química per a l'aula. Accés immediat, sense instal·lació.",
   eu: 'Gelarako Fisika eta Kimikako simulazio interaktiboen katalogoa. Berehalako sarbidea, instalaziorik gabe.',
   gl: 'Catálogo de simulacións interactivas de Física e Química para a aula. Acceso inmediato, sen instalación.',
 };
@@ -42,6 +46,7 @@ const DEFAULT_OG_DESCRIPTION = {
   es: 'Simulaciones interactivas y gratuitas de Física y Química para ESO y Bachillerato. Sin instalación ni registro.',
   en: 'Free interactive Physics and Chemistry simulations for secondary school. No installation or sign-up.',
   ca: 'Simulacions interactives i gratuïtes de Física i Química per a ESO i Batxillerat. Sense instal·lació ni registre.',
+  va: 'Simulacions interactives i gratuïtes de Física i Química per a ESO i Batxillerat. Sense instal·lació ni registre.',
   eu: 'Fisika eta Kimikako simulazio interaktibo eta doakoak DBHrako eta Batxilergorako. Instalaziorik eta erregistrorik gabe.',
   gl: 'Simulacións interactivas e gratuítas de Física e Química para ESO e Bacharelato. Sen instalación nin rexistro.',
 };
@@ -49,6 +54,7 @@ const ABOUT_DESCRIPTION = {
   es: 'SimulaCiencia es el proyecto de un profesor de Física y Química de Madrid: simulaciones libres y gratuitas para el aula, con guías docentes y fichas. Así nació.',
   en: 'SimulaCiencia is made by a Physics and Chemistry teacher in Madrid: free, open simulations for the classroom, with teacher guides and worksheets. Here is its story.',
   ca: "Qui fa SimulaCiencia i per què: un professor de Física i Química de la Comunitat de Madrid que crea simulacions lliures i gratuïtes per a l'aula.",
+  va: "Qui fa SimulaCiencia i per què: un professor de Física i Química de la Comunitat de Madrid que crea simulacions lliures i gratuïtes per a l'aula.",
   eu: 'Nork egiten du SimulaCiencia eta zergatik: Madrilgo Erkidegoko Fisika eta Kimikako irakasle bat, gelarako simulazio libre eta doakoak sortzen dituena.',
   gl: 'Quen fai SimulaCiencia e por que: un profesor de Física e Química da Comunidade de Madrid que crea simulacións libres e gratuítas para a aula.',
 };
@@ -62,13 +68,14 @@ const NEWS_DESCRIPTION = {
   es: 'Novedades de SimulaCiencia: simulaciones y prácticas de laboratorio nuevas, guías y fichas para el aula y mejoras de las simulaciones de Física y Química.',
   en: 'What’s new in SimulaCiencia: new Physics and Chemistry simulations, classroom guides and worksheets, and improvements to the simulations.',
   ca: "Novetats de SimulaCiencia: simulacions noves de Física i Química, guies i fitxes per a l'aula i millores de les simulacions.",
+  va: "Novetats de SimulaCiencia: simulacions noves de Física i Química, guies i fitxes per a l'aula i millores de les simulacions.",
   eu: 'SimulaCienciaren berriak: Fisika eta Kimikako simulazio berriak, gelarako gidak eta fitxak eta simulazioen hobekuntzak.',
   gl: 'Novidades de SimulaCiencia: simulacións novas de Física e Química, guías e fichas para a aula e melloras das simulacións.',
 };
 // Guías docentes: nombre, tipo de recurso (schema.org) y descripción por idioma.
 // Las de ca, eu y gl se adaptan al currículo de Cataluña, Euskadi y Galicia.
-const GUIDE_WORD = { es: 'Guía docente', en: 'Teacher guide', ca: 'Guia docent', eu: 'Irakaslearen gida', gl: 'Guía docente' };
-const GUIDE_TYPE = { es: 'Guía didáctica', en: 'Teacher guide', ca: 'Guia didàctica', eu: 'Gida didaktikoa', gl: 'Guía didáctica' };
+const GUIDE_WORD = { es: 'Guía docente', en: 'Teacher guide', ca: 'Guia docent', va: 'Guia docent', eu: 'Irakaslearen gida', gl: 'Guía docente' };
+const GUIDE_TYPE = { es: 'Guía didáctica', en: 'Teacher guide', ca: 'Guia didàctica', va: 'Guia didàctica', eu: 'Gida didaktikoa', gl: 'Guía didáctica' };
 const GUIDE_DESCRIPTION = {
   es: (t) => `Guía para usar en clase la simulación «${t}»: cursos y saberes básicos, secuencia de ` +
     'explicación, concepciones alternativas y simplificaciones. Descarga en PDF, Word y LibreOffice.',
@@ -76,17 +83,20 @@ const GUIDE_DESCRIPTION = {
     'sequence, misconceptions and simplifications. Download as PDF, Word or LibreOffice.',
   ca: (t) => `Guia per fer servir a classe la simulació «${t}» segons el currículum de Catalunya: cursos i sabers, ` +
     "seqüència d'explicació, concepcions alternatives i simplificacions. Descàrrega en PDF, Word i LibreOffice.",
+  va: (t) => `Guia per fer servir a classe la simulació «${t}» segons el currículum de la Comunitat Valenciana: cursos i sabers, ` +
+    "seqüència d'explicació, concepcions alternatives i simplificacions. Descàrrega en PDF, Word i LibreOffice.",
   eu: (t) => `«${t}» simulazioa eskolan erabiltzeko gida, Euskadiko curriculumaren arabera: mailak eta ` +
     'jakintzak, azalpen-sekuentzia, ideia okerrak eta sinplifikazioak. PDF, Word eta LibreOffice formatuetan.',
   gl: (t) => `Guía para usar na aula a simulación «${t}» segundo o currículo de Galicia: cursos e contidos, ` +
     'secuencia de explicación, concepcións alternativas e simplificacións. Descarga en PDF, Word e LibreOffice.',
 };
-const OG_LOCALE = { es: 'es_ES', en: 'en_GB', ca: 'ca_ES', eu: 'eu_ES', gl: 'gl_ES' };
-const PRACTICAL_KIND = { es: 'Práctica de laboratorio simulada', en: 'Simulated lab practical', ca: 'Pràctica de laboratori simulada', eu: 'Laborategiko praktika simulatua', gl: 'Práctica de laboratorio simulada' };
+const OG_LOCALE = { es: 'es_ES', en: 'en_GB', ca: 'ca_ES', va: 'ca_ES', eu: 'eu_ES', gl: 'gl_ES' };
+const PRACTICAL_KIND = { es: 'Práctica de laboratorio simulada', en: 'Simulated lab practical', ca: 'Pràctica de laboratori simulada', va: 'Pràctica de laboratori simulada', eu: 'Laborategiko praktika simulatua', gl: 'Práctica de laboratorio simulada' };
 const GUION_DESCRIPTION = {
   es: (t) => `Guion para el alumnado de la práctica de laboratorio «${t}»: objetivo, procedimiento, tabla de datos, cálculos y cuestiones. Descarga en Word y LibreOffice para adaptarlo, o en PDF.`,
   en: (t) => `Student lab sheet for the “${t}” lab practical: aim, method, results table, calculations and questions. Download as Word or LibreOffice to adapt it, or as PDF.`,
   ca: (t) => `Guió per a l’alumnat de la pràctica de laboratori «${t}»: objectiu, procediment, taula de dades, càlculs i qüestions. Descàrrega en Word i LibreOffice per adaptar-lo, o en PDF.`,
+  va: (t) => `Guió per a l’alumnat de la pràctica de laboratori «${t}»: objectiu, procediment, taula de dades, càlculs i qüestions. Descàrrega en Word i LibreOffice per adaptar-lo, o en PDF.`,
   eu: (t) => `«${t}» laborategiko praktikaren ikaslearen gidoia: helburua, prozedura, datu-taula, kalkuluak eta galderak. Deskargatu Word eta LibreOffice formatuan egokitzeko, edo PDFn.`,
   gl: (t) => `Guión para o alumnado da práctica de laboratorio «${t}»: obxectivo, procedemento, táboa de datos, cálculos e cuestións. Descarga en Word e LibreOffice para adaptalo, ou en PDF.`,
 };
@@ -94,6 +104,7 @@ const PRACTICAL_GUIDE_DESCRIPTION = {
   es: (t) => `Guía para usar en clase la práctica de laboratorio «${t}»: cursos y saberes básicos, propuesta de sesión, clave de respuestas, evaluación y concepciones alternativas. Descarga en PDF, Word y LibreOffice.`,
   en: (t) => `Guide to using the “${t}” lab practical in class: year groups and curriculum content, suggested lesson, answer key, assessment and misconceptions. Download as PDF, Word or LibreOffice.`,
   ca: (t) => `Guia per fer servir a classe la pràctica de laboratori «${t}» segons el currículum de Catalunya: cursos i sabers, proposta de sessió, clau de respostes, avaluació i concepcions alternatives. Descàrrega en PDF, Word i LibreOffice.`,
+  va: (t) => `Guia per fer servir a classe la pràctica de laboratori «${t}» segons el currículum de la Comunitat Valenciana: cursos i sabers, proposta de sessió, clau de respostes, avaluació i concepcions alternatives. Descàrrega en PDF, Word i LibreOffice.`,
   eu: (t) => `«${t}» laborategiko praktika gelan erabiltzeko gida, Euskadiko curriculumaren arabera: mailak eta jakintzak, saio-proposamena, erantzunen gakoa, ebaluazioa eta ideia okerrak. Deskargatu PDF, Word eta LibreOffice formatuan.`,
   gl: (t) => `Guía para usar na aula a práctica de laboratorio «${t}» segundo o currículo de Galicia: cursos e saberes, proposta de sesión, clave de respostas, avaliación e concepcións alternativas. Descarga en PDF, Word e LibreOffice.`,
 };
@@ -101,10 +112,11 @@ const FICHA_DESCRIPTION = {
   es: (t) => `Ficha de actividades para el alumnado con la simulación «${t}»: predice, observa y explica, con enlaces que abren la simulación ya preparada. Descarga en Word y LibreOffice para adaptarla, o en PDF.`,
   en: (t) => `Activity worksheet for students with the “${t}” simulation: predict, observe and explain, with links that open the simulation already set up. Download as Word or LibreOffice to adapt it, or as PDF.`,
   ca: (t) => `Fitxa d’activitats per a l’alumnat amb la simulació «${t}»: prediu, observa i explica, amb enllaços que obren la simulació ja preparada. Descàrrega en Word i LibreOffice per adaptar-la, o en PDF.`,
+  va: (t) => `Fitxa d’activitats per a l’alumnat amb la simulació «${t}»: prediu, observa i explica, amb enllaços que obren la simulació ja preparada. Descàrrega en Word i LibreOffice per adaptar-la, o en PDF.`,
   eu: (t) => `Ikasleentzako jarduera-fitxa, «${t}» simulazioarekin: iragarri, behatu eta azaldu, simulazioa prestatuta irekitzen duten estekekin. Deskargatu Word edo LibreOffice formatuan egokitzeko, edo PDFn.`,
   gl: (t) => `Ficha de actividades para o alumnado coa simulación «${t}»: predí, observa e explica, con ligazóns que abren a simulación xa preparada. Descarga en Word e LibreOffice para adaptala, ou en PDF.`,
 };
-const KIND = { es: 'Simulación interactiva', en: 'Interactive simulation', ca: 'Simulació interactiva', eu: 'Simulazio interaktiboa', gl: 'Simulación interactiva' };
+const KIND = { es: 'Simulación interactiva', en: 'Interactive simulation', ca: 'Simulació interactiva', va: 'Simulació interactiva', eu: 'Simulazio interaktiboa', gl: 'Simulación interactiva' };
 
 const metaDescription = document.querySelector('meta[name="description"]');
 
@@ -190,7 +202,7 @@ function simResource(sim, lang = 'es') {
     ],
     about: sim.tags.filter((t) => t !== 'ESO' && t !== 'Bachillerato').map((t) => tagLabel(t, lang)),
     teaches: TOPICS.filter((t) => t.sims.includes(sim.id)).map((t) => t.label[lang] ?? t.label.es),
-    inLanguage: lang,
+    inLanguage: htmlLang(lang),
     isAccessibleForFree: true,
     author: AUTHOR,
     license: LICENSE[lang],
@@ -203,7 +215,7 @@ function simResource(sim, lang = 'es') {
 
 // Migas de pan (Inicio › Simulación › Guía): Google las muestra en el resultado en
 // lugar de la dirección. `trail`: [nombre, url] después de la portada.
-const HOME_NAME = { es: 'Inicio', en: 'Home', ca: 'Inici', eu: 'Hasiera', gl: 'Inicio' };
+const HOME_NAME = { es: 'Inicio', en: 'Home', ca: 'Inici', va: 'Inici', eu: 'Hasiera', gl: 'Inicio' };
 function withBreadcrumb(data, lang, trail) {
   const items = [[HOME_NAME[lang], absoluteUrl(homePath(lang))], ...trail];
   return {
@@ -218,11 +230,11 @@ function withBreadcrumb(data, lang, trail) {
 }
 
 const PAGES = {
-  about: { es: `Quién hace SimulaCiencia y por qué · Sobre el proyecto`, en: `Who makes SimulaCiencia and why · About the project`, ca: `Sobre el projecte · ${SITE}`, eu: `Proiektuari buruz · ${SITE}`, gl: `Sobre o proxecto · ${SITE}` },
+  about: { es: `Quién hace SimulaCiencia y por qué · Sobre el proyecto`, en: `Who makes SimulaCiencia and why · About the project`, ca: `Sobre el projecte · ${SITE}`, va: `Sobre el projecte · ${SITE}`, eu: `Proiektuari buruz · ${SITE}`, gl: `Sobre o proxecto · ${SITE}` },
   legal: { es: `Aviso legal y privacidad · ${SITE}` },
   insertar: { es: `Cómo insertar las simulaciones en Moodle, Google Sites o tu web · ${SITE}` },
   recursos: { es: `Recursos recomendados para Física y Química · ${SITE}` },
-  news: { es: `Novedades · ${SITE}`, en: `What’s new · ${SITE}`, ca: `Novetats · ${SITE}`, eu: `Berriak · ${SITE}`, gl: `Novidades · ${SITE}` },
+  news: { es: `Novedades · ${SITE}`, en: `What’s new · ${SITE}`, ca: `Novetats · ${SITE}`, va: `Novetats · ${SITE}`, eu: `Berriak · ${SITE}`, gl: `Novidades · ${SITE}` },
 };
 
 // <link rel="alternate" hreflang> de las páginas que existen en más de un idioma
@@ -232,7 +244,7 @@ function setAlternates(route) {
   const paths = LANGS.map((l) => [l, translatedPath(route, l)]).filter(([, p]) => p);
   if (paths.length < 2) return;
   for (const [l, p] of [...paths, ['x-default', paths[0][1]]]) {
-    document.head.append(Object.assign(document.createElement('link'), { rel: 'alternate', hreflang: l, href: absoluteUrl(p) }));
+    document.head.append(Object.assign(document.createElement('link'), { rel: 'alternate', hreflang: l === 'x-default' ? l : htmlLang(l), href: absoluteUrl(p) }));
   }
 }
 
@@ -272,7 +284,7 @@ export function updateHead({ sim, guideSim, guionSim, courseId = null, topicId =
         name: info.h1,
         description: info.text ? `${info.text} ${info.intro}` : info.intro,
         url,
-        inLanguage: lang,
+        inLanguage: htmlLang(lang),
         isPartOf: WEBSITE,
         mainEntity: {
           '@type': 'ItemList',
@@ -301,7 +313,7 @@ export function updateHead({ sim, guideSim, guionSim, courseId = null, topicId =
         educationalLevel: levels(guionSim, l),
         typicalAgeRange: ageRange(guionSim),
         audience: { '@type': 'EducationalAudience', educationalRole: 'student' },
-        inLanguage: l,
+        inLanguage: htmlLang(l),
         isAccessibleForFree: true,
         author: AUTHOR,
         license: LICENSE[l],
@@ -334,7 +346,7 @@ export function updateHead({ sim, guideSim, guionSim, courseId = null, topicId =
         educationalLevel: levels(guideSim, l),
         typicalAgeRange: ageRange(guideSim),
         audience: { '@type': 'EducationalAudience', educationalRole: 'teacher' },
-        inLanguage: l,
+        inLanguage: htmlLang(l),
         isAccessibleForFree: true,
         author: AUTHOR,
         license: LICENSE[l],
@@ -354,14 +366,14 @@ export function updateHead({ sim, guideSim, guionSim, courseId = null, topicId =
   }
   if (PAGES[page]) {
     const url = absoluteUrl(pagePath(page, lang));
-    return set(lang, PAGES[page][lang], (page === 'about' && ABOUT_DESCRIPTION[lang]) || (page === 'news' && NEWS_DESCRIPTION[lang]) || (page === 'insertar' && EMBED_DESCRIPTION[lang]) || (page === 'recursos' && RESOURCES_DESCRIPTION[lang]) || DEFAULT_DESCRIPTION[lang], url, { '@type': 'WebPage', url, inLanguage: lang });
+    return set(lang, PAGES[page][lang], (page === 'about' && ABOUT_DESCRIPTION[lang]) || (page === 'news' && NEWS_DESCRIPTION[lang]) || (page === 'insertar' && EMBED_DESCRIPTION[lang]) || (page === 'recursos' && RESOURCES_DESCRIPTION[lang]) || DEFAULT_DESCRIPTION[lang], url, { '@type': 'WebPage', url, inLanguage: htmlLang(lang) });
   }
   const home = absoluteUrl(homePath(lang));
   set(lang, DEFAULT_TITLE[lang], DEFAULT_DESCRIPTION[lang], home, {
     '@type': 'CollectionPage',
     name: DEFAULT_TITLE[lang],
     url: home,
-    inLanguage: lang,
+    inLanguage: htmlLang(lang),
     isPartOf: WEBSITE,
     mainEntity: {
       '@type': 'ItemList',
