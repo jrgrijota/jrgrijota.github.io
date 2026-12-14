@@ -47,7 +47,7 @@ export function renderEmbedHelp(root) {
           'Qualsevol simulació de SimulaCiencia pot anar <strong>dins</strong> del teu Moodle, el teu Google Sites, la teva web o el teu blog: l’alumnat la fa servir sense sortir de la pàgina, es veu i funciona igual que aquí i s’actualitza sola cada vegada que es millora. És gratuït i no cal registrar-se.',
           'SimulaCienciaren edozein simulazio zure Moodle, Google Sites, webgune edo blogaren <strong>barruan</strong> joan daiteke: ikasleek orritik irten gabe erabiltzen dute, hemen bezala ikusten eta dabil, eta bere kabuz eguneratzen da hobetzen den bakoitzean. Doakoa da, eta ez da izena eman behar.',
           'Calquera simulación de SimulaCiencia pode ir <strong>dentro</strong> do teu Moodle, o teu Google Sites, a túa web ou o teu blog: o alumnado úsaa sen saír da páxina, vese e funciona igual ca aquí e actualízase soa cada vez que se mellora. É de balde e non fai falta rexistrarse.',
-          'Qualsevol simulació de SimulaCiencia pot anar <strong>dins</strong> del teu Moodle, el teu Google Sites, la teua web o el teu blog: l’alumnat la fa servir sense sortir de la pàgina, es veu i funciona igual que aquí i s’actualitza sola cada vegada que es millora. És gratuït i no cal registrar-se.',
+          'Qualsevol simulació de SimulaCiencia pot anar <strong>dins</strong> del teu Moodle, el teu Google Sites, la teua web o el teu blog: l’alumnat la fa servir sense eixir de la pàgina, es veu i funciona igual que ací i s’actualitza sola cada volta que es millora. És gratuït i no cal registrar-se.',
         )}
       </p>
 
