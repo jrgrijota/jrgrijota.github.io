@@ -34,35 +34,35 @@ export function renderAbout(root) {
   const story = [
     {
       icon: 'code',
-      title: L('Del código al aula', 'From code to the classroom', "Del codi a l'aula", 'Kodetik ikasgelara', 'Do código á aula'),
+      title: L('Del código al aula', 'From code to the classroom', "Del codi a l'aula", 'Kodetik ikasgelara', 'Do código á aula', "Del codi a l'aula"),
       text: L(
         '<p>Soy Juanra, profesor de Física y Química en la Comunidad de Madrid. Hace años me dediqué a la programación, pero al cambiar de rumbo profesional fui perdiendo la práctica con el código.</p>',
         "<p>I'm Juanra, a Physics and Chemistry teacher in the Community of Madrid, Spain. Years ago I worked as a programmer, but when I changed careers I gradually lost my coding practice.</p>",
         '<p>Soc en Juanra, professor de Física i Química a la Comunitat de Madrid. Fa anys em vaig dedicar a la programació, però en canviar de rumb professional vaig anar perdent la pràctica amb el codi.</p>',
         '<p>Juanra naiz, Fisika eta Kimikako irakaslea Madrilgo Erkidegoan. Duela urte batzuk programazioan aritu nintzen, baina lanbidez aldatu nuenean kodearekiko trebetasuna galtzen joan nintzen.</p>',
-        '<p>Son Juanra, profesor de Física e Química na Comunidade de Madrid. Hai anos dediqueime á programación, pero ao cambiar de rumbo profesional fun perdendo a práctica co código.</p>',
+        '<p>Son Juanra, profesor de Física e Química na Comunidade de Madrid. Hai anos dediqueime á programación, pero ao cambiar de rumbo profesional fun perdendo a práctica co código.</p>', '<p>Soc en Juanra, professor de Física i Química a la Comunitat de Madrid. Fa anys em vaig dedicar a la programació, però en canviar de rumb professional vaig anar perdent la pràctica amb el codi.</p>',
       ),
     },
     {
       icon: 'ruler',
-      title: L('A la medida de mis clases', 'Tailored to my lessons', 'A la mida de les meves classes', 'Nire klaseetara egokituta', 'Á medida das miñas clases'),
+      title: L('A la medida de mis clases', 'Tailored to my lessons', 'A la mida de les meves classes', 'Nire klaseetara egokituta', 'Á medida das miñas clases', 'A la mida de les meues classes'),
       text: L(
         `<p>Durante mucho tiempo he usado en clase los magníficos simuladores de ${PHET}. Son una herramienta extraordinaria, pero a menudo echaba en falta alguna función concreta para mis explicaciones o, al contrario, me sobraban opciones que acababan distrayendo al alumnado. Quería algo hecho a la medida de mis clases.</p>`,
         `<p>For a long time I've used the wonderful ${PHET} simulations in class. They're an extraordinary tool, but I often missed a particular feature for my explanations or, the other way round, had options that ended up distracting my students. I wanted something tailored to my lessons.</p>`,
         `<p>Durant molt de temps he fet servir a classe els magnífics simuladors de ${PHET}. Són una eina extraordinària, però sovint trobava a faltar alguna funció concreta per a les meves explicacions o, al contrari, em sobraven opcions que acabaven distraient l'alumnat. Volia alguna cosa feta a la mida de les meves classes.</p>`,
         `<p>Denbora luzez erabili ditut klasean ${PHET} proiektuaren simulagailu bikainak. Tresna apartak dira, baina askotan funtzio zehatzen bat falta zitzaidan nire azalpenetarako, edo, alderantziz, ikasleak desbideratzen zituzten aukerak soberan nituen. Nire klaseetara egokitutako zerbait nahi nuen.</p>`,
-        `<p>Durante moito tempo usei na aula os magníficos simuladores de ${PHET}. Son unha ferramenta extraordinaria, pero a miúdo botaba en falta algunha función concreta para as miñas explicacións ou, ao contrario, sobrábanme opcións que acababan distraendo o alumnado. Quería algo feito á medida das miñas clases.</p>`,
+        `<p>Durante moito tempo usei na aula os magníficos simuladores de ${PHET}. Son unha ferramenta extraordinaria, pero a miúdo botaba en falta algunha función concreta para as miñas explicacións ou, ao contrario, sobrábanme opcións que acababan distraendo o alumnado. Quería algo feito á medida das miñas clases.</p>`, `<p>Durant molt de temps he fet servir a classe els magnífics simuladors de ${PHET}. Són una eina extraordinària, però sovint trobava a faltar alguna funció concreta per a les meues explicacions o, al contrari, em sobraven opcions que acabaven distraient l'alumnat. Volia alguna cosa feta a la mida de les meues classes.</p>`,
       ),
     },
     {
       icon: 'sparkles',
-      title: L('Con ayuda de la IA', 'With help from AI', "Amb l'ajuda de la IA", 'AAren laguntzarekin', 'Coa axuda da IA'),
+      title: L('Con ayuda de la IA', 'With help from AI', "Amb l'ajuda de la IA", 'AAren laguntzarekin', 'Coa axuda da IA', "Amb l'ajuda de la IA"),
       text: L(
         '<p>¿Y cómo han nacido estas simulaciones? Gracias a lo que hoy se conoce como <em>vibe coding</em>: herramientas de inteligencia artificial se han encargado de la parte más pesada de la programación, y eso me ha permitido diseñar exactamente lo que necesitaba en el aula. Empezó siendo un recurso para mis clases, pero sería un orgullo si pudiera servir también a otros docentes y estudiantes.</p>',
         "<p>So how did these simulations come about? Thanks to what's now known as <em>vibe coding</em>: artificial intelligence tools took care of the heaviest part of the programming, which let me design exactly what I needed in the classroom. It started as a resource for my own lessons, but I'd be proud if it could also help other teachers and students.</p>",
         "<p>I com han nascut aquestes simulacions? Gràcies al que avui es coneix com a <em>vibe coding</em>: eines d'intel·ligència artificial s'han encarregat de la part més feixuga de la programació, i això m'ha permès dissenyar exactament el que necessitava a l'aula. Va començar com un recurs per a les meves classes, però seria un orgull que també pogués servir a altres docents i estudiants.</p>",
         '<p>Eta nola sortu dira simulazio hauek? Gaur egun <em>vibe coding</em> deritzonari esker: adimen artifizialeko tresnek programazioaren zatirik astunena egin dute, eta horri esker gelan behar nuena zehazki diseinatu ahal izan dut. Nire klaseetarako baliabide gisa hasi zen, baina harro egongo nintzateke beste irakasle eta ikasle batzuei ere baliagarri izango balitzaie.</p>',
-        '<p>E como naceron estas simulacións? Grazas ao que hoxe se coñece como <em>vibe coding</em>: ferramentas de intelixencia artificial encargáronse da parte máis pesada da programación, e iso permitiume deseñar exactamente o que necesitaba na aula. Comezou sendo un recurso para as miñas clases, pero sería un orgullo que puidese servir tamén a outros docentes e estudantes.</p>',
+        '<p>E como naceron estas simulacións? Grazas ao que hoxe se coñece como <em>vibe coding</em>: ferramentas de intelixencia artificial encargáronse da parte máis pesada da programación, e iso permitiume deseñar exactamente o que necesitaba na aula. Comezou sendo un recurso para as miñas clases, pero sería un orgullo que puidese servir tamén a outros docentes e estudantes.</p>', "<p>I com han nascut estes simulacions? Gràcies al que avui es coneix com a <em>vibe coding</em>: eines d'intel·ligència artificial s'han encarregat de la part més feixuga de la programació, i això m'ha permès dissenyar exactament el que necessitava a l'aula. Va començar com un recurs per a les meues classes, però seria un orgull que també pogués servir a altres docents i estudiants.</p>",
       ),
     },
   ];
@@ -70,24 +70,24 @@ export function renderAbout(root) {
   const limits = [
     {
       icon: 'scale',
-      title: L('Un apoyo, no un laboratorio', 'Support, not a lab', 'Un suport, no un laboratori', 'Laguntza bat, ez laborategi bat', 'Un apoio, non un laboratorio'),
+      title: L('Un apoyo, no un laboratorio', 'Support, not a lab', 'Un suport, no un laboratori', 'Laguntza bat, ez laborategi bat', 'Un apoio, non un laboratorio', 'Un suport, no un laboratori'),
       text: L(
         '<p>Por eso conviene tener presente que la física de estas simulaciones no es perfecta. No pretenden ser un software de precisión científica ni sustituir al laboratorio, sino ofrecer un apoyo visual e intuitivo para el aula.</p>',
         "<p>So bear in mind that the physics in these simulations isn't perfect. They aren't meant to be scientific precision software or to replace the lab, but to offer visual, intuitive support in the classroom.</p>",
         "<p>Per això cal tenir present que la física d'aquestes simulacions no és perfecta. No volen ser un programari de precisió científica ni substituir el laboratori, sinó oferir un suport visual i intuïtiu per a l'aula.</p>",
         '<p>Horregatik, kontuan izan behar da simulazio hauen fisika ez dela perfektua. Ez dute zehaztasun zientifikoko softwarea izan nahi, ezta laborategia ordezkatu ere, gelarako laguntza bisual eta intuitiboa eskaini baizik.</p>',
-        '<p>Por iso convén ter presente que a física destas simulacións non é perfecta. Non pretenden ser un software de precisión científica nin substituír o laboratorio, senón ofrecer un apoio visual e intuitivo para a aula.</p>',
+        '<p>Por iso convén ter presente que a física destas simulacións non é perfecta. Non pretenden ser un software de precisión científica nin substituír o laboratorio, senón ofrecer un apoio visual e intuitivo para a aula.</p>', "<p>Per això cal tenir present que la física d'estes simulacions no és perfecta. No volen ser un programari de precisió científica ni substituir el laboratori, sinó oferir un suport visual i intuïtiu per a l'aula.</p>",
       ),
     },
     {
       icon: 'book',
-      title: L('Guía docente y ficha de actividades en cada simulación', 'A teacher guide and an activity worksheet for every simulation', 'Guia docent i fitxa d’activitats per a cada simulació', 'Irakaslearen gida eta jarduera-fitxa simulazio bakoitzean', 'Guía docente e ficha de actividades en cada simulación'),
+      title: L('Guía docente y ficha de actividades en cada simulación', 'A teacher guide and an activity worksheet for every simulation', 'Guia docent i fitxa d’activitats per a cada simulació', 'Irakaslearen gida eta jarduera-fitxa simulazio bakoitzean', 'Guía docente e ficha de actividades en cada simulación', 'Guia docent i fitxa d’activitats per a cada simulació'),
       text: L(
         '<p>Para que puedas usarlas con seguridad, cada simulación tiene su <strong>guía docente</strong>: en qué cursos encaja, qué saberes básicos trabaja, una secuencia para explicarla en clase, las ideas previas que ayuda a corregir y las simplificaciones que conviene conocer. Puedes leerla en la web o descargarla en PDF, Word o LibreOffice para adaptarla a tu grupo.</p><p>Cada simulación tiene también una <strong>ficha de actividades</strong> asociada para el alumnado: ideas previas, actividades de predecir, observar y explicar con enlaces que abren la simulación ya preparada, problemas y autoevaluación. Se descarga en Word, LibreOffice o PDF, y sus soluciones están al final de la guía docente.</p>',
         '<p>So that you can use them with confidence, each simulation has a <strong>teacher guide</strong> (in Spanish and English): which year groups it suits, the content it covers in the Spanish curriculum, a sequence for teaching it, the misconceptions it helps to address and the simplifications worth knowing about. You can read it on the website or download it as a PDF, Word or LibreOffice file to adapt it to your class.</p><p>Each simulation also comes with an <strong>activity worksheet</strong> for students: prior ideas, predict-observe-explain activities with links that open the simulation already set up, problems and a self-assessment. It downloads as Word, LibreOffice or PDF, and the answers are at the end of the teacher guide.</p>',
         '<p>Perquè les puguis fer servir amb seguretat, cada simulació té la seva <strong>guia docent</strong>, adaptada al currículum de Catalunya: en quins cursos encaixa, quins sabers bàsics treballa, una seqüència per explicar-la a classe, les idees prèvies que ajuda a corregir i les simplificacions que convé conèixer. La pots llegir al web o descarregar-la en PDF, Word o LibreOffice per adaptar-la al teu grup.</p><p>Cada simulació té també una <strong>fitxa d’activitats</strong> associada per a l’alumnat: idees prèvies, activitats de predir, observar i explicar amb enllaços que obren la simulació ja preparada, problemes i autoavaluació. Es descarrega en Word, LibreOffice o PDF, i les solucions són al final de la guia docent.</p>',
         '<p>Lasai erabili ahal izateko, simulazio bakoitzak bere <strong>irakaslearen gida</strong> du, Euskadiko curriculumari egokitua: zein mailatan sartzen den, zer oinarrizko jakintza lantzen dituen, klasean azaltzeko sekuentzia bat, zuzentzen laguntzen dituen aurretiazko ideiak eta ezagutzea komeni diren sinplifikazioak. Webgunean irakur dezakezu, edo PDF, Word edo LibreOffice formatuan deskargatu zure taldera egokitzeko.</p><p>Simulazio bakoitzak ikasleentzako <strong>jarduera-fitxa</strong> bat ere badu: aurretiazko ideiak, iragarri-behatu-azaldu jarduerak simulazioa prestatuta irekitzen duten estekekin, ariketak eta autoebaluazioa. Word, LibreOffice edo PDF formatuan deskarga daiteke, eta soluzioak irakaslearen gidaren amaieran daude.</p>',
-        '<p>Para que poidas usalas con seguridade, cada simulación ten a súa <strong>guía docente</strong>, adaptada ao currículo de Galicia: en que cursos encaixa, que contidos traballa, unha secuencia para explicala na aula, as ideas previas que axuda a corrixir e as simplificacións que convén coñecer. Podes lela na web ou descargala en PDF, Word ou LibreOffice para adaptala ao teu grupo.</p><p>Cada simulación ten tamén unha <strong>ficha de actividades</strong> asociada para o alumnado: ideas previas, actividades de predicir, observar e explicar con ligazóns que abren a simulación xa preparada, problemas e autoavaliación. Descárgase en Word, LibreOffice ou PDF, e as solucións están ao final da guía docente.</p>',
+        '<p>Para que poidas usalas con seguridade, cada simulación ten a súa <strong>guía docente</strong>, adaptada ao currículo de Galicia: en que cursos encaixa, que contidos traballa, unha secuencia para explicala na aula, as ideas previas que axuda a corrixir e as simplificacións que convén coñecer. Podes lela na web ou descargala en PDF, Word ou LibreOffice para adaptala ao teu grupo.</p><p>Cada simulación ten tamén unha <strong>ficha de actividades</strong> asociada para o alumnado: ideas previas, actividades de predicir, observar e explicar con ligazóns que abren a simulación xa preparada, problemas e autoavaliación. Descárgase en Word, LibreOffice ou PDF, e as solucións están ao final da guía docente.</p>', '<p>Perquè les puguis fer servir amb seguretat, cada simulació té la seua <strong>guia docent</strong>, adaptada al currículum de Catalunya: en quins cursos encaixa, quins sabers bàsics treballa, una seqüència per explicar-la a classe, les idees prèvies que ajuda a corregir i les simplificacions que convé conèixer. La pots llegir al web o descarregar-la en PDF, Word o LibreOffice per adaptar-la al teu grup.</p><p>Cada simulació té també una <strong>fitxa d’activitats</strong> associada per a l’alumnat: idees prèvies, activitats de predir, observar i explicar amb enllaços que obren la simulació ja preparada, problemes i autoavaluació. Es descarrega en Word, LibreOffice o PDF, i les solucions són al final de la guia docent.</p>',
       ),
     },
   ];
@@ -99,18 +99,18 @@ export function renderAbout(root) {
     <main>
       <section class="paper border-b border-[#e2e8f0]">
         <div class="mx-auto max-w-4xl px-4 py-10 text-center md:py-16">
-          <p class="text-sm font-bold uppercase tracking-wide text-[#0369a1]">${L('Sobre el proyecto', 'About', 'Sobre el projecte', 'Proiektuari buruz', 'Sobre o proxecto')}</p>
+          <p class="text-sm font-bold uppercase tracking-wide text-[#0369a1]">${L('Sobre el proyecto', 'About', 'Sobre el projecte', 'Proiektuari buruz', 'Sobre o proxecto', 'Sobre el projecte')}</p>
           <h1 class="mt-3 text-3xl font-extrabold leading-[1.1] text-balance text-[#0f172a] sm:text-4xl md:text-5xl">${L(
             '¡Hola! Te cuento cómo nació este proyecto',
             "Hello! Here's how this project began",
             "Hola! T'explico com va néixer aquest projecte",
             'Kaixo! Proiektu hau nola sortu zen kontatuko dizut',
-            'Ola! Cóntoche como naceu este proxecto',
+            'Ola! Cóntoche como naceu este proxecto', "Hola! T'explico com va néixer este projecte",
           )}</h1>
         </div>
       </section>
 
-      <section class="mx-auto max-w-6xl px-4 py-12" aria-label="${L('Cómo nació', 'How it began', 'Com va néixer', 'Nola sortu zen', 'Como naceu')}">
+      <section class="mx-auto max-w-6xl px-4 py-12" aria-label="${L('Cómo nació', 'How it began', 'Com va néixer', 'Nola sortu zen', 'Como naceu', 'Com va néixer')}">
         <div class="grid grid-cols-1 gap-5 md:grid-cols-3">${story.map(card).join('')}</div>
       </section>
 
@@ -121,7 +121,7 @@ export function renderAbout(root) {
             'The goal (and the rules of the game)',
             "L'objectiu (i les regles del joc)",
             'Helburua (eta jokoaren arauak)',
-            'O obxectivo (e as regras do xogo)',
+            'O obxectivo (e as regras do xogo)', "L'objectiu (i les regles del joc)",
           )}</h2>
           <div class="mt-8 grid grid-cols-1 items-start gap-6 lg:grid-cols-2 lg:gap-10">
             <div class="flex flex-col gap-4 text-lg leading-relaxed text-[#334155]">${L(
@@ -134,19 +134,20 @@ export function renderAbout(root) {
               `<p>Zientziak irakasten ditugunok badakigu ikusten ez dena azaltzea erronka handia dela. Materiaren portaera mikroskopikoa edo uhin-fenomenoak oso kontzeptu abstraktuak dira. Webgune honen helburua da ikasleek prozesu horiek «ukitu» eta ikusi ahal izatea, hobeto ulertzeko.</p>
               <p>Simulazio bakoitza diseinatzean kontu handia izan dut ideia okerrak ez indartzeko (didaktikan <em>ideia alternatiboak</em> deitzen diegunak) eta beti argitasun handiena bilatzeko. Hala ere, batzuetan «tranpa» txikiak edo lizentzia bisualak erabili behar izan ditut, benetan garrantzitsua denari arreta jartzeko.</p>`,
               `<p>Quen ensinamos ciencias sabemos que explicar o que non se ve é todo un reto. O comportamento microscópico da materia ou os fenómenos ondulatorios son conceptos moi abstractos. O obxectivo desta web é que o alumnado poida «tocar» e ver eses procesos para comprendelos mellor.</p>
-              <p>Ao deseñar cada simulación coidei moito de non reforzar ideas erróneas (o que en didáctica chamamos <em>concepcións alternativas</em>) e de buscar sempre a máxima claridade. Aínda así, ás veces tiven que recorrer a pequenas «trampas» ou licenzas visuais que poñen o foco no verdadeiramente importante.</p>`,
+              <p>Ao deseñar cada simulación coidei moito de non reforzar ideas erróneas (o que en didáctica chamamos <em>concepcións alternativas</em>) e de buscar sempre a máxima claridade. Aínda así, ás veces tiven que recorrer a pequenas «trampas» ou licenzas visuais que poñen o foco no verdadeiramente importante.</p>`, `<p>Els qui ensenyem ciències sabem que explicar allò que no es veu és tot un repte. El comportament microscòpic de la matèria o els fenòmens ondulatoris són conceptes molt abstractes. L'objectiu d'este web és que l'alumnat puga «tocar» i veure estos processos per entendre'ls millor.</p>
+              <p>En dissenyar cada simulació he tingut molta cura de no reforçar idees errònies (el que en didàctica anomenem <em>concepcions alternatives</em>) i de buscar sempre la màxima claredat. Tot i això, de vegades he hagut de recórrer a petits «trucs» o llicències visuals que posen el focus en allò realment important.</p>`,
             )}</div>
             <aside class="rounded-xl border border-[#fed7aa] bg-[#fff7ed] p-5 sm:p-6">
               <div class="flex items-center gap-2">
                 ${icon('flask', '#c2410c')}
-                <h3 class="text-xl font-bold text-[#0f172a]">${L('Un ejemplo concreto', 'A concrete example', 'Un exemple concret', 'Adibide zehatz bat', 'Un exemplo concreto')}</h3>
+                <h3 class="text-xl font-bold text-[#0f172a]">${L('Un ejemplo concreto', 'A concrete example', 'Un exemple concret', 'Adibide zehatz bat', 'Un exemplo concreto', 'Un exemple concret')}</h3>
               </div>
               <p class="mt-3 leading-relaxed text-[#334155]">${L(
                 'En la simulación de Velocidad de reacción, cada catalizador tiene un hueco para cada tipo de molécula y atrae hacia sí a las que pasan cerca. Además, cuando dos catalizadores han atrapado cada uno una molécula distinta, se buscan para juntarlas. A escala microscópica la química no funciona exactamente así, pero esta exageración ayuda muchísimo a entender qué papel cumple el catalizador en la reacción.',
                 "In the Reaction Rate simulation, each catalyst has a slot for each type of molecule and pulls in the ones that pass nearby. And when two catalysts have each trapped a different molecule, they seek each other out to bring them together. Chemistry doesn't work exactly like that at the microscopic scale, but this exaggeration really helps students understand the role the catalyst plays in the reaction.",
                 'A la simulació de Velocitat de reacció, cada catalitzador té un forat per a cada tipus de molècula i atrau cap a si les que passen a prop. A més, quan dos catalitzadors han atrapat cadascun una molècula diferent, es busquen per ajuntar-les. A escala microscòpica la química no funciona exactament així, però aquesta exageració ajuda moltíssim a entendre quin paper té el catalitzador en la reacció.',
                 'Erreakzio-abiaduraren simulazioan, katalizatzaile bakoitzak zulo bat du molekula mota bakoitzarentzat, eta inguruan pasatzen direnak erakartzen ditu. Gainera, bi katalizatzailek molekula desberdin bana harrapatu dutenean, elkar bilatzen dute molekulak elkartzeko. Eskala mikroskopikoan kimikak ez du zehazki horrela funtzionatzen, baina gehiegikeria horrek asko laguntzen du katalizatzaileak erreakzioan zer zeregin duen ulertzen.',
-                'Na simulación de Velocidade de reacción, cada catalizador ten un oco para cada tipo de molécula e atrae cara a si as que pasan preto. Ademais, cando dous catalizadores atraparon cadanseu unha molécula distinta, búscanse para xuntalas. A escala microscópica a química non funciona exactamente así, pero esta esaxeración axuda moitísimo a entender que papel cumpre o catalizador na reacción.',
+                'Na simulación de Velocidade de reacción, cada catalizador ten un oco para cada tipo de molécula e atrae cara a si as que pasan preto. Ademais, cando dous catalizadores atraparon cadanseu unha molécula distinta, búscanse para xuntalas. A escala microscópica a química non funciona exactamente así, pero esta esaxeración axuda moitísimo a entender que papel cumpre o catalizador na reacción.', 'A la simulació de Velocitat de reacció, cada catalitzador té un forat per a cada tipus de molècula i atrau cap a si les que passen a prop. A més, quan dos catalitzadors han atrapat cadascun una molècula diferent, es busquen per ajuntar-les. A escala microscòpica la química no funciona exactament així, però esta exageració ajuda moltíssim a entendre quin paper té el catalitzador en la reacció.',
               )}</p>
             </aside>
           </div>
@@ -156,7 +157,7 @@ export function renderAbout(root) {
 
       <section class="bg-[#0f172a]" aria-labelledby="comunidad-titulo">
         <div class="mx-auto max-w-6xl px-4 py-14 text-center">
-          <h2 id="comunidad-titulo" class="text-3xl font-bold text-balance text-white">${L('Ideas, mejoras y comunidad', 'Ideas, improvements and community', 'Idees, millores i comunitat', 'Ideiak, hobekuntzak eta komunitatea', 'Ideas, melloras e comunidade')}</h2>
+          <h2 id="comunidad-titulo" class="text-3xl font-bold text-balance text-white">${L('Ideas, mejoras y comunidad', 'Ideas, improvements and community', 'Idees, millores i comunitat', 'Ideiak, hobekuntzak eta komunitatea', 'Ideas, melloras e comunidade', 'Idees, millores i comunitat')}</h2>
           <div class="mt-5 flex flex-col gap-4 text-lg leading-relaxed text-[#cbd5e1]">${L(
             `<p>Este proyecto no está cerrado: sigue vivo y en constante evolución. Si eres docente, estudiante o simplemente te apasionan la ciencia y la programación, tu opinión me interesa mucho.</p>
             <p>Agradeceré cualquier crítica constructiva, idea de mejora o propuesta de nuevas simulaciones. Si ves algo que se pueda mejorar o echas en falta alguna herramienta para tus clases, no dudes en escribirme.</p>`,
@@ -167,12 +168,13 @@ export function renderAbout(root) {
             `<p>Proiektu hau ez dago itxita: bizirik dago eta etengabe aldatzen ari da. Irakaslea, ikaslea edo zientzia eta programazioa gustuko dituen norbait bazara, zure iritzia asko interesatzen zait.</p>
             <p>Eskertuko dut edozein kritika eraikitzaile, hobekuntza-ideia edo simulazio berrien proposamen. Hobetu daitekeen zerbait ikusten baduzu edo zure klaseetarako tresnaren bat falta baduzu, ez izan zalantzarik idazteko (gaztelaniaz edo ingelesez).</p>`,
             `<p>Este proxecto non está pechado: segue vivo e en constante evolución. Se es docente, estudante ou simplemente che apaixonan a ciencia e a programación, a túa opinión interésame moito.</p>
-            <p>Agradecerei calquera crítica construtiva, idea de mellora ou proposta de novas simulacións. Se ves algo que se poida mellorar ou botas en falta algunha ferramenta para as túas clases, non dubides en escribirme (en galego ou en castelán).</p>`,
+            <p>Agradecerei calquera crítica construtiva, idea de mellora ou proposta de novas simulacións. Se ves algo que se poida mellorar ou botas en falta algunha ferramenta para as túas clases, non dubides en escribirme (en galego ou en castelán).</p>`, `<p>Este projecte no està tancat: continua viu i en evolució constant. Si ets docent, estudiant o simplement t'apassionen la ciència i la programació, la teua opinió m'interessa molt.</p>
+            <p>Agrairé qualsevol crítica constructiva, idea de millora o proposta de noves simulacions. Si veus alguna cosa que es puga millorar o trobes a faltar alguna eina per a les teues classes, no dubtis a escriure'm (en català o en castellà).</p>`,
           )}</div>
           <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
             <button type="button" data-contact="general" class="inline-flex min-h-12 items-center gap-2 rounded-lg bg-[#38bdf8] px-6 py-2 text-lg font-bold text-[#0f172a] transition-colors hover:bg-[#7dd3fc] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
               <i data-lucide="send" class="h-5 w-5"></i>
-              ${L('Escríbeme', 'Write to me', 'Escriu-me', 'Idatzi iezadazu', 'Escríbeme')}
+              ${L('Escríbeme', 'Write to me', 'Escriu-me', 'Idatzi iezadazu', 'Escríbeme', 'Escriu-me')}
             </button>
             <a href="mailto:${CONTACT}" class="inline-flex min-h-11 items-center gap-2 rounded-lg border border-white/25 px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
@@ -181,11 +183,11 @@ export function renderAbout(root) {
             <button
               id="about-copy-email"
               type="button"
-              aria-label="${L('Copiar dirección de correo', 'Copy email address', 'Copia l’adreça de correu', 'Kopiatu helbide elektronikoa', 'Copiar o enderezo de correo')}"
+              aria-label="${L('Copiar dirección de correo', 'Copy email address', 'Copia l’adreça de correu', 'Kopiatu helbide elektronikoa', 'Copiar o enderezo de correo', 'Copia l’adreça de correu')}"
               class="inline-flex min-h-11 items-center gap-1.5 rounded-lg border border-white/25 px-4 text-sm font-bold text-white transition-colors hover:bg-white/10"
             >
               <i data-lucide="copy" class="h-4 w-4"></i>
-              <span class="copy-label">${L('Copiar', 'Copy', 'Copia', 'Kopiatu', 'Copiar')}</span>
+              <span class="copy-label">${L('Copiar', 'Copy', 'Copia', 'Kopiatu', 'Copiar', 'Copia')}</span>
             </button>
           </div>
           <div class="mt-4 flex flex-wrap items-center justify-center gap-3">
@@ -197,7 +199,7 @@ export function renderAbout(root) {
             'The English, Catalan, Basque and Galician versions of the website and the simulations were translated with artificial intelligence. Any corrections or improvements to the translations are welcome.',
             'Les versions en anglès, català, basc i gallec del web i de les simulacions s’han traduït amb intel·ligència artificial. Qualsevol correcció o millora de les traduccions serà benvinguda.',
             'Webgunearen eta simulazioen ingelesezko, katalanezko, euskarazko eta galiziarrezko bertsioak adimen artifizialarekin itzuli dira. Itzulpenetarako edozein zuzenketa edo hobekuntza ongi etorriko da.',
-            'As versións en inglés, catalán, éuscaro e galego da web e das simulacións traducíronse con intelixencia artificial. Calquera corrección ou mellora das traducións será benvida.',
+            'As versións en inglés, catalán, éuscaro e galego da web e das simulacións traducíronse con intelixencia artificial. Calquera corrección ou mellora das traducións será benvida.', 'Les versions en anglès, català, basc i gallec del web i de les simulacions s’han traduït amb intel·ligència artificial. Qualsevol correcció o millora de les traduccions serà benvinguda.',
           )}</p>
         </div>
       </section>
@@ -208,7 +210,7 @@ export function renderAbout(root) {
   const copyBtn = root.querySelector('#about-copy-email');
   copyBtn.addEventListener('click', async () => {
     await copyText(CONTACT);
-    flashCopied(copyBtn, L('Copiada', 'Copied', 'Copiada', 'Kopiatuta', 'Copiada'));
+    flashCopied(copyBtn, L('Copiada', 'Copied', 'Copiada', 'Kopiatuta', 'Copiada', 'Copiada'));
   });
 
   return null;

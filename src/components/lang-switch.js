@@ -9,11 +9,11 @@
 // primero/último y Esc cierra y devuelve el foco al botón. Se cierra también al
 // pulsar fuera o al salir con Tab.
 import { getRoute } from '../router.js';
-import { getLang } from '../i18n.js';
+import { getLang, htmlLang } from '../i18n.js';
 import { LANGS, translatedPath, homePath } from '../paths.js';
 
-const NAMES = { es: 'Español', en: 'English', ca: 'Català', eu: 'Euskara', gl: 'Galego' };
-const LABEL = { es: 'Idioma', en: 'Language', ca: 'Idioma', eu: 'Hizkuntza', gl: 'Idioma' };
+const NAMES = { es: 'Español', en: 'English', ca: 'Català', va: 'Valencià', eu: 'Euskara', gl: 'Galego' };
+const LABEL = { es: 'Idioma', en: 'Language', ca: 'Idioma', va: 'Idioma', eu: 'Hizkuntza', gl: 'Idioma' };
 
 let uid = 0;
 
@@ -27,10 +27,11 @@ export function flag(lang) {
     // cortadas en diagonal.
     en: `<clipPath id="${id}"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><clipPath id="${id}u"><path d="M0 0H60L0 30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#${id})" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/><g clip-path="url(#${id}u)"><rect width="60" height="30" fill="#fff"/><g fill="#B22234"><rect y="0.00" width="60" height="2.31"/><rect y="4.62" width="60" height="2.31"/><rect y="9.23" width="60" height="2.31"/><rect y="13.85" width="60" height="2.31"/><rect y="18.46" width="60" height="2.31"/><rect y="23.08" width="60" height="2.31"/><rect y="27.69" width="60" height="2.31"/></g><rect width="24" height="16.15" fill="#3C3B6E"/><g fill="#fff"><circle cx="2.4" cy="2.02" r=".9"/><circle cx="7.2" cy="2.02" r=".9"/><circle cx="12.0" cy="2.02" r=".9"/><circle cx="16.8" cy="2.02" r=".9"/><circle cx="21.6" cy="2.02" r=".9"/><circle cx="2.4" cy="6.06" r=".9"/><circle cx="7.2" cy="6.06" r=".9"/><circle cx="12.0" cy="6.06" r=".9"/><circle cx="16.8" cy="6.06" r=".9"/><circle cx="21.6" cy="6.06" r=".9"/><circle cx="2.4" cy="10.10" r=".9"/><circle cx="7.2" cy="10.10" r=".9"/><circle cx="12.0" cy="10.10" r=".9"/><circle cx="16.8" cy="10.10" r=".9"/><circle cx="21.6" cy="10.10" r=".9"/><circle cx="2.4" cy="14.13" r=".9"/><circle cx="7.2" cy="14.13" r=".9"/><circle cx="12.0" cy="14.13" r=".9"/><circle cx="16.8" cy="14.13" r=".9"/><circle cx="21.6" cy="14.13" r=".9"/></g></g>`,
     ca: `<rect width="9" height="9" fill="#FCDD09"/><path d="M0 1.5h9m0 2H0m0 2h9m0 2H0" stroke="#DA121A"/>`,
+    va: `<rect width="12" height="9" fill="#FCDD09"/><path d="M3 1.5h9m0 2H3m0 2h9m0 2H3" stroke="#DA121A"/><rect width="3" height="9" fill="#0B5EA8"/>`,
     eu: `<rect width="50" height="28" fill="#D52B1E"/><path d="M0 0l50 28M50 0L0 28" stroke="#009B48" stroke-width="4.3"/><path d="M25 0v28M0 14h50" stroke="#fff" stroke-width="4.3"/>`,
     gl: `<rect width="3" height="2" fill="#fff"/><path d="M0 0L3 2" stroke="#0099CC" stroke-width=".55"/>`,
   }[lang];
-  const box = { es: '0 0 3 2', en: '0 0 60 30', ca: '0 0 9 9', eu: '0 0 50 28', gl: '0 0 3 2' }[lang];
+  const box = { es: '0 0 3 2', en: '0 0 60 30', ca: '0 0 9 9', va: '0 0 12 9', eu: '0 0 50 28', gl: '0 0 3 2' }[lang];
   return `<svg viewBox="${box}" preserveAspectRatio="none" aria-hidden="true" focusable="false" class="h-3.5 w-5 shrink-0 rounded-[2px] ring-1 ring-black/10">${svg}</svg>`;
 }
 
@@ -51,7 +52,7 @@ export function langSwitchMarkup({ compact = false, up = false } = {}) {
     const href = translatedPath(route, l) || homePath(l);
     return `
         <li>
-          <a href="${href}" data-route hreflang="${l}" lang="${l}" ${current ? 'aria-current="true"' : ''} class="${ITEM}${current ? ' font-semibold' : ''}">
+          <a href="${href}" data-route hreflang="${htmlLang(l)}" lang="${htmlLang(l)}" ${current ? 'aria-current="true"' : ''} class="${ITEM}${current ? ' font-semibold' : ''}">
             ${flag(l)}
             <span class="flex-1">${NAMES[l]}</span>
             ${current ? '<svg viewBox="0 0 24 24" aria-hidden="true" class="h-4 w-4 text-[#0369a1]" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>' : ''}
