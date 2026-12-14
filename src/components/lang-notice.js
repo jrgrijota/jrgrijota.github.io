@@ -7,7 +7,7 @@
 // Al cerrarlo o al elegir un idioma (aquí o en el selector) no vuelve a salir.
 // El texto va en el idioma que se ofrece, que es el que el visitante entiende.
 import { getRoute } from '../router.js';
-import { getLang } from '../i18n.js';
+import { getLang, htmlLang } from '../i18n.js';
 import { LANGS, translatedPath } from '../paths.js';
 import { flag } from './lang-switch.js';
 
@@ -16,6 +16,7 @@ const TEXT = {
   es: { msg: 'Esta página también está disponible en español.', go: 'Ver en español', close: 'Cerrar' },
   en: { msg: 'This page is also available in English.', go: 'View in English', close: 'Close' },
   ca: { msg: 'Aquesta pàgina també està disponible en català.', go: 'Veure-la en català', close: 'Tanca' },
+  va: { msg: 'Esta pàgina també està disponible en valencià.', go: 'Veure-la en valencià', close: 'Tanca' },
   eu: { msg: 'Orri hau euskaraz ere badago.', go: 'Ikusi euskaraz', close: 'Itxi' },
   gl: { msg: 'Esta páxina tamén está dispoñible en galego.', go: 'Ver en galego', close: 'Pechar' },
 };
@@ -24,7 +25,9 @@ const TEXT = {
 // («ca-ES» cuenta como catalán); si no hay ninguno, el inglés.
 export function browserLang(prefs) {
   for (const p of prefs) {
-    const l = String(p).toLowerCase().split('-')[0];
+    const tag = String(p).toLowerCase();
+    if (/^ca(-[a-z]{2})?-valencia$/.test(tag)) return 'va';
+    const l = tag.split('-')[0];
     if (LANGS.includes(l)) return l;
   }
   return 'en';
@@ -73,7 +76,7 @@ export function updateLangNotice() {
   const t = TEXT[lang];
   const el = document.createElement('div');
   el.id = 'lang-notice';
-  el.lang = lang;
+  el.lang = htmlLang(lang);
   el.setAttribute('role', 'region');
   el.setAttribute('aria-label', t.msg);
   el.className =
@@ -83,7 +86,7 @@ export function updateLangNotice() {
   el.innerHTML = `
     ${flag(lang)}
     <p class="flex-1">${t.msg}
-      <a href="${href}" data-route hreflang="${lang}" class="font-semibold text-[#0369a1] underline-offset-2 hover:underline">${t.go}</a>
+      <a href="${href}" data-route hreflang="${htmlLang(lang)}" class="font-semibold text-[#0369a1] underline-offset-2 hover:underline">${t.go}</a>
     </p>
     <button type="button" aria-label="${t.close}" class="shrink-0 rounded-md p-1 text-[#64748b] transition-colors hover:bg-[#f1f5f9] hover:text-[#1e293b]">
       <svg viewBox="0 0 24 24" aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>

@@ -18,11 +18,12 @@ export function guideIdFromFile(fileName) {
 // y, en inglés, en/guides/teacher-guide-<nombre>.{pdf,docx,odt}
 // y, para los documentos del alumnado, guiones/guion-<nombre> en las prácticas y
 // fichas/ficha-<nombre> en las simulaciones (en/worksheets/worksheet-<nombre>,
-// ca/fitxes/fitxa-<nombre>, eu/fitxak/fitxa-<nombre>, gl/fichas/ficha-<nombre>).
+// ca/fitxes/fitxa-<nombre>, va/fitxes/fitxa-<nombre>, eu/fitxak/fitxa-<nombre>, gl/fichas/ficha-<nombre>).
 const FICHA_FILE = {
   es: 'fichas/ficha-',
   en: 'en/worksheets/worksheet-',
   ca: 'ca/fitxes/fitxa-',
+  va: 'va/fitxes/fitxa-',
   eu: 'eu/fitxak/fitxa-',
   gl: 'gl/fichas/ficha-',
 };
@@ -31,6 +32,7 @@ const GUION_FILE = {
   es: 'guiones/guion-',
   en: 'en/lab-sheets/lab-sheet-',
   ca: 'ca/guions/guio-',
+  va: 'va/guions/guio-',
   eu: 'eu/gidoiak/gidoia-',
   gl: 'gl/guions/guion-',
 };
@@ -39,6 +41,7 @@ const GUIDE_FILE = {
   es: 'guias/guia-docente-',
   en: 'en/guides/teacher-guide-',
   ca: 'ca/guies/guia-docent-',
+  va: 'va/guies/guia-docent-',
   eu: 'eu/gidak/irakaslearen-gida-',
   gl: 'gl/guias/guia-docente-',
 };
@@ -96,7 +99,7 @@ const md = new Marked({
   },
 });
 
-const TABLE = { es: 'Tabla', en: 'Table', ca: 'Taula', eu: 'Taula', gl: 'Táboa' };
+const TABLE = { es: 'Tabla', en: 'Table', ca: 'Taula', va: 'Taula', eu: 'Taula', gl: 'Táboa' };
 
 export function renderGuideHtml(markdown, lang = 'es') {
   let n = 0;
@@ -127,6 +130,11 @@ const FICHA_NOTE = {
     'La pots adaptar a la teva classe i compartir citant-ne l’autoria i amb la mateixa llicència.',
     'Simulació',
   ],
+  va: [
+    'Fitxa d’activitats publicada amb llicència Creative Commons Reconeixement-CompartirIgual 4.0 (CC BY-SA 4.0)',
+    'La pots adaptar a la teua classe i compartir citant-ne l’autoria i amb la mateixa llicència.',
+    'Simulació',
+  ],
   eu: [
     'Jarduera-fitxa Creative Commons Aitortu-PartekatuBerdin 4.0 (CC BY-SA 4.0) lizentziapean argitaratua',
     'Zure taldera egokitu eta partekatu dezakezu, egilea aipatuz eta lizentzia bera erabiliz.',
@@ -151,6 +159,11 @@ const GUION_NOTE = {
     'El pots adaptar a la teva classe i compartir citant-ne l’autoria i amb la mateixa llicència.',
     'Pràctica',
   ],
+  va: [
+    'Guió publicat amb llicència Creative Commons Reconeixement-CompartirIgual 4.0 (CC BY-SA 4.0)',
+    'El pots adaptar a la teua classe i compartir citant-ne l’autoria i amb la mateixa llicència.',
+    'Pràctica',
+  ],
   eu: [
     'Gidoia Creative Commons Aitortu-PartekatuBerdin 4.0 (CC BY-SA 4.0) lizentziapean argitaratua',
     'Zure taldera egokitu eta partekatu dezakezu, egilea aipatuz eta lizentzia bera erabiliz.',
@@ -166,6 +179,10 @@ const GUION_NOTE = {
 // Nota de licencia de las guías docentes en catalán, euskera y gallego.
 const GUIDE_NOTE = {
   ca: [
+    'Guia publicada sota llicència Creative Commons Reconeixement-CompartirIgual 4.0 (CC BY-SA 4.0)',
+    "Pots adaptar-la i compartir-la citant l'autoria i mantenint la mateixa llicència. Versió actualitzada i simulació a",
+  ],
+  va: [
     'Guia publicada sota llicència Creative Commons Reconeixement-CompartirIgual 4.0 (CC BY-SA 4.0)',
     "Pots adaptar-la i compartir-la citant l'autoria i mantenint la mateixa llicència. Versió actualitzada i simulació a",
   ],

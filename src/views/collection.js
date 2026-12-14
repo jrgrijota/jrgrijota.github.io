@@ -29,13 +29,13 @@ export function collectionNav(lang, { courseId = null, topicId = null } = {}) {
   const topics = TOPICS.map((t) => ({ id: t.id, href: topicPath(t.id, lang), label: t.label[lang] ?? t.label.es })).filter((t) => t.href);
   const H = 'text-sm font-bold uppercase tracking-wide text-[#475569]';
   return `
-    <nav aria-label="${L('Por curso y por tema', 'By year group and topic', 'Per curs i per tema', 'Mailaka eta gaika', 'Por curso e por tema')}" class="grid gap-6 md:grid-cols-2">
+    <nav aria-label="${L('Por curso y por tema', 'By year group and topic', 'Per curs i per tema', 'Mailaka eta gaika', 'Por curso e por tema', 'Per curs i per tema')}" class="grid gap-6 md:grid-cols-2">
       <div>
-        <h2 class="${H}">${L('Por curso', 'By year group', 'Per curs', 'Mailaka', 'Por curso')}</h2>
+        <h2 class="${H}">${L('Por curso', 'By year group', 'Per curs', 'Mailaka', 'Por curso', 'Per curs')}</h2>
         <ul class="mt-3 flex flex-wrap gap-2">${chips(courses, courseId)}</ul>
       </div>
       <div>
-        <h2 class="${H}">${L('Por tema', 'By topic', 'Per tema', 'Gaika', 'Por tema')}</h2>
+        <h2 class="${H}">${L('Por tema', 'By topic', 'Per tema', 'Gaika', 'Por tema', 'Per tema')}</h2>
         <ul class="mt-3 flex flex-wrap gap-2">${chips(topics, topicId)}</ul>
       </div>
     </nav>`;
@@ -53,9 +53,9 @@ export function renderCollection(root, { courseId = null, topicId = null }) {
     <main>
       <section class="paper border-b border-[#e2e8f0]">
         <div class="mx-auto max-w-6xl px-4 py-8 md:py-12">
-          <nav aria-label="${L('Estás en', 'You are here', 'Ets a', 'Hemen zaude', 'Estás en')}" class="text-sm text-[#475569]">
+          <nav aria-label="${L('Estás en', 'You are here', 'Ets a', 'Hemen zaude', 'Estás en', 'Ets a')}" class="text-sm text-[#475569]">
             <ol class="flex flex-wrap items-center gap-1.5">
-              <li><a href="${homePath(lang)}" data-route class="font-bold text-[#0369a1] underline-offset-4 hover:underline">${L('Inicio', 'Home', 'Inici', 'Hasiera', 'Inicio')}</a></li>
+              <li><a href="${homePath(lang)}" data-route class="font-bold text-[#0369a1] underline-offset-4 hover:underline">${L('Inicio', 'Home', 'Inici', 'Hasiera', 'Inicio', 'Inici')}</a></li>
               <li aria-hidden="true">›</li>
               <li aria-current="page">${info.label}</li>
             </ol>
@@ -68,7 +68,7 @@ export function renderCollection(root, { courseId = null, topicId = null }) {
       </section>
 
       <section class="mx-auto max-w-6xl px-4 pb-12 pt-8" aria-labelledby="coleccion-lista">
-        <h2 id="coleccion-lista" class="sr-only">${L('Simulaciones', 'Simulations', 'Simulacions', 'Simulazioak', 'Simulacións')}</h2>
+        <h2 id="coleccion-lista" class="sr-only">${L('Simulaciones', 'Simulations', 'Simulacions', 'Simulazioak', 'Simulacións', 'Simulacions')}</h2>
         <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           ${info.sims.map((sim) => cardMarkup(sim, { showKind: mixed })).join('')}
         </div>

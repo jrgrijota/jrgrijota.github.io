@@ -141,6 +141,13 @@ const TEXT = {
       `l’autoria i amb la mateixa llicència. Pràctica a ${link}.`,
     pandocLang: 'ca-ES',
   },
+  'guion-va': {
+    kicker: 'Guió de la pràctica',
+    license: (url, link) =>
+      `Guió publicat amb llicència <a href="${url}">CC BY-SA 4.0</a>: el pots adaptar i compartir citant-ne ` +
+      `l’autoria i amb la mateixa llicència. Pràctica a ${link}.`,
+    pandocLang: 'ca-ES',
+  },
   'guion-eu': {
     kicker: 'Praktikaren gidoia',
     license: (url, link) =>
@@ -170,6 +177,13 @@ const TEXT = {
     pandocLang: 'en-GB',
   },
   'ficha-ca': {
+    kicker: 'Fitxa d’activitats',
+    license: (url, link) =>
+      `Fitxa publicada amb llicència <a href="${url}">CC BY-SA 4.0</a>: la pots adaptar i compartir citant-ne ` +
+      `l’autoria i amb la mateixa llicència. Simulació a ${link}.`,
+    pandocLang: 'ca-ES',
+  },
+  'ficha-va': {
     kicker: 'Fitxa d’activitats',
     license: (url, link) =>
       `Fitxa publicada amb llicència <a href="${url}">CC BY-SA 4.0</a>: la pots adaptar i compartir citant-ne ` +
@@ -211,6 +225,13 @@ const TEXT = {
       `l’autoria i amb la mateixa llicència. Versió actualitzada i simulació a ${link}.`,
     pandocLang: 'ca-ES',
   },
+  va: {
+    kicker: 'Guia docent',
+    license: (url, link) =>
+      `Guia publicada amb llicència <a href="${url}">CC BY-SA 4.0</a>: la pots adaptar i compartir citant-ne ` +
+      `l’autoria i amb la mateixa llicència. Versió actualitzada i simulació a ${link}.`,
+    pandocLang: 'ca-ES',
+  },
   eu: {
     kicker: 'Irakaslearen gida',
     license: (url, link) =>
@@ -236,7 +257,7 @@ function pdfHtml(title, body, simId, lang, doc = 'guide', practical = true) {
   // La ficha enlaza a su simulación; el guion y la guía, a su propia página.
   const url = absoluteUrl(guion ? (practical ? guionPath(simId, lang) : simPath(simId, lang)) : guidePath(simId, lang));
   return `<!doctype html>
-<html lang="${lang}"><head><meta charset="utf-8"><title>${title}</title>
+<html lang="${lang === 'va' ? 'ca-ES-valencia' : lang}"><head><meta charset="utf-8"><title>${title}</title>
 <style>
   @font-face { font-family: Inter; font-weight: 400; src: url(${fontUrl(400)}); }
   @font-face { font-family: Inter; font-weight: 600; src: url(${fontUrl(600)}); }

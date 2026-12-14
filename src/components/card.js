@@ -4,7 +4,7 @@
 import { guideLangFor, guideLabel, hasGuion } from '../data/guides.js';
 import { subjectTags, courseLabel, simTitle, simDescription, tagLabel, isPractical, studentDoc } from '../data/simulations.js';
 import { simPath, guidePath, guionPath } from '../paths.js';
-import { getLang, L } from '../i18n.js';
+import { getLang, L, htmlLang } from '../i18n.js';
 import { thumbMarkup } from './thumbs.js';
 
 // Color de cada materia (punto de la etiqueta).
@@ -25,8 +25,8 @@ const SECONDARY =
 // Tipo de recurso, encima del título: solo cuando el catálogo mezcla simulaciones y
 // prácticas (showKind). Las prácticas llevan además su franja de color.
 const KIND_BADGE = {
-  simulacion: { icon: 'monitor-play', color: '#0369a1', text: () => L('Simulación', 'Simulation', 'Simulació', 'Simulazioa', 'Simulación') },
-  practica: { icon: 'flask-conical', color: '#7c2d4f', text: () => L('Práctica de laboratorio', 'Lab practical', 'Pràctica de laboratori', 'Laborategiko praktika', 'Práctica de laboratorio') },
+  simulacion: { icon: 'monitor-play', color: '#0369a1', text: () => L('Simulación', 'Simulation', 'Simulació', 'Simulazioa', 'Simulación', 'Simulació') },
+  practica: { icon: 'flask-conical', color: '#7c2d4f', text: () => L('Práctica de laboratorio', 'Lab practical', 'Pràctica de laboratori', 'Laborategiko praktika', 'Práctica de laboratorio', 'Pràctica de laboratori') },
 };
 
 export function cardMarkup(sim, { showKind = false } = {}) {
@@ -59,7 +59,7 @@ export function cardMarkup(sim, { showKind = false } = {}) {
     ? `
       <a
         href="${guidePath(sim.id, guide)}"
-        data-route${guide !== lang ? ` hreflang="${guide}"` : ''}
+        data-route${guide !== lang ? ` hreflang="${htmlLang(guide)}"` : ''}
         class="${SECONDARY}"
       >
         <i data-lucide="book-open" class="h-4 w-4 shrink-0"></i>
@@ -92,7 +92,7 @@ export function cardMarkup(sim, { showKind = false } = {}) {
       <h3 class="mt-3 text-lg font-bold text-pretty text-[#0f172a] sm:text-xl">
         <a href="${simPath(sim.id, lang)}" data-route class="rounded-sm underline-offset-4 hover:text-[#0369a1] hover:underline">${title}</a>
       </h3>
-      <p class="mt-1 text-sm font-bold text-[#475569]"><span class="sr-only">${L('Cursos:', 'Years:', 'Cursos:', 'Mailak:', 'Cursos:')} </span>${courses.join(' · ')}</p>
+      <p class="mt-1 text-sm font-bold text-[#475569]"><span class="sr-only">${L('Cursos:', 'Years:', 'Cursos:', 'Mailak:', 'Cursos:', 'Cursos:')} </span>${courses.join(' · ')}</p>
       <p class="mt-2 line-clamp-3 break-words text-[0.95rem] leading-relaxed text-[#475569] sm:line-clamp-none">${description}</p>
       <div class="mt-auto grid gap-2 pt-4">
         <a
@@ -101,7 +101,7 @@ export function cardMarkup(sim, { showKind = false } = {}) {
           class="${BUTTON} w-full bg-[#0369a1] text-white hover:bg-[#075985]"
         >
           <i data-lucide="play" class="h-4 w-4"></i>
-          ${practical ? L('Abrir práctica', 'Open practical', 'Obre la pràctica', 'Ireki praktika', 'Abrir práctica') : L('Abrir simulación', 'Open simulation', 'Obre la simulació', 'Ireki simulazioa', 'Abrir simulación')}
+          ${practical ? L('Abrir práctica', 'Open practical', 'Obre la pràctica', 'Ireki praktika', 'Abrir práctica', 'Obre la pràctica') : L('Abrir simulación', 'Open simulation', 'Obre la simulació', 'Ireki simulazioa', 'Abrir simulación', 'Obre la simulació')}
         </a>${secondary}
       </div>
     </div>
