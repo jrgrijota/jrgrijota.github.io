@@ -8,7 +8,7 @@ import { footerMarkup } from '../components/footer.js';
 import { copyText, flashCopied } from '../components/copy.js';
 import { langSwitchMarkup } from '../components/lang-switch.js';
 import { simTitle, simUrl, simDescription, isPractical, studentDoc, courseLabel, subjectTags, tagLabel, TOPICS, simulationsIn } from '../data/simulations.js';
-import { getLang, L } from '../i18n.js';
+import { getLang, L, htmlLang } from '../i18n.js';
 import { contactCardMarkup } from '../components/contact.js';
 
 // Parámetros (sim.params) que se pasan de la dirección de la web a la simulación o
@@ -43,18 +43,18 @@ function buildEmbedCode(sim) {
         'Lab practical from <a href="{}">SimulaCiencia</a>, with a teacher guide and a student lab sheet.',
         'Pràctica de <a href="{}">SimulaCiencia</a>, amb guia docent i guió de l’alumnat.',
         '<a href="{}">SimulaCiencia</a> webguneko praktika, irakaslearen gidarekin eta ikaslearen gidoiarekin.',
-        'Práctica de <a href="{}">SimulaCiencia</a>, con guía docente e guión do alumnado.',
+        'Práctica de <a href="{}">SimulaCiencia</a>, con guía docente e guión do alumnado.', 'Pràctica de <a href="{}">SimulaCiencia</a>, amb guia docent i guió de l’alumnat.',
       ).replace('{}', page)
     : L(
         'Simulación de <a href="{}">SimulaCiencia</a>, con guía docente y ficha de actividades.',
         'Simulation from <a href="{}">SimulaCiencia</a>, with a teacher guide and an activity worksheet.',
         'Simulació de <a href="{}">SimulaCiencia</a>, amb guia docent i fitxa d’activitats.',
         '<a href="{}">SimulaCiencia</a> webguneko simulazioa, irakaslearen gidarekin eta jarduera-fitxarekin.',
-        'Simulación de <a href="{}">SimulaCiencia</a>, con guía docente e ficha de actividades.',
+        'Simulación de <a href="{}">SimulaCiencia</a>, con guía docente e ficha de actividades.', 'Simulació de <a href="{}">SimulaCiencia</a>, amb guia docent i fitxa d’activitats.',
       ).replace('{}', page);
   // Una línea más que lleva a la página de ayuda: quien ve la simulación insertada
   // en el aula virtual de otro docente descubre que puede hacer lo mismo.
-  const more = ` <a href="${absoluteUrl(pagePath('insertar', lang))}">${L('Insértala en tu aula virtual', 'Embed it in your virtual classroom', 'Insereix-la a la teva aula virtual', 'Txertatu zure ikasgela birtualean', 'Insírea na túa aula virtual')}</a>.`;
+  const more = ` <a href="${absoluteUrl(pagePath('insertar', lang))}">${L('Insértala en tu aula virtual', 'Embed it in your virtual classroom', 'Insereix-la a la teva aula virtual', 'Txertatu zure ikasgela birtualean', 'Insírea na túa aula virtual', 'Inserix-la a la teua aula virtual')}</a>.`;
   return `<iframe\n  src="${url}"\n  title="${simTitle(sim, lang)}"\n  width="100%"\n  height="600"\n  frameborder="0"\n  allowfullscreen\n></iframe>\n<p style="font-size:14px">${credit}${more}</p>`;
 }
 
@@ -73,8 +73,8 @@ function copyButton(sourceId, label, extra = '') {
 function platformPanel(p, shareUrl, embedCode, selected) {
   const isCode = p.kind === 'code';
   const field = isCode
-    ? `<textarea id="embed-src-${p.id}" readonly rows="5" wrap="off" aria-label="${L('Código de inserción', 'Embed code', 'Codi d’inserció', 'Txertatzeko kodea', 'Código de inserción')}" class="${FIELD} min-w-0 flex-1 resize-none px-3 py-2 font-mono leading-relaxed">${embedCode}</textarea>`
-    : `<input id="embed-src-${p.id}" type="text" readonly value="${shareUrl}" aria-label="${L('Enlace', 'Link', 'Enllaç', 'Esteka', 'Ligazón')}" class="${FIELD} h-9 min-w-0 flex-1 px-3" />`;
+    ? `<textarea id="embed-src-${p.id}" readonly rows="5" wrap="off" aria-label="${L('Código de inserción', 'Embed code', 'Codi d’inserció', 'Txertatzeko kodea', 'Código de inserción', 'Codi d’inserció')}" class="${FIELD} min-w-0 flex-1 resize-none px-3 py-2 font-mono leading-relaxed">${embedCode}</textarea>`
+    : `<input id="embed-src-${p.id}" type="text" readonly value="${shareUrl}" aria-label="${L('Enlace', 'Link', 'Enllaç', 'Esteka', 'Ligazón', 'Enllaç')}" class="${FIELD} h-9 min-w-0 flex-1 px-3" />`;
   return `<div id="embed-panel-${p.id}" role="tabpanel" aria-labelledby="embed-tab-${p.id}" class="flex flex-col gap-3 p-5"${selected ? '' : ' hidden'}>
           ${p.lead ? `<p class="text-sm leading-relaxed text-[#334155]">${L(p.lead)}</p>` : ''}
           <ol class="flex flex-col gap-2.5">
@@ -89,7 +89,7 @@ function platformPanel(p, shareUrl, embedCode, selected) {
           </ol>
           <div class="flex flex-col gap-2 sm:flex-row sm:items-stretch">
             ${field}
-            ${copyButton(`embed-src-${p.id}`, isCode ? L('Copiar código', 'Copy code', 'Copia el codi', 'Kopiatu kodea', 'Copiar código') : L('Copiar enlace', 'Copy link', 'Copia l’enllaç', 'Kopiatu esteka', 'Copiar ligazón'), 'self-end sm:self-auto')}
+            ${copyButton(`embed-src-${p.id}`, isCode ? L('Copiar código', 'Copy code', 'Copia el codi', 'Kopiatu kodea', 'Copiar código', 'Copia el codi') : L('Copiar enlace', 'Copy link', 'Copia l’enllaç', 'Kopiatu esteka', 'Copiar ligazón', 'Copia l’enllaç'), 'self-end sm:self-auto')}
           </div>
           ${p.note ? `<p class="rounded-md border border-[#fde68a] bg-[#fffbeb] px-3 py-2 text-xs leading-relaxed text-[#78350f]">${L(p.note)}</p>` : ''}
         </div>`;
@@ -108,19 +108,19 @@ function createModal(sim, view) {
 
   const title =
     view === 'embed'
-      ? L('Insértala en tu aula virtual', 'Embed it in your virtual classroom', 'Insereix-la a la teva aula virtual', 'Txertatu zure ikasgela birtualean', 'Insírea na túa aula virtual')
+      ? L('Insértala en tu aula virtual', 'Embed it in your virtual classroom', 'Insereix-la a la teva aula virtual', 'Txertatu zure ikasgela birtualean', 'Insírea na túa aula virtual', 'Inserix-la a la teua aula virtual')
       : practical
-        ? L('Compartir práctica', 'Share practical', 'Comparteix la pràctica', 'Partekatu praktika', 'Compartir práctica')
-        : L('Compartir simulación', 'Share simulation', 'Comparteix la simulació', 'Partekatu simulazioa', 'Compartir simulación');
+        ? L('Compartir práctica', 'Share practical', 'Comparteix la pràctica', 'Partekatu praktika', 'Compartir práctica', 'Compartix la pràctica')
+        : L('Compartir simulación', 'Share simulation', 'Comparteix la simulació', 'Partekatu simulazioa', 'Compartir simulación', 'Compartix la simulació');
 
   const shareBody = `
       <div class="flex flex-col gap-5 p-5">
         <div>
-          <p class="text-sm font-semibold text-[#1e293b]">${L('Enlace directo', 'Direct link', 'Enllaç directe', 'Esteka zuzena', 'Ligazón directa')}</p>
-          <p class="mt-0.5 text-xs text-[#64748b]">${L('Pégalo en el chat de clase, en un correo o en tu plataforma (Moodle, Classroom, Teams…).', 'Paste it into your class chat, an email or your platform (Moodle, Classroom, Teams…).', 'Enganxa’l al xat de classe, en un correu o a la teva plataforma (Moodle, Classroom, Teams…).', 'Itsatsi klaseko txatean, mezu elektroniko batean edo zure plataforman (Moodle, Classroom, Teams…).', 'Pégaa no chat da clase, nun correo ou na túa plataforma (Moodle, Classroom, Teams…).')}</p>
+          <p class="text-sm font-semibold text-[#1e293b]">${L('Enlace directo', 'Direct link', 'Enllaç directe', 'Esteka zuzena', 'Ligazón directa', 'Enllaç directe')}</p>
+          <p class="mt-0.5 text-xs text-[#64748b]">${L('Pégalo en el chat de clase, en un correo o en tu plataforma (Moodle, Classroom, Teams…).', 'Paste it into your class chat, an email or your platform (Moodle, Classroom, Teams…).', 'Enganxa’l al xat de classe, en un correu o a la teva plataforma (Moodle, Classroom, Teams…).', 'Itsatsi klaseko txatean, mezu elektroniko batean edo zure plataforman (Moodle, Classroom, Teams…).', 'Pégaa no chat da clase, nun correo ou na túa plataforma (Moodle, Classroom, Teams…).', 'Enganxa’l al xat de classe, en un correu o a la teua plataforma (Moodle, Classroom, Teams…).')}</p>
           <div class="mt-2 flex gap-2">
             <input id="share-url" type="text" readonly value="${shareUrl}" class="${FIELD} h-9 min-w-0 flex-1 px-3" />
-            ${copyButton('share-url', L('Copiar', 'Copy', 'Copia', 'Kopiatu', 'Copiar'))}
+            ${copyButton('share-url', L('Copiar', 'Copy', 'Copia', 'Kopiatu', 'Copiar', 'Copia'))}
           </div>
         </div>
         <div class="flex items-center gap-3 rounded-md border border-[#bae6fd] bg-[#f0f9ff] p-3">
@@ -130,22 +130,22 @@ function createModal(sim, view) {
             'Would you rather it showed inside your Moodle, Google Site or website?',
             'Prefereixes que es vegi dins del teu Moodle, el teu Google Sites o el teu web?',
             'Nahiago duzu zure Moodlen, Google Sitesen edo webgunean bertan ikustea?',
-            'Prefires que se vexa dentro do teu Moodle, o teu Google Sites ou a túa web?',
+            'Prefires que se vexa dentro do teu Moodle, o teu Google Sites ou a túa web?', 'Preferixes que es veja dins del teu Moodle, el teu Google Sites o el teu web?',
           )}</p>
-          <button id="share-to-embed" type="button" class="inline-flex shrink-0 items-center gap-1 rounded-md border border-[#0369a1] bg-white px-3 py-1.5 text-xs font-semibold text-[#0369a1] transition-colors hover:bg-[#0369a1] hover:text-white">${L('Insertar', 'Embed', 'Insereix', 'Txertatu', 'Inserir')}<i data-lucide="arrow-right" class="h-3.5 w-3.5"></i></button>
+          <button id="share-to-embed" type="button" class="inline-flex shrink-0 items-center gap-1 rounded-md border border-[#0369a1] bg-white px-3 py-1.5 text-xs font-semibold text-[#0369a1] transition-colors hover:bg-[#0369a1] hover:text-white">${L('Insertar', 'Embed', 'Insereix', 'Txertatu', 'Inserir', 'Inserix')}<i data-lucide="arrow-right" class="h-3.5 w-3.5"></i></button>
         </div>
       </div>`;
 
   const embedBody = `
-      <div role="tablist" aria-label="${L('Plataforma', 'Platform', 'Plataforma', 'Plataforma', 'Plataforma')}" class="flex shrink-0 gap-1 overflow-x-auto border-b border-[#e2e8f0] px-3 pt-2">
+      <div role="tablist" aria-label="${L('Plataforma', 'Platform', 'Plataforma', 'Plataforma', 'Plataforma', 'Plataforma')}" class="flex shrink-0 gap-1 overflow-x-auto border-b border-[#e2e8f0] px-3 pt-2">
         ${PLATFORMS.map(
           (p, i) => `<button id="embed-tab-${p.id}" role="tab" type="button" data-platform="${p.id}" aria-controls="embed-panel-${p.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" class="embed-tab -mb-px shrink-0 whitespace-nowrap rounded-t-md border border-transparent px-3 py-2 text-sm font-semibold text-[#475569] hover:text-[#0369a1] aria-selected:border-[#e2e8f0] aria-selected:border-b-white aria-selected:bg-white aria-selected:text-[#0369a1]">${L(p.name)}</button>`,
         ).join('')}
       </div>
       ${PLATFORMS.map((p, i) => platformPanel(p, shareUrl, embedCode, i === 0)).join('')}
       <div class="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-[#e2e8f0] px-5 py-3 text-xs text-[#64748b]">
-        <span>${L('Funciona en el ordenador, la pizarra digital y el móvil, y se actualiza sola.', 'Works on computers, interactive whiteboards and phones, and updates itself.', 'Funciona a l’ordinador, la pissarra digital i el mòbil, i s’actualitza sola.', 'Ordenagailuan, arbel digitalean eta mugikorrean dabil, eta bere kabuz eguneratzen da.', 'Funciona no ordenador, no encerado dixital e no móbil, e actualízase soa.')}</span>
-        <a href="${helpPath}" data-route class="font-semibold text-[#0369a1] underline hover:text-[#075985]">${L('Más ayuda paso a paso', 'Step-by-step help', 'Més ajuda pas a pas', 'Laguntza gehiago urratsez urrats', 'Máis axuda paso a paso')}</a>
+        <span>${L('Funciona en el ordenador, la pizarra digital y el móvil, y se actualiza sola.', 'Works on computers, interactive whiteboards and phones, and updates itself.', 'Funciona a l’ordinador, la pissarra digital i el mòbil, i s’actualitza sola.', 'Ordenagailuan, arbel digitalean eta mugikorrean dabil, eta bere kabuz eguneratzen da.', 'Funciona no ordenador, no encerado dixital e no móbil, e actualízase soa.', 'Funciona a l’ordinador, la pissarra digital i el mòbil, i s’actualitza sola.')}</span>
+        <a href="${helpPath}" data-route class="font-semibold text-[#0369a1] underline hover:text-[#075985]">${L('Más ayuda paso a paso', 'Step-by-step help', 'Més ajuda pas a pas', 'Laguntza gehiago urratsez urrats', 'Máis axuda paso a paso', 'Més ajuda pas a pas')}</a>
       </div>`;
 
   const el = document.createElement('div');
@@ -160,9 +160,9 @@ function createModal(sim, view) {
       <div class="flex shrink-0 items-start justify-between gap-3 border-b border-[#e2e8f0] px-5 py-4">
         <div>
           <h2 id="share-modal-title" class="font-semibold text-[#1e293b]">${title}</h2>
-          ${view === 'embed' ? `<p class="mt-0.5 text-xs text-[#64748b]">${simTitle(sim, lang)} · ${L('se ve y funciona igual que aquí', 'looks and works just like here', 'es veu i funciona igual que aquí', 'hemen bezala ikusten eta dabil', 'vese e funciona igual ca aquí')}</p>` : ''}
+          ${view === 'embed' ? `<p class="mt-0.5 text-xs text-[#64748b]">${simTitle(sim, lang)} · ${L('se ve y funciona igual que aquí', 'looks and works just like here', 'es veu i funciona igual que aquí', 'hemen bezala ikusten eta dabil', 'vese e funciona igual ca aquí', 'es veu i funciona igual que ací')}</p>` : ''}
         </div>
-        <button id="share-close" aria-label="${L('Cerrar', 'Close', 'Tanca', 'Itxi', 'Pechar')}" class="rounded-md p-1 text-[#64748b] transition-colors hover:bg-[#f1f5f9] hover:text-[#1e293b]">
+        <button id="share-close" aria-label="${L('Cerrar', 'Close', 'Tanca', 'Itxi', 'Pechar', 'Tanca')}" class="rounded-md p-1 text-[#64748b] transition-colors hover:bg-[#f1f5f9] hover:text-[#1e293b]">
           <i data-lucide="x" class="h-5 w-5"></i>
         </button>
       </div>
@@ -185,9 +185,9 @@ function aboutMarkup(sim, lang, guide) {
   const row = (label, value) =>
     value ? `<div><dt class="font-semibold text-[#1e293b]">${label}</dt><dd class="text-[#475569]">${value}</dd></div>` : '';
   const guideLink = guide
-    ? `<a href="${guidePath(sim.id, guide)}" data-route${guide !== lang ? ` hreflang="${guide}"` : ''} class="${ABOUT_LINK}">${
+    ? `<a href="${guidePath(sim.id, guide)}" data-route${guide !== lang ? ` hreflang="${htmlLang(guide)}"` : ''} class="${ABOUT_LINK}">${
         practical && guide === lang
-          ? L('Guía docente de la práctica', 'Teacher guide for the practical', 'Guia docent de la pràctica', 'Praktikaren irakaslearen gida', 'Guía docente da práctica')
+          ? L('Guía docente de la práctica', 'Teacher guide for the practical', 'Guia docent de la pràctica', 'Praktikaren irakaslearen gida', 'Guía docente da práctica', 'Guia docent de la pràctica')
           : guideLabel(guide, lang)
       }</a>`
     : '';
@@ -197,8 +197,8 @@ function aboutMarkup(sim, lang, guide) {
     <div class="mx-auto max-w-3xl px-4 py-10 text-[#334155]">
       <h2 id="lab-about-title" class="text-xl font-semibold text-[#1e293b]">${
         practical
-          ? L('Sobre esta práctica', 'About this practical', 'Sobre aquesta pràctica', 'Praktika honi buruz', 'Sobre esta práctica')
-          : L('Sobre esta simulación', 'About this simulation', 'Sobre aquesta simulació', 'Simulazio honi buruz', 'Sobre esta simulación')
+          ? L('Sobre esta práctica', 'About this practical', 'Sobre aquesta pràctica', 'Praktika honi buruz', 'Sobre esta práctica', 'Sobre esta pràctica')
+          : L('Sobre esta simulación', 'About this simulation', 'Sobre aquesta simulació', 'Simulazio honi buruz', 'Sobre esta simulación', 'Sobre esta simulació')
       }: ${esc(simTitle(sim, lang))}</h2>
       <p class="mt-3 leading-relaxed">${esc(simDescription(sim, lang))}</p>
       <div id="lab-about-guide"${guide === lang ? ' data-pending' : ''}></div>
@@ -207,27 +207,27 @@ function aboutMarkup(sim, lang, guide) {
         'This simulation comes with an <a href="{}" data-route class="{c}">activity worksheet</a> for students: predict, observe and explain, with links that open the simulation already set up. It downloads as Word, LibreOffice or PDF.',
         'Aquesta simulació té una <a href="{}" data-route class="{c}">fitxa d’activitats</a> associada per a l’alumnat: prediu, observa i explica, amb enllaços que obren la simulació ja preparada. Es descarrega en Word, LibreOffice o PDF.',
         'Simulazio honek ikasleentzako <a href="{}" data-route class="{c}">jarduera-fitxa</a> bat du lotuta: iragarri, behatu eta azaldu, simulazioa prestatuta irekitzen duten estekekin. Word, LibreOffice edo PDF formatuan deskarga daiteke.',
-        'Esta simulación ten unha <a href="{}" data-route class="{c}">ficha de actividades</a> asociada para o alumnado: predí, observa e explica, con ligazóns que abren a simulación xa preparada. Descárgase en Word, LibreOffice ou PDF.',
+        'Esta simulación ten unha <a href="{}" data-route class="{c}">ficha de actividades</a> asociada para o alumnado: predí, observa e explica, con ligazóns que abren a simulación xa preparada. Descárgase en Word, LibreOffice ou PDF.', 'Esta simulació té una <a href="{}" data-route class="{c}">fitxa d’activitats</a> associada per a l’alumnat: prediu, observa i explica, amb enllaços que obren la simulació ja preparada. Es descarrega en Word, LibreOffice o PDF.',
       ).replace('{}', guionPath(sim.id, lang)).replace('{c}', ABOUT_LINK)}</p>` : ''}
       ${guide && guide !== lang ? `<p class="mt-3 leading-relaxed">${L(
         '',
         '',
         'La guia docent, en castellà, recull per a cada curs els sabers bàsics, una seqüència per explicar-la a classe i les idees prèvies de l’alumnat que ajuda a corregir.',
         'Irakaslearen gidak, gaztelaniaz, maila bakoitzeko oinarrizko jakintzak, klasean azaltzeko sekuentzia bat eta ikasleen aurretiazko ideia okerrak zuzentzeko proposamenak biltzen ditu.',
-        'A guía docente, en castelán, recolle para cada curso os saberes básicos, unha secuencia para explicala na clase e as ideas previas do alumnado que axuda a corrixir.',
+        'A guía docente, en castelán, recolle para cada curso os saberes básicos, unha secuencia para explicala na clase e as ideas previas do alumnado que axuda a corrixir.', 'La guia docent, en castellà, recull per a cada curs els sabers bàsics, una seqüència per explicar-la a classe i les idees prèvies de l’alumnat que ajuda a corregir.',
       )}</p>` : ''}
       <dl class="mt-6 grid gap-4 text-sm sm:grid-cols-2">
-        ${row(L('Cursos', 'Year groups', 'Cursos', 'Mailak', 'Cursos'), sim.courses.map((c) => courseLabel(c, lang)).join(', '))}
-        ${row(L('Materia', 'Subject', 'Matèria', 'Ikasgaia', 'Materia'), subjectTags(sim).map((t) => tagLabel(t, lang)).join(', '))}
-        ${row(L('Tema', 'Topic', 'Tema', 'Gaia', 'Tema'), topics.join(', '))}
+        ${row(L('Cursos', 'Year groups', 'Cursos', 'Mailak', 'Cursos', 'Cursos'), sim.courses.map((c) => courseLabel(c, lang)).join(', '))}
+        ${row(L('Materia', 'Subject', 'Matèria', 'Ikasgaia', 'Materia', 'Matèria'), subjectTags(sim).map((t) => tagLabel(t, lang)).join(', '))}
+        ${row(L('Tema', 'Topic', 'Tema', 'Gaia', 'Tema', 'Tema'), topics.join(', '))}
         ${row(
-          L('Uso', 'Use', 'Ús', 'Erabilera', 'Uso'),
+          L('Uso', 'Use', 'Ús', 'Erabilera', 'Uso', 'Ús'),
           L(
             'Gratis, sin registro ni instalación. En el navegador del ordenador, la tableta o el móvil.',
             'Free, no sign-up or installation. Runs in the browser on a computer, tablet or phone.',
             "Gratuïta, sense registre ni instal·lació. Al navegador de l'ordinador, la tauleta o el mòbil.",
             'Doakoa, erregistrorik eta instalaziorik gabe. Ordenagailuko, tabletako edo mugikorreko nabigatzailean.',
-            'De balde, sen rexistro nin instalación. No navegador do ordenador, a tableta ou o móbil.',
+            'De balde, sen rexistro nin instalación. No navegador do ordenador, a tableta ou o móbil.', "Gratuïta, sense registre ni instal·lació. Al navegador de l'ordinador, la tauleta o el mòbil.",
           ),
         )}
       </dl>
@@ -239,7 +239,7 @@ function aboutMarkup(sim, lang, guide) {
           'Open on its own in a new tab',
           'Obre-la sola en una pestanya',
           'Ireki bakarrik fitxa berri batean',
-          'Abrila soa nunha lapela',
+          'Abrila soa nunha lapela', 'Obre-la sola en una pestanya',
         )}</a>
       </p>
       ${relatedMarkup(sim, lang)}
@@ -249,7 +249,7 @@ function aboutMarkup(sim, lang, guide) {
         'Author: Juan Ramón Grijota, Physics and Chemistry teacher. Licence',
         'Autor: Juan Ramón Grijota, professor de Física i Química. Llicència',
         'Egilea: Juan Ramón Grijota, Fisika eta Kimikako irakaslea. Lizentzia:',
-        'Autor: Juan Ramón Grijota, profesor de Física e Química. Licenza',
+        'Autor: Juan Ramón Grijota, profesor de Física e Química. Licenza', 'Autor: Juan Ramón Grijota, professor de Física i Química. Llicència',
       )} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.${lang}" target="_blank" rel="noopener license" class="underline hover:text-[#0369a1]">CC BY-SA 4.0</a>.</p>
     </div>
   </section>
@@ -276,9 +276,9 @@ function relatedMarkup(sim, lang) {
   const topicName = topics.map((t) => t.label[lang] ?? t.label.es).join(' · ');
   return `
       <nav aria-labelledby="lab-related-title" class="mt-8 border-t border-[#e2e8f0] pt-6">
-        <h2 id="lab-related-title" class="text-lg font-semibold text-[#1e293b]">${L('Sigue explorando', 'Keep exploring', 'Continua explorant', 'Jarraitu arakatzen', 'Segue explorando')}</h2>
-        ${group(`${L('Del mismo tema', 'Same topic', 'Del mateix tema', 'Gai berekoak', 'Do mesmo tema')}: ${esc(topicName)}`, sameTopic, topics.length === 1 ? topicPath(topics[0].id, lang) : null)}
-        ${group(`${L('Más para', 'More for', 'Més per a', 'Gehiago:', 'Máis para')} ${courseLabel(course, lang)}`, sameCourse, coursePath(course, lang))}
+        <h2 id="lab-related-title" class="text-lg font-semibold text-[#1e293b]">${L('Sigue explorando', 'Keep exploring', 'Continua explorant', 'Jarraitu arakatzen', 'Segue explorando', 'Continua explorant')}</h2>
+        ${group(`${L('Del mismo tema', 'Same topic', 'Del mateix tema', 'Gai berekoak', 'Do mesmo tema', 'Del mateix tema')}: ${esc(topicName)}`, sameTopic, topics.length === 1 ? topicPath(topics[0].id, lang) : null)}
+        ${group(`${L('Más para', 'More for', 'Més per a', 'Gehiago:', 'Máis para', 'Més per a')} ${courseLabel(course, lang)}`, sameCourse, coursePath(course, lang))}
       </nav>`;
 }
 
@@ -318,7 +318,7 @@ export function renderLab(root, sim) {
       </a>`
     : '';
   const guideButton = withGuide
-    ? `${guionButton}<a href="${guidePath(sim.id, guide)}" data-route${guide !== lang ? ` hreflang="${guide}"` : ''} class="${guionButton ? '' : 'ml-auto '}inline-flex shrink-0 items-center gap-1.5 rounded-md border border-[#e2e8f0] bg-white px-3 py-1.5 text-sm font-medium text-[#1e293b] transition-colors hover:border-[#0369a1] hover:text-[#0369a1]">
+    ? `${guionButton}<a href="${guidePath(sim.id, guide)}" data-route${guide !== lang ? ` hreflang="${htmlLang(guide)}"` : ''} class="${guionButton ? '' : 'ml-auto '}inline-flex shrink-0 items-center gap-1.5 rounded-md border border-[#e2e8f0] bg-white px-3 py-1.5 text-sm font-medium text-[#1e293b] transition-colors hover:border-[#0369a1] hover:text-[#0369a1]">
         <i data-lucide="book-open" class="h-4 w-4"></i>
         <span class="sr-only lg:not-sr-only">${guideLabel(guide, lang, true)}</span>
       </a>`
@@ -326,35 +326,35 @@ export function renderLab(root, sim) {
   root.innerHTML = `
   <div class="flex h-screen flex-col overflow-hidden">
     <header data-print-hide class="flex h-14 shrink-0 items-center gap-2 sm:gap-3 border-b border-[#e2e8f0] bg-white px-4">
-      <button id="lab-back" aria-label="${L('Volver al catálogo', 'Back to catalogue', 'Torna al catàleg', 'Itzuli katalogora', 'Volver ao catálogo')}" class="inline-flex shrink-0 items-center gap-1.5 rounded-md px-2 py-1.5 text-sm font-medium text-[#1e293b] transition-colors hover:bg-[#f1f5f9] hover:text-[#0369a1]">
+      <button id="lab-back" aria-label="${L('Volver al catálogo', 'Back to catalogue', 'Torna al catàleg', 'Itzuli katalogora', 'Volver ao catálogo', 'Torna al catàleg')}" class="inline-flex shrink-0 items-center gap-1.5 rounded-md px-2 py-1.5 text-sm font-medium text-[#1e293b] transition-colors hover:bg-[#f1f5f9] hover:text-[#0369a1]">
         <i data-lucide="arrow-left" class="h-4 w-4"></i>
-        <span class="hidden lg:inline">${L('Volver al catálogo', 'Back to catalogue', 'Torna al catàleg', 'Itzuli katalogora', 'Volver ao catálogo')}</span>
+        <span class="hidden lg:inline">${L('Volver al catálogo', 'Back to catalogue', 'Torna al catàleg', 'Itzuli katalogora', 'Volver ao catálogo', 'Torna al catàleg')}</span>
       </button>
       <div class="hidden h-5 w-px bg-[#e2e8f0] sm:block"></div>
       <h1 class="sr-only truncate font-semibold text-[#1e293b] sm:not-sr-only">${title}</h1>
       ${guideButton}
       <button id="lab-fs" class="${withGuide ? '' : 'ml-auto '}inline-flex shrink-0 items-center gap-1.5 rounded-md border border-[#e2e8f0] bg-white px-3 py-1.5 text-sm font-medium text-[#1e293b] transition-colors hover:border-[#0369a1] hover:text-[#0369a1]">
         <i data-lucide="maximize" class="h-4 w-4"></i>
-        <span class="sr-only xl:not-sr-only">${L('Pantalla completa', 'Full screen', 'Pantalla completa', 'Pantaila osoa', 'Pantalla completa')}</span>
+        <span class="sr-only xl:not-sr-only">${L('Pantalla completa', 'Full screen', 'Pantalla completa', 'Pantaila osoa', 'Pantalla completa', 'Pantalla completa')}</span>
       </button>
-      <button id="lab-embed" title="${L('Insertar en tu aula virtual', 'Embed in your virtual classroom', 'Insereix-la a la teva aula virtual', 'Txertatu zure ikasgela birtualean', 'Inserir na túa aula virtual')}" class="hidden shrink-0 sm:inline-flex items-center gap-1.5 rounded-md border border-[#0369a1] bg-white px-3 py-1.5 text-sm font-semibold text-[#0369a1] transition-colors hover:bg-[#f0f9ff]">
+      <button id="lab-embed" title="${L('Insertar en tu aula virtual', 'Embed in your virtual classroom', 'Insereix-la a la teva aula virtual', 'Txertatu zure ikasgela birtualean', 'Inserir na túa aula virtual', 'Inserix-la a la teua aula virtual')}" class="hidden shrink-0 sm:inline-flex items-center gap-1.5 rounded-md border border-[#0369a1] bg-white px-3 py-1.5 text-sm font-semibold text-[#0369a1] transition-colors hover:bg-[#f0f9ff]">
         <i data-lucide="code-xml" class="h-4 w-4"></i>
-        <span class="sr-only lg:not-sr-only">${L('Insertar', 'Embed', 'Insereix', 'Txertatu', 'Inserir')}</span>
+        <span class="sr-only lg:not-sr-only">${L('Insertar', 'Embed', 'Insereix', 'Txertatu', 'Inserir', 'Inserix')}</span>
       </button>
       <button id="lab-share" class="inline-flex shrink-0 items-center gap-1.5 rounded-md bg-[#0369a1] px-3 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-[#075985]">
         <i data-lucide="share-2" class="h-4 w-4"></i>
-        <span class="sr-only lg:not-sr-only">${L('Compartir', 'Share', 'Comparteix', 'Partekatu', 'Compartir')}</span>
+        <span class="sr-only lg:not-sr-only">${L('Compartir', 'Share', 'Comparteix', 'Partekatu', 'Compartir', 'Compartix')}</span>
       </button>
       ${langSwitchMarkup({ compact: true })}
     </header>
 
     <div id="lab-stage" data-print-main class="relative min-h-0 flex-1 overflow-hidden bg-[#f8fafc]">
       <div id="lab-loader" class="lab-skeleton absolute inset-0 z-10 flex items-center justify-center text-sm text-[#64748b]">
-        ${practical ? L('Cargando la práctica…', 'Loading the practical…', 'Carregant la pràctica…', 'Praktika kargatzen…', 'Cargando a práctica…') : L('Cargando simulación…', 'Loading simulation…', 'Carregant la simulació…', 'Simulazioa kargatzen…', 'Cargando a simulación…')}
+        ${practical ? L('Cargando la práctica…', 'Loading the practical…', 'Carregant la pràctica…', 'Praktika kargatzen…', 'Cargando a práctica…', 'Carregant la pràctica…') : L('Cargando simulación…', 'Loading simulation…', 'Carregant la simulació…', 'Simulazioa kargatzen…', 'Cargando a simulación…', 'Carregant la simulació…')}
       </div>
       <button id="lab-fs-exit" class="absolute right-4 top-4 z-20 hidden items-center gap-1.5 rounded-md bg-[#1e293b]/85 px-3 py-1.5 text-sm font-medium text-white backdrop-blur transition-colors hover:bg-[#1e293b]">
         <i data-lucide="minimize" class="h-4 w-4"></i>
-        ${L('Salir de pantalla completa', 'Exit full screen', 'Surt de la pantalla completa', 'Irten pantaila osotik', 'Saír da pantalla completa')}
+        ${L('Salir de pantalla completa', 'Exit full screen', 'Surt de la pantalla completa', 'Irten pantaila osotik', 'Saír da pantalla completa', 'Surt de la pantalla completa')}
       </button>
       <div class="absolute inset-0 flex justify-center">
         <iframe

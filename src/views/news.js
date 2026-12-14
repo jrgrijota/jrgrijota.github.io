@@ -7,7 +7,7 @@ import { subscribeMarkup } from '../components/subscribe.js';
 import { siteHeaderMarkup } from '../components/site-header.js';
 import { getLang, L } from '../i18n.js';
 
-const LOCALE = { es: 'es-ES', en: 'en-GB', ca: 'ca-ES', eu: 'eu-ES', gl: 'gl-ES' };
+const LOCALE = { es: 'es-ES', en: 'en-GB', ca: 'ca-ES', va: 'ca-ES', eu: 'eu-ES', gl: 'gl-ES' };
 const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' };
 const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ESC[c]);
 
@@ -47,13 +47,13 @@ export function renderNews(root) {
     <main>
       <section class="paper border-b border-[#e2e8f0]">
         <div class="mx-auto max-w-3xl px-4 py-10 md:py-14">
-          <h1 class="text-3xl font-extrabold leading-[1.1] text-[#0f172a] sm:text-4xl md:text-5xl">${L('Novedades', 'What’s new', 'Novetats', 'Berriak', 'Novidades')}</h1>
+          <h1 class="text-3xl font-extrabold leading-[1.1] text-[#0f172a] sm:text-4xl md:text-5xl">${L('Novedades', 'What’s new', 'Novetats', 'Berriak', 'Novidades', 'Novetats')}</h1>
           <p class="mt-4 text-lg leading-relaxed text-[#334155]">${L(
             'Lo nuevo de SimulaCiencia que se nota en clase: simulaciones y prácticas nuevas, materiales para el aula y mejoras en cómo se usan.',
             'What’s new in SimulaCiencia that makes a difference in class: new simulations, classroom materials and changes to how they work.',
             "El que hi ha de nou a SimulaCiencia que es nota a classe: simulacions i pràctiques noves, materials per a l'aula i millores en com es fan servir.",
             'SimulaCiencian gelan nabaritzen diren berritasunak: simulazio eta praktika berriak, gelarako materialak eta erabileraren hobekuntzak.',
-            'O novo de SimulaCiencia que se nota na clase: simulacións e prácticas novas, materiais para a aula e melloras en como se usan.',
+            'O novo de SimulaCiencia que se nota na clase: simulacións e prácticas novas, materiais para a aula e melloras en como se usan.', "El que hi ha de nou a SimulaCiencia que es nota a classe: simulacions i pràctiques noves, materials per a l'aula i millores en com es fan servir.",
           )}</p>
           ${lang === 'es' ? `<p class="mt-3 text-sm text-[#475569]"><a href="/novedades.xml" class="font-bold text-[#0369a1] underline underline-offset-4 hover:text-[#075985]">Canal RSS</a> para seguirlas desde tu lector de noticias.</p>` : ''}
           <p class="mt-3 flex flex-wrap items-center gap-x-2 gap-y-2 text-sm text-[#475569]">${L(
@@ -61,7 +61,7 @@ export function renderNews(root) {
             'News also goes out on',
             'Les novetats també surten a',
             'Berriak hemen ere argitaratzen dira:',
-            'As novidades tamén saen en',
+            'As novidades tamén saen en', 'Les novetats també surten a',
           )} ${socialLinksMarkup({ linkClass: 'inline-flex min-h-9 items-center gap-1.5 rounded-full border border-[#cbd5e1] bg-white px-3 font-bold text-[#0369a1] transition-colors hover:border-[#0369a1]' })}</p>
         </div>
       </section>

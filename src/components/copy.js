@@ -20,7 +20,7 @@ export async function copyText(text) {
 // El botón debe contener un icono [data-lucide] y un <span class="copy-label">.
 // Mientras dura el aviso cambian el icono (copiar → marca) y el texto, sin cambiar
 // el color ni el tamaño del botón; el lector de pantalla lo anuncia por la región viva.
-export function flashCopied(btn, doneText = L('Copiado', 'Copied', 'Copiat', 'Kopiatuta', 'Copiado')) {
+export function flashCopied(btn, doneText = L('Copiado', 'Copied', 'Copiat', 'Kopiatuta', 'Copiado', 'Copiat')) {
   const label = btn.querySelector('.copy-label');
   const icon = btn.querySelector('[data-lucide], svg[data-lucide]');
   if (!btn.dataset.copyText) btn.dataset.copyText = label.textContent;

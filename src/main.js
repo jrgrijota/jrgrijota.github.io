@@ -95,7 +95,7 @@ function setNotFound(on) {
   robots.content = 'noindex';
   robots.dataset.notFound = '';
   document.head.append(robots);
-  document.title = `${L('Página no encontrada', 'Page not found', 'Pàgina no trobada', 'Ez da orria aurkitu', 'Páxina non atopada')} · SimulaCiencia`;
+  document.title = `${L('Página no encontrada', 'Page not found', 'Pàgina no trobada', 'Ez da orria aurkitu', 'Páxina non atopada', 'Pàgina no trobada')} · SimulaCiencia`;
   const notice = document.createElement('div');
   notice.setAttribute('role', 'status');
   notice.className = 'mx-auto mt-4 max-w-6xl px-4';
@@ -104,7 +104,7 @@ function setNotFound(on) {
     'We couldn’t find that page. The link may be mistyped, or the page may have moved. Here are all the simulations.',
     'No hem trobat aquesta pàgina. Potser l’enllaç està mal escrit o la pàgina ha canviat d’adreça. Aquí tens totes les simulacions.',
     'Ez dugu orri hori aurkitu. Baliteke esteka gaizki idatzita egotea edo orriak helbidez aldatu izana. Hemen dituzu simulazio guztiak.',
-    'Non atopamos esa páxina. Pode que a ligazón estea mal escrita ou que a páxina cambiase de enderezo. Aquí tes todas as simulacións.',
+    'Non atopamos esa páxina. Pode que a ligazón estea mal escrita ou que a páxina cambiase de enderezo. Aquí tes todas as simulacións.', 'No hem trobat esta pàgina. Potser l’enllaç està mal escrit o la pàgina ha canviat d’adreça. Ací tens totes les simulacions.',
   )}</p>`;
   app.querySelector('main')?.prepend(notice);
 }
@@ -153,7 +153,7 @@ function render() {
   setNotFound(notFound);
   updateLangNotice();
   window.scrollTo(0, 0);
-  skipLink.textContent = L('Saltar al contenido', 'Skip to content', 'Salta al contingut', 'Joan edukira', 'Saltar ao contido');
+  skipLink.textContent = L('Saltar al contenido', 'Skip to content', 'Salta al contingut', 'Joan edukira', 'Saltar ao contido', 'Salta al contingut');
   if (!firstRender) {
     focusContent();
     document.getElementById('route-announcer').textContent = document.title;

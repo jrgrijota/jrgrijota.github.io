@@ -20,27 +20,27 @@ const FIELD = 'min-h-11 w-full min-w-0 flex-1 rounded-md border border-[#cbd5e1]
 const BUTTON = 'inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-[#0369a1] px-4 text-sm font-bold text-white transition-colors hover:bg-[#075985] disabled:opacity-60';
 
 const t = {
-  title: () => L('Entérate de las escenas nuevas', 'Hear about new scenes', 'Assabenta’t de les escenes noves', 'Jakin eszena berriak noiz iristen diren', 'Entérate das escenas novas'),
+  title: () => L('Entérate de las escenas nuevas', 'Hear about new scenes', 'Assabenta’t de les escenes noves', 'Jakin eszena berriak noiz iristen diren', 'Entérate das escenas novas', 'Assabenta’t de les escenes noves'),
   text: () =>
     L(
       'Te escribiré unas pocas veces al año, cuando haya simulaciones o materiales nuevos. Nada más.',
       'I’ll write a few times a year, when there are new simulations or materials. Nothing else. (The newsletter is in Spanish.)',
       'T’escriuré unes poques vegades l’any, quan hi hagi simulacions o materials nous. Res més. (El butlletí és en castellà.)',
       'Urtean behin edo birritan idatziko dizut, simulazio edo material berriak daudenean. Besterik ez. (Buletina gaztelaniaz dago.)',
-      'Escribireiche unhas poucas veces ao ano, cando haxa simulacións ou materiais novos. Nada máis. (O boletín está en castelán.)',
+      'Escribireiche unhas poucas veces ao ano, cando haxa simulacións ou materiais novos. Nada máis. (O boletín está en castelán.)', 'T’escriuré unes poques vegades l’any, quan hi haja simulacions o materials nous. Res més. (El butlletí és en castellà.)',
     ),
-  label: () => L('Tu correo electrónico', 'Your email address', 'El teu correu electrònic', 'Zure helbide elektronikoa', 'O teu correo electrónico'),
-  button: () => L('Suscribirme', 'Subscribe', 'Subscriu-me', 'Harpidetu', 'Subscribirme'),
+  label: () => L('Tu correo electrónico', 'Your email address', 'El teu correu electrònic', 'Zure helbide elektronikoa', 'O teu correo electrónico', 'El teu correu electrònic'),
+  button: () => L('Suscribirme', 'Subscribe', 'Subscriu-me', 'Harpidetu', 'Subscribirme', 'Subscriu-me'),
   privacy: () =>
-    L('Recibirás un correo para confirmar. Puedes darte de baja cuando quieras.', 'You’ll get an email to confirm. You can unsubscribe at any time.', 'Rebràs un correu per confirmar. Et pots donar de baixa quan vulguis.', 'Baieztatzeko mezu bat jasoko duzu. Noiznahi utz dezakezu harpidetza.', 'Recibirás un correo para confirmar. Podes darte de baixa cando queiras.'),
-  privacyLink: () => L('Privacidad', 'Privacy', 'Privacitat', 'Pribatutasuna', 'Privacidade'),
+    L('Recibirás un correo para confirmar. Puedes darte de baja cuando quieras.', 'You’ll get an email to confirm. You can unsubscribe at any time.', 'Rebràs un correu per confirmar. Et pots donar de baixa quan vulguis.', 'Baieztatzeko mezu bat jasoko duzu. Noiznahi utz dezakezu harpidetza.', 'Recibirás un correo para confirmar. Podes darte de baixa cando queiras.', 'Rebràs un correu per confirmar. Et pots donar de baixa quan vulguis.'),
+  privacyLink: () => L('Privacidad', 'Privacy', 'Privacitat', 'Pribatutasuna', 'Privacidade', 'Privacitat'),
   done: () =>
     L(
       'Casi está: te he enviado un correo para confirmar tu suscripción. Si no lo ves, mira en el correo no deseado.',
       'Almost there: I’ve sent you an email to confirm your subscription. If you can’t see it, check your spam folder.',
       'Gairebé està: t’he enviat un correu per confirmar la subscripció. Si no el veus, mira a la carpeta de correu brossa.',
       'Ia eginda: harpidetza baieztatzeko mezu bat bidali dizut. Ez baduzu ikusten, begiratu spam karpetan.',
-      'Case está: enviocheiche un correo para confirmar a subscrición. Se non o ves, mira no correo non desexado.',
+      'Case está: enviocheiche un correo para confirmar a subscrición. Se non o ves, mira no correo non desexado.', 'Gairebé està: t’he enviat un correu per confirmar la subscripció. Si no el veus, mira a la carpeta de correu brossa.',
     ),
   error: () =>
     L(
@@ -48,7 +48,7 @@ const t = {
       'I couldn’t save it. Check the address or try again later.',
       'No he pogut desar-ho. Revisa el correu o torna-ho a provar més tard.',
       'Ezin izan dut gorde. Berrikusi helbidea edo saiatu geroago.',
-      'Non puiden gardalo. Revisa o correo ou téntao máis tarde.',
+      'Non puiden gardalo. Revisa o correo ou téntao máis tarde.', 'No he pogut desar-ho. Revisa el correu o torna-ho a provar més tard.',
     ),
 };
 
