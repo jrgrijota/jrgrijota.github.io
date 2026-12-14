@@ -22,19 +22,19 @@ export function siteHeaderMarkup({ current = null, extra = '' } = {}) {
           <img src="/logo.svg" alt="SimulaCiencia" width="32" height="32" class="h-8 w-8" />
           <span aria-hidden="true" translate="no" class="${extra ? 'max-[420px]:hidden' : 'max-[440px]:hidden'} font-display text-xl font-bold tracking-tight">Simula<span class="text-[#0369a1]">Ciencia</span></span>
         </a>
-        <nav aria-label="${L('Principal', 'Main', 'Principal', 'Nagusia', 'Principal', 'Principal')}" class="flex items-center gap-0.5 sm:gap-1">
+        <nav aria-label="${L('Principal', 'Main', 'Principal', 'Nagusia', 'Principal', 'Principal', 'Principal')}" class="flex items-center gap-0.5 sm:gap-1">
           <a href="${pagePath('news', lang)}" data-route${current === 'news' ? ' aria-current="page"' : ''} class="${NAV_LINK}${current === 'news' ? ' text-[#0369a1]' : ''}">
             <i data-lucide="newspaper" class="h-4 w-4 sm:hidden"></i>
-            <span>${L('Novedades', 'What’s new', 'Novetats', 'Berriak', 'Novidades', 'Novetats')}</span>
+            <span>${L('Novedades', 'What’s new', 'Novetats', 'Berriak', 'Novidades', 'Novetats', 'Novidades')}</span>
           </a>
           <a href="${PAGE_PATHS.recursos}" data-route${lang !== 'es' ? ' hreflang="es"' : ''}${current === 'recursos' ? ' aria-current="page"' : ''} class="${NAV_LINK}${current === 'recursos' ? ' text-[#0369a1]' : ''}">
             <i data-lucide="library" class="h-4 w-4 sm:hidden"></i>
-            <span>${L('Recursos', 'Resources', 'Recursos', 'Baliabideak', 'Recursos', 'Recursos')}</span>
+            <span>${L('Recursos', 'Resources', 'Recursos', 'Baliabideak', 'Recursos', 'Recursos', 'Recursos')}</span>
           </a>
           <a href="${about}" data-route${current === 'about' ? ' aria-current="page"' : ''} class="${NAV_LINK}${current === 'about' ? ' text-[#0369a1]' : ''}">
             <i data-lucide="info" class="h-4 w-4 sm:hidden"></i>
-            <span class="sm:hidden">${L('Proyecto', 'About', 'Projecte', 'Proiektua', 'Proxecto', 'Projecte')}</span>
-            <span class="max-sm:hidden">${L('Sobre el proyecto', 'About', 'Sobre el projecte', 'Proiektuari buruz', 'Sobre o proxecto', 'Sobre el projecte')}</span>
+            <span class="sm:hidden">${L('Proyecto', 'About', 'Projecte', 'Proiektua', 'Proxecto', 'Projecte', 'Projeto')}</span>
+            <span class="max-sm:hidden">${L('Sobre el proyecto', 'About', 'Sobre el projecte', 'Proiektuari buruz', 'Sobre o proxecto', 'Sobre el projecte', 'Sobre o projeto')}</span>
           </a>
           ${contactHeaderButton({ hideOnMobile: !!extra })}
           ${extra}

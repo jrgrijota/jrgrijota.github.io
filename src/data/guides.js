@@ -10,6 +10,7 @@ const files = {
   en: import.meta.glob('/guias/en/*.md', { query: '?raw', import: 'default' }),
   ca: import.meta.glob('/guias/ca/*.md', { query: '?raw', import: 'default' }),
   va: import.meta.glob('/guias/va/*.md', { query: '?raw', import: 'default' }),
+  pt: import.meta.glob('/guias/pt/*.md', { query: '?raw', import: 'default' }),
   eu: import.meta.glob('/guias/eu/*.md', { query: '?raw', import: 'default' }),
   gl: import.meta.glob('/guias/gl/*.md', { query: '?raw', import: 'default' }),
 };
@@ -18,6 +19,7 @@ const guionFiles = {
   en: import.meta.glob(['/guiones/en/*.md', '/fichas/en/*.md'], { query: '?raw', import: 'default' }),
   ca: import.meta.glob(['/guiones/ca/*.md', '/fichas/ca/*.md'], { query: '?raw', import: 'default' }),
   va: import.meta.glob(['/guiones/va/*.md', '/fichas/va/*.md'], { query: '?raw', import: 'default' }),
+  pt: import.meta.glob(['/guiones/pt/*.md', '/fichas/pt/*.md'], { query: '?raw', import: 'default' }),
   eu: import.meta.glob(['/guiones/eu/*.md', '/fichas/eu/*.md'], { query: '?raw', import: 'default' }),
   gl: import.meta.glob(['/guiones/gl/*.md', '/fichas/gl/*.md'], { query: '?raw', import: 'default' }),
 };
@@ -42,7 +44,7 @@ export function guideLangFor(simId, lang = 'es') {
 
 // Texto del enlace a la guía docente desde una página en `lang`, cuando la guía que
 // se enlaza está en `guide` (su idioma o, si no está traducida, el español).
-const GUIDE_WORD = { es: 'Guía docente', en: 'Teacher guide', ca: 'Guia docent', va: 'Guia docent', eu: 'Irakaslearen gida', gl: 'Guía docente' };
+const GUIDE_WORD = { es: 'Guía docente', en: 'Teacher guide', ca: 'Guia docent', va: 'Guia docent', pt: 'Guia do professor', eu: 'Irakaslearen gida', gl: 'Guía docente' };
 const IN_SPANISH = { en: ['in Spanish', 'Spanish'], ca: ['en castellà', 'castellà'], va: ['en castellà', 'castellà'], eu: ['gaztelaniaz', 'gaztelaniaz'], gl: ['en castelán', 'castelán'] };
 export function guideLabel(guide, lang = 'es', short = false) {
   const word = GUIDE_WORD[lang] || GUIDE_WORD.es;

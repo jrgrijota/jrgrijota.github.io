@@ -27,14 +27,14 @@ function countText(sims) {
     `${n} ${n === 1 ? 'simulation' : 'simulations'}`,
     `${n} ${n === 1 ? 'simulació' : 'simulacions'}`,
     `${n} simulazio`,
-    `${n} ${n === 1 ? 'simulación' : 'simulacións'}`, `${n} ${n === 1 ? 'simulació' : 'simulacions'}`,
+    `${n} ${n === 1 ? 'simulación' : 'simulacións'}`, `${n} ${n === 1 ? 'simulació' : 'simulacions'}`, `${n} ${n === 1 ? 'simulador' : 'simuladores'}`,
   );
   const b = L(
     `${p} ${p === 1 ? 'práctica' : 'prácticas'}`,
     `${p} ${p === 1 ? 'practical' : 'practicals'}`,
     `${p} ${p === 1 ? 'pràctica' : 'pràctiques'}`,
     `${p} praktika`,
-    `${p} ${p === 1 ? 'práctica' : 'prácticas'}`, `${p} ${p === 1 ? 'pràctica' : 'pràctiques'}`,
+    `${p} ${p === 1 ? 'práctica' : 'prácticas'}`, `${p} ${p === 1 ? 'pràctica' : 'pràctiques'}`, `${p} ${p === 1 ? 'prática' : 'práticas'}`,
   );
   return p ? `${a} · ${b}` : a;
 }
@@ -70,7 +70,7 @@ function topicCard(t, lang, wide = false) {
       return `
         <li><a href="${simPath(s.id, lang)}" data-route class="${LIST_LINK} group">
           <i data-lucide="${p ? 'flask-conical' : 'play'}" class="h-4 w-4 shrink-0 ${p ? 'text-[#7c2d4f]' : 'text-[#0369a1]'}"></i>
-          <span class="underline-offset-4 group-hover:underline">${simTitle(s, lang)}${p ? `<span class="sr-only"> (${L('práctica de laboratorio', 'lab practical', 'pràctica de laboratori', 'laborategiko praktika', 'práctica de laboratorio', 'pràctica de laboratori')})</span>` : ''}</span>
+          <span class="underline-offset-4 group-hover:underline">${simTitle(s, lang)}${p ? `<span class="sr-only"> (${L('práctica de laboratorio', 'lab practical', 'pràctica de laboratori', 'laborategiko praktika', 'práctica de laboratorio', 'pràctica de laboratori', 'prática de laboratório')})</span>` : ''}</span>
         </a></li>`;
     })
     .join('');
@@ -82,12 +82,12 @@ function topicCard(t, lang, wide = false) {
       <h3 class="mt-2 text-lg font-bold text-pretty text-[#0f172a] sm:text-xl">
         <a href="${href}" data-route class="rounded-sm underline-offset-4 hover:text-[#0369a1] hover:underline">${label}</a>
       </h3>
-      <p class="mt-1 text-sm font-bold text-[#475569]"><span class="sr-only">${L('Cursos:', 'Years:', 'Cursos:', 'Mailak:', 'Cursos:', 'Cursos:')} </span>${courseRange(sims, lang)}</p>
+      <p class="mt-1 text-sm font-bold text-[#475569]"><span class="sr-only">${L('Cursos:', 'Years:', 'Cursos:', 'Mailak:', 'Cursos:', 'Cursos:', 'Séries:')} </span>${courseRange(sims, lang)}</p>
       <ul class="mt-3 grid gap-0.5 border-t border-[#e2e8f0] pt-3">${items}
       </ul>
       <div class="mt-auto pt-4">
-        <a href="${href}" data-route class="${BUTTON}" aria-label="${L('Ver el tema', 'View topic', 'Veure el tema', 'Ikusi gaia', 'Ver o tema', 'Veure el tema')}: ${label}">
-          <i data-lucide="layout-grid" class="h-4 w-4"></i>${L('Ver el tema', 'View topic', 'Veure el tema', 'Ikusi gaia', 'Ver o tema', 'Veure el tema')}
+        <a href="${href}" data-route class="${BUTTON}" aria-label="${L('Ver el tema', 'View topic', 'Veure el tema', 'Ikusi gaia', 'Ver o tema', 'Veure el tema', 'Ver o tema')}: ${label}">
+          <i data-lucide="layout-grid" class="h-4 w-4"></i>${L('Ver el tema', 'View topic', 'Veure el tema', 'Ikusi gaia', 'Ver o tema', 'Veure el tema', 'Ver o tema')}
         </a>
       </div>
     </div>
@@ -129,7 +129,7 @@ function courseCard(c, lang, span) {
         </a></li>`,
     )
     .join('');
-  const title = L(`Simulaciones para ${label}`, `Simulations for ${label}`, `Simulacions per a ${label}`, `${label} mailarako simulazioak`, `Simulacións para ${label}`, `Simulacions per a ${label}`);
+  const title = L(`Simulaciones para ${label}`, `Simulations for ${label}`, `Simulacions per a ${label}`, `${label} mailarako simulazioak`, `Simulacións para ${label}`, `Simulacions per a ${label}`, `Simuladores para ${label}`);
   return `
   <article class="${CARD} ${span}" data-place="curso-${c.id}">
     <div class="paper flex flex-col gap-3 border-b border-[#e2e8f0] p-4 sm:p-5" aria-hidden="true">
@@ -141,11 +141,11 @@ function courseCard(c, lang, span) {
       <h3 class="mt-2 text-lg font-bold text-pretty text-[#0f172a] sm:text-xl">
         <a href="${href}" data-route class="rounded-sm underline-offset-4 hover:text-[#0369a1] hover:underline"${lang === 'en' ? ` title="${c.enTitle}"` : ''}>${title}</a>
       </h3>
-      <ul class="mt-3 grid gap-0.5 border-t border-[#e2e8f0] pt-3" aria-label="${L('Temas', 'Topics', 'Temes', 'Gaiak', 'Temas', 'Temes')}">${topics}
+      <ul class="mt-3 grid gap-0.5 border-t border-[#e2e8f0] pt-3" aria-label="${L('Temas', 'Topics', 'Temes', 'Gaiak', 'Temas', 'Temes', 'Temas')}">${topics}
       </ul>
       <div class="mt-auto pt-4">
-        <a href="${href}" data-route class="${BUTTON}" aria-label="${L('Ver el curso', 'View year group', 'Veure el curs', 'Ikusi maila', 'Ver o curso', 'Veure el curs')}: ${label}">
-          <i data-lucide="graduation-cap" class="h-4 w-4"></i>${L('Ver el curso', 'View year group', 'Veure el curs', 'Ikusi maila', 'Ver o curso', 'Veure el curs')}
+        <a href="${href}" data-route class="${BUTTON}" aria-label="${L('Ver el curso', 'View year group', 'Veure el curs', 'Ikusi maila', 'Ver o curso', 'Veure el curs', 'Ver a série')}: ${label}">
+          <i data-lucide="graduation-cap" class="h-4 w-4"></i>${L('Ver el curso', 'View year group', 'Veure el curs', 'Ikusi maila', 'Ver o curso', 'Veure el curs', 'Ver a série')}
         </a>
       </div>
     </div>
@@ -165,10 +165,10 @@ function renewedNoticeMarkup(lang) {
     '<strong>New:</strong> 13 simulations redesigned, with large text, challenges and graphs that enlarge.',
     '<strong>Novetat:</strong> 13 simulacions renovades, amb lletra gran, reptes i gràfiques que s’amplien.',
     '<strong>Berria:</strong> 13 simulazio berritu, letra handiarekin, erronkekin eta handitu daitezkeen grafikoekin.',
-    '<strong>Novidade:</strong> 13 simulacións renovadas, con letra grande, retos e gráficas que se amplían.', '<strong>Novetat:</strong> 13 simulacions renovades, amb lletra gran, reptes i gràfiques que s’amplien.',
+    '<strong>Novidade:</strong> 13 simulacións renovadas, con letra grande, retos e gráficas que se amplían.', '<strong>Novetat:</strong> 13 simulacions renovades, amb lletra gran, reptes i gràfiques que s’amplien.', '<strong>Novo:</strong> 13 simuladores renovados, com letra grande, desafios e gráficos que se ampliam.',
   );
-  const more = L('Ver novedades', 'See what’s new', 'Veure novetats', 'Ikusi berriak', 'Ver novidades', 'Veure novetats');
-  const close = L('Cerrar aviso', 'Close notice', 'Tanca l’avís', 'Itxi oharra', 'Pechar aviso', 'Tanca l’avís');
+  const more = L('Ver novedades', 'See what’s new', 'Veure novetats', 'Ikusi berriak', 'Ver novidades', 'Veure novetats', 'Ver novidades');
+  const close = L('Cerrar aviso', 'Close notice', 'Tanca l’avís', 'Itxi oharra', 'Pechar aviso', 'Tanca l’avís', 'Fechar aviso');
   return `
       <div id="aviso-renovadas" data-print-hide class="border-b border-[#bae6fd] bg-[#f0f9ff]">
         <div class="mx-auto flex max-w-6xl items-center gap-2 px-4 py-1">
@@ -204,35 +204,35 @@ export function renderCatalog(root) {
   const features = [
     {
       icon: '<path d="M4 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4z"/><path d="M13 8a3 3 0 0 1 3-3h4v13h-5a2 2 0 0 0-2 2"/>',
-      title: L('Guía docente y ficha de actividades en cada simulación', 'A teacher guide and an activity worksheet for every simulation', 'Guia docent i fitxa d’activitats per a cada simulació', 'Irakaslearen gida eta jarduera-fitxa simulazio bakoitzean', 'Guía docente e ficha de actividades en cada simulación', 'Guia docent i fitxa d’activitats per a cada simulació'),
+      title: L('Guía docente y ficha de actividades en cada simulación', 'A teacher guide and an activity worksheet for every simulation', 'Guia docent i fitxa d’activitats per a cada simulació', 'Irakaslearen gida eta jarduera-fitxa simulazio bakoitzean', 'Guía docente e ficha de actividades en cada simulación', 'Guia docent i fitxa d’activitats per a cada simulació', 'Guia do professor e ficha de atividades em cada simulador'),
       text: L(
         'Cursos, saberes básicos de la LOMLOE, una secuencia para la clase y las concepciones alternativas que ayuda a corregir. Y una ficha de actividades para el alumnado, con enlaces que abren la simulación ya preparada.',
         'Year groups, curriculum content (Spanish LOMLOE), a lesson sequence and the misconceptions it helps to address. And an activity worksheet for students, with links that open the simulation already set up.',
         'Cursos, sabers bàsics, una seqüència per a la classe i les concepcions alternatives que ajuda a corregir, segons el currículum de Catalunya. I una fitxa d’activitats per a l’alumnat, amb enllaços que obren la simulació ja preparada.',
         'Mailak, oinarrizko jakintzak, eskolarako sekuentzia bat eta zuzentzen laguntzen dituen ideia okerrak, Euskadiko curriculumaren arabera. Eta ikasleentzako jarduera-fitxa bat, simulazioa prestatuta irekitzen duten estekekin.',
-        'Cursos, saberes básicos, unha secuencia para a clase e as concepcións alternativas que axuda a corrixir, segundo o currículo de Galicia. E unha ficha de actividades para o alumnado, con ligazóns que abren a simulación xa preparada.', 'Cursos, sabers bàsics, una seqüència per a la classe i les concepcions alternatives que ajuda a corregir, segons el currículum de la Comunitat Valenciana. I una fitxa d’activitats per a l’alumnat, amb enllaços que obren la simulació ja preparada.',
+        'Cursos, saberes básicos, unha secuencia para a clase e as concepcións alternativas que axuda a corrixir, segundo o currículo de Galicia. E unha ficha de actividades para o alumnado, con ligazóns que abren a simulación xa preparada.', 'Cursos, sabers bàsics, una seqüència per a la classe i les concepcions alternatives que ajuda a corregir, segons el currículum de la Comunitat Valenciana. I una fitxa d’activitats per a l’alumnat, amb enllaços que obren la simulació ja preparada.', 'Séries, habilidades da BNCC, uma sequência para a aula e as concepções alternativas que ajuda a corrigir. E uma ficha de atividades para os alunos, com links que abrem o simulador já preparado.',
       ),
     },
     {
       icon: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
-      title: L('Gratis, sin instalar y sin registro', 'Free, nothing to install, no sign-up', 'Gratis, sense instal·lar res i sense registre', 'Doan, ezer instalatu gabe eta erregistrorik gabe', 'De balde, sen instalar nada e sen rexistro', 'Gratis, sense instal·lar res i sense registre'),
+      title: L('Gratis, sin instalar y sin registro', 'Free, nothing to install, no sign-up', 'Gratis, sense instal·lar res i sense registre', 'Doan, ezer instalatu gabe eta erregistrorik gabe', 'De balde, sen instalar nada e sen rexistro', 'Gratis, sense instal·lar res i sense registre', 'Grátis, sem instalar e sem cadastro'),
       text: L(
         `En el ordenador, la pizarra digital, la tablet o el móvil, para 2.º, 3.º y 4.º de ESO y 1.º y 2.º de Bachillerato. Y prácticas de laboratorio virtual para preparar o repasar las del laboratorio real. Compártelas con un enlace o <a href="${PAGE_PATHS.insertar}" data-route class="font-semibold text-[#7dd3fc] underline hover:text-white">insértalas en tu Moodle, Google Sites o web</a>.`,
         'On a computer, an interactive whiteboard, a tablet or a phone, for students aged 12 to 18 (ESO and Bachillerato in Spain). Plus virtual lab practicals to prepare for or review the real ones. Share them with a direct link for Classroom, Moodle or Teams.',
         "A l'ordinador, la pissarra digital, la tauleta o el mòbil, per a 2n, 3r i 4t d’ESO i 1r i 2n de Batxillerat. I pràctiques de laboratori virtual per preparar o repassar les del laboratori real. Amb enllaç directe per a Classroom, Moodle o Teams.",
         'Ordenagailuan, arbel digitalean, tabletan edo mugikorrean, DBHko 2., 3. eta 4. mailetarako eta Batxilergoko 1. eta 2. mailetarako. Eta laborategi birtualeko praktikak, benetako laborategikoak prestatzeko edo errepasatzeko. Classroom, Moodle edo Teamserako esteka zuzenarekin.',
-        'No ordenador, no encerado dixital, na tableta ou no móbil, para 2.º, 3.º e 4.º da ESO e 1.º e 2.º de Bacharelato. E prácticas de laboratorio virtual para preparar ou repasar as do laboratorio real. Con ligazón directa para Classroom, Moodle ou Teams.', "A l'ordinador, la pissarra digital, la tauleta o el mòbil, per a 2n, 3r i 4t d’ESO i 1r i 2n de Batxillerat. I pràctiques de laboratori virtual per preparar o repassar les del laboratori real. Amb enllaç directe per a Classroom, Moodle o Teams.",
+        'No ordenador, no encerado dixital, na tableta ou no móbil, para 2.º, 3.º e 4.º da ESO e 1.º e 2.º de Bacharelato. E prácticas de laboratorio virtual para preparar ou repasar as do laboratorio real. Con ligazón directa para Classroom, Moodle ou Teams.', "A l'ordinador, la pissarra digital, la tauleta o el mòbil, per a 2n, 3r i 4t d’ESO i 1r i 2n de Batxillerat. I pràctiques de laboratori virtual per preparar o repassar les del laboratori real. Amb enllaç directe per a Classroom, Moodle o Teams.", 'No computador, na lousa digital, no tablet ou no celular, do 8º ano do Ensino Fundamental à 3ª série do Ensino Médio. E práticas de laboratório virtual para preparar ou revisar as do laboratório real. Compartilhe com um link direto no Classroom, no Moodle ou no Teams.',
       ),
     },
     {
       icon: '<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.75-1.4"/>',
-      title: L('Libre, abierto y en cinco idiomas', 'Free, open and in five languages', 'Lliure, obert i en cinc llengües', 'Librea, irekia eta bost hizkuntzatan', 'Libre, aberto e en cinco linguas', 'Lliure, obert i en cinc llengües'),
+      title: L('Libre, abierto y en siete idiomas', 'Free, open and in seven languages', 'Lliure, obert i en set llengües', 'Librea, irekia eta zazpi hizkuntzatan', 'Libre, aberto e en sete linguas', 'Lliure, obert i en set llengües', 'Livre, aberto e em sete idiomas'),
       text: L(
-        'En castellano, catalán, euskera, gallego e inglés. Código con licencia MIT y contenidos CC BY-SA 4.0: úsalas, adáptalas y compártelas.',
-        'In Spanish, Catalan, Valencian, Basque, Galician and English. MIT-licensed code and CC BY-SA 4.0 content: use them, adapt them and share them.',
-        'En castellà, català, valencià, euskera, gallec i anglès. Codi amb llicència MIT i continguts CC BY-SA 4.0: fes-les servir, adapta-les i comparteix-les.',
-        'Gaztelaniaz, katalanez, valentzieraz, euskaraz, galegoz eta ingelesez. MIT lizentziako kodea eta CC BY-SA 4.0 edukiak: erabili, egokitu eta partekatu.',
-        'En castelán, catalán, valenciano, éuscaro, galego e inglés. Código con licenza MIT e contidos CC BY-SA 4.0: úsaas, adáptaas e compárteas.', 'En castellà, català, valencià, euskera, gallec i anglès. Codi amb llicència MIT i continguts CC BY-SA 4.0: fes-les servir, adapta-les i compartix-les.',
+        'En castellano, catalán, valenciano, euskera, gallego, inglés y portugués de Brasil. Código con licencia MIT y contenidos CC BY-SA 4.0: úsalas, adáptalas y compártelas.',
+        'In Spanish, Catalan, Valencian, Basque, Galician, English and Brazilian Portuguese. MIT-licensed code and CC BY-SA 4.0 content: use them, adapt them and share them.',
+        'En castellà, català, valencià, euskera, gallec, anglès i portuguès del Brasil. Codi amb llicència MIT i continguts CC BY-SA 4.0: fes-les servir, adapta-les i comparteix-les.',
+        'Gaztelaniaz, katalanez, valentzieraz, euskaraz, galegoz, ingelesez eta Brasilgo portugesez. MIT lizentziako kodea eta CC BY-SA 4.0 edukiak: erabili, egokitu eta partekatu.',
+        'En castelán, catalán, valenciano, éuscaro, galego, inglés e portugués do Brasil. Código con licenza MIT e contidos CC BY-SA 4.0: úsaas, adáptaas e compárteas.', 'En castellà, català, valencià, euskera, gallec, anglès i portugués del Brasil. Codi amb llicència MIT i continguts CC BY-SA 4.0: fes-les servir, adapta-les i compartix-les.', 'Em português, espanhol, inglês, catalão, valenciano, basco e galego. Código com licença MIT e conteúdos CC BY-SA 4.0: use, adapte e compartilhe.',
       ),
     },
   ]
@@ -260,7 +260,7 @@ export function renderCatalog(root) {
               'Physics and chemistry, <span class="text-[#0369a1]">made visible.</span>',
               'La física i la química, <span class="text-[#0369a1]">per veure l’invisible.</span>',
               'Fisika eta kimika, <span class="text-[#0369a1]">ikusezina ikusteko.</span>',
-              'A física e a química, <span class="text-[#0369a1]">para ver o invisible.</span>', 'La física i la química, <span class="text-[#0369a1]">per veure l’invisible.</span>',
+              'A física e a química, <span class="text-[#0369a1]">para ver o invisible.</span>', 'La física i la química, <span class="text-[#0369a1]">per veure l’invisible.</span>', 'A física e a química, <span class="text-[#0369a1]">para ver o invisível.</span>',
             )}</h1>
           </div>
         </div>
@@ -268,13 +268,13 @@ export function renderCatalog(root) {
 
       <div id="catalogo" class="mx-auto max-w-6xl px-4 pb-12 pt-8">
         <div data-print-hide class="relative">
-          <label for="search" class="sr-only">${L('Buscar', 'Search', 'Cerca', 'Bilatu', 'Buscar', 'Cerca')}</label>
+          <label for="search" class="sr-only">${L('Buscar', 'Search', 'Cerca', 'Bilatu', 'Buscar', 'Cerca', 'Buscar')}</label>
           <i data-lucide="search" class="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-[#64748b]"></i>
           <input
             id="search"
             name="q"
             type="search"
-            placeholder="${L('Buscar por nombre, tema o nivel…', 'Search by name, topic or year…', 'Cerca per nom, tema o nivell…', 'Bilatu izenaren, gaiaren edo mailaren arabera…', 'Buscar por nome, tema ou nivel…', 'Cerca per nom, tema o nivell…')}"
+            placeholder="${L('Buscar por nombre, tema o nivel…', 'Search by name, topic or year…', 'Cerca per nom, tema o nivell…', 'Bilatu izenaren, gaiaren edo mailaren arabera…', 'Buscar por nome, tema ou nivel…', 'Cerca per nom, tema o nivell…', 'Buscar por nome, tema ou série…')}"
             autocomplete="off"
             class="min-h-12 w-full rounded-lg border border-[#cbd5e1] bg-white py-3 pl-11 pr-4 text-[#1e293b] placeholder:text-[#64748b] focus:border-[#0369a1] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0369a1]/40"
           />
@@ -283,14 +283,14 @@ export function renderCatalog(root) {
         <div id="browse">
           <section class="pt-10" aria-labelledby="temas-titulo">
             <div class="flex flex-wrap items-end justify-between gap-2">
-              <h2 id="temas-titulo" class="${H2}">${L('Por temas', 'By topic', 'Per temes', 'Gaika', 'Por temas', 'Per temes')}</h2>
-              <a href="?todas" id="show-all" class="${TEXT_LINK}">${L(`Ver todas (${total})`, `See all (${total})`, `Veure-les totes (${total})`, `Ikusi guztiak (${total})`, `Ver todas (${total})`, `Veure-les totes (${total})`)}<i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+              <h2 id="temas-titulo" class="${H2}">${L('Por temas', 'By topic', 'Per temes', 'Gaika', 'Por temas', 'Per temes', 'Por temas')}</h2>
+              <a href="?todas" id="show-all" class="${TEXT_LINK}">${L(`Ver todas (${total})`, `See all (${total})`, `Veure-les totes (${total})`, `Ikusi guztiak (${total})`, `Ver todas (${total})`, `Veure-les totes (${total})`, `Ver todos (${total})`)}<i data-lucide="arrow-right" class="h-4 w-4"></i></a>
             </div>
             <div class="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">${topics.map((t, i) => topicCard(t, lang, topics.length % 3 === 1 && i === topics.length - 1)).join('')}</div>
           </section>
 
           <section class="pt-12" aria-labelledby="cursos-titulo">
-            <h2 id="cursos-titulo" class="${H2}">${L('Por cursos', 'By year group', 'Per cursos', 'Mailaka', 'Por cursos', 'Per cursos')}</h2>
+            <h2 id="cursos-titulo" class="${H2}">${L('Por cursos', 'By year group', 'Per cursos', 'Mailaka', 'Por cursos', 'Per cursos', 'Por séries')}</h2>
             <div class="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-6">
               ${courses.map((c) => courseCard(c, lang, c.id.endsWith('ESO') ? 'lg:col-span-2' : 'lg:col-span-3')).join('')}
             </div>
@@ -299,8 +299,8 @@ export function renderCatalog(root) {
 
         <section id="all" class="hidden pt-8" aria-labelledby="todas-titulo">
           <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
-            <h2 id="todas-titulo" tabindex="-1" class="${H2}">${mixed ? 'Simulaciones y prácticas de laboratorio' : L('Todas las simulaciones', 'All simulations', 'Totes les simulacions', 'Simulazio guztiak', 'Todas as simulacións', 'Totes les simulacions')}</h2>
-            <a href="./" id="back-browse" class="${TEXT_LINK}"><i data-lucide="arrow-left" class="h-4 w-4"></i>${L('Por temas y cursos', 'By topic and year group', 'Per temes i cursos', 'Gaika eta mailaka', 'Por temas e cursos', 'Per temes i cursos')}</a>
+            <h2 id="todas-titulo" tabindex="-1" class="${H2}">${mixed ? 'Simulaciones y prácticas de laboratorio' : L('Todas las simulaciones', 'All simulations', 'Totes les simulacions', 'Simulazio guztiak', 'Todas as simulacións', 'Totes les simulacions', 'Todos os simuladores')}</h2>
+            <a href="./" id="back-browse" class="${TEXT_LINK}"><i data-lucide="arrow-left" class="h-4 w-4"></i>${L('Por temas y cursos', 'By topic and year group', 'Per temes i cursos', 'Gaika eta mailaka', 'Por temas e cursos', 'Per temes i cursos', 'Por temas e séries')}</a>
           </div>
           <p id="count" class="mt-2 text-sm font-bold text-[#334155]" aria-live="polite"></p>
           <div id="grid" class="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -308,14 +308,14 @@ export function renderCatalog(root) {
           </div>
           <div id="empty" class="hidden flex-col items-center gap-3 py-20 text-center text-[#475569]">
             <i data-lucide="search-x" class="h-8 w-8"></i>
-            <p>${mixed ? 'No hay simulaciones ni prácticas que coincidan con tu búsqueda.' : L('No hay simulaciones que coincidan con tu búsqueda.', 'No simulations match your search.', 'No hi ha cap simulació que coincideixi amb la cerca.', 'Ez dago bilaketarekin bat datorren simulaziorik.', 'Non hai simulacións que coincidan coa túa busca.', 'No hi ha cap simulació que coincideixi amb la cerca.')}</p>
+            <p>${mixed ? 'No hay simulaciones ni prácticas que coincidan con tu búsqueda.' : L('No hay simulaciones que coincidan con tu búsqueda.', 'No simulations match your search.', 'No hi ha cap simulació que coincideixi amb la cerca.', 'Ez dago bilaketarekin bat datorren simulaziorik.', 'Non hai simulacións que coincidan coa túa busca.', 'No hi ha cap simulació que coincideixi amb la cerca.', 'Nenhum simulador corresponde à sua busca.')}</p>
           </div>
         </section>
       </div>
 
       <section data-print-hide class="bg-[#0f172a]" aria-labelledby="aula-titulo">
         <div class="mx-auto max-w-6xl px-4 py-14">
-          <h2 id="aula-titulo" class="text-center text-3xl font-bold text-white">${L('Simulaciones de física y química para el aula', 'Physics and chemistry simulations for the classroom', 'Simulacions de física i química per a l’aula', 'Fisika eta kimikako simulazioak ikasgelarako', 'Simulacións de física e química para a aula', 'Simulacions de física i química per a l’aula')}</h2>
+          <h2 id="aula-titulo" class="text-center text-3xl font-bold text-white">${L('Simulaciones de física y química para el aula', 'Physics and chemistry simulations for the classroom', 'Simulacions de física i química per a l’aula', 'Fisika eta kimikako simulazioak ikasgelarako', 'Simulacións de física e química para a aula', 'Simulacions de física i química per a l’aula', 'Simuladores de física e química para a sala de aula')}</h2>
           <div class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">${features}</div>
         </div>
       </section>
@@ -359,7 +359,7 @@ export function renderCatalog(root) {
 
   function countLine(visible) {
     if (mixed) return `${visible} de ${total} recursos`;
-    return L(`${visible} de ${total} simulaciones`, `${visible} of ${total} simulations`, `${visible} de ${total} simulacions`, `${total} simulaziotatik ${visible}`, `${visible} de ${total} simulacións`, `${visible} de ${total} simulacions`);
+    return L(`${visible} de ${total} simulaciones`, `${visible} of ${total} simulations`, `${visible} de ${total} simulacions`, `${total} simulaziotatik ${visible}`, `${visible} de ${total} simulacións`, `${visible} de ${total} simulacions`, `${visible} de ${total} simuladores`);
   }
 
   // La búsqueda y «todas» van en la dirección (?q=… o ?todas), para compartirlas y

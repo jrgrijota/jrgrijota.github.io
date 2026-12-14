@@ -21,7 +21,7 @@ export const SOCIAL = [
   },
 ];
 
-export const followLabel = () => L('Síguenos', 'Follow us', 'Segueix-nos', 'Jarraitu gaitzazu', 'Síguenos', 'Seguix-nos');
+export const followLabel = () => L('Síguenos', 'Follow us', 'Segueix-nos', 'Jarraitu gaitzazu', 'Síguenos', 'Seguix-nos', 'Siga-nos');
 
 // Enlaces con icono y nombre. `linkClass` da el aspecto de cada enlace.
 export function socialLinksMarkup({ linkClass, size = 16 }) {
