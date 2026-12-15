@@ -821,6 +821,11 @@ export const simulations = [
       description:
         'Empeny una caixa sobre gel, fusta o ciment i mira les forces, la resultant i la velocitat; dos patinadors s’empenyen per veure acció i reacció.',
     },
+    pt: {
+      title: "Forças e leis de Newton",
+      description:
+        "Empurre uma caixa sobre gelo, madeira ou cimento e veja as forças, a resultante e a velocidade; dois patinadores se empurram para mostrar ação e reação. Com gráficos sempre à vista e câmera lenta.",
+    },
     eu: {
       title: 'Indarrak eta Newtonen legeak',
       description:

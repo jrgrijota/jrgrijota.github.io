@@ -330,6 +330,12 @@ export const SIM_SEO = {
       guideTitle: 'Teaching Newton’s Laws and Friction: Simulation Guide for Ages 14–16',
       guideDescription: 'How to teach Newton’s three laws and friction with a free simulation: lesson sequence and common student misconceptions. PDF and Word.',
     },
+    pt: {
+      title: "Simulador de forças e leis de Newton com atrito",
+      description: "Simulador grátis das leis de Newton: empurre uma caixa sobre gelo, madeira ou cimento e veja as forças, a resultante e a velocidade. Dois patinadores mostram ação e reação. Para o 9º ano e o Ensino Médio.",
+      guideTitle: "Forças e leis de Newton: guia do professor com simulador",
+      guideDescription: "Como ensinar as três leis de Newton e o atrito com um simulador: sequência de aula e ideias prévias dos alunos. Grátis, em PDF e Word.",
+    },
   },
   'sim-configuracion-electronica': {
     es: {
