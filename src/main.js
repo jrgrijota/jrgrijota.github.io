@@ -57,6 +57,8 @@ import { renderLab } from './views/lab.js';
 import { renderLegal } from './views/legal.js';
 import { renderAbout } from './views/about.js';
 import { renderNews } from './views/news.js';
+import { renderTrainer } from './views/trainer.js';
+import { trainersIn } from './data/families.js';
 import { renderEmbedHelp } from './views/embed-help.js';
 import { renderResources } from './views/resources.js';
 import { renderCollection } from './views/collection.js';
@@ -142,14 +144,16 @@ function render() {
   const sim = find(simId);
   const guideSim = !sim && guideId && hasGuide(guideId, route.lang) ? find(guideId) : null;
   const guionSim = guionId && hasGuion(guionId, route.lang) ? find(guionId) : null;
+  const trainer = route.trainerId ? trainersIn(route.lang).find((t) => t.id === route.trainerId) || null : null;
 
   // Una dirección que no existe (enlace roto o mal escrito) enseña el catálogo de su
   // idioma con un aviso. GitHub Pages ya la sirve con código 404 (404.html), y el
   // noindex evita que un buscador la tome por la portada.
   const path = location.pathname.endsWith('/') ? location.pathname : location.pathname + '/';
-  const notFound = !sim && !guideSim && !guionSim && !courseId && !topicId && !page && path !== homePath(route.lang);
+  const notFound = !trainer && !sim && !guideSim && !guionSim && !courseId && !topicId && !page && path !== homePath(route.lang);
 
-  if (sim) cleanup = renderLab(app, sim);
+  if (trainer) cleanup = renderTrainer(app, trainer);
+  else if (sim) cleanup = renderLab(app, sim);
   else if (guideSim) cleanup = renderGuide(app, guideSim);
   else if (guionSim) cleanup = renderGuide(app, guionSim, 'guion');
   else if (courseId || topicId) cleanup = renderCollection(app, { courseId, topicId });
@@ -161,7 +165,7 @@ function render() {
   else if (FAMILY_PAGES.includes(page)) cleanup = renderFamily(app, page);
   else cleanup = renderCatalog(app);
 
-  updateHead({ sim, guideSim, guionSim, courseId, topicId, page: sim || guideSim || guionSim ? null : page, lang: route.lang });
+  updateHead({ trainer, sim, guideSim, guionSim, courseId, topicId, page: trainer || sim || guideSim || guionSim ? null : page, lang: route.lang });
   setNotFound(notFound);
   updateLangNotice();
   window.scrollTo(0, 0);

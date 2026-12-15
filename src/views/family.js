@@ -4,7 +4,7 @@
 //   Prácticas: pared de azulejos y encimera del laboratorio, nota con cinta.
 //   Entrenador de formulación: azul oscuro y la letra Fredoka de los entrenadores.
 import { TOPICS, isPractical, simulationsIn, courseLabel } from '../data/simulations.js';
-import { topicPath, homePath, simPath, guidePath, guionPath } from '../paths.js';
+import { topicPath, homePath, simPath, guidePath, guionPath, trainerPath } from '../paths.js';
 import { trainersIn, topicResources, FAMILIES } from '../data/families.js';
 import { cardMarkup } from '../components/card.js';
 import { footerMarkup } from '../components/footer.js';
@@ -152,18 +152,18 @@ function practicalsPage(lang) {
 function trainerFicha(t, lang) {
   return `
     <article class="flex flex-col overflow-hidden rounded-2xl bg-[#ffffff] text-[#0f172a] shadow-[0_6px_0_#08365f,0_24px_40px_-24px_rgba(0,0,0,.6)]">
-      <a href="${t.url}" tabindex="-1" aria-hidden="true" class="block aspect-[16/9] overflow-hidden border-b-4 border-[#08365f] bg-[#0c4a6e]">
+      <a href="${trainerPath(t.id, lang)}" data-route tabindex="-1" aria-hidden="true" class="block aspect-[16/9] overflow-hidden border-b-4 border-[#08365f] bg-[#0c4a6e]">
         <img src="/miniaturas/${t.id}.webp" alt="" width="800" height="450" loading="lazy" decoding="async" class="h-full w-full object-cover" />
       </a>
       <div class="flex flex-1 flex-col p-5 sm:p-6">
         <p class="font-fredoka text-[0.95rem] font-medium text-[#0369a1]">${t.courses.map((c) => courseLabel(c, lang)).join(' · ')}</p>
-        <h2 class="font-fredoka mt-1 text-[1.75rem] font-semibold leading-tight tracking-normal sm:text-[2rem]"><a href="${t.url}" class="underline-offset-4 hover:underline">${t.title}</a></h2>
+        <h2 class="font-fredoka mt-1 text-[1.75rem] font-semibold leading-tight tracking-normal sm:text-[2rem]"><a href="${trainerPath(t.id, lang)}" data-route class="underline-offset-4 hover:underline">${t.title}</a></h2>
         <p class="mt-2 text-[1.05rem] leading-relaxed text-[#334155]">${t.description}</p>
         <ul class="mt-4 grid gap-2 text-[0.98rem] leading-snug">
           ${t.includes.map((x) => `<li class="flex gap-2.5"><span aria-hidden="true" class="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-[3px] bg-[#ffc23d] shadow-[0_0_0_2px_#0f172a]"></span>${x}</li>`).join('')}
         </ul>
         <div class="mt-auto pt-6">
-          <a href="${t.url}" class="font-fredoka inline-flex min-h-[3.25rem] w-full items-center justify-center gap-2 rounded-xl bg-[#0b4f8a] px-4 text-[1.1rem] font-semibold text-white shadow-[0_4px_0_#08365f] transition-[background,transform] hover:bg-[#0d5fa5] active:translate-y-[2px] active:shadow-[0_2px_0_#08365f]">${L('Empezar a practicar', 'Start practising', 'Comença a practicar', 'Hasi praktikatzen', 'Comezar a practicar', 'Comença a practicar', 'Começar a praticar')}<i data-lucide="arrow-right" class="h-5 w-5"></i></a>
+          <a href="${trainerPath(t.id, lang)}" data-route class="font-fredoka inline-flex min-h-[3.25rem] w-full items-center justify-center gap-2 rounded-xl bg-[#0b4f8a] px-4 text-[1.1rem] font-semibold text-white shadow-[0_4px_0_#08365f] transition-[background,transform] hover:bg-[#0d5fa5] active:translate-y-[2px] active:shadow-[0_2px_0_#08365f]">${L('Empezar a practicar', 'Start practising', 'Comença a practicar', 'Hasi praktikatzen', 'Comezar a practicar', 'Comença a practicar', 'Começar a praticar')}<i data-lucide="arrow-right" class="h-5 w-5"></i></a>
         </div>
       </div>
     </article>`;

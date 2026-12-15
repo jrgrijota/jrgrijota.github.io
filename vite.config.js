@@ -7,7 +7,7 @@ import { guideIdFromFile, guideSummary, guideMisconceptions } from './src/guides
 import { collectionInfo } from './src/data/collections.js';
 import { newsIn } from './src/data/news.js';
 import { htmlLang } from './src/i18n.js';
-import { simPath, guidePath, guionPath, homePath, PAGE_PATHS, pagePaths, LANGS, GUIDE_LANGS, FICHA_LANGS, parsePath, translatedPath, absoluteUrl, STUDENT_DOC_DIRS, collectionPaths } from './src/paths.js';
+import { simPath, guidePath, guionPath, homePath, PAGE_PATHS, pagePaths, LANGS, GUIDE_LANGS, FICHA_LANGS, parsePath, translatedPath, absoluteUrl, STUDENT_DOC_DIRS, collectionPaths, trainerPaths } from './src/paths.js';
 
 // Fecha de última modificación de cada página (<lastmod>), sacada del historial de git
 // de los archivos de los que sale su contenido. Google y Bing la usan para decidir qué
@@ -26,7 +26,8 @@ function gitDate(files) {
   return gitDates.get(key);
 }
 function sourceFiles(path) {
-  const { lang, simId, guideId, guionId, courseId, topicId, page } = parsePath(path);
+  const { lang, simId, guideId, guionId, courseId, topicId, trainerId, page } = parsePath(path);
+  if (trainerId) return ['src/data/families.js', 'src/views/trainer.js'];
   const slug = (id) => id.replace(/^sim-/, '');
   const guideFile = (id, l) => (l === 'es' ? `guias/${slug(id)}.md` : `guias/${l}/${slug(id)}.md`);
   if (guideId) return [guideFile(guideId, lang)];
@@ -74,6 +75,7 @@ function allPaths() {
     ...guides('es'),
     ...guiones,
     ...Object.values(PAGE_PATHS),
+    ...trainerPaths('es'),
     ...collectionPaths('es'),
     ...LANGS.filter((l) => l !== 'es').flatMap((l) => [
       homePath(l),
@@ -82,6 +84,7 @@ function allPaths() {
       ...(GUIDE_LANGS.includes(l) ? guides(l) : []),
       ...fichas(l),
       ...pagePaths(l),
+      ...trainerPaths(l),
     ]),
   ];
   return paths;
