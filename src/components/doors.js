@@ -680,7 +680,10 @@ function add(name, sc) {
   for (const n of [...lema.childNodes]) {
     const put = w => { const wd = Math.max(.12, w.textContent.length * .05); w.style.setProperty('--wd', wd.toFixed(2) + 's'); w.style.setProperty('--dl', t.toFixed(2) + 's'); t += wd + .07; };
     if (n.nodeType === 3) { const fr = document.createDocumentFragment(); for (const part of n.textContent.split(/(\s+)/)) { if (!part) continue; if (/^\s+$/.test(part)) { fr.append(' '); continue; } const w = document.createElement('span'); w.className = 'pw'; w.textContent = part; put(w); fr.append(w); } n.replaceWith(fr); }
-    else { n.classList.add('pw'); put(n); lema.style.setProperty('--ul', (t + .1).toFixed(2) + 's'); } } }
+    else { n.classList.add('pw'); put(n); lema.style.setProperty('--ul', (t + .1).toFixed(2) + 's'); } } 
+  // el signo que sigue a la palabra subrayada no se queda solo en otra línea
+  const sub = lema.querySelector('.sub-boli'), after = sub?.nextSibling;
+  if (after && after.nodeType === 1) { const nb = document.createElement('span'); nb.style.whiteSpace = 'nowrap'; sub.before(nb); nb.append(sub, after); } }
 
 // El borde inferior del buscador coincide con la base de las letras de «SimulaCiencia».
 const hero = pvEl.querySelector('.hero'), col = hero.lastElementChild, sr = col.querySelector('.search'), probe = document.createElement('b');
