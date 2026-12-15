@@ -54,7 +54,7 @@ function buildEmbedCode(sim) {
       ).replace('{}', page);
   // Una línea más que lleva a la página de ayuda: quien ve la simulación insertada
   // en el aula virtual de otro docente descubre que puede hacer lo mismo.
-  const more = ` <a href="${absoluteUrl(pagePath('insertar', lang))}">${L('Insértala en tu aula virtual', 'Embed it in your virtual classroom', 'Insereix-la a la teva aula virtual', 'Txertatu zure ikasgela birtualean', 'Insírea na túa aula virtual', 'Inserix-la a la teua aula virtual', 'Incorpore-o à sua sala de aula virtual')}</a>.`;
+  const more = ` <a href="${absoluteUrl(pagePath('insertar', lang))}">${L('Insértala en tu aula virtual', 'Embed it in your virtual classroom', 'Insereix-la a la teva aula virtual', 'Txertatu zure ikasgela birtualean', 'Insírea na túa aula virtual', 'Inserix-la a la teua aula virtual', 'Incorpore no seu ambiente virtual')}</a>.`;
   return `<iframe\n  src="${url}"\n  title="${simTitle(sim, lang)}"\n  width="100%"\n  height="600"\n  frameborder="0"\n  allowfullscreen\n></iframe>\n<p style="font-size:14px">${credit}${more}</p>`;
 }
 

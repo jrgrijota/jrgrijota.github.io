@@ -2,7 +2,7 @@
 // el profesorado de Física y Química de ESO y Bachillerato. Agrupados por tipo, cada uno
 // con su logo (copias locales en public/recursos/, para no cargar nada de otras webs) y
 // una línea de por qué merece la pena. Los canales de vídeo y los pódcast llevan un
-// icono en lugar de logo. En los cinco idiomas: los textos van con su traducción (L) y
+// icono en lugar de logo. En todos los idiomas de la web: los textos van con su traducción (L) y
 // las fichas de webs en castellano lo dicen entre paréntesis.
 import { footerMarkup } from '../components/footer.js';
 import { siteHeaderMarkup } from '../components/site-header.js';

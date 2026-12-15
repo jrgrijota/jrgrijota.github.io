@@ -39,7 +39,7 @@ export function renderEmbedHelp(root) {
     ${siteHeaderMarkup()}
 
     <main class="mx-auto max-w-3xl px-4 py-10 text-[#334155]">
-      <h1 class="text-3xl font-bold text-[#0f172a] sm:text-4xl">${L('Insértalas en tu aula virtual', 'Embed them in your virtual classroom', 'Insereix-les a la teva aula virtual', 'Txertatu zure ikasgela birtualean', 'Insíreas na túa aula virtual', 'Inserix-les a la teua aula virtual', 'Incorpore-os à sua sala de aula virtual')}</h1>
+      <h1 class="text-3xl font-bold text-[#0f172a] sm:text-4xl">${L('Insértalas en tu aula virtual', 'Embed them in your virtual classroom', 'Insereix-les a la teva aula virtual', 'Txertatu zure ikasgela birtualean', 'Insíreas na túa aula virtual', 'Inserix-les a la teua aula virtual', 'Incorpore os simuladores no seu ambiente virtual')}</h1>
       <p class="mt-3 text-lg leading-relaxed">
         ${L(
           'Cualquier simulación de SimulaCiencia puede ir <strong>dentro</strong> de tu Moodle, tu Google Sites, tu web o tu blog: el alumnado la usa sin salir de la página, se ve y funciona igual que aquí y se actualiza sola cada vez que se mejora. Es gratis y no hace falta registrarse.',
