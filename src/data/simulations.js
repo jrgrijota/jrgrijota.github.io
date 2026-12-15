@@ -931,7 +931,7 @@ export const simulations = [
     tags: ['Física', 'Química', 'ESO'],
     url: 'https://jrgrijota.github.io/simulacion-practica-gay-lussac/',
     responsive: true,
-    params: ['nivel', 'montaje'],
+    params: ['nivel', 'curso', 'montaje', 'fijo'],
     courses: ['3ESO', '4ESO'],
     en: {
       title: "Gay-Lussac's Law",
