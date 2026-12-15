@@ -10,7 +10,7 @@
 // El catálogo completo sigue en la página: se enseña al buscar o con «Todo el
 // catálogo» (?todas en la dirección).
 import { COURSES, TOPICS, courseLabel, isPractical } from '../data/simulations.js';
-import { topicPath, coursePath, pagePath, PAGE_PATHS } from '../paths.js';
+import { topicPath, coursePath, PAGE_PATHS } from '../paths.js';
 import { cardMarkup } from '../components/card.js';
 import { trainerCardMarkup } from '../components/trainer-card.js';
 import { thumbSvgMarkup } from '../components/thumbs.js';
