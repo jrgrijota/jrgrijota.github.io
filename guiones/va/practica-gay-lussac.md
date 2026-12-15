@@ -26,11 +26,11 @@ Per comprovar-la, es tanca aire en un matràs, es fica en un bany d’aigua, s�
 
 La pràctica es fa al laboratori simulat de [simulaciencia.es/va/simulacions/practica-gay-lussac](https://simulaciencia.es/va/simulacions/practica-gay-lussac/?nivel=libre), en el nivell **Lliure**.
 
-- Matràs de 250 mL tancat amb un tap i unit per un tub a una clau de tres vies. La palanca apunta a la sortida que tanca: **cap amunt**, el matràs és obert a l’aire de la sala; **cap avall**, l’aire del matràs queda tancat.
+- Matràs de 250 mL tancat amb un tap i unit per un tub a una clau de pas amb maneta blava: **en línia amb el tub**, el matràs és obert a l’aire de la sala; **travessada**, l’aire del matràs queda tancat.
 - Manòmetre digital de pressió absoluta (aprecia 0,1 kPa).
-- Termòmetre de −10 a 110 °C (cada ratlla val 1 °C) i lupa per llegir-lo.
-- Vas de precipitats de 600 mL amb aigua i gel, sobre una placa calefactora amb agitador.
-- Elevador amb tres altures: a baix, a mitja altura i a dalt.
+- Termòmetre de −10 a 110 °C (cada ratlla val 1 °C), amb una vista ampliada per a llegir-lo.
+- Vas de precipitats d’1 L sobre una placa calefactora amb agitador.
+- Gerra amb 500 mL d’aigua i gel.
 - El número de muntatge que t’indiqui el teu professor o professora.
 
 ## Abans de començar
@@ -38,7 +38,7 @@ La pràctica es fa al laboratori simulat de [simulaciencia.es/va/simulacions/pra
 Contesta abans de mesurar.
 
 1. Per què cal tancar la clau abans d’escalfar? Què passaria si es quedés oberta?
-2. Per què cal pujar l’elevador fins a dalt, de manera que l’aigua cobrisca el matràs sencer?
+2. Per què cal abocar tota l’aigua de la gerra, de manera que cobrisca el matràs sencer?
 3. La placa continua calenta després d’apagar-la. Quan l’apagaràs si vols mesurar a uns 40 °C? Per què cal esperar abans de llegir?
 
 | Respostes |
@@ -50,10 +50,10 @@ Contesta abans de mesurar.
 ## Procediment
 
 1. Tria al tauler el teu número de muntatge.
-2. Amb la clau **oberta** i l’elevador **a baix**, porta la lupa al termòmetre i llegix la temperatura de la sala. Posa la línia groga dels ulls al final de la columna vermella. Llegix també el manòmetre: com que la clau és oberta, marca la pressió de la sala. Apunta les dues a la mesura 1.
-3. Tanca la clau (palanca cap avall). A partir d’ara, no la tornis a obrir.
-4. Puja l’elevador fins **a dalt** perquè l’aigua amb gel cobrisca el matràs. Espera que el termòmetre i el manòmetre s’aturen i apunta la mesura 2.
-5. Encén la placa i l’**agitador**. Quan l’aigua siga uns graus per sota de la temperatura que busques, apaga la placa. Espera que el termòmetre i el manòmetre s’aturen, i apunta la mesura.
+2. Amb la clau **oberta** i el vas **buit**, llegix la temperatura de la sala: arrossega l’ull fins a l’altura del final de la columna roja i mira la vista ampliada. Llegix també el manòmetre: com que la clau és oberta, marca la pressió de la sala. Apunta les dues a la mesura 1.
+3. Tanca la clau: toca la maneta blava perquè quede travessada. A partir d’ara, no la tornes a obrir.
+4. Porta la gerra a la vora del vas i aboca-hi **tota** l’aigua amb gel, perquè cobrisca el matràs. Posa en marxa l’**agitador**, espera que el termòmetre i el manòmetre s’aturen i apunta la mesura 2.
+5. Gira el comandament de la **calor**, amb l’agitador en marxa. Quan l’aigua siga uns graus per sota de la temperatura que busques, apaga la placa. Espera que el termòmetre i el manòmetre s’aturen, i apunta la mesura.
 6. Repetix el pas 5 fins a tenir mesures a prop de 20, 40, 60 i 80 °C. La placa s’apaga sola a 90 °C.
 
 ## Taula de dades
@@ -88,7 +88,7 @@ En paper mil·limetrat, dibuixa la pressió (eix vertical, de 0 a 120 kPa) davan
 1. Surt el mateix P / t amb la temperatura en °C? I P / T en kelvin? Per què creus que cal fer servir kelvin?
 2. A quina temperatura talla la teua recta l’eix de P = 0? Què voldria dir refredar l’aire per sota d’esta temperatura?
 3. Mentre quedava gel, la placa donava calor, però l’aigua no passava de 0 °C. On anava esta calor?
-4. Què hauria passat amb les teues mesures si no haguessis esperat que el termòmetre i el manòmetre s’aturessin? I si haguessis deixat l’elevador a mitja altura?
+4. Què hauria passat amb les teues mesures si no haguessis esperat que el termòmetre i el manòmetre s’aturessin? I si hagueres abocat només la meitat de l’aigua de la gerra?
 5. Explica amb el model de partícules per què puja la pressió de l’aire en escalfar-lo.
 
 | Respostes |

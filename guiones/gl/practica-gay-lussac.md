@@ -26,11 +26,11 @@ Para comprobala, encérrase aire nun matraz, métese nun baño de auga, quéntas
 
 A práctica faise no laboratorio simulado de [simulaciencia.es/gl/simulacions/practica-gay-lussac](https://simulaciencia.es/gl/simulacions/practica-gay-lussac/?nivel=libre), no nivel **Libre**.
 
-- Matraz de 250 mL pechado cun tapón e unido por un tubo a unha chave de tres vías. A panca apunta á saída que pecha: **cara arriba**, o matraz está aberto ao aire da sala; **cara abaixo**, o aire do matraz queda encerrado.
+- Matraz de 250 mL pechado cun tapón e unido por un tubo a unha chave de paso con manivela azul: **en liña co tubo**, o matraz está aberto ao aire da sala; **atravesada**, o aire do matraz queda encerrado.
 - Manómetro dixital de presión absoluta (aprecia 0,1 kPa).
-- Termómetro de −10 a 110 °C (cada raia vale 1 °C) e lupa para lelo.
-- Vaso de precipitados de 600 mL con auga e xeo, sobre unha placa calefactora con axitador.
-- Elevador con tres alturas: abaixo, a media altura e arriba.
+- Termómetro de −10 a 110 °C (cada raia vale 1 °C), cunha vista ampliada para lelo.
+- Vaso de precipitados de 1 L sobre unha placa calefactora con axitador.
+- Xerra con 500 mL de auga e xeo.
 - O número de montaxe que che indique o teu profesor ou profesora.
 
 ## Antes de comezar
@@ -38,7 +38,7 @@ A práctica faise no laboratorio simulado de [simulaciencia.es/gl/simulacions/pr
 Contesta antes de medir.
 
 1. Por que hai que pechar a chave antes de quentar? Que pasaría se quedase aberta?
-2. Por que hai que subir o elevador ata arriba, de forma que a auga cubra o matraz enteiro?
+2. Por que hai que botar toda a auga da xerra, de forma que cubra o matraz enteiro?
 3. A placa segue quente despois de apagala. Cando a apagarás se queres medir a uns 40 °C? Por que hai que agardar antes de ler?
 
 | Respostas |
@@ -50,10 +50,10 @@ Contesta antes de medir.
 ## Procedemento
 
 1. Escolle no panel o teu número de montaxe.
-2. Coa chave **aberta** e o elevador **abaixo**, leva a lupa ao termómetro e le a temperatura da sala. Pon a liña amarela dos ollos no final da columna vermella. Le tamén o manómetro: como a chave está aberta, marca a presión da sala. Apunta as dúas na medida 1.
-3. Pecha a chave (panca cara abaixo). Desde agora, non a volvas abrir.
-4. Sobe o elevador ata **arriba** para que a auga con xeo cubra o matraz. Agarda a que o termómetro e o manómetro se paren e apunta a medida 2.
-5. Acende a placa e o **axitador**. Cando a auga estea uns graos por debaixo da temperatura que buscas, apaga a placa. Agarda a que o termómetro e o manómetro se paren, e apunta a medida.
+2. Coa chave **aberta** e o vaso **baleiro**, le a temperatura da sala: arrastra o ollo ata a altura do final da columna vermella e mira a vista ampliada. Le tamén o manómetro: como a chave está aberta, marca a presión da sala. Apunta as dúas na medida 1.
+3. Pecha a chave: toca a manivela azul para que quede atravesada. Desde agora, non a volvas abrir.
+4. Leva a xerra ao bordo do vaso e bota **toda** a auga con xeo, para que cubra o matraz. Pon en marcha o **axitador**, agarda a que o termómetro e o manómetro se paren e apunta a medida 2.
+5. Xira o mando da **calor**, co axitador en marcha. Cando a auga estea uns graos por debaixo da temperatura que buscas, apaga a placa. Agarda a que o termómetro e o manómetro se paren, e apunta a medida.
 6. Repite o paso 5 ata ter medidas preto de 20, 40, 60 e 80 °C. A placa apágase soa a 90 °C.
 
 ## Táboa de datos
@@ -88,7 +88,7 @@ En papel milimetrado, debuxa a presión (eixe vertical, de 0 a 120 kPa) fronte �
 1. Sae o mesmo P / t coa temperatura en °C? E P / T en kelvin? Por que cres que fai falta usar kelvin?
 2. A que temperatura corta a túa recta o eixe de P = 0? Que significaría arrefriar o aire por debaixo desa temperatura?
 3. Mentres quedaba xeo, a placa daba calor, pero a auga non pasaba de 0 °C. Onde ía esa calor?
-4. Que pasaría coas túas medidas se non agardases a que o termómetro e o manómetro se parasen? E se deixases o elevador a media altura?
+4. Que pasaría coas túas medidas se non agardases a que o termómetro e o manómetro se parasen? E se botases só a metade da auga da xerra?
 5. Explica co modelo de partículas por que sobe a presión do aire ao quentalo.
 
 | Respostas |

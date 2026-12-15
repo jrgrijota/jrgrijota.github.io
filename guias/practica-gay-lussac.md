@@ -2,7 +2,7 @@
 
 ## Ficha rápida
 
-Práctica de laboratorio simulada en la que el alumnado encierra aire en un matraz con una llave de tres vías, lo enfría en agua con hielo y lo calienta con una placa calefactora hasta unos 80 °C. Lee la temperatura en un termómetro y la presión en un manómetro digital, comprueba que, a volumen constante, P / T no cambia si la temperatura está en kelvin y, al alargar la recta de P frente a t hasta P = 0, llega al cero absoluto. No es una explicación proyectada, sino una práctica que hace cada alumno o cada pareja: la temperatura nunca aparece escrita y hay que leerla en el termómetro, y los errores de procedimiento tienen las mismas consecuencias que en el laboratorio. Su uso principal es 3.º ESO, con aplicación en 4.º ESO.
+Práctica de laboratorio simulada en la que el alumnado encierra aire en un matraz con una llave de paso, lo enfría en agua con hielo y lo calienta con una placa calefactora hasta unos 80 °C. Lee la temperatura en un termómetro y la presión en un manómetro digital, comprueba que, a volumen constante, P / T no cambia si la temperatura está en kelvin y, al alargar la recta de P frente a t hasta P = 0, llega al cero absoluto. No es una explicación proyectada, sino una práctica que hace cada alumno o cada pareja: la temperatura nunca aparece escrita y hay que leerla en el termómetro, y los errores de procedimiento tienen las mismas consecuencias que en el laboratorio. Su uso principal es 3.º ESO, con aplicación en 4.º ESO.
 
 | Dato | Detalle |
 | --- | --- |
@@ -14,34 +14,34 @@ Práctica de laboratorio simulada en la que el alumnado encierra aire en un matr
 | Agrupamiento | Individual o por parejas, con un ordenador, tableta o móvil por grupo |
 | Material | Navegador, sin instalar nada. El guion impreso o en digital para el nivel libre, papel milimetrado y una regla |
 | Conocimientos previos | Presión y sus unidades (kPa), temperatura en °C, modelo de partículas de un gas. La escala Kelvin se puede introducir con la propia práctica |
-| Accesibilidad | Tema oscuro, claro y de alto contraste (botón del engranaje). Se maneja con ratón, con el dedo o con el teclado, y «Describir los instrumentos» dice entre qué rayas está el líquido del termómetro, qué marca el manómetro y cómo están la placa y el elevador |
+| Accesibilidad | Tema oscuro, claro y de alto contraste (botón del engranaje). Se maneja con ratón, con el dedo o con el teclado, y «Describir los instrumentos» dice entre qué rayas está el líquido del termómetro, qué marca el manómetro y cómo están la llave, la placa y el baño |
 
 ## Cómo funciona la práctica
 
-En la mesa hay un manómetro digital, una llave de tres vías, un matraz de 250 mL cerrado con un tapón y sujeto a un soporte, un termómetro y un vaso de 600 mL con agua y hielo sobre una placa calefactora con agitador. La placa está encima de un elevador. La lupa se arrastra con el ratón o con el dedo; la palanca de la llave, las flechas del elevador y los botones de la placa se pulsan. En el móvil, unos botones bajo la mesa hacen lo mismo que los mandos.
+En el banco hay un manómetro digital, una llave de paso, un matraz de 250 mL cerrado con un tapón y sujeto con una pinza a un soporte, un termómetro y un vaso de 1 L, vacío al empezar, sobre una placa calefactora con agitador. Al lado espera una jarra con 500 mL de agua y hielo. Todo se maneja con el propio material, como en el laboratorio: el ojo se arrastra para leer el termómetro, la maneta de la llave se toca, los mandos de la placa se giran o se tocan y la jarra se lleva al borde del vaso. Con el teclado se hace lo mismo sobre cada objeto. En el móvil, el banco se ve por partes y se desliza con el dedo, y unos botones bajo el banco hacen lo mismo que los mandos.
 
-- **La llave** apunta a la salida que cierra. **Hacia arriba**, el matraz está abierto al aire de la sala; **hacia abajo**, el aire del matraz queda encerrado y, desde ese momento, siempre es el mismo aire, en el mismo volumen.
-- **El elevador** tiene tres alturas: abajo (el agua no toca el matraz), a media altura (solo cubre el fondo) y arriba (cubre el matraz entero).
-- **La placa** tiene tres botones: encendido, con un piloto rojo; potencia (baja, media o alta), y agitador. Al apagarla sigue caliente y el agua aún sube 2 o 3 °C. Se apaga sola a 90 °C, para que el agua no hierva.
+- **La llave** es una llave de paso con una maneta azul. **En línea con el tubo**, el matraz está abierto al aire de la sala; **atravesada**, el aire del matraz queda encerrado y, desde ese momento, siempre es el mismo aire, en el mismo volumen.
+- **La jarra** trae 500 mL de agua con hielo. Se lleva al borde del vaso y vierte mientras se sujeta allí; con un toque, vierte sola. Hace falta casi toda (unos 440 mL) para que el agua cubra el matraz entero. El vaso no se puede vaciar: para repetir, se empieza de nuevo con ↺.
+- **La placa** tiene dos mandos giratorios: el del calor, con cuatro posiciones (apagada, baja, media y alta), y el del agitador. Al apagarla sigue caliente y el agua aún sube 2 o 3 °C. El termostato corta a 90 °C, para que el agua no hierva.
 - **El tiempo va diez veces más deprisa,** y un reloj dice cuánto tiempo de laboratorio habría pasado. El recorrido guiado completo son unos 30 minutos de laboratorio.
 
 ### Dos niveles
 
 | Nivel | Qué hace el alumnado | Qué comprueba la simulación |
 | --- | --- | --- |
-| Guiada (paso a paso) | Sigue nueve pasos numerados y apunta seis medidas en un cuaderno de laboratorio en pantalla: la sala, el agua con hielo y cerca de 20, 40, 60 y 80 °C. Calcula P / t en °C y ve que no se repite; pasa a kelvin y calcula P / T. Coloca una regla sobre sus puntos para llegar a P = 0, mira la gráfica en kelvin y responde una pregunta de partículas | Cada lectura y cada cálculo al apuntarlo, el corte de la regla con P = 0 y la respuesta. El agitador se enciende solo con la placa y la potencia es media |
-| Libre (con guion) | Sigue el guion del alumnado, maneja los cinco mandos (llave, elevador, encendido, potencia y agitador), decide a qué temperaturas mide y hace los cálculos y la gráfica en la hoja | Nada. Solo pone los instrumentos y el número del montaje. Corrige el profesorado con la clave de esta guía |
+| Guiada (paso a paso) | Sigue nueve pasos numerados y apunta seis medidas en un cuaderno de laboratorio en pantalla: la sala, el agua con hielo y cerca de 20, 40, 60 y 80 °C. Calcula P / t en °C y ve que no se repite; pasa a kelvin y calcula P / T. Coloca una regla sobre sus puntos para llegar a P = 0, mira la gráfica en kelvin y responde una pregunta de partículas | Cada lectura y cada cálculo al apuntarlo, el corte de la regla con P = 0 y la respuesta. Antes de aceptar una medida mira también las condiciones: llave cerrada, matraz cubierto, agitador en marcha y lecturas paradas |
+| Libre (con guion) | Sigue el guion del alumnado, maneja el material (llave, jarra, calor y agitador), decide a qué temperaturas mide y hace los cálculos y la gráfica en la hoja | Nada. Solo pone los instrumentos y el número del montaje. Corrige el profesorado con la clave de esta guía |
 
-Los nueve pasos del nivel guiado son: con la llave abierta, leer la temperatura y la presión de la sala; cerrar la llave; subir el agua con hielo hasta cubrir el matraz y leer; calentar, apagar cerca de 20, 40, 60 y 80 °C y leer; probar P / t con la temperatura en °C; pasar a kelvin y calcular P / T; alargar la recta de P frente a t hasta P = 0; mirar la gráfica P frente a T en kelvin, y explicarlo con partículas.
+Los nueve pasos del nivel guiado son: con la llave abierta, leer la temperatura y la presión de la sala; cerrar la llave; llenar el baño con agua y hielo hasta cubrir el matraz y leer; calentar, apagar cerca de 20, 40, 60 y 80 °C y leer; probar P / t con la temperatura en °C; pasar a kelvin y calcular P / T; alargar la recta de P frente a t hasta P = 0; mirar la gráfica P frente a T en kelvin, y explicarlo con partículas.
 
 ### Lo que hay que saber de la medida
 
-- **La temperatura nunca aparece escrita.** El termómetro va de −10 a 110 °C con divisiones de 1 °C. Se lee con la lupa, cuya línea amarilla marca la altura de los ojos y se pone en el final de la columna roja.
+- **La temperatura nunca aparece escrita.** El termómetro va de −10 a 110 °C con divisiones de 1 °C. Se lee en la vista ampliada, después de arrastrar el ojo hasta la altura del final de la columna roja. Si el ojo queda más alto o más bajo, la columna se ve desplazada y se lee de menos o de más: es el error de paralaje.
 - **El manómetro es digital,** de 0,1 kPa, y marca la presión absoluta. Con uno de aguja, el cero absoluto saldría desviado varias decenas de grados.
 - **Hay que esperar a que todo se pare.** El aire del matraz tarda unos segundos en llegar a la temperatura del agua, y el termómetro también. Por eso se apaga la placa unos grados antes de la temperatura buscada y se lee cuando ni el termómetro ni el manómetro cambian.
 - **Mientras queda hielo, el agua no pasa de 0 °C.** Los cubitos menguan y un aviso explica que el calor se gasta en fundirlos.
-- **Cada número de montaje es siempre el mismo día de laboratorio:** la presión atmosférica (la habitual en Madrid, de 93 a 96 kPa), la temperatura de la sala y la cantidad de hielo. Al abrir la práctica sale un montaje al azar; se puede elegir otro en el desplegable o con «Otro al azar».
-- **En el nivel guiado** se da por buena la temperatura a menos de medio grado de lo que marca el termómetro, y la presión que enseña la pantalla. Las filas calientes se aceptan en un margen (la de 20 °C, entre 15 y 30 °C), y si el agua pasa de largo una fila, esa fila se salta. T vale con t + 273 o con t + 273,15. P / T se da por constante con menos de un 2 % de diferencia, y el corte de la regla con P = 0, a menos de 15 °C del de la recta de los datos del alumno.
+- **Cada número de montaje es siempre el mismo día de laboratorio:** la presión atmosférica (la habitual en Madrid, de 93 a 96 kPa), la temperatura de la sala y la cantidad de hielo. Al abrir la práctica sale un montaje al azar; se puede elegir otro en el desplegable o con «Otro montaje al azar», en el engranaje.
+- **En el nivel guiado** se da por buena la temperatura a menos de medio grado de lo que marca el termómetro, y la presión que enseña la pantalla. Las filas calientes se aceptan en un margen (la de 20 °C, entre 15 y 30 °C), y si el agua pasa de largo una fila, esa fila se salta. T vale con t + 273 o con t + 273,15. P / T se da por constante con menos de un 2 % de diferencia, y la regla se da por bien colocada cuando pasa, de media, a menos de 1,3 kPa de los puntos del alumno. El valor aceptado, −273,15 °C, solo aparece después de fijar la regla.
 
 ### Errores con consecuencias
 
@@ -51,19 +51,21 @@ La ley se cumple exactamente en la simulación: lo que aleja el resultado son lo
 | --- | --- |
 | Abrir la llave después de cerrarla, con el aire más caliente o más frío que al cerrar | Sale o entra aire y ya no es el mismo gas. En el nivel guiado aparece un aviso rojo y hay que empezar de nuevo con el mismo montaje. En el libre, la presión vuelve a la de la sala sin avisar |
 | Leer con la placa encendida o sin esperar | El aire va por detrás del agua y el termómetro también: temperatura y presión no corresponden al mismo instante, y P / T no se repite |
-| Dejar el elevador a media altura | El agua solo cubre el fondo del matraz y el aire no llega a la temperatura del agua. La presión sale baja |
-| Leer el termómetro sin poner los ojos a la altura del líquido | Se lee un grado de más o de menos. En el nivel guiado, la pista lo explica |
-| Calentar sin remover (nivel libre) | El agua de abajo se calienta antes que la de arriba, donde está el termómetro, y la temperatura leída no es la del agua que rodea el matraz |
+| Echar solo parte del agua de la jarra | El agua no cubre el matraz entero y el aire de arriba no llega a la temperatura del baño. La presión sale baja. En el nivel guiado, la medida no se acepta |
+| Leer el termómetro con el ojo por encima o por debajo del final de la columna | Por paralaje se lee de menos o de más, tanto más cuanto más lejos esté el ojo. En el nivel guiado, la pista lo explica |
+| Calentar sin agitar | El agua de abajo se calienta antes que la de arriba, donde está el termómetro, y la temperatura leída no es la del agua que rodea el matraz. En el nivel guiado, la medida no se acepta |
 | Apagar la placa justo en la temperatura buscada | La placa guarda calor y el agua sigue subiendo 2 o 3 °C |
 
 ### Repartir la práctica ya preparada
 
-La dirección de la práctica admite dos parámetros, que se pueden combinar y pegar en Classroom, Moodle o Teams:
+El botón «Copiar enlace para clase» (en el engranaje) da una dirección que abre la práctica con este nivel, este curso y este montaje, sin dejar cambiarlos. Se puede pegar en Classroom, Moodle o Teams. También se puede escribir a mano con estos parámetros:
 
 | Parámetro | Efecto | Ejemplo |
 | --- | --- | --- |
 | `nivel=libre` | Abre el nivel libre | simulaciencia.es/simulaciones/practica-gay-lussac/?nivel=libre |
 | `montaje=N` | Empieza con el montaje N (de 1 a 12) | …/practica-gay-lussac/?nivel=libre&montaje=7 |
+| `curso=bach` | En el cuaderno guiado añade las incertidumbres: ± 0,2 kPa del manómetro y el margen de P / T | …/practica-gay-lussac/?curso=bach |
+| `fijo=1` | Fija nivel, curso y montaje: el alumnado no puede cambiarlos | …/practica-gay-lussac/?nivel=libre&montaje=7&fijo=1 |
 
 ## Clave de los montajes
 
@@ -116,7 +118,7 @@ En 3.º ESO la práctica sirve para descubrir la ley de Gay-Lussac y la necesida
 **Propuesta de sesión (50 min).**
 
 1. **Planificación (10 min).** Antes de medir, contestar las preguntas del guion: por qué se cierra la llave a temperatura ambiente, por qué hay que cubrir el matraz y remover, y cuándo hay que apagar la placa.
-2. **Nivel libre con errores provocados (20 min).** La mitad de las parejas mide bien; la otra mitad, sin agitador o con el elevador a media altura. Cada grupo calcula su cero absoluto.
+2. **Nivel libre con errores provocados (20 min).** La mitad de las parejas mide bien; la otra mitad, sin agitador o echando solo media jarra de agua. Cada grupo calcula su cero absoluto.
 3. **Análisis (20 min).** Comparar los cortes. Calcular la pendiente de P frente a t y el corte con P = 0 como −P(0 °C) / pendiente. Discutir por qué un error de un grado en las lecturas mueve el corte decenas de grados: la recta se alarga unas tres veces el intervalo medido.
 
 ## Evaluación

@@ -2,7 +2,7 @@
 
 ## Ficha rápida
 
-Práctica de laboratorio simulada na que o alumnado pecha aire nun matraz cunha chave de tres vías, arrefríao en auga con xeo e quéntao cunha placa calefactora ata uns 80 °C. Le a temperatura nun termómetro e a presión nun manómetro dixital, comproba que, a volume constante, P / T non cambia se a temperatura está en kelvin e, ao alongar a recta de P fronte a t ata P = 0, chega ao cero absoluto. Non é unha explicación proxectada, senón unha práctica que fai cada alumno ou cada parella: a temperatura nunca aparece escrita e hai que lela no termómetro, e os erros de procedemento teñen as mesmas consecuencias que no laboratorio. En Galicia o seu uso principal é 4.º de ESO, con aplicación en 1.º de Bacharelato.
+Práctica de laboratorio simulada na que o alumnado pecha aire nun matraz cunha chave de paso, arrefríao en auga con xeo e quéntao cunha placa calefactora ata uns 80 °C. Le a temperatura nun termómetro e a presión nun manómetro dixital, comproba que, a volume constante, P / T non cambia se a temperatura está en kelvin e, ao alongar a recta de P fronte a t ata P = 0, chega ao cero absoluto. Non é unha explicación proxectada, senón unha práctica que fai cada alumno ou cada parella: a temperatura nunca aparece escrita e hai que lela no termómetro, e os erros de procedemento teñen as mesmas consecuencias que no laboratorio. En Galicia o seu uso principal é 4.º de ESO, con aplicación en 1.º de Bacharelato.
 
 | Dato | Detalle |
 | --- | --- |
@@ -14,34 +14,34 @@ Práctica de laboratorio simulada na que o alumnado pecha aire nun matraz cunha 
 | Agrupamento | Individual ou por parellas, cun ordenador, tableta ou móbil por grupo |
 | Material | Navegador, sen instalar nada. O guión impreso ou en dixital para o nivel libre, papel milimetrado e unha regra |
 | Coñecementos previos | Presión e as súas unidades (kPa), temperatura en °C, modelo de partículas dun gas. A escala Kelvin pódese introducir coa propia práctica |
-| Accesibilidade | Tema escuro, claro e de alto contraste (botón da engrenaxe). Manéxase co rato, co dedo ou co teclado, e «Describir os instrumentos» di entre que raias está o líquido do termómetro, que marca o manómetro e como están a placa e o elevador |
+| Accesibilidade | Tema escuro, claro e de alto contraste (botón da engrenaxe). Manéxase co rato, co dedo ou co teclado, e «Describir os instrumentos» di entre que raias está o líquido do termómetro, que marca o manómetro e como están a chave, a placa e o baño |
 
 ## Como funciona a práctica
 
-Na mesa hai un manómetro dixital, unha chave de tres vías, un matraz de 250 mL pechado cun tapón e suxeito a un soporte, un termómetro e un vaso de 600 mL con auga e xeo sobre unha placa calefactora con axitador. A placa está enriba dun elevador. A lupa arrástrase co rato ou co dedo; a panca da chave, as frechas do elevador e os botóns da placa prémense. No móbil, uns botóns debaixo da mesa fan o mesmo que os mandos.
+No banco hai un manómetro dixital, unha chave de paso, un matraz de 250 mL pechado cun tapón e suxeito cunha pinza a un soporte, un termómetro e un vaso de 1 L, baleiro ao empezar, sobre unha placa calefactora con axitador. Ao lado agarda unha xerra con 500 mL de auga e xeo. Todo se manexa co propio material, como no laboratorio: o ollo arrástrase para ler o termómetro, a manivela da chave tócase, os mandos da placa xíranse ou tócanse e a xerra lévase ao bordo do vaso. Co teclado faise o mesmo sobre cada obxecto. No móbil, o banco vese por partes e deslízase co dedo, e uns botóns baixo o banco fan o mesmo que os mandos.
 
-- **A chave** apunta á saída que pecha. **Cara arriba**, o matraz está aberto ao aire da sala; **cara abaixo**, o aire do matraz queda pechado e, desde ese momento, sempre é o mesmo aire, no mesmo volume.
-- **O elevador** ten tres alturas: abaixo (a auga non toca o matraz), a media altura (só cobre o fondo) e arriba (cobre o matraz enteiro).
-- **A placa** ten tres botóns: acendido, cun piloto vermello; potencia (baixa, media ou alta), e axitador. Ao apagala segue quente e a auga aínda sobe 2 ou 3 °C. Apágase soa a 90 °C, para que a auga non ferva.
+- **A chave** é unha chave de paso cunha manivela azul. **En liña co tubo**, o matraz está aberto ao aire da sala; **atravesada**, o aire do matraz queda pechado e, desde ese momento, sempre é o mesmo aire, no mesmo volume.
+- **A xerra** trae 500 mL de auga con xeo. Lévase ao bordo do vaso e verte mentres se suxeita alí; cun toque, verte soa. Fai falta case toda (uns 440 mL) para que a auga cubra o matraz enteiro. O vaso non se pode baleirar: para repetir, empézase de novo con ↺.
+- **A placa** ten dous mandos xiratorios: o da calor, con catro posicións (apagada, baixa, media e alta), e o do axitador. Ao apagala segue quente e a auga aínda sobe 2 ou 3 °C. O termóstato corta a 90 °C, para que a auga non ferva.
 - **O tempo vai dez veces máis rápido,** e un reloxo di canto tempo de laboratorio pasaría. O percorrido guiado completo son uns 30 minutos de laboratorio.
 
 ### Dous niveis
 
 | Nivel | Que fai o alumnado | Que comproba a simulación |
 | --- | --- | --- |
-| Guiada (paso a paso) | Segue nove pasos numerados e anota seis medidas nun caderno de laboratorio na pantalla: a sala, a auga con xeo e preto de 20, 40, 60 e 80 °C. Calcula P / t en °C e ve que non se repite; pasa a kelvin e calcula P / T. Coloca unha regra sobre os seus puntos para chegar a P = 0, mira a gráfica en kelvin e responde unha pregunta de partículas | Cada lectura e cada cálculo ao anotalo, o corte da regra con P = 0 e a resposta. O axitador acéndese só coa placa e a potencia é media |
-| Libre (con guión) | Segue o guión do alumnado, manexa os cinco mandos (chave, elevador, acendido, potencia e axitador), decide a que temperaturas mide e fai os cálculos e a gráfica na folla | Nada. Só pon os instrumentos e o número da montaxe. Corrixe o profesorado coa clave desta guía |
+| Guiada (paso a paso) | Segue nove pasos numerados e anota seis medidas nun caderno de laboratorio na pantalla: a sala, a auga con xeo e preto de 20, 40, 60 e 80 °C. Calcula P / t en °C e ve que non se repite; pasa a kelvin e calcula P / T. Coloca unha regra sobre os seus puntos para chegar a P = 0, mira a gráfica en kelvin e responde unha pregunta de partículas | Cada lectura e cada cálculo ao anotalo, o corte da regra con P = 0 e a resposta. Antes de aceptar unha medida mira tamén as condicións: chave pechada, matraz cuberto, axitador en marcha e lecturas paradas |
+| Libre (con guión) | Segue o guión do alumnado, manexa o material (chave, xerra, calor e axitador), decide a que temperaturas mide e fai os cálculos e a gráfica na folla | Nada. Só pon os instrumentos e o número da montaxe. Corrixe o profesorado coa clave desta guía |
 
-Os nove pasos do nivel guiado son: coa chave aberta, ler a temperatura e a presión da sala; pechar a chave; subir a auga con xeo ata cubrir o matraz e ler; quentar, apagar preto de 20, 40, 60 e 80 °C e ler; probar P / t coa temperatura en °C; pasar a kelvin e calcular P / T; alongar a recta de P fronte a t ata P = 0; mirar a gráfica P fronte a T en kelvin, e explicalo con partículas.
+Os nove pasos do nivel guiado son: coa chave aberta, ler a temperatura e a presión da sala; pechar a chave; encher o baño con auga e xeo ata cubrir o matraz e ler; quentar, apagar preto de 20, 40, 60 e 80 °C e ler; probar P / t coa temperatura en °C; pasar a kelvin e calcular P / T; alongar a recta de P fronte a t ata P = 0; mirar a gráfica P fronte a T en kelvin, e explicalo con partículas.
 
 ### O que hai que saber da medida
 
-- **A temperatura nunca aparece escrita.** O termómetro vai de −10 a 110 °C con divisións de 1 °C. Lese coa lupa, cuxa liña amarela marca a altura dos ollos e ponse no final da columna vermella.
+- **A temperatura nunca aparece escrita.** O termómetro vai de −10 a 110 °C con divisións de 1 °C. Lese na vista ampliada, despois de arrastrar o ollo ata a altura do final da columna vermella. Se o ollo queda máis alto ou máis baixo, a columna vese desprazada e lese de menos ou de máis: é o erro de paralaxe.
 - **O manómetro é dixital,** de 0,1 kPa, e marca a presión absoluta. Cun de agulla, o cero absoluto sairía desviado varias decenas de graos.
 - **Hai que esperar a que todo se pare.** O aire do matraz tarda uns segundos en chegar á temperatura da auga, e o termómetro tamén. Por iso apágase a placa uns graos antes da temperatura buscada e lese cando nin o termómetro nin o manómetro cambian.
 - **Mentres queda xeo, a auga non pasa de 0 °C.** Os cubos de xeo minguan e un aviso explica que a calor se gasta en fundilos.
-- **Cada número de montaxe é sempre o mesmo día de laboratorio:** a presión atmosférica (a habitual en Madrid, de 93 a 96 kPa), a temperatura da sala e a cantidade de xeo. Ao abrir a práctica sae unha montaxe ao chou; pódese elixir outra no despregable ou con «Outro ao chou».
-- **No nivel guiado** dáse por boa a temperatura a menos de medio grao do que marca o termómetro, e a presión que amosa a pantalla. As filas quentes acéptanse nunha marxe (a de 20 °C, entre 15 e 30 °C), e se a auga pasa dunha fila, esa fila sáltase. T vale con t + 273 ou con t + 273,15. P / T dáse por constante con menos dun 2 % de diferenza, e o corte da regra con P = 0, a menos de 15 °C do da recta dos datos do alumno.
+- **Cada número de montaxe é sempre o mesmo día de laboratorio:** a presión atmosférica (a habitual en Madrid, de 93 a 96 kPa), a temperatura da sala e a cantidade de xeo. Ao abrir a práctica sae unha montaxe ao chou; pódese elixir outra no despregable ou con «Outra montaxe ao chou», na engrenaxe.
+- **No nivel guiado** dáse por boa a temperatura a menos de medio grao do que marca o termómetro, e a presión que amosa a pantalla. As filas quentes acéptanse nunha marxe (a de 20 °C, entre 15 e 30 °C), e se a auga pasa dunha fila, esa fila sáltase. T vale con t + 273 ou con t + 273,15. P / T dáse por constante con menos dun 2 % de diferenza, e a regra dáse por ben colocada cando pasa, de media, a menos de 1,3 kPa dos puntos do alumno. O valor aceptado, −273,15 °C, só aparece despois de fixar a regra.
 
 ### Erros con consecuencias
 
@@ -51,19 +51,21 @@ A lei cúmprese exactamente na simulación: o que afasta o resultado son os erro
 | --- | --- |
 | Abrir a chave despois de pechala, co aire máis quente ou máis frío que ao pechar | Sae ou entra aire e xa non é o mesmo gas. No nivel guiado aparece un aviso vermello e hai que empezar de novo coa mesma montaxe. No libre, a presión volve á da sala sen avisar |
 | Ler coa placa acendida ou sen esperar | O aire vai por detrás da auga e o termómetro tamén: temperatura e presión non corresponden ao mesmo instante, e P / T non se repite |
-| Deixar o elevador a media altura | A auga só cobre o fondo do matraz e o aire non chega á temperatura da auga. A presión sae baixa |
-| Ler o termómetro sen poñer os ollos á altura do líquido | Lese un grao de máis ou de menos. No nivel guiado, a pista explícao |
-| Quentar sen remexer (nivel libre) | A auga de abaixo quéntase antes que a de arriba, onde está o termómetro, e a temperatura lida non é a da auga que rodea o matraz |
+| Botar só parte da auga da xerra | A auga non cobre o matraz enteiro e o aire de arriba non chega á temperatura do baño. A presión sae baixa. No nivel guiado, a medida non se acepta |
+| Ler o termómetro co ollo por riba ou por debaixo do final da columna | Por paralaxe lese de menos ou de máis, tanto máis canto máis lonxe estea o ollo. No nivel guiado, a pista explícao |
+| Quentar sen axitar | A auga de abaixo quéntase antes que a de arriba, onde está o termómetro, e a temperatura lida non é a da auga que rodea o matraz. No nivel guiado, a medida non se acepta |
 | Apagar a placa xusto na temperatura buscada | A placa garda calor e a auga segue subindo 2 ou 3 °C |
 
 ### Repartir a práctica xa preparada
 
-O enderezo da práctica admite dous parámetros, que se poden combinar e pegar en Classroom, Moodle ou Teams:
+O botón «Copiar ligazón para a clase» (na engrenaxe) dá un enderezo que abre a práctica con este nivel, este curso e esta montaxe, sen deixar cambialos. Pódese pegar en Classroom, Moodle ou Teams. Tamén se pode escribir á man con estes parámetros:
 
 | Parámetro | Efecto | Exemplo |
 | --- | --- | --- |
 | `nivel=libre` | Abre o nivel libre | simulaciencia.es/gl/simulacions/practica-gay-lussac/?nivel=libre |
 | `montaje=N` | Empeza coa montaxe N (de 1 a 12) | …/practica-gay-lussac/?nivel=libre&montaje=7 |
+| `curso=bach` | No caderno guiado engade as incertezas: ± 0,2 kPa do manómetro e a marxe de P / T | …/practica-gay-lussac/?curso=bach |
+| `fijo=1` | Fixa nivel, curso e montaxe: o alumnado non pode cambialos | …/practica-gay-lussac/?nivel=libre&montaje=7&fijo=1 |
 
 ## Clave das montaxes
 
@@ -128,7 +130,7 @@ Se antes se fixo a [práctica de Boyle-Mariotte](https://simulaciencia.es/gl/sim
 **Proposta de sesión (50 min).**
 
 1. **Planificación (10 min).** Antes de medir, contestar as preguntas do guión: por que se pecha a chave a temperatura ambiente, por que hai que cubrir o matraz e remexer, e cando hai que apagar a placa.
-2. **Nivel libre con erros provocados (20 min).** A metade das parellas mide ben; a outra metade, sen axitador ou co elevador a media altura. Cada grupo calcula o seu cero absoluto.
+2. **Nivel libre con erros provocados (20 min).** A metade das parellas mide ben; a outra metade, sen axitador ou botando só media xerra de auga. Cada grupo calcula o seu cero absoluto.
 3. **Análise (20 min).** Comparar os cortes. Calcular a pendente de P fronte a t e o corte con P = 0 como −P(0 °C) / pendente. Discutir por que un erro dun grao nas lecturas move o corte decenas de graos: a recta alóngase unhas tres veces o intervalo medido. Coa constante P / T e o volume do matraz (250 mL), calcular cantos moles de aire hai pechados con P · V = n · R · T.
 
 ## Avaliación

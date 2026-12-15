@@ -2,7 +2,7 @@
 
 ## Laburpena
 
-Laborategiko praktika simulatua da: ikasleek airea matraze batean ixten dute hiru bideko giltza batekin, ur eta izotzetan hozten dute eta plaka berogailu batekin berotzen dute 80 °C ingururaino. Tenperatura termometro batean eta presioa manometro digital batean irakurtzen dute, eta egiaztatzen dute, bolumen konstantean, P / T ez dela aldatzen tenperatura kelvinetan badago; P eta t zuzena P = 0 arte luzatzean, zero absolutura iristen dira. Ez da proiektatutako azalpen bat, ikasle edo bikote bakoitzak egiten duen praktika baizik: tenperatura ez da inoiz idatzita agertzen, eta termometroan irakurri behar da; prozedura-akatsek laborategian dituzten ondorio berberak dituzte. Euskadin DBHko 4. mailako Fisika eta Kimikan erabiltzen da batez ere, eta Batxilergoko 1. mailan ere badu lekua.
+Laborategiko praktika simulatua da: ikasleek airea matraze batean ixten dute paso-giltza batekin, ur eta izotzetan hozten dute eta plaka berogailu batekin berotzen dute 80 °C ingururaino. Tenperatura termometro batean eta presioa manometro digital batean irakurtzen dute, eta egiaztatzen dute, bolumen konstantean, P / T ez dela aldatzen tenperatura kelvinetan badago; P eta t zuzena P = 0 arte luzatzean, zero absolutura iristen dira. Ez da proiektatutako azalpen bat, ikasle edo bikote bakoitzak egiten duen praktika baizik: tenperatura ez da inoiz idatzita agertzen, eta termometroan irakurri behar da; prozedura-akatsek laborategian dituzten ondorio berberak dituzte. Euskadin DBHko 4. mailako Fisika eta Kimikan erabiltzen da batez ere, eta Batxilergoko 1. mailan ere badu lekua.
 
 | Datua | Xehetasuna |
 | --- | --- |
@@ -14,34 +14,34 @@ Laborategiko praktika simulatua da: ikasleek airea matraze batean ixten dute hir
 | Taldekatzea | Banaka edo bikoteka, talde bakoitzeko ordenagailu, tableta edo mugikor batekin |
 | Materiala | Nabigatzailea, ezer instalatu gabe. Gidoia, inprimatuta edo digitalean, maila librerako, paper milimetratua eta erregela bat |
 | Aurretiko ezagutzak | Presioa eta haren unitateak (kPa), tenperatura °C-tan, gas baten partikula-eredua. Kelvin eskala praktika berarekin aurkez daiteke |
-| Irisgarritasuna | Gai iluna, argia eta kontraste altukoa (engranajearen botoia). Saguarekin, hatzarekin edo teklatuarekin erabiltzen da, eta «Deskribatu tresnak» botoiak esaten du termometroko likidoa zein marraren artean dagoen, zer markatzen duen manometroak eta nola dauden plaka eta jasogailua |
+| Irisgarritasuna | Gai iluna, argia eta kontraste altukoa (engranajearen botoia). Saguarekin, hatzarekin edo teklatuarekin erabiltzen da, eta «Deskribatu tresnak» botoiak esaten du termometroko likidoa zein marraren artean dagoen, zer markatzen duen manometroak eta nola dauden giltza, plaka eta bainua |
 
 ## Nola dabil praktika
 
-Mahaian manometro digital bat, hiru bideko giltza bat, 250 mL-ko matraze bat (tapoi batez itxia eta euskarri bati lotua), termometro bat eta 600 mL-ko prezipitatu-ontzi bat daude, ur eta izotzarekin, irabiagailudun plaka berogailu baten gainean. Plaka jasogailu baten gainean dago. Lupa saguarekin edo hatzarekin arrastatzen da; giltzaren palanka, jasogailuaren geziak eta plakaren botoiak sakatu egiten dira. Mugikorrean, mahaiaren azpiko botoi batzuek agintzaileen gauza bera egiten dute.
+Mahaian manometro digital bat, paso-giltza bat, 250 mL-ko matraze bat (tapoi batez itxia eta pintza batez euskarri bati lotua), termometro bat eta 1 L-ko ontzi bat daude; ontzia hutsik dago hasieran, irabiagailudun plaka berogailu baten gainean. Ondoan, 500 mL ur eta izotz dituen pitxer bat dago zain. Dena materialarekin berarekin erabiltzen da, laborategian bezala: begia arrastatu egiten da termometroa irakurtzeko, giltzaren heldulekua ukitu egiten da, plakaren aginteak biratu edo ukitu egiten dira eta pitxerra ontziaren ertzera eramaten da. Teklatuarekin gauza bera egiten da objektu bakoitzaren gainean. Mugikorrean, mahaia zatika ikusten da eta hatzarekin irristatzen da, eta mahaiaren azpiko botoi batzuek aginteen lan bera egiten dute.
 
-- **Giltzak** ixten duen irteerara seinalatzen du. **Gorantz**, matrazea gelako airera irekita dago; **beherantz**, matrazeko airea itxita geratzen da eta, une horretatik aurrera, beti aire bera da, bolumen berean.
-- **Jasogailuak** hiru altuera ditu: behean (urak ez du matrazea ukitzen), erdian (hondoa bakarrik estaltzen du) eta goian (matraze osoa estaltzen du).
-- **Plakak** hiru botoi ditu: pizgailua, pilotu gorri batekin; potentzia (baxua, ertaina edo altua), eta irabiagailua. Itzaltzean bero jarraitzen du, eta urak oraindik 2 edo 3 °C igotzen ditu. Bakarrik itzaltzen da 90 °C-tan, ura irakin ez dadin.
+- **Giltza** paso-giltza bat da, helduleku urdinarekin. **Hodiaren lerroan**, matrazea gelako airera irekita dago; **zeharka**, matrazeko airea itxita geratzen da eta, une horretatik aurrera, beti da aire bera, bolumen berean.
+- **Pitxerrak** 500 mL ur izoztun dakar. Ontziaren ertzera eramaten da eta han eusten zaion bitartean isurtzen du; ukitu batekin, bakarrik isurtzen du. Ia dena behar da (440 mL inguru) urak matraze osoa estal dezan. Ontzia ezin da hustu: errepikatzeko, berriro hasi behar da ↺ botoiarekin.
+- **Plakak** bi aginte birakari ditu: beroarena, lau posiziorekin (itzalita, baxua, ertaina eta altua), eta irabiagailuarena. Itzaltzean bero jarraitzen du, eta ura oraindik 2 edo 3 °C igotzen da. Termostatoak 90 °C-tan mozten du, urak irakin ez dezan.
 - **Denbora hamar aldiz azkarrago doa,** eta erloju batek esaten du laborategian zenbat denbora igaroko zen. Ibilbide gidatu osoa laborategiko 30 minutu inguru da.
 
 ### Bi maila
 
 | Maila | Zer egiten duten ikasleek | Zer egiaztatzen duen simulazioak |
 | --- | --- | --- |
-| Gidatua (urratsez urrats) | Bederatzi urrats zenbakidun jarraitzen dituzte eta sei neurketa idazten dituzte pantailako laborategi-koaderno batean: gela, ur izoztuna eta 20, 40, 60 eta 80 °C ingurukoak. P / t kalkulatzen dute °C-tan eta ikusten dute ez dela errepikatzen; kelvinetara pasatzen dira eta P / T kalkulatzen dute. Erregela bat jartzen dute beren puntuen gainean P = 0-ra iristeko, kelvinetako grafikoa begiratzen dute eta partikulei buruzko galdera bati erantzuten diote | Irakurketa eta kalkulu bakoitza idaztean, erregelak P = 0 non ebakitzen duen eta erantzuna. Irabiagailua plakarekin batera pizten da bakarrik, eta potentzia ertaina da |
-| Librea (gidoiarekin) | Ikaslearen gidoia jarraitzen dute, bost agintzaileak erabiltzen dituzte (giltza, jasogailua, pizgailua, potentzia eta irabiagailua), erabakitzen dute zer tenperaturatan neurtzen duten, eta kalkuluak eta grafikoa orrian egiten dituzte | Ezer ez. Tresnak eta muntaiaren zenbakia baino ez ditu jartzen. Irakasleak zuzentzen du, gida honetako gakoarekin |
+| Gidatua (urratsez urrats) | Bederatzi urrats zenbakidun jarraitzen dituzte eta sei neurketa idazten dituzte pantailako laborategi-koaderno batean: gela, ur izoztuna eta 20, 40, 60 eta 80 °C ingurukoak. P / t kalkulatzen dute °C-tan eta ikusten dute ez dela errepikatzen; kelvinetara pasatzen dira eta P / T kalkulatzen dute. Erregela bat jartzen dute beren puntuen gainean P = 0-ra iristeko, kelvinetako grafikoa begiratzen dute eta partikulei buruzko galdera bati erantzuten diote | Irakurketa eta kalkulu bakoitza idaztean, erregelak P = 0 non ebakitzen duen eta erantzuna. Neurketa bat onartu aurretik baldintzak ere begiratzen ditu: giltza itxita, matrazea estalita, irabiagailua martxan eta irakurketak geldirik |
+| Librea (gidoiarekin) | Ikaslearen gidoia jarraitzen dute, materiala erabiltzen dute (giltza, pitxerra, beroa eta irabiagailua), zein tenperaturatan neurtu erabakitzen dute eta kalkuluak eta grafikoa orrian egiten dituzte | Ezer ez. Tresnak eta muntaiaren zenbakia baino ez ditu jartzen. Irakasleak zuzentzen du, gida honetako gakoarekin |
 
-Maila gidatuaren bederatzi urratsak hauek dira: giltza irekita dagoela, gelako tenperatura eta presioa irakurri; giltza itxi; ur izoztuna igo matrazea estali arte eta irakurri; berotu, 20, 40, 60 eta 80 °C inguruan itzali eta irakurri; P / t probatu tenperatura °C-tan dagoela; kelvinetara pasatu eta P / T kalkulatu; P eta t zuzena luzatu P = 0 arte; P eta T grafikoa kelvinetan begiratu, eta partikulekin azaldu.
+Maila gidatuaren bederatzi urratsak hauek dira: giltza irekita dagoela, gelako tenperatura eta presioa irakurri; giltza itxi; bainua ur eta izotzez bete matrazea estali arte eta irakurri; berotu, 20, 40, 60 eta 80 °C inguruan itzali eta irakurri; P / t probatu tenperatura °C-tan dagoela; kelvinetara pasatu eta P / T kalkulatu; P eta t zuzena luzatu P = 0 arte; P eta T grafikoa kelvinetan begiratu, eta partikulekin azaldu.
 
 ### Neurketari buruz jakin behar dena
 
-- **Tenperatura ez da inoiz idatzita agertzen.** Termometroa −10etik 110 °C-ra doa, 1 °C-ko zatiketekin. Lupaz irakurtzen da: haren marra horiak begien altuera markatzen du, eta zutabe gorriaren amaieran jartzen da.
+- **Tenperatura ez da inoiz idatzita agertzen.** Termometroa −10etik 110 °C-ra doa, 1 °C-ko zatiketekin. Ikuspegi handituan irakurtzen da, begia zutabe gorriaren amaieraren altueraraino arrastatu ondoren. Begia gorago edo beherago geratzen bada, zutabea lekuz aldatuta ikusten da eta gutxiago edo gehiago irakurtzen da: paralaxi-errorea da.
 - **Manometroa digitala da,** 0,1 kPa-koa, eta presio absolutua markatzen du. Orratzdun batekin, zero absolutua hainbat hamarnaka gradu desbideratuta aterako litzateke.
 - **Dena gelditu arte itxaron behar da.** Matrazeko aireak segundo batzuk behar ditu uraren tenperaturara iristeko, eta termometroak ere bai. Horregatik, plaka bilatutako tenperatura baino gradu batzuk lehenago itzaltzen da, eta termometroa eta manometroa aldatzen ez direnean irakurtzen da.
 - **Izotza dagoen bitartean, ura ez da 0 °C-tik pasatzen.** Izotz-kuboak txikitzen doaz, eta abisu batek azaltzen du beroa horiek urtzen gastatzen dela.
-- **Muntaia-zenbaki bakoitza beti laborategiko egun bera da:** presio atmosferikoa (Madrilen ohikoa, 93tik 96 kPa-ra), gelako tenperatura eta izotz kantitatea. Praktika irekitzean, ausazko muntaia bat ateratzen da; beste bat aukera daiteke zerrenda zabalgarrian edo «Beste bat ausaz» botoiarekin.
-- **Maila gidatuan** tenperatura onartzen da termometroak markatzen duenetik gradu-erdia baino gutxiagora badago, eta presioa pantailak erakusten duena. Errenkada beroak tarte batean onartzen dira (20 °C-koa, 15 eta 30 °C artean), eta urak errenkada bat gainditzen badu, errenkada hori saltatu egiten da. T balio du t + 273 edo t + 273,15 eginda. P / T konstantetzat hartzen da % 2 baino diferentzia txikiagoarekin, eta erregelak P = 0 ebakitzen duen puntua, ikaslearen datuen zuzenarenetik 15 °C baino gutxiagora.
+- **Muntaia-zenbaki bakoitza beti laborategiko egun bera da:** presio atmosferikoa (Madrilen ohikoa, 93tik 96 kPa-ra), gelako tenperatura eta izotz kantitatea. Praktika irekitzean, ausazko muntaia bat ateratzen da; beste bat aukera daiteke zerrenda zabalgarrian edo engranajeko «Beste muntaia bat ausaz» botoiarekin.
+- **Maila gidatuan** tenperatura onartzen da termometroak markatzen duenetik gradu-erdia baino gutxiagora badago, eta presioa pantailak erakusten duena. Errenkada beroak tarte batean onartzen dira (20 °C-koa, 15 eta 30 °C artean), eta urak errenkada bat gainditzen badu, errenkada hori saltatu egiten da. T balio du t + 273 edo t + 273,15 eginda. P / T konstantetzat hartzen da % 2 baino diferentzia txikiagoarekin, eta erregela ondo jarritzat hartzen da, batez beste, ikaslearen puntuetatik 1,3 kPa baino gutxiagora pasatzen denean. Balio onartua, −273,15 °C, erregela finkatu ondoren baino ez da agertzen.
 
 ### Ondorioak dituzten akatsak
 
@@ -51,19 +51,21 @@ Simulazioan legea zehazki betetzen da: emaitza urruntzen dutenak prozedura-akats
 | --- | --- |
 | Giltza itxi ondoren irekitzea, airea ixtean baino beroago edo hotzago dagoela | Airea irten edo sartu egiten da eta jada ez da gas bera. Maila gidatuan abisu gorri bat agertzen da eta berriro hasi behar da muntaia berarekin. Maila librean, presioa gelakora itzultzen da abisatu gabe |
 | Plaka piztuta dagoela edo itxaron gabe irakurtzea | Airea uraren atzetik doa, eta termometroa ere bai: tenperatura eta presioa ez dagozkio une berari, eta P / T ez da errepikatzen |
-| Jasogailua erdian uztea | Urak matrazearen hondoa bakarrik estaltzen du eta airea ez da uraren tenperaturara iristen. Presioa baxua ateratzen da |
-| Termometroa begiak likidoaren altueran jarri gabe irakurtzea | Gradu bat gehiago edo gutxiago irakurtzen da. Maila gidatuan, pistak azaltzen du |
-| Irabiatu gabe berotzea (maila librea) | Beheko ura goikoa baino lehenago berotzen da, eta goian dago termometroa; irakurritako tenperatura ez da matrazea inguratzen duen urarena |
+| Pitxerreko uraren zati bat bakarrik isurtzea | Urak ez du matraze osoa estaltzen eta goiko airea ez da bainuaren tenperaturara iristen. Presioa baxua ateratzen da. Maila gidatuan, neurketa ez da onartzen |
+| Termometroa begia zutabearen amaiera baino gorago edo beherago dagoela irakurtzea | Paralaxiagatik gutxiago edo gehiago irakurtzen da, begia zenbat eta urrunago egon, orduan eta gehiago. Maila gidatuan, pistak azaltzen du |
+| Irabiatu gabe berotzea | Beheko ura goikoa baino lehenago berotzen da, eta goian dago termometroa; irakurritako tenperatura ez da matrazea inguratzen duen urarena. Maila gidatuan, neurketa ez da onartzen |
 | Plaka bilatutako tenperaturan bertan itzaltzea | Plakak beroa gordetzen du eta urak 2 edo 3 °C igotzen jarraitzen du |
 
 ### Praktika prestatuta banatzea
 
-Praktikaren helbideak bi parametro onartzen ditu; konbinatu eta Classroom, Moodle edo Teams-en itsats daitezke:
+«Klaserako esteka kopiatu» botoiak (engranajean) helbide bat ematen du, praktika maila, ikasturte eta muntaia honekin irekitzen duena, aldatzen utzi gabe. Classroom, Moodle edo Teams-en itsats daiteke. Eskuz ere idatz daiteke, parametro hauekin:
 
 | Parametroa | Efektua | Adibidea |
 | --- | --- | --- |
 | `nivel=libre` | Maila librea irekitzen du | simulaciencia.es/eu/simulazioak/practica-gay-lussac/?nivel=libre |
 | `montaje=N` | N muntaiarekin hasten da (1etik 12ra) | …/practica-gay-lussac/?nivel=libre&montaje=7 |
+| `curso=bach` | Koaderno gidatuan ziurgabetasunak gehitzen ditu: manometroaren ± 0,2 kPa eta P / T-ren tartea | …/practica-gay-lussac/?curso=bach |
+| `fijo=1` | Maila, ikasturtea eta muntaia finkatzen ditu: ikasleek ezin dituzte aldatu | …/practica-gay-lussac/?nivel=libre&montaje=7&fijo=1 |
 
 ## Muntaien gakoa
 
@@ -126,7 +128,7 @@ Aurretik [Boyle-Mariotteren praktika](https://simulaciencia.es/eu/simulazioak/pr
 **Saio-proposamena (50 min).**
 
 1. **Plangintza (10 min).** Neurtu aurretik, gidoiko galderei erantzun: zergatik ixten den giltza giro-tenperaturan, zergatik estali behar den matrazea eta irabiatu, eta noiz itzali behar den plaka.
-2. **Maila librea, akatsak nahita eginez (20 min).** Bikoteen erdiek ondo neurtzen dute; beste erdiek, irabiagailurik gabe edo jasogailua erdian dagoela. Talde bakoitzak bere zero absolutua kalkulatzen du.
+2. **Maila librea, akatsak nahita eginez (20 min).** Bikoteen erdiek ondo neurtzen dute; beste erdiek, irabiagailurik gabe edo pitxer-erdi ur bakarrik isurita. Talde bakoitzak bere zero absolutua kalkulatzen du.
 3. **Analisia (20 min).** Ebaki-puntuak alderatu. P eta t zuzenaren malda kalkulatu, eta P = 0-rekiko ebakidura −P(0 °C) / malda gisa. Eztabaidatu zergatik irakurketetako gradu bateko errore batek ebaki-puntua hamarnaka gradu mugitzen duen: zuzena neurtutako tartea baino hiru aldiz gehiago luzatzen da. P / T konstantearekin eta matrazearen bolumenarekin (250 mL), kalkulatu zenbat mol aire dagoen itxita P · V = n · R · T erabiliz.
 
 ## Ebaluazioa
