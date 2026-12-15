@@ -187,7 +187,7 @@ function createModal(sim, view) {
 
 // «Sobre esta simulación»: texto bajo el escenario, en el propio HTML pregenerado,
 // para que los buscadores y las IA sepan qué enseña la página sin ejecutar la
-// simulación (que va en un iframe de otro dominio). Datos del catálogo y, en
+// simulación (que va en un iframe con su propia página). Datos del catálogo y, en
 // español e inglés, el resumen y las ideas previas de la guía docente.
 const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' };
 const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ESC[c]);

@@ -53,7 +53,7 @@ laboratorio ni pretenden ser software de precisión científica.
 ## Sugerencias y errores
 
 Escribe a **contacto@simulaciencia.es** o abre una
-[incidencia en GitHub](https://github.com/jrgrijota/simulaciencia/issues). Las ideas para nuevas
+[incidencia en GitHub](https://github.com/jrgrijota/jrgrijota.github.io/issues). Las ideas para nuevas
 simulaciones son bienvenidas.
 
 ## Licencia

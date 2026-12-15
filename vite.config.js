@@ -221,7 +221,7 @@ function llmsTxt() {
         '',
         `- [Sobre el proyecto](${absoluteUrl(PAGE_PATHS.about)}): quién lo hace, por qué y cómo usarlo en clase.`,
         `- [Mapa del sitio](${absoluteUrl('/sitemap.xml')}): todas las páginas en los cinco idiomas.`,
-        '- [Código fuente](https://github.com/jrgrijota/simulaciencia)',
+        '- [Código fuente](https://github.com/jrgrijota/jrgrijota.github.io)',
         '',
       ];
       this.emitFile({ type: 'asset', fileName: 'llms.txt', source: body.join('\n') });
