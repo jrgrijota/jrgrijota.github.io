@@ -61,10 +61,10 @@ function topicCard(t, lang) {
         <a href="${href}" data-route class="topic-link rounded-sm underline-offset-4 after:absolute after:inset-0 after:content-[''] group-hover:underline">${label}</a>
       </h3>
       <div class="mt-1.5 flex flex-wrap gap-1.5 sm:mt-2">${familyChips(byFamily(list), { short: true, cls: 'sm:hidden' })}${familyChips(byFamily(list), { cls: 'max-sm:hidden' })}</div>
-      <p class="mt-2 text-[0.95rem] font-bold text-[#64748b] max-sm:hidden"><span class="sr-only">${L('Cursos:', 'Years:')} </span>${courseRange(list, lang)}</p>
+      <p class="mt-2 text-[0.95rem] font-bold text-[#64748b] max-sm:hidden"><span class="sr-only">${L('Cursos:', 'Years:', 'Cursos:', 'Mailak:', 'Cursos:', 'Cursos:', 'Séries:')} </span>${courseRange(list, lang)}</p>
       <div class="mt-auto pt-3 max-sm:hidden">
         <button type="button" data-expand="${t.id}" aria-expanded="false" aria-controls="tema-panel" class="relative z-[1] inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-[#cbd5e1] bg-white px-3 text-[0.95rem] font-bold text-[#334155] transition-colors hover:border-[#0369a1] hover:text-[#0369a1]">
-          <i data-lucide="chevron-down" class="expand-chevron h-4 w-4 transition-transform"></i>${L('Ver aquí', 'Preview')}<span class="sr-only"> ${label}</span>
+          <i data-lucide="chevron-down" class="expand-chevron h-4 w-4 transition-transform"></i>${L('Ver aquí', 'Preview', 'Mira-ho aquí', 'Ikusi hemen', 'Ver aquí', 'Mira-ho ací', 'Ver aqui')}<span class="sr-only"> ${label}</span>
         </button>
       </div>
     </div>
@@ -75,16 +75,17 @@ function topicCard(t, lang) {
 // Octava tarjeta: todo el catálogo en una lista.
 function allCard(counts, total) {
   const parts = FAMILY_IDS.filter((f) => counts[f]).map((f) => `${counts[f]} ${counts[f] === 1 ? FAMILIES[f].one() : FAMILIES[f].many()}`);
-  const text = parts.length > 1 ? `${parts.slice(0, -1).join(', ')} y ${parts.at(-1)}` : parts[0];
+  const and = L(' y ', ' and ', ' i ', ' eta ', ' e ', ' i ', ' e ');
+  const text = parts.length > 1 ? `${parts.slice(0, -1).join(', ')}${and}${parts.at(-1)}` : parts[0];
   return `
   <article class="topic-card group relative flex overflow-hidden rounded-xl border border-[#bae6fd] bg-[linear-gradient(160deg,#f0f7fc,#fff_60%)] shadow-sm max-sm:items-center sm:flex-col" data-place="todo">
     <div class="flex flex-1 flex-col px-4 py-3 sm:p-5">
       <p aria-hidden="true" class="font-display text-[2.25rem] font-extrabold leading-none text-[#0369a1] max-sm:hidden sm:text-[3.25rem]">${total}</p>
       <h3 class="font-display text-[1.15rem] font-bold text-[#0f172a] sm:mt-1 sm:text-xl">
-        <a href="?todas" id="show-all" class="rounded-sm underline-offset-4 after:absolute after:inset-0 after:content-[''] group-hover:underline">${L('Todo el catálogo', 'The whole catalogue')}</a>
+        <a href="?todas" id="show-all" class="rounded-sm underline-offset-4 after:absolute after:inset-0 after:content-[''] group-hover:underline">${L('Todo el catálogo', 'The whole catalogue', 'Tot el catàleg', 'Katalogo osoa', 'Todo o catálogo', 'Tot el catàleg', 'O catálogo inteiro')}</a>
       </h3>
-      <p class="mt-1 text-[0.95rem] leading-snug text-[#475569]">${L(`${text} en una sola lista, con buscador.`)}</p>
-      <p class="mt-auto pt-3 font-bold text-[#0369a1] max-sm:hidden">${L('Ver todo', 'See all')} →</p>
+      <p class="mt-1 text-[0.95rem] leading-snug text-[#475569]">${L(`${text} en una sola lista, con buscador.`, `${text} in a single list, with search.`, `${text} en una sola llista, amb cercador.`, `${text} zerrenda bakarrean, bilatzailearekin.`, `${text} nunha soa lista, con buscador.`, `${text} en una sola llista, amb cercador.`, `${text} em uma só lista, com busca.`)}</p>
+      <p class="mt-auto pt-3 font-bold text-[#0369a1] max-sm:hidden">${L('Ver todo', 'See all', 'Veure-ho tot', 'Ikusi dena', 'Ver todo', 'Veure-ho tot', 'Ver tudo')} →</p>
     </div>
     <i data-lucide="chevron-right" class="mr-3 h-5 w-5 shrink-0 text-[#94a3b8] sm:hidden"></i>
   </article>`;
@@ -115,8 +116,8 @@ function topicPanelMarkup(topicId, lang) {
     <div class="flex flex-wrap items-center justify-between gap-2">
       <h3 class="font-display text-2xl font-bold text-[#0f172a]">${label}</h3>
       <div class="flex items-center gap-1">
-        <a href="${topicPath(topicId, lang)}" data-route class="${TEXT_LINK}">${L('Abrir la página del tema', 'Open the topic page')}<i data-lucide="arrow-right" class="h-4 w-4"></i></a>
-        <button type="button" data-close-panel class="inline-flex h-11 w-11 items-center justify-center rounded-lg text-[#475569] hover:bg-[#f1f5f9]"><i data-lucide="x" class="h-5 w-5"></i><span class="sr-only">${L('Cerrar', 'Close')}</span></button>
+        <a href="${topicPath(topicId, lang)}" data-route class="${TEXT_LINK}">${L('Abrir la página del tema', 'Open the topic page', 'Obre la pàgina del tema', 'Ireki gaiaren orria', 'Abrir a páxina do tema', 'Obri la pàgina del tema', 'Abrir a página do tema')}<i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+        <button type="button" data-close-panel class="inline-flex h-11 w-11 items-center justify-center rounded-lg text-[#475569] hover:bg-[#f1f5f9]"><i data-lucide="x" class="h-5 w-5"></i><span class="sr-only">${L('Cerrar', 'Close', 'Tanca', 'Itxi', 'Pechar', 'Tanca', 'Fechar')}</span></button>
       </div>
     </div>
     <div class="mt-3 grid gap-5" style="grid-template-columns:repeat(${Math.min(fams.length, 3)},minmax(0,1fr))">
@@ -242,14 +243,14 @@ export function renderCatalog(root) {
         <div id="browse">
           <section class="pt-9 sm:pt-11" aria-labelledby="temas-titulo">
             <div class="flex flex-wrap items-baseline justify-between gap-2">
-              <h2 id="temas-titulo" class="${H2}">${L('O entra por un tema', 'Or start from a topic')}</h2>
-              <p class="text-[0.95rem] text-[#64748b] max-sm:hidden">${L('Pulsa un tema para abrir su página, o «Ver aquí» para echar un vistazo')}</p>
+              <h2 id="temas-titulo" class="${H2}">${L('O entra por un tema', 'Or start from a topic', 'O entra per un tema', 'Edo sartu gai batetik', 'Ou entra por un tema', 'O entra per un tema', 'Ou entre por um tema')}</h2>
+              <p class="text-[0.95rem] text-[#64748b] max-sm:hidden">${L('Pulsa un tema para abrir su página, o «Ver aquí» para echar un vistazo', 'Click a topic to open its page, or “Preview” to take a quick look', 'Prem un tema per obrir-ne la pàgina, o «Mira-ho aquí» per fer-hi una ullada', 'Sakatu gai bat bere orria irekitzeko, edo «Ikusi hemen» begirada bat emateko', 'Preme un tema para abrir a súa páxina, ou «Ver aquí» para botar unha ollada', 'Polsa un tema per a obrir-ne la pàgina, o «Mira-ho ací» per a fer-hi una ullada', 'Clique em um tema para abrir a página dele, ou em «Ver aqui» para dar uma olhada')}</p>
             </div>
             <div id="temas" class="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4 lg:gap-[1.125rem]">
               ${topics.map((t) => topicCard(t, lang)).join('')}
               ${allCard(counts, total)}
             </div>
-            <div id="tema-panel" role="region" aria-label="${L('Recursos del tema', 'Topic resources')}" hidden class="tema-panel relative col-span-full rounded-2xl border border-[#cbd5e1] bg-[#f8fafc] p-4 shadow-[inset_0_1px_0_#fff] sm:p-5"></div>
+            <div id="tema-panel" role="region" aria-label="${L('Recursos del tema', 'Topic resources', 'Recursos del tema', 'Gaiaren baliabideak', 'Recursos do tema', 'Recursos del tema', 'Recursos do tema')}" hidden class="tema-panel relative col-span-full rounded-2xl border border-[#cbd5e1] bg-[#f8fafc] p-4 shadow-[inset_0_1px_0_#fff] sm:p-5"></div>
           </section>
 
           <section class="pt-10 sm:pt-12" aria-labelledby="cursos-titulo">
@@ -262,7 +263,7 @@ export function renderCatalog(root) {
 
         <section id="all" class="hidden pt-8" aria-labelledby="todas-titulo">
           <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
-            <h2 id="todas-titulo" tabindex="-1" class="${H2}">${L('Todo el catálogo', 'The whole catalogue')}</h2>
+            <h2 id="todas-titulo" tabindex="-1" class="${H2}">${L('Todo el catálogo', 'The whole catalogue', 'Tot el catàleg', 'Katalogo osoa', 'Todo o catálogo', 'Tot el catàleg', 'O catálogo inteiro')}</h2>
             <a href="./" id="back-browse" class="${TEXT_LINK}"><i data-lucide="arrow-left" class="h-4 w-4"></i>${L('Por temas y cursos', 'By topic and year group', 'Per temes i cursos', 'Gaika eta mailaka', 'Por temas e cursos', 'Per temes i cursos', 'Por temas e séries')}</a>
           </div>
           <p id="count" class="mt-2 text-[0.95rem] font-bold text-[#334155]" aria-live="polite"></p>
@@ -271,7 +272,7 @@ export function renderCatalog(root) {
           </div>
           <div id="empty" class="hidden flex-col items-center gap-3 py-20 text-center text-[#475569]">
             <i data-lucide="search-x" class="h-8 w-8"></i>
-            <p>${L('No hay simulaciones, prácticas ni entrenadores que coincidan con tu búsqueda.', 'Nothing matches your search.')}</p>
+            <p>${L('No hay simulaciones, prácticas ni entrenadores que coincidan con tu búsqueda.', 'Nothing matches your search.', 'No hi ha simulacions, pràctiques ni entrenadors que coincideixin amb la cerca.', 'Ez dago bilaketarekin bat datorren simulazio, praktika edo entrenatzailerik.', 'Non hai simulacións, prácticas nin adestradores que coincidan coa túa busca.', 'No hi ha simulacions, pràctiques ni entrenadors que coincidisquen amb la cerca.', 'Nenhum simulador, prática ou treinador corresponde à sua busca.')}</p>
           </div>
         </section>
       </div>
@@ -322,7 +323,7 @@ export function renderCatalog(root) {
     });
     empty.classList.toggle('hidden', visible !== 0);
     empty.classList.toggle('flex', visible === 0);
-    count.textContent = term && visible ? `${visible} de ${total} ${L('recursos', 'resources')}` : '';
+    count.textContent = term && visible ? L(`${visible} de ${total} recursos`, `${visible} of ${total} resources`, `${visible} de ${total} recursos`, `${total} baliabidetik ${visible}`, `${visible} de ${total} recursos`, `${visible} de ${total} recursos`, `${visible} de ${total} recursos`) : '';
   }
 
   // La búsqueda y «todas» van en la dirección (?q=… o ?todas), para compartirlas y

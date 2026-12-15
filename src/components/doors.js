@@ -18,7 +18,8 @@
 // ?sinpista quita las notas (para capturas). window.__b expone las escenas a las
 // comprobaciones de solapamientos (rects, set).
 import '../portada.css';
-import { L } from '../i18n.js';
+import { L, getLang } from '../i18n.js';
+import { FAMILIES } from '../data/families.js';
 import { familyPath, coursePath } from '../paths.js';
 import { courseLabel } from '../data/simulations.js';
 
@@ -28,19 +29,53 @@ const MONO = '"JetBrains Mono", monospace';
 // sin contorno y sin animaciones: dependen del ancho de la pantalla de quien la abre.
 const PRERENDER = typeof navigator !== 'undefined' && navigator.userAgent.includes('SimulaCienciaPrerender');
 
+// Orden de L(): es, en, ca, eu, gl, va, pt. Las notas a boli van cortas: caben
+// justas en el móvil.
 const texts = () => ({
-  drag: L('Arrastra el émbolo', 'Drag the piston'),
-  keys: L('Usa ↑ ↓', 'Use ↑ ↓'),
-  watch: L('Observa los cambios', 'Watch what changes'),
-  watch2: L('Observa<br>los cambios', 'Watch<br>what changes'),
-  enter: L('Pulsa Intro', 'Press Enter'),
-  mass: L('Mide la masa', 'Measure the mass'),
-  cyl: L('A la probeta', 'Into the cylinder'),
-  fit: L('Encaja el carbono', 'Fit the carbon in'),
-  gasAria: L('Volumen del gas en el cilindro. Mueve el émbolo con las flechas arriba y abajo: al comprimir, la presión sube.', 'Volume of the gas in the cylinder. Move the piston with the up and down arrows: compressing it raises the pressure.'),
-  gasValue: (v, p) => L(`Volumen ${v} litros, presión ${p} atmósferas`, `Volume ${v} litres, pressure ${p} atmospheres`),
-  labAria: L('Balanza y probeta. Pulsa Intro para pesar la muestra y otra vez para echarla en la probeta.', 'Balance and measuring cylinder. Press Enter to weigh the sample and again to drop it into the cylinder.'),
-  forAria: L('Pieza de carbono, +4, sobre dos piezas de oxígeno, −2. Pulsa Intro para encajarlas.', 'A carbon piece, +4, above two oxygen pieces, −2. Press Enter to fit them together.'),
+  drag: L('Arrastra el émbolo', 'Drag the piston', 'Arrossega l’èmbol', 'Arrastatu enboloa', 'Arrastra o émbolo', 'Arrossega l’èmbol', 'Arraste o êmbolo'),
+  keys: L('Usa ↑ ↓', 'Use ↑ ↓', 'Usa ↑ ↓', 'Erabili ↑ ↓', 'Usa ↑ ↓', 'Usa ↑ ↓', 'Use ↑ ↓'),
+  watch: L('Observa los cambios', 'See what changes', 'Observa els canvis', 'Begiratu aldaketak', 'Observa os cambios', 'Observa els canvis', 'Veja o que muda'),
+  watch2: L('Observa<br>los cambios', 'See<br>what changes', 'Observa<br>els canvis', 'Begiratu<br>aldaketak', 'Observa<br>os cambios', 'Observa<br>els canvis', 'Veja<br>o que muda'),
+  enter: L('Pulsa Intro', 'Press Enter', 'Prem Retorn', 'Sakatu Enter', 'Preme Intro', 'Polsa Intro', 'Aperte Enter'),
+  mass: L('Mide la masa', 'Weigh it', 'Pesa-la', 'Neurtu masa', 'Mide a masa', 'Pesa-la', 'Meça a massa'),
+  cyl: L('A la probeta', 'To the cylinder', 'A la proveta', 'Probetara', 'Á probeta', 'A la proveta', 'Para a proveta'),
+  fit: L('Encaja el carbono', 'Fit the carbon in', 'Encaixa el carboni', 'Ahokatu karbonoa', 'Encaixa o carbono', 'Encaixa el carboni', 'Encaixe o carbono'),
+  gasAria: L(
+    'Volumen del gas en el cilindro. Mueve el émbolo con las flechas arriba y abajo: al comprimir, la presión sube.',
+    'Volume of the gas in the cylinder. Move the piston with the up and down arrows: compressing it raises the pressure.',
+    'Volum del gas al cilindre. Mou l’èmbol amb les fletxes amunt i avall: en comprimir, la pressió puja.',
+    'Zilindroko gasaren bolumena. Mugitu enboloa gora eta behera geziekin: konprimitzean, presioa igotzen da.',
+    'Volume do gas no cilindro. Move o émbolo coas frechas arriba e abaixo: ao comprimir, a presión sobe.',
+    'Volum del gas en el cilindre. Mou l’èmbol amb les fletxes amunt i avall: en comprimir, la pressió puja.',
+    'Volume do gás no cilindro. Mova o êmbolo com as setas para cima e para baixo: ao comprimir, a pressão sobe.',
+  ),
+  gasValue: (v, p) => L(
+    `Volumen ${v} litros, presión ${p} atmósferas`,
+    `Volume ${v} litres, pressure ${p} atmospheres`,
+    `Volum ${v} litres, pressió ${p} atmosferes`,
+    `Bolumena ${v} litro, presioa ${p} atmosfera`,
+    `Volume ${v} litros, presión ${p} atmosferas`,
+    `Volum ${v} litres, pressió ${p} atmosferes`,
+    `Volume ${v} litros, pressão ${p} atmosferas`,
+  ),
+  labAria: L(
+    'Balanza y probeta. Pulsa Intro para pesar la muestra y otra vez para echarla en la probeta.',
+    'Balance and measuring cylinder. Press Enter to weigh the sample and again to drop it into the cylinder.',
+    'Balança i proveta. Prem Retorn per pesar la mostra i un altre cop per tirar-la a la proveta.',
+    'Balantza eta probeta. Sakatu Enter lagina pisatzeko, eta berriro probetara botatzeko.',
+    'Balanza e probeta. Preme Intro para pesar a mostra e outra vez para botala na probeta.',
+    'Balança i proveta. Polsa Intro per a pesar la mostra i una altra vegada per a tirar-la a la proveta.',
+    'Balança e proveta. Aperte Enter para pesar a amostra e de novo para colocá-la na proveta.',
+  ),
+  forAria: L(
+    'Pieza de carbono, +4, sobre dos piezas de oxígeno, −2. Pulsa Intro para encajarlas.',
+    'A carbon piece, +4, above two oxygen pieces, −2. Press Enter to fit them together.',
+    'Peça de carboni, +4, sobre dues peces d’oxigen, −2. Prem Retorn per encaixar-les.',
+    'Karbono-pieza bat, +4, bi oxigeno-piezaren gainean, −2. Sakatu Enter ahokatzeko.',
+    'Peza de carbono, +4, sobre dúas pezas de osíxeno, −2. Preme Intro para encaixalas.',
+    'Peça de carboni, +4, sobre dues peces d’oxigen, −2. Polsa Intro per a encaixar-les.',
+    'Peça de carbono, +4, sobre duas peças de oxigênio, −2. Aperte Enter para encaixá-las.',
+  ),
 });
 
 const GO_ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>';
@@ -50,14 +85,14 @@ const go = (page, lang, text) => `<a class="go" href="${familyPath(page, lang)}"
 export function heroMarkup({ lang, courses }) {
   const lema = L(
     'La Física y la Química, para ver lo [invisible].',
-    'Physics and chemistry, made [visible].',
-    'La física i la química, per veure l’[invisible].',
-    'Fisika eta kimika, [ikusezina] ikusteko.',
-    'A física e a química, para ver o [invisible].',
-    'La física i la química, per veure l’[invisible].',
-    'A física e a química, para ver o [invisível].',
+    'Physics and Chemistry, made [visible].',
+    'La Física i la Química, per veure l’[invisible].',
+    'Fisika eta Kimika, [ikusezina] ikusteko.',
+    'A Física e a Química, para ver o [invisible].',
+    'La Física i la Química, per a veure l’[invisible].',
+    'A Física e a Química, para ver o [invisível].',
   ).replace(/\[(.+?)\]/, '<span class="sub-boli">$1<svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path d="M1,6.2 C14,3.6 27,7.4 41,5.2 S70,3.4 99,5.6" pathLength="100"/></svg></span>');
-  const search = L('Buscar en simulaciones, prácticas y entrenadores', 'Search simulations, practicals and trainers');
+  const search = L('Buscar en simulaciones, prácticas y entrenadores', 'Search simulations, practicals and trainers', 'Cerca en simulacions, pràctiques i entrenadors', 'Bilatu simulazio, praktika eta entrenatzaileetan', 'Buscar en simulacións, prácticas e adestradores', 'Cerca en simulacions, pràctiques i entrenadors', 'Buscar em simuladores, práticas e treinadores');
   return `
   <section class="hero">
     <div class="mast">
@@ -65,8 +100,8 @@ export function heroMarkup({ lang, courses }) {
       <p class="lema">${lema}</p>
     </div>
     <div data-print-hide>
-      <label class="search" id="buscar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="search" name="q" type="search" autocomplete="off" placeholder="${L('Busca: densidad, átomo, Boyle…', 'Search: density, atom, Boyle…')}" data-short="${L('Densidad, átomo, Boyle…', 'Density, atom, Boyle…')}" aria-label="${search}"><kbd aria-hidden="true">/</kbd></label>
-      <div class="courses">${L('Curso:', 'Year:')} ${courses.map((c) => `<a href="${coursePath(c.id, lang)}" data-route>${courseLabel(c.id, lang)}</a>`).join('')}</div>
+      <label class="search" id="buscar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="search" name="q" type="search" autocomplete="off" placeholder="${L('Busca: densidad, átomo, Boyle…', 'Search: density, atom, Boyle…', 'Cerca: densitat, àtom, Boyle…', 'Bilatu: dentsitatea, atomoa, Boyle…', 'Busca: densidade, átomo, Boyle…', 'Cerca: densitat, àtom, Boyle…', 'Busque: densidade, átomo, Boyle…')}" data-short="${L('Densidad, átomo, Boyle…', 'Density, atom, Boyle…', 'Densitat, àtom, Boyle…', 'Dentsitatea, atomoa, Boyle…', 'Densidade, átomo, Boyle…', 'Densitat, àtom, Boyle…', 'Densidade, átomo, Boyle…')}" aria-label="${search}"><kbd aria-hidden="true">/</kbd></label>
+      <div class="courses">${L('Curso:', 'Year:', 'Curs:', 'Maila:', 'Curso:', 'Curs:', 'Série:')} ${courses.map((c) => `<a href="${coursePath(c.id, lang)}" data-route>${courseLabel(c.id, lang)}</a>`).join('')}</div>
     </div>
   </section>`;
 }
@@ -74,7 +109,7 @@ export function heroMarkup({ lang, courses }) {
 export function doorsMarkup({ lang }) {
   const TX = texts();
   return `
-  <section class="doors" aria-label="${L('Las tres familias', 'The three families')}">
+  <section class="doors" aria-label="${L('Las tres familias', 'The three families', 'Les tres famílies', 'Hiru familiak', 'As tres familias', 'Les tres famílies', 'As três famílias')}">
     <article class="door d-sim">
       <div class="stage" id="gasStage" tabindex="0" role="slider" aria-orientation="vertical" aria-valuemin="0.4" aria-valuemax="1.5" aria-valuenow="1" aria-label="${TX.gasAria}">
         <canvas id="pvGas"></canvas>
@@ -83,9 +118,9 @@ export function doorsMarkup({ lang }) {
       <div class="shade"></div>
       <div class="hint off" id="gasHint" aria-hidden="true"><span></span></div>
       <div class="copy">
-        <p class="kick">${L('Simulaciones', 'Simulations', 'Simulacions', 'Simulazioak', 'Simulacións', 'Simulacions', 'Simuladores')}</p>
-        <h2>${L('Probar qué pasa si…', 'Try what happens if…')}</h2>
-        ${go('simulaciones', lang, L('Explorar', 'Explore'))}
+        <p class="kick">${FAMILIES.sim.name()}</p>
+        <h2>${L('Probar qué pasa si…', 'Try what happens if…', 'Provar què passa si…', 'Probatu zer gertatzen den…', 'Probar que pasa se…', 'Provar què passa si…', 'Testar o que acontece se…')}</h2>
+        ${go('simulaciones', lang, L('Explorar', 'Explore', 'Explorar', 'Arakatu', 'Explorar', 'Explorar', 'Explorar'))}
       </div>
     </article>
 
@@ -93,12 +128,12 @@ export function doorsMarkup({ lang }) {
       <div class="stage" id="labStage"><svg class="scene" id="pvLab" aria-hidden="true"></svg></div>
       <div class="shade"></div>
       <div class="hint off" id="labHint" aria-hidden="true"><span></span></div>
-      <div class="apunte" id="labNote" role="img" aria-label="${L('Apuntes: m = 27,4 g; V = 10 mL; ρ ≈ 2,7 g/mL. ¿Qué material es?', 'Notes: m = 27.4 g; V = 10 mL; ρ ≈ 2.7 g/mL. What material is it?')}"><span>m = ${L('27,4', '27.4')} g</span><span>V = 60 − 50 <em>= 10 mL</em></span><span><svg class="gl" viewBox="0 0 12 24" aria-hidden="true"><path d="M2 23.6 C2.5 19 3 14 4 10.4 C5.2 6.4 10.3 5.9 11 10.3 C11.7 14.8 8.6 17.5 5.8 16.7 C4.6 16.3 3.8 15.3 3.4 14"/></svg> = m / V <em><svg class="gl ap" viewBox="0 0 14 24" aria-hidden="true"><path d="M1.8 11.4 C3.8 8.8 5.8 9.4 7.4 10.9 S10.9 12.4 12.4 10.2 M1.8 15.6 C3.8 13 5.8 13.6 7.4 15.1 S10.9 16.6 12.4 14.4"/></svg> <b>${L('2,7', '2.7')} g/mL<svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><path d="M1 3 C22 1.2 55 4.6 99 2.2 M6 6.6 C36 5 70 7.4 96 5.6"/></svg></b></em></span><span>${L('¿Qué material es?', 'What material is it?')}</span></div>
+      <div class="apunte" id="labNote" role="img" aria-label="${L('Apuntes: m = 27,4 g; V = 10 mL; ρ ≈ 2,7 g/mL. ¿Qué material es?', 'Notes: m = 27.4 g; V = 10 mL; ρ ≈ 2.7 g/mL. What material is it?', 'Notes: m = 27,4 g; V = 10 mL; ρ ≈ 2,7 g/mL. Quin material és?', 'Oharrak: m = 27,4 g; V = 10 mL; ρ ≈ 2,7 g/mL. Zer material da?', 'Apuntamentos: m = 27,4 g; V = 10 mL; ρ ≈ 2,7 g/mL. Que material é?', 'Notes: m = 27,4 g; V = 10 mL; ρ ≈ 2,7 g/mL. Quin material és?', 'Anotações: m = 27,4 g; V = 10 mL; ρ ≈ 2,7 g/mL. Que material é?')}"><span>m = ${L('27,4', '27.4')} g</span><span>V = 60 − 50 <em>= 10 mL</em></span><span><svg class="gl" viewBox="0 0 12 24" aria-hidden="true"><path d="M2 23.6 C2.5 19 3 14 4 10.4 C5.2 6.4 10.3 5.9 11 10.3 C11.7 14.8 8.6 17.5 5.8 16.7 C4.6 16.3 3.8 15.3 3.4 14"/></svg> = m / V <em><svg class="gl ap" viewBox="0 0 14 24" aria-hidden="true"><path d="M1.8 11.4 C3.8 8.8 5.8 9.4 7.4 10.9 S10.9 12.4 12.4 10.2 M1.8 15.6 C3.8 13 5.8 13.6 7.4 15.1 S10.9 16.6 12.4 14.4"/></svg> <b>${L('2,7', '2.7')} g/mL<svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><path d="M1 3 C22 1.2 55 4.6 99 2.2 M6 6.6 C36 5 70 7.4 96 5.6"/></svg></b></em></span><span>${L('¿Qué material es?', 'What material is it?', 'Quin material és?', 'Zer material da?', 'Que material é?', 'Quin material és?', 'Que material é?')}</span></div>
       <div class="copy">
-        <p class="kick">${L('Prácticas virtuales', 'Virtual practicals')}</p>
-        <h2>${L('Medir como en el laboratorio', 'Measure like in the lab')}</h2>
-        <div class="result" id="labRes" hidden><button class="again" id="labAgain" type="button" aria-label="${L('Repetir la medida', 'Repeat the measurement')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button></div>
-        ${go('practicas', lang, L('Entrar', 'Enter'))}
+        <p class="kick">${FAMILIES.lab.name()}</p>
+        <h2>${L('Medir como en el laboratorio', 'Measure like in the lab', 'Mesurar com al laboratori', 'Laborategian bezala neurtu', 'Medir como no laboratorio', 'Mesurar com al laboratori', 'Medir como no laboratório')}</h2>
+        <div class="result" id="labRes" hidden><button class="again" id="labAgain" type="button" aria-label="${L('Repetir la medida', 'Repeat the measurement', 'Repetir la mesura', 'Neurketa errepikatu', 'Repetir a medida', 'Repetir la mesura', 'Repetir a medição')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button></div>
+        ${go('practicas', lang, L('Entrar', 'Enter', 'Entrar', 'Sartu', 'Entrar', 'Entrar', 'Entrar'))}
       </div>
     </article>
 
@@ -107,9 +142,9 @@ export function doorsMarkup({ lang }) {
       <div class="shade"></div>
       <div class="hint off" id="forHint" aria-hidden="true"><span></span></div>
       <div class="copy">
-        <p class="kick">${L('Entrenador de formulación', 'Formulation trainer')}</p>
-        <h2>${L('Practica todo lo que quieras', 'Practise as much as you like')}</h2>
-        ${go('formulacion', lang, L('Practicar', 'Practise'))}
+        <p class="kick">${FAMILIES.for.name()}</p>
+        <h2>${L('Practica todo lo que quieras', 'Practise as much as you like', 'Practica tant com vulguis', 'Praktikatu nahi beste', 'Practica todo o que queiras', 'Practica tant com vulgues', 'Pratique quanto quiser')}</h2>
+        ${go('formulacion', lang, L('Practicar', 'Practise', 'Practicar', 'Praktikatu', 'Practicar', 'Practicar', 'Praticar'))}
       </div>
     </article>
   </section>`;
@@ -133,7 +168,7 @@ let alive = true, raf = 0, last = 0, drawPen = () => {};
 const vis = new Map(), scenes = [];
 function gridOff(el) { const p = pvEl.getBoundingClientRect(), r = el.getBoundingClientRect(), m = v => ((v % 24) + 24) % 24; return [m(p.left - r.left), m(p.top + 1 - r.top)]; }
 function alignGrid() { pvEl.querySelectorAll('.door').forEach(d => { const o = gridOff(d); d.style.setProperty('--px', o[0] + 'px'); d.style.setProperty('--py', o[1] + 'px'); }); }
-const fmt = (x, d = 2) => x.toFixed(d).replace('.', ',');
+const fmt = (x, d = 2) => (getLang() === 'en' ? x.toFixed(d) : x.toFixed(d).replace('.', ','));
 const ease = k => k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const NS = 'http://www.w3.org/2000/svg';

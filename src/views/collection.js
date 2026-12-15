@@ -47,13 +47,27 @@ export function collectionNav(lang, { courseId = null, topicId = null } = {}) {
 
 // Recursos de la página en un bloque por familia, cada uno con su ambientación, y
 // botones para saltar de uno a otro cuando hay más de una familia.
+// «Y un entrenador de formulación…» bajo la entrada de un tema o de un curso.
+function trainersLine(n) {
+  const one = n === 1;
+  return L(
+    `Y ${one ? 'un entrenador' : `${n} entrenadores`} de formulación para practicar la nomenclatura química hasta dominarla.`,
+    `And ${one ? 'a formulation trainer' : `${n} formulation trainers`} to practise chemical nomenclature until you master it.`,
+    `I ${one ? 'un entrenador' : `${n} entrenadors`} de formulació per practicar la nomenclatura química fins a dominar-la.`,
+    `Eta ${one ? 'formulazio-entrenatzaile bat' : `${n} formulazio-entrenatzaile`}, nomenklatura kimikoa menderatu arte praktikatzeko.`,
+    `E ${one ? 'un adestrador' : `${n} adestradores`} de formulación para practicar a nomenclatura química ata dominala.`,
+    `I ${one ? 'un entrenador' : `${n} entrenadors`} de formulació per a practicar la nomenclatura química fins a dominar-la.`,
+    `E ${one ? 'um treinador' : `${n} treinadores`} para praticar a nomenclatura química até dominá-la.`,
+  );
+}
+
 function familyBlocks(groups, lang) {
   const fams = FAMILY_IDS.filter((f) => groups[f].length);
   const JUMP = 'inline-flex min-h-11 items-center gap-2 rounded-full border bg-white px-4 text-[0.95rem] font-bold transition-colors';
   const jump =
     fams.length > 1
       ? `
-      <nav aria-label="${L('Saltar a', 'Jump to')}" data-print-hide class="sticky top-[3.75rem] z-10 border-b border-[#e2e8f0] bg-[#f8fafc]/95 backdrop-blur">
+      <nav aria-label="${L('Saltar a', 'Jump to', 'Salta a', 'Joan hona', 'Saltar a', 'Salta a', 'Ir para')}" data-print-hide class="sticky top-[3.75rem] z-10 border-b border-[#e2e8f0] bg-[#f8fafc]/95 backdrop-blur">
         <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-2 px-4 py-2.5">
           ${fams.map((f) => `<a href="#familia-${f}" class="${JUMP}" style="border-color:${FAMILIES[f].color}40;color:${FAMILIES[f].color}"><i data-lucide="${FAMILIES[f].icon}" class="h-4 w-4"></i>${FAMILIES[f].name()}<span class="rounded-full px-2 text-[0.9rem]" style="background:${FAMILIES[f].soft}">${groups[f].length}</span></a>`).join('')}
         </div>
@@ -70,7 +84,7 @@ function familyBlocks(groups, lang) {
     lab: () => `
       <section id="familia-lab" class="lab-band scroll-mt-28" aria-labelledby="t-lab">
         <div class="mx-auto max-w-6xl px-4 pb-10 pt-10">
-          <p class="flex items-center gap-2 text-[0.95rem] font-extrabold uppercase tracking-[0.1em] text-[#0369a1]">${L('Laboratorio virtual')}</p>
+          <p class="flex items-center gap-2 text-[0.95rem] font-extrabold uppercase tracking-[0.1em] text-[#0369a1]">${L('Laboratorio virtual', 'Virtual lab', 'Laboratori virtual', 'Laborategi birtuala', 'Laboratorio virtual', 'Laboratori virtual', 'Laboratório virtual')}</p>
           ${title('lab', 'mt-1 text-[#0f172a]')}
           <div class="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">${groups.lab.map((p) => labCard(p, lang)).join('')}</div>
         </div>
@@ -79,7 +93,7 @@ function familyBlocks(groups, lang) {
     for: () => `
       <section id="familia-for" class="for-band scroll-mt-28 text-white" aria-labelledby="t-for">
         <div class="mx-auto max-w-6xl px-4 pb-12 pt-10">
-          <p class="font-fredoka text-[1.05rem] font-medium text-[#ffc23d]">${L('Entrenadores de formulación')}</p>
+          <p class="font-fredoka text-[1.05rem] font-medium text-[#ffc23d]">${L('Entrenadores de formulación', 'Formulation trainers', 'Entrenadors de formulació', 'Formulazio-entrenatzaileak', 'Adestradores de formulación', 'Entrenadors de formulació', 'Treinadores de nomenclatura')}</p>
           ${title('for', 'font-fredoka mt-1 font-semibold tracking-normal')}
           <div class="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">${groups.for.map((t) => trainerCardMarkup(t, { showKind: false })).join('')}</div>
         </div>
@@ -110,7 +124,7 @@ export function renderCollection(root, { courseId = null, topicId = null }) {
           <h1 class="mt-3 text-3xl font-extrabold leading-[1.1] text-balance text-[#0f172a] sm:text-4xl md:text-5xl lg:text-wrap">${info.h1}</h1>
           ${info.text ? `<p class="mt-5 text-lg leading-relaxed text-[#334155] lg:text-xl">${info.text}</p>` : ''}
           <p class="${info.text ? 'mt-3 leading-relaxed text-[#475569] lg:text-lg' : 'mt-5 text-lg leading-relaxed text-[#334155] lg:text-xl'}">${info.intro}</p>
-          ${groups.for.length ? `<p class="mt-3 leading-relaxed text-[#475569] lg:text-lg">${L(`Y ${groups.for.length === 1 ? 'un entrenador' : `${groups.for.length} entrenadores`} de formulación para practicar la nomenclatura química hasta dominarla.`)}</p>` : ''}
+          ${groups.for.length ? `<p class="mt-3 leading-relaxed text-[#475569] lg:text-lg">${trainersLine(groups.for.length)}</p>` : ''}
           ${info.note ? `<p class="mt-3 text-sm text-[#64748b]">${info.note}</p>` : ''}
         </div>
       </section>

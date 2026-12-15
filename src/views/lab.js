@@ -276,7 +276,7 @@ function relatedMarkup(sim, lang) {
     const list = own.length ? own.slice(0, 4) : sameCourse[f].slice(0, 2);
     if (!list.length) return '';
     const F = FAMILIES[f];
-    const note = own.length ? '' : `<p class="mt-1 text-[0.95rem] text-[#64748b]">${L('Del mismo tema no hay; para los mismos cursos:')}</p>`;
+    const note = own.length ? '' : `<p class="mt-1 text-[0.95rem] text-[#64748b]">${L('Del mismo tema no hay; para los mismos cursos:', 'None on the same topic; for the same year groups:', 'Del mateix tema no n’hi ha; per als mateixos cursos:', 'Gai berekorik ez dago; maila berberetarako:', 'Do mesmo tema non hai; para os mesmos cursos:', 'Del mateix tema no n’hi ha; per als mateixos cursos:', 'Do mesmo tema não há; para as mesmas séries:')}</p>`;
     return `
         <section>
           <h3 class="flex items-center gap-2 text-[0.95rem] font-bold uppercase tracking-wide" style="color:${f === 'for' ? '#0369a1' : F.color}"><span aria-hidden="true" class="h-2.5 w-2.5 rounded-[3px]" style="background:${F.color}"></span><a href="${familyPath(F.page, lang)}" data-route class="underline-offset-4 hover:underline">${F.name()}</a></h3>
@@ -291,7 +291,7 @@ function relatedMarkup(sim, lang) {
       <nav aria-labelledby="lab-related-title" class="mt-8 border-t border-[#e2e8f0] pt-6">
         <div class="flex flex-wrap items-baseline justify-between gap-2">
           <h2 id="lab-related-title" class="text-lg font-semibold text-[#1e293b]">${L('Sigue explorando', 'Keep exploring', 'Continua explorant', 'Jarraitu arakatzen', 'Segue explorando', 'Continua explorant', 'Continue explorando')}${topicName ? `: ${esc(topicName)}` : ''}</h2>
-          ${topicLink ? `<a href="${topicLink}" data-route class="inline-flex min-h-11 items-center gap-1 text-[0.95rem] font-bold text-[#0369a1] underline-offset-4 hover:underline">${L('Todo el tema')} ›</a>` : ''}
+          ${topicLink ? `<a href="${topicLink}" data-route class="inline-flex min-h-11 items-center gap-1 text-[0.95rem] font-bold text-[#0369a1] underline-offset-4 hover:underline">${L('Todo el tema', 'The whole topic', 'Tot el tema', 'Gai osoa', 'Todo o tema', 'Tot el tema', 'O tema inteiro')} ›</a>` : ''}
         </div>
         <div class="mt-4 grid gap-6 ${['', 'md:grid-cols-1', 'md:grid-cols-2', 'md:grid-cols-3'][cols.length]}">${cols.join('')}</div>
       </nav>`;
