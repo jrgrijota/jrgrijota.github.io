@@ -1,5 +1,5 @@
 import { navigateToCatalog, buildShareUrl } from '../router.js';
-import { guidePath, guionPath, simPath, absoluteUrl, coursePath, topicPath, PAGE_PATHS } from '../paths.js';
+import { guidePath, guionPath, simPath, absoluteUrl, coursePath, topicPath, PAGE_PATHS, familyPath } from '../paths.js';
 import { PLATFORMS } from '../data/platforms.js';
 import { trackEvent } from '../analytics.js';
 import { guideLangFor, guideLabel, hasGuion, loadGuide } from '../data/guides.js';
@@ -8,6 +8,8 @@ import { footerMarkup } from '../components/footer.js';
 import { copyText, flashCopied } from '../components/copy.js';
 import { langSwitchMarkup } from '../components/lang-switch.js';
 import { simTitle, simUrl, simDescription, isPractical, studentDoc, courseLabel, subjectTags, tagLabel, TOPICS, simulationsIn } from '../data/simulations.js';
+import { FAMILIES, FAMILY_IDS, byFamily, resourcesIn, topicsOf } from '../data/families.js';
+import { resourceRow } from '../components/family-ui.js';
 import { getLang, L, htmlLang } from '../i18n.js';
 import { contactCardMarkup } from '../components/contact.js';
 
@@ -256,29 +258,42 @@ function aboutMarkup(sim, lang, guide) {
   ${footerMarkup()}`;
 }
 
-// «Sigue explorando»: otras simulaciones del mismo tema y del mismo curso, como
-// enlaces normales en el HTML pregenerado. Así el docente encuentra la siguiente
-// actividad y los buscadores recorren el catálogo desde cualquier página.
+// «Sigue explorando»: el mismo tema en las tres familias (simulaciones, prácticas y
+// formulación), como enlaces normales en el HTML pregenerado. Si has hecho la
+// simulación de gases, te propone la práctica de Boyle. Una familia sin nada del
+// tema propone lo suyo del mismo curso. Así el alumno que aterriza en un recurso
+// encuentra el siguiente, y los buscadores recorren el catálogo desde cualquier página.
 function relatedMarkup(sim, lang) {
-  const others = simulationsIn(lang).filter((s) => s.id !== sim.id);
-  const topics = TOPICS.filter((t) => t.sims.includes(sim.id));
-  const sameTopic = others.filter((s) => topics.some((t) => t.sims.includes(s.id)));
-  const course = sim.courses[0];
-  const sameCourse = others.filter((s) => !sameTopic.includes(s) && s.courses.includes(course)).slice(0, 4);
-  if (!sameTopic.length && !sameCourse.length) return '';
-  const link = (s) => `<li><a href="${simPath(s.id, lang)}" data-route class="flex h-full items-center gap-2 rounded-md border border-[#e2e8f0] bg-[#f8fafc] px-3 py-2 text-sm font-medium text-[#1e293b] transition-colors hover:border-[#0369a1] hover:text-[#0369a1]">
-      <i data-lucide="${isPractical(s) ? 'flask-conical' : 'monitor-play'}" class="h-4 w-4 shrink-0 text-[#0369a1]"></i>${esc(simTitle(s, lang))}</a></li>`;
-  const group = (title, list, href) =>
-    list.length
-      ? `<h3 class="mt-6 text-sm font-bold uppercase tracking-wide text-[#475569]">${href ? `<a href="${href}" data-route class="underline-offset-4 hover:text-[#0369a1] hover:underline">${title} ›</a>` : title}</h3>
-      <ul class="mt-2 grid gap-2 sm:grid-cols-2">${list.map(link).join('')}</ul>`
-      : '';
+  const topics = topicsOf(sim);
+  const sameTopic = byFamily(
+    resourcesIn(lang).filter((r) => r.id !== sim.id && topics.some((t) => t.sims.includes(r.id) || r.topics?.includes(t.id))),
+  );
+  // Para una familia sin nada del tema: lo suyo de los cursos de este recurso.
+  const sameCourse = byFamily(resourcesIn(lang).filter((r) => r.id !== sim.id && r.courses.some((c) => sim.courses.includes(c))));
+  const cols3 = FAMILY_IDS.every((f) => sameTopic[f].length || sameCourse[f].length);
+  const cols = FAMILY_IDS.map((f) => {
+    const own = sameTopic[f];
+    const list = own.length ? own.slice(0, 4) : sameCourse[f].slice(0, 2);
+    if (!list.length) return '';
+    const F = FAMILIES[f];
+    const note = own.length ? '' : `<p class="mt-1 text-[0.95rem] text-[#64748b]">${L('Del mismo tema no hay; para los mismos cursos:', 'None on the same topic; for the same year groups:', 'Del mateix tema no n’hi ha; per als mateixos cursos:', 'Gai berekorik ez dago; maila berberetarako:', 'Do mesmo tema non hai; para os mesmos cursos:', 'Del mateix tema no n’hi ha; per als mateixos cursos:', 'Do mesmo tema não há; para as mesmas séries:')}</p>`;
+    return `
+        <section>
+          <h3 class="flex items-center gap-2 text-[0.95rem] font-bold uppercase tracking-wide" style="color:${f === 'for' ? '#0369a1' : F.color}"><span aria-hidden="true" class="h-2.5 w-2.5 rounded-[3px]" style="background:${F.color}"></span><a href="${familyPath(F.page, lang)}" data-route class="underline-offset-4 hover:underline">${F.name()}</a></h3>
+          ${note}
+          <ul class="mt-2.5 grid gap-2">${list.map((r) => `<li>${resourceRow(r, lang, { compact: cols3 })}</li>`).join('')}</ul>
+        </section>`;
+  }).filter(Boolean);
+  if (!cols.length) return '';
   const topicName = topics.map((t) => t.label[lang] ?? t.label.es).join(' · ');
+  const topicLink = topics.length === 1 ? topicPath(topics[0].id, lang) : null;
   return `
       <nav aria-labelledby="lab-related-title" class="mt-8 border-t border-[#e2e8f0] pt-6">
-        <h2 id="lab-related-title" class="text-lg font-semibold text-[#1e293b]">${L('Sigue explorando', 'Keep exploring', 'Continua explorant', 'Jarraitu arakatzen', 'Segue explorando', 'Continua explorant', 'Continue explorando')}</h2>
-        ${group(`${L('Del mismo tema', 'Same topic', 'Del mateix tema', 'Gai berekoak', 'Do mesmo tema', 'Del mateix tema', 'Do mesmo tema')}: ${esc(topicName)}`, sameTopic, topics.length === 1 ? topicPath(topics[0].id, lang) : null)}
-        ${group(`${L('Más para', 'More for', 'Més per a', 'Gehiago:', 'Máis para', 'Més per a', 'Mais para')} ${courseLabel(course, lang)}`, sameCourse, coursePath(course, lang))}
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 id="lab-related-title" class="text-lg font-semibold text-[#1e293b]">${L('Sigue explorando', 'Keep exploring', 'Continua explorant', 'Jarraitu arakatzen', 'Segue explorando', 'Continua explorant', 'Continue explorando')}${topicName ? `: ${esc(topicName)}` : ''}</h2>
+          ${topicLink ? `<a href="${topicLink}" data-route class="inline-flex min-h-11 items-center gap-1 text-[0.95rem] font-bold text-[#0369a1] underline-offset-4 hover:underline">${L('Todo el tema', 'The whole topic', 'Tot el tema', 'Gai osoa', 'Todo o tema', 'Tot el tema', 'O tema inteiro')} ›</a>` : ''}
+        </div>
+        <div class="mt-4 grid gap-6 ${['', 'md:grid-cols-1', 'md:grid-cols-2', 'md:grid-cols-3'][cols.length]}">${cols.join('')}</div>
       </nav>`;
 }
 

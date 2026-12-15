@@ -37,6 +37,15 @@ import {
   Sparkles,
   Mic,
   ExternalLink,
+  Puzzle,
+  ChevronDown,
+  ChevronRight,
+  Menu,
+  Ruler,
+  ListOrdered,
+  NotebookPen,
+  Crosshair,
+  Sheet,
 } from 'lucide';
 
 import { getRoute, onRouteChange, navigateTo } from './router.js';
@@ -51,6 +60,8 @@ import { renderNews } from './views/news.js';
 import { renderEmbedHelp } from './views/embed-help.js';
 import { renderResources } from './views/resources.js';
 import { renderCollection } from './views/collection.js';
+import { renderFamily } from './views/family.js';
+import { FAMILY_PAGES } from './paths.js';
 import { renderGuide } from './views/guide.js';
 import { hasGuide, hasGuion } from './data/guides.js';
 import { updateLangNotice } from './components/lang-notice.js';
@@ -60,7 +71,7 @@ import { installSubscribe } from './components/subscribe.js';
 import { homePath, coursePath, topicPath } from './paths.js';
 
 const app = document.getElementById('app');
-const ICONS = { Newspaper, Library, Search, SearchX, ArrowLeft, Copy, Check, Play, Maximize, Minimize, Share2, Mail, X, Info, Download, BookOpen, SlidersHorizontal, FlaskConical, ClipboardList, MonitorPlay, LayoutGrid, GraduationCap, ArrowRight, Send, CodeXml, Sparkles, Mic, ExternalLink };
+const ICONS = { Newspaper, Library, Search, SearchX, ArrowLeft, Copy, Check, Play, Maximize, Minimize, Share2, Mail, X, Info, Download, BookOpen, SlidersHorizontal, FlaskConical, ClipboardList, MonitorPlay, LayoutGrid, GraduationCap, ArrowRight, Send, CodeXml, Sparkles, Mic, ExternalLink, Puzzle, ChevronDown, ChevronRight, Menu, Ruler, ListOrdered, NotebookPen, Crosshair, Sheet };
 
 // Expone createIcons globalmente para que el modal de lab.js pueda usarlo.
 window.lucide = { createIcons: (opts) => createIcons({ icons: ICONS, ...opts }) };
@@ -147,6 +158,7 @@ function render() {
   else if (page === 'news') cleanup = renderNews(app);
   else if (page === 'insertar') cleanup = renderEmbedHelp(app);
   else if (page === 'recursos') cleanup = renderResources(app);
+  else if (FAMILY_PAGES.includes(page)) cleanup = renderFamily(app, page);
   else cleanup = renderCatalog(app);
 
   updateHead({ sim, guideSim, guionSim, courseId, topicId, page: sim || guideSim || guionSim ? null : page, lang: route.lang });

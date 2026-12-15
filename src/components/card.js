@@ -26,7 +26,7 @@ const SECONDARY =
 // prácticas (showKind). Las prácticas llevan además su franja de color.
 const KIND_BADGE = {
   simulacion: { icon: 'monitor-play', color: '#0369a1', text: () => L('Simulación', 'Simulation', 'Simulació', 'Simulazioa', 'Simulación', 'Simulació', 'Simulador') },
-  practica: { icon: 'flask-conical', color: '#7c2d4f', text: () => L('Práctica de laboratorio', 'Lab practical', 'Pràctica de laboratori', 'Laborategiko praktika', 'Práctica de laboratorio', 'Pràctica de laboratori', 'Prática de laboratório') },
+  practica: { icon: 'flask-conical', color: '#0369a1', text: () => L('Práctica de laboratorio', 'Lab practical', 'Pràctica de laboratori', 'Laborategiko praktika', 'Práctica de laboratorio', 'Pràctica de laboratori', 'Prática de laboratório') },
 };
 
 export function cardMarkup(sim, { showKind = false } = {}) {
@@ -80,7 +80,7 @@ export function cardMarkup(sim, { showKind = false } = {}) {
 
   return `
   <article
-    class="sim-card flex flex-col overflow-hidden rounded-xl border bg-white shadow-sm ${practical ? 'border-[#d8b4c6] border-t-4 border-t-[#7c2d4f]' : 'border-[#e2e8f0]'}"
+    class="sim-card flex flex-col overflow-hidden rounded-xl border bg-white shadow-sm ${practical ? 'border-[#bae0f5] border-t-4 border-t-[#0369a1]' : 'border-[#e2e8f0]'}"
     data-sim-id="${sim.id}"
     data-kind="${practical ? 'practica' : 'simulacion'}"
     data-search="${haystack}"

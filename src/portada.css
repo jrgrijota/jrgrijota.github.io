@@ -1,0 +1,178 @@
+/* ===== Portada: «SimulaCiencia» con el lema a boli y las tres puertas =====
+   Todo cuelga de .pv para no tocar el resto de la web. Las escenas, las notas a boli
+   y el contorno de las puertas los dibuja src/components/doors.js. */
+@font-face {
+  font-family: 'Caveat';
+  src: url('./caveat.woff2') format('woff2');
+  font-weight: 700;
+  font-display: block;
+}
+.pv {
+  --sim: #0369a1;
+  --pen: #2443b8;
+  --pv-line: #e5e9ef;
+  overflow-x: clip;
+  color: #0b1220;
+  background-color: #fff;
+  background-image: linear-gradient(#dbe7f5 1px, transparent 1px), linear-gradient(90deg, #dbe7f5 1px, transparent 1px);
+  background-size: 24px 24px;
+  border-bottom: 1px solid #dbe7f5;
+}
+.pv * { min-width: 0; }
+.pv-w { max-width: 1240px; margin: 0 auto; padding: 0 24px 44px; }
+.pv a:focus-visible, .pv button:focus-visible { outline: 3px solid #0369a1; outline-offset: 3px; border-radius: 8px; }
+.pv .door a:focus-visible { outline-color: #fff; }
+
+/* Entrada: las letras suben, el lema se escribe palabra a palabra y las puertas llegan escalonadas */
+.pv .wd { display: inline-block; flex: none; overflow: hidden; vertical-align: bottom; padding-bottom: .14em; margin-bottom: -.14em; }
+.pv .wd i { display: inline-block; font-style: normal; }
+@keyframes pv-sube { from { transform: translateY(112%); } }
+@keyframes pv-llega { from { opacity: 0; transform: translateY(34px) scale(.965); } }
+@keyframes pv-aparece { from { opacity: 0; transform: translateY(12px); } }
+@keyframes pv-gira { from { rotate: -200deg; scale: .4; opacity: 0; } }
+@keyframes pv-escribe { from { clip-path: inset(-40% 100% -40% -8%); } to { clip-path: inset(-40% -8% -40% -8%); } }
+@keyframes pv-traza { to { stroke-dashoffset: 0; } }
+.pv.anim .wd i { animation: pv-sube .95s cubic-bezier(.16,1,.3,1) backwards; animation-delay: calc(.1s + var(--i) * 70ms); }
+.pv.anim .hero > div:not(.mast) { animation: pv-aparece .7s cubic-bezier(.2,.8,.2,1) .35s backwards; }
+.pv.anim .door { animation: pv-llega .95s cubic-bezier(.16,1,.3,1) backwards; }
+.pv.anim .d-sim { animation-delay: .3s; } .pv.anim .d-lab { animation-delay: .44s; } .pv.anim .d-for { animation-delay: .56s; }
+.pv.anim .brand img { animation: pv-gira 1.2s cubic-bezier(.16,1,.3,1) backwards; }
+
+/* Nombre, lema y buscador */
+.pv .hero { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 16px; align-items: end; padding: 30px 0 26px; }
+.pv .mast { display: grid; grid-template-columns: auto auto; justify-content: start; align-items: center; }
+.pv .letters { display: flex; }
+.pv .brand { display: contents; font: 700 clamp(40px, 6.4vw, 84px)/.95 var(--font-display); letter-spacing: -.025em; color: #0f172a; white-space: nowrap; }
+.pv .brand img { width: .82em; height: .82em; max-width: none; margin-right: .14em; flex: none; }
+.pv .brand .cie { color: var(--sim); }
+.pv .lema { grid-column: 2; text-align: center; margin: 10px 0 0; font: 700 clamp(26px, 2.6vw, 37px)/1.15 'Caveat', var(--font-sans); letter-spacing: .005em; color: var(--pen); rotate: -1.2deg; }
+.pv .lema .pw { display: inline-block; }
+.pv.anim .lema .pw { animation: pv-escribe var(--wd, .4s) linear var(--dl, 0s) both; }
+.pv .sub-boli { position: relative; white-space: nowrap; }
+.pv .sub-boli svg { position: absolute; left: -2%; right: -2%; width: 104%; bottom: -.34em; height: .42em; overflow: visible; }
+.pv .sub-boli path { fill: none; stroke: var(--pen); stroke-width: 1.7; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.pv.anim .sub-boli path { stroke-dasharray: 100; stroke-dashoffset: 100; animation: pv-traza .9s cubic-bezier(.4,.1,.35,1) var(--ul, 3s) forwards; }
+.pv .search { display: flex; align-items: center; gap: 12px; height: 60px; padding: 0 8px 0 20px; border-radius: 16px; background: #f3f5f8; border: 1px solid #e3e8ee; scroll-margin-top: 5.5rem; transition: border-color .2s, box-shadow .2s, background .2s; }
+.pv .search:focus-within { background: #fff; border-color: #38bdf8; box-shadow: 0 0 0 4px rgba(56,189,248,.22); }
+.pv .search svg { width: 22px; height: 22px; color: #64748b; flex: none; }
+.pv .search input { flex: 1; border: 0; background: none; font: 18px var(--font-sans); color: #0b1220; outline: none; }
+.pv .search input::placeholder { color: #5b6878; opacity: 1; }
+.pv .search kbd { font: 500 15px var(--font-mono); color: #64748b; border: 1px solid #d5dbe3; border-radius: 6px; padding: 4px 7px; background: #fff; }
+.pv .courses { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; align-items: center; font-size: 15px; color: #475569; }
+.pv .courses a { font-weight: 700; color: #1e293b; background: #fff; padding: 6px 11px; border-radius: 999px; border: 1px solid var(--pv-line); transition: border-color .15s, background .15s; }
+.pv .courses a:hover { border-color: #cbd5e1; background: #f8fafc; }
+
+/* Puertas: panel plano con el azul de «Ciencia» y la escena sobre la cuadrícula de la página */
+.pv .doors { position: relative; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); grid-template-rows: 292px 292px; gap: 16px; }
+.pv .doors[hidden] { display: none; }
+.pv .door { position: relative; border-radius: 2px; isolation: isolate; color: #f0f9ff; --gl: rgba(186,230,253,.085); --grid: linear-gradient(var(--gl) 1px, transparent 1px) var(--px, 0) var(--py, 0) / 24px 24px, linear-gradient(90deg, var(--gl) 1px, transparent 1px) var(--px, 0) var(--py, 0) / 24px 24px; }
+.pv .d-sim { grid-row: span 2; --pw: 42%; }
+.pv .door .stage { position: absolute; inset: 0; z-index: 0; touch-action: pan-y; outline: none; -webkit-user-select: none; user-select: none; }
+.pv .d-sim .stage { left: 38%; }
+.pv .door .stage:focus-visible { box-shadow: inset 0 0 0 3px #38bdf8; }
+.pv .grip { position: absolute; z-index: 1; touch-action: none; cursor: grab; border-radius: 14px; }
+.pv .grip:active { cursor: grabbing; }
+.pv .door canvas, .pv .door svg.scene { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.pv .shade { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: var(--grid), var(--sim); clip-path: polygon(0 0, 50% 0, 47.5% 100%, 0 100%); }
+.pv .d-sim .shade { clip-path: polygon(0 0, 42% 0, 39.5% 100%, 0 100%); }
+.pv .copy { position: relative; z-index: 2; display: flex; flex-direction: column; height: 100%; width: 46%; margin: 0; padding: 24px 0 22px 26px; pointer-events: none; }
+.pv .d-sim .copy { width: 38%; }
+.pv .copy a, .pv .copy button { pointer-events: auto; }
+.pv .kick { margin: 0; font-weight: 700; font-size: 16px; line-height: 1.55; color: #e0f2fe; white-space: nowrap; }
+.pv .door h2 { margin: 10px 0 0; font: 700 29px/1 var(--font-display); letter-spacing: -.03em; color: #fff; }
+.pv .d-sim h2 { font-size: 46px; line-height: .96; margin-top: 14px; }
+.pv .go { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 7px 0 22px; border-radius: 999px; background: #fff; color: #0c4a6e; font: 700 17px/1 var(--font-sans); letter-spacing: -.005em; white-space: nowrap; transition: background .25s, color .25s, transform .2s; }
+.pv .go .ar { position: relative; flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--sim); color: #fff; overflow: hidden; transition: background .25s, color .25s; }
+.pv .go .ar svg { position: absolute; inset: 9px; width: 20px; height: 20px; transition: transform .45s cubic-bezier(.2,.8,.2,1); }
+.pv .go .ar svg + svg { transform: translate(-30px, 30px); }
+.pv .go:hover { background: #0c2f4a; color: #fff; }
+.pv .go:hover .ar { background: #fff; color: #0c4a6e; }
+.pv .go:hover .ar svg { transform: translate(30px, -30px); }
+.pv .go:hover .ar svg + svg { transform: none; }
+.pv .go:active { transform: scale(.97); }
+.pv .result { display: flex; align-self: flex-start; margin-top: 10px; }
+.pv .result[hidden] { display: none; }
+.pv .again { flex: none; width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: 50%; cursor: pointer; background: #fff; color: var(--sim); box-shadow: inset 0 0 0 1.5px #0369a1; }
+.pv .again svg { width: 20px; height: 20px; }
+
+/* Notas del profe: letra manuscrita a boli, flecha hacia lo que se toca y «ok» rodeado en verde */
+.pv .hint { position: absolute; z-index: 5; transform: translate(-50%, -50%); pointer-events: none; white-space: nowrap; font: 700 28px/1 'Caveat', var(--font-sans); letter-spacing: .01em; padding: 3px 5px; rotate: -3deg; color: var(--pen); transition: opacity .3s; }
+.pv .hint span { display: inline-block; text-align: center; line-height: .95; }
+.pv .hint.wr span { animation: pv-escribe var(--wd, .9s) linear both; }
+.pv #gasHint { rotate: -4deg; }
+.pv .d-for .hint { rotate: -2deg; }
+.pv .hint.ok { color: #15803d; font-size: 40px; rotate: -7deg; }
+.pv .hint.off { opacity: 0; }
+.pv .nota { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 5; mix-blend-mode: multiply; transition: opacity .3s; }
+.pv .nota.off { opacity: 0; }
+.pv .nota path { fill: none; stroke: var(--pen); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.pv .nota.ok path { stroke: #15803d; stroke-width: 2.3; }
+/* Apuntes de la medida, a boli: m, V y el cálculo de la densidad */
+.pv .apunte { position: absolute; z-index: 5; pointer-events: none; white-space: nowrap; font: 700 26px/1.28 'Caveat', var(--font-sans); letter-spacing: .01em; color: var(--pen); }
+.pv .apunte > span { display: block; width: max-content; padding: 0 3px; visibility: hidden; clip-path: inset(-30% 100% -40% -6%); }
+.pv .apunte > span.on { visibility: visible; clip-path: inset(-30% -6% -40% -6%); transition: clip-path var(--wd, .7s) linear var(--dl, 0s); }
+.pv .apunte > span:nth-child(3).on { --wd: 1s; --dl: 1s; }
+.pv .apunte > span:nth-child(4).on { --wd: .8s; --dl: 2.4s; }
+.pv .apunte.quieto > span.on { transition: none; }
+.pv .apunte b { position: relative; font-weight: 700; }
+.pv .apunte em { font-style: normal; margin-left: .12em; }
+.pv .apunte .gl { display: inline; height: 1em; width: .52em; vertical-align: -.33em; overflow: visible; }
+.pv .apunte .gl.ap { width: .58em; }
+.pv .apunte .gl path { fill: none; stroke: currentColor; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; }
+.pv .apunte b svg { position: absolute; left: -3%; bottom: -6px; width: 106%; height: 8px; overflow: visible; }
+.pv .apunte b path { fill: none; stroke: var(--pen); stroke-width: 1.8; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+@media (min-width: 1241px) {
+  .pv .apunte { line-height: 1.12; }
+  .pv .apunte em { display: block; margin: 0; padding-left: 1.05em; }
+}
+/* Contorno a boli: un recuadro trazado a mano, con dos pasadas, alrededor de cada puerta */
+.pv .boli { position: absolute; z-index: 4; pointer-events: none; overflow: visible; mix-blend-mode: multiply; }
+.pv .boli path { fill: none; stroke: var(--pen); stroke-linecap: round; stroke-linejoin: round; }
+.pv.anim .boli path { stroke-dasharray: var(--len); stroke-dashoffset: var(--len); animation: pv-traza var(--dur, 3.4s) cubic-bezier(.4,.1,.35,1) var(--del, 1s) forwards; }
+
+/* Tableta: Simulaciones a todo el ancho; las otras dos, lado a lado, con la escena arriba y el texto debajo */
+@media (max-width: 1240px) {
+  .pv .doors { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: 470px auto; }
+  .pv .d-sim { grid-column: span 2; grid-row: auto; }
+  .pv .d-lab .stage, .pv .d-for .stage { position: relative; height: 210px; }
+  .pv .d-lab .shade, .pv .d-for .shade { display: none; }
+  .pv .d-lab .copy, .pv .d-for .copy { position: static; width: auto; height: auto; padding: 14px 16px 16px 18px; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 2px 12px; background: var(--sim); }
+  .pv .d-lab .copy .go, .pv .d-for .copy .go { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
+  .pv .d-lab h2, .pv .d-for h2 { font-size: 25px; margin-top: 4px; }
+  .pv .d-lab .result { position: absolute; z-index: 6; right: 8px; top: 6px; margin: 0; }
+}
+/* Móvil: una columna */
+@media (max-width: 860px) {
+  .pv-w { padding: 0 14px 30px; }
+  .pv .hero { grid-template-columns: 1fr; gap: 16px; padding: 14px 0 18px; }
+  .pv .brand { font-size: clamp(34px, 11.2vw, 56px); }
+  .pv .lema { font-size: 26px; margin-top: 8px; rotate: none; line-height: 1.3; }
+  .pv .search { height: 54px; }
+  .pv .search kbd { display: none; }
+  .pv .search input { font-size: 16px; }
+  .pv .courses { display: none; }
+  .pv .doors { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; gap: 12px; }
+  .pv .kick { white-space: normal; }
+  .pv .d-sim { grid-column: auto; }
+  .pv .d-sim .stage { position: relative; left: 0; height: 318px; }
+  .pv .d-sim .shade { display: none; }
+  .pv .d-sim .copy { position: static; width: auto; height: auto; padding: 14px 16px 16px 18px; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 2px 12px; background: var(--sim); }
+  .pv .d-sim .copy .go { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
+  .pv .d-sim h2 { font-size: 25px; margin-top: 4px; }
+  .pv .hint { font-size: 25px; }
+  .pv .hint.ok { font-size: 34px; }
+  .pv .apunte { font-size: 23px; }
+  .pv #gasHint { rotate: none; padding: 2px 3px; }
+  .pv .again { width: 44px; height: 44px; }
+}
+/* Móviles estrechos: el botón de cada puerta pasa debajo del título */
+@media (max-width: 380px) {
+  .pv .apunte > span:nth-child(4) { display: none; }
+  .pv #gasHint { font-size: 22px; }
+  .pv .d-lab .result { top: 102px; right: auto; left: 0; }
+  .pv .door .copy { display: flex; flex-direction: column; align-items: stretch; }
+  .pv .door .copy .go { margin-top: 12px; justify-content: space-between; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv .door, .pv .go, .pv .go svg, .pv .go .ar, .pv .hint, .pv .hint span, .pv .nota path, .pv .apunte > span { transition: none !important; animation: none !important; }
+}

@@ -40,6 +40,7 @@ function sourceFiles(path) {
   }
   if (courseId || topicId) return ['src/data/simulations.js', 'src/data/collections.js', 'src/views/collection.js'];
   if (page === 'news') return ['src/data/news.js'];
+  if (['simulaciones', 'practicas', 'formulacion'].includes(page)) return ['src/data/simulations.js', 'src/data/families.js', 'src/views/family.js'];
   if (page) return [`src/views/${page}.js`];
   return ['src/data/simulations.js', 'src/views/catalog.js'];
 }
