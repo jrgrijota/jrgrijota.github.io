@@ -18,9 +18,9 @@ Prática de laboratório simulada em que os alunos prendem ar em uma seringa com
 
 ## Como funciona a prática
 
-Na mesa há um manômetro de ponteiro, uma torneira de três vias, uma seringa deitada e uma lupa. O cabo do êmbolo e a lupa se arrastam com o mouse ou com o dedo, e a alavanca da torneira é clicada. No celular, alguns botões abaixo da mesa abrem e fecham a torneira e movem o êmbolo.
+Na bancada há um manômetro de ponteiro com uma faixa de espelho sob a escala, uma torneira de três vias, uma seringa deitada sobre um trilho, um barômetro digital na parede e uma vista ampliada 5x. O êmbolo é arrastado com o mouse ou com o dedo e a torneira gira ao ser tocada. Ao tocar na seringa ou no manômetro, a vista ampliada passa para esse instrumento. No celular, a bancada aparece por partes e botões abrem e fecham a torneira, movem o êmbolo e trocam a vista.
 
-A torneira tem três saídas: o manômetro, a seringa e o ar da sala. A alavanca aponta para a saída que ela fecha. **Para cima**, tudo está aberto para o ar e a pressão é a da sala. **Para baixo**, o ar da seringa fica preso com o manômetro e, a partir desse momento, é sempre o mesmo ar.
+Com a torneira **aberta**, a seringa e o manômetro ficam ligados ao ar da sala e a pressão é a que o barômetro marca. Com a torneira **fechada**, o ar da seringa fica preso junto com o manômetro e, a partir desse momento, é sempre o mesmo ar.
 
 ### Dois níveis
 
@@ -29,7 +29,7 @@ A torneira tem três saídas: o manômetro, a seringa e o ar da sala. A alavanca
 | Guiado (passo a passo) | Seguem nove passos numerados e anotam sete medidas em um caderno de laboratório na tela (40, 35, 30, 25, 20, 50 e 60 mL). Veem seus pontos nos gráficos P–V e P–1/V, preveem a pressão com 45 mL e respondem a uma pergunta sobre partículas | Cada leitura e cada cálculo ao ser anotado, a previsão e a resposta. Usa sempre a seringa de 60 mL e o manômetro absoluto |
 | Livre (com roteiro) | Seguem o roteiro dos alunos, escolhem a seringa e o manômetro, decidem onde fechar a torneira e em que volumes medir, e fazem os cálculos e os gráficos na folha | Nada. Só põe os instrumentos e o número da montagem. O professor corrige com a chave deste guia |
 
-Os nove passos do nível guiado são: colocar o êmbolo em 40 mL com a torneira aberta; ler a pressão da sala; fechar a torneira; empurrar até 35, 30, 25 e 20 mL e ler; puxar até 50 e 60 mL e ler; calcular P · V em cada medida; olhar o gráfico P em função de 1/V; prever a pressão com 45 mL e conferir, e explicar com partículas.
+Os nove passos do nível guiado são: colocar o êmbolo em 40 mL com a torneira aberta; ler a pressão da sala; fechar a torneira; empurrar até 35, 30, 25 e 20 mL e ler; puxar até 50 e 60 mL e ler; calcular P · V em cada medida; traçar o gráfico P em função de 1/V e a reta; prever a pressão com 45 mL e conferir, e explicar com partículas.
 
 ### Instrumentos do nível livre
 
@@ -40,12 +40,14 @@ Os nove passos do nível guiado são: colocar o êmbolo em 40 mL com a torneira 
 | Manômetro absoluto | De 0 a 200 kPa | 2 kPa |
 | Manômetro relativo, com barômetro de parede | De −100 a 100 kPa | 2 kPa |
 
-O manômetro relativo marca o quanto a pressão do ar passa da atmosférica (ou o quanto falta, com números negativos), como o calibrador dos pneus de bicicleta. Para obter a pressão absoluta é preciso somar a que o barômetro da parede marca, que está em hPa.
+O manômetro relativo marca o quanto a pressão do ar passa da atmosférica (ou o quanto falta, com números negativos), como o calibrador dos pneus de bicicleta. Para obter a pressão absoluta é preciso somar a que o barômetro da parede marca.
 
 ### O que é preciso saber sobre a medida
 
-- **Nem a pressão nem o volume aparecem escritos.** São lidos com a lupa na escala do manômetro e na da seringa.
-- **O volume é lido na borda da borracha que toca o ar,** a da esquerda. A outra borda dá alguns mililitros a mais.
+- **Nem a pressão nem o volume aparecem escritos.** São lidos na vista ampliada, sobre a escala do manômetro e a da seringa.
+- **O volume é lido no lábio da borracha que toca o ar,** o da esquerda. O outro lábio dá alguns mililitros a mais.
+- **A pressão é lida com o olho de frente.** O ponteiro fica afastado da escala, então, visto de lado, parece marcar 1 ou 2 kPa a mais ou a menos (erro de paralaxe). O olho que fica sobre o manômetro pode ser arrastado: está de frente quando o ponteiro cobre seu reflexo no espelho. Se a leitura torta for anotada, o caderno manda olhar o reflexo.
+- **O êmbolo recua um pouco ao ser solto.** Com a torneira fechada, o ar comprimido o empurra para trás alguns décimos de mililitro. É preciso passar um pouco do traço, como em uma seringa de verdade.
 - **O ponteiro passa do ponto se o êmbolo se mover rápido.** Ao empurrar rápido, o ar esquenta um pouco e a pressão sobe demais; ao puxar rápido, esfria. Em uns 4 segundos volta à temperatura da sala e o ponteiro para. Na primeira vez, um aviso explica isso. É a razão de a lei exigir temperatura constante, e pode ser comentado em aula.
 - **Cada número de montagem é sempre o mesmo dia de laboratório:** a pressão atmosférica (a habitual em Madri, de 93 a 96 kPa, por causa da altitude; ao nível do mar seria de uns 101 kPa, 1 atm) e a temperatura da sala. Ao abrir a prática sai uma montagem ao acaso; é possível escolher outra no menu ou com “Outra ao acaso”.
 - **No nível guiado** aceita-se o volume exato e a pressão a menos de meia divisão (1 kPa). Com essas leituras, P · V sai igual em todas as medidas com menos de 3,5 % de diferença.
@@ -58,7 +60,8 @@ Os erros de procedimento não são punidos de forma arbitrária: cada um estraga
 | --- | --- |
 | Medir com a torneira aberta | O ar entra e sai pela torneira: a pressão é sempre a da sala e não muda com o volume. No nível guiado, o simulador não deixa fechar a torneira antes de ler a pressão da sala |
 | Ler sem esperar o ponteiro parar | A leitura sai alta ao empurrar e baixa ao puxar, e P · V não se repete |
-| Ler o volume pela borda errada da borracha | Todos os volumes saem alguns mililitros a mais e P · V cresce com o volume |
+| Ler o volume pelo lábio errado da borracha | Todos os volumes saem alguns mililitros a mais e P · V cresce com o volume |
+| Ler a pressão com o olho de um lado do ponteiro | A leitura sai 1 ou 2 kPa alta ou baixa conforme o lado, e P · V não se repete |
 | Empurrar até passar do fim da escala do manômetro | O tubo se solta, escapa ar e é preciso recomeçar com a mesma montagem |
 | Puxar o êmbolo além do último traço | O êmbolo sai da seringa, entra ar e é preciso recomeçar |
 | Abrir a torneira depois de começar a medir (nível guiado) | Entra ou sai ar, já não é o mesmo gás e é preciso recomeçar |
@@ -66,7 +69,7 @@ Os erros de procedimento não são punidos de forma arbitrária: cada um estraga
 
 ### Distribuir a prática já preparada
 
-O endereço da prática aceita quatro parâmetros, que podem ser combinados e colados no Google Sala de Aula, no Moodle ou no Teams:
+O endereço da prática aceita seis parâmetros, que podem ser combinados e colados no Google Sala de Aula, no Moodle ou no Teams:
 
 | Parâmetro | Efeito | Exemplo |
 | --- | --- | --- |
@@ -74,6 +77,8 @@ O endereço da prática aceita quatro parâmetros, que podem ser combinados e co
 | `montaje=N` | Começa com a montagem N (de 1 a 12) | …/practica-boyle/?nivel=libre&montaje=7 |
 | `jeringa=20` | No nível livre, começa com a seringa de 20 mL | …/practica-boyle/?nivel=libre&jeringa=20 |
 | `manometro=relativo` | No nível livre, começa com o manômetro relativo e o barômetro | …/practica-boyle/?nivel=libre&manometro=relativo |
+| `curso=bach` | Soma a incerteza do aparelho (classe 0,6) à de leitura: ± 1,6 kPa em vez de ± 1 kPa | …/practica-boyle/?curso=bach |
+| `fijo=1` | Junto com `montaje`, não deixa mudar o nível, a etapa nem a montagem. É o que faz «Copiar link para a aula», no menu da engrenagem | …/practica-boyle/?nivel=libre&montaje=7&fijo=1 |
 
 ## Chave das montagens
 
@@ -94,7 +99,7 @@ Para corrigir. Se a torneira for fechada com V₀ mL de ar à pressão da sala, 
 | 11 | 96,0 | 23 | 3840 | 192,0 | 128,0 | 85,3 | 64,0 |
 | 12 | 93,9 | 22 | 3756 | 187,8 | 125,2 | 83,5 | 62,6 |
 
-Com o manômetro de ponteiro, a pressão é lida a 1 kPa no máximo, então o razoável é aceitar P · V com 3 ou 4 % de diferença em relação à chave. Com a seringa de 20 mL o roteiro pede para fechar em 15 mL, então P · V vale P<sub>atm</sub> · 15. Se um aluno fechar a torneira em outro volume, seu P · V é P<sub>atm</sub> vezes esse volume. Com o manômetro relativo, a leitura mais a pressão do barômetro (passada de hPa para kPa) tem que dar os valores da tabela.
+Com o manômetro de ponteiro, a pressão é lida a 1 kPa no máximo, então o razoável é aceitar P · V com 3 ou 4 % de diferença em relação à chave. Com a seringa de 20 mL o roteiro pede para fechar em 15 mL, então P · V vale P<sub>atm</sub> · 15. Se um aluno fechar a torneira em outro volume, seu P · V é P<sub>atm</sub> vezes esse volume. Com o manômetro relativo, a leitura mais a pressão do barômetro tem que dar os valores da tabela.
 
 ## Uso em cada série
 
@@ -157,7 +162,7 @@ Cada montagem tem seu próprio P · V, e no nível livre os alunos escolhem os v
 ## Simplificações que convém conhecer
 
 1. **Sem volume morto.** O ar do tubo e do manômetro não conta: todo o ar preso está na seringa. Em uma seringa real, o ar do tubo faz P · V sair um pouco diferente do esperado.
-2. **Sem vazamentos nem atrito.** A borracha do êmbolo veda perfeitamente e o êmbolo fica onde é deixado, mesmo que a pressão de dentro seja muito diferente da de fora.
+2. **Sem vazamentos.** A borracha do êmbolo veda perfeitamente. O atrito da borracha só aparece no fato de o êmbolo, ao ser solto, recuar alguns décimos de mililitro e ficar ali, mesmo que a pressão de dentro seja muito diferente da de fora.
 3. **Gás ideal.** O ar cumpre a lei exatamente em toda a faixa de pressões da prática, como acontece na realidade com aproximação muito boa.
 4. **Aquecimento suavizado.** Ao mover o êmbolo rápido o ar esquenta ou esfria só uma fração do que faria sem troca de calor, e volta à temperatura da sala em uns 4 segundos.
 5. **Escalas perfeitas.** O manômetro não tem erro de zero nem histerese, e o ponteiro não tem folga.

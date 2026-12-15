@@ -24,8 +24,8 @@ The practical is done in the simulated lab at [simulaciencia.es/en/simulations/p
 
 - 60 mL syringe (each mark is 1 mL) or 20 mL syringe (each mark is 0.5 mL).
 - Absolute pressure gauge, 0 to 200 kPa (each mark is 2 kPa). If your teacher tells you to, a gauge (relative) pressure gauge, −100 to 100 kPa, with a barometer on the wall.
-- Three-way valve. The lever points to the outlet it closes: **pointing up**, the syringe is open to the room air; **pointing down**, the air in the syringe is trapped.
-- Magnifier to read the scales.
+- Three-way valve. It turns when pressed: **open**, the syringe is connected to the room air; **closed**, the air in the syringe is trapped.
+- Magnified view to read the scales, and a digital barometer on the wall that gives the room pressure.
 - The set-up number your teacher gives you.
 
 ## Before you start
@@ -45,15 +45,15 @@ Answer these before measuring.
 ## Method
 
 1. Choose your set-up number, the syringe and the pressure gauge you have been given in the panel.
-2. With the valve **open**, move the edge of the rubber touching the air (the left-hand one) to **40 mL**. If you are using the 20 mL syringe, move it to **15 mL**.
-3. Take the magnifier to the needle, read the pressure and write it in measurement 1. As the valve is open, the air in the syringe is connected to the room air and has the same pressure: this is the room pressure. If you are using the relative gauge, also write down what the barometer on the wall shows.
-4. Close the valve (lever pointing down). Do not open it again from now on.
-5. Push the plunger in **slowly** to a different volume. Wait for the needle to stop, read the volume and the pressure with the magnifier and write them down.
+2. With the valve **open**, move the lip of the rubber touching the air (the left-hand one) to **40 mL**. If you are using the 20 mL syringe, move it to **15 mL**.
+3. Put the magnified view on the gauge and move the eye until the needle hides its reflection in the mirror. Read the pressure and write it in measurement 1. As the valve is open, the air in the syringe is connected to the room air and has the same pressure: this is the room pressure. If you are using the relative gauge, also write down what the barometer on the wall shows.
+4. Close the valve. Do not open it again from now on.
+5. Push the plunger in **slowly** to a different volume. When you let go it springs back a little: go a few tenths past. Wait for the needle to stop, read the volume and the pressure in the magnified view, with the eye straight in front, and write them down.
 6. Repeat step 5 until you have at least four measurements pushing the plunger in and two pulling it out, above the starting volume. Do not push so far that the needle goes past the end of the scale, or pull beyond the last mark on the syringe.
 
 ## Results table
 
-**Barometer pressure** (relative gauge only): ……………… hPa = ……………… kPa
+**Barometer pressure** (relative gauge only): ……………… kPa
 
 | Measurement | Volume V (mL) | Pressure shown by the gauge (kPa) | Absolute pressure P (kPa) | P · V (kPa·mL) | 1/V (L⁻¹) |
 | --- | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ Answer these before measuring.
 | 6 |  |  |  |  |  |
 | 7 |  |  |  |  |  |
 
-With the absolute gauge, the absolute pressure is what it shows. With the relative gauge, add the barometer reading in kPa (1 kPa = 10 hPa). For 1/V in L⁻¹, divide 1000 by the volume in mL.
+With the absolute gauge, the absolute pressure is what it shows. With the relative gauge, add the barometer reading. For 1/V in L⁻¹, divide 1000 by the volume in mL.
 
 ## Calculations
 

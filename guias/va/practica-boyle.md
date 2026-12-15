@@ -18,9 +18,9 @@ Pràctica de laboratori simulada en què l’alumnat tanca aire en una xeringa a
 
 ## Com funciona la pràctica
 
-A la taula hi ha un manòmetre d’agulla, una clau de tres vies, una xeringa ajaguda i una lupa. El mànec de l’èmbol i la lupa s’arrosseguen amb el ratolí o amb el dit, i la palanca de la clau es prem. Al mòbil, uns botons sota la taula obren i tanquen la clau i mouen l’èmbol.
+Al banc hi ha un manòmetre d’agulla amb una banda de mirall sota l’escala, una clau de tres vies, una xeringa ajaguda sobre un carril, un baròmetre digital a la paret i una vista ampliada 5x. L’èmbol s’arrossega amb el ratolí o amb el dit i la clau gira en prémer-la. En tocar la xeringa o el manòmetre, la vista ampliada passa a aquell instrument. Al mòbil, el banc es veu per parts i uns botons obren i tanquen la clau, mouen l’èmbol i canvien la vista.
 
-La clau té tres sortides: el manòmetre, la xeringa i l’aire de la sala. La palanca apunta a la sortida que tanca. **Cap amunt**, tot és obert a l’aire i la pressió és la de la sala. **Cap avall**, l’aire de la xeringa queda tancat amb el manòmetre i, des d’aquell moment, sempre és el mateix aire.
+Amb la clau **oberta**, la xeringa i el manòmetre estan units a l’aire de la sala i la pressió és la que marca el baròmetre. Amb la clau **tancada**, l’aire de la xeringa queda tancat amb el manòmetre i, des d’aquell moment, sempre és el mateix aire.
 
 ### Dos nivells
 
@@ -29,7 +29,7 @@ La clau té tres sortides: el manòmetre, la xeringa i l’aire de la sala. La p
 | Guiada (pas a pas) | Seguix nou passos numerats i apunta set mesures en un quadern de laboratori a la pantalla (40, 35, 30, 25, 20, 50 i 60 mL). Veu els seus punts a les gràfiques P–V i P–1/V, prediu la pressió amb 45 mL i respon una pregunta de partícules | Cada lectura i cada càlcul en apuntar-lo, la predicció i la resposta. Sempre fa servir la xeringa de 60 mL i el manòmetre absolut |
 | Lliure (amb guió) | Seguix el guió de l’alumnat, tria la xeringa i el manòmetre, decidix on tanca la clau i a quins volums mesura, i fa els càlculs i les gràfiques al full | Res. Només posa els instruments i el número del muntatge. Corregix el professorat amb la clau d’esta guia |
 
-Els nou passos del nivell guiat són: posar l’èmbol a 40 mL amb la clau oberta; llegir la pressió de la sala; tancar la clau; empènyer fins a 35, 30, 25 i 20 mL i llegir; estirar fins a 50 i 60 mL i llegir; calcular P · V a cada mesura; mirar la gràfica P davant 1/V; predir la pressió amb 45 mL i comprovar-la, i explicar-ho amb partícules.
+Els nou passos del nivell guiat són: posar l’èmbol a 40 mL amb la clau oberta; llegir la pressió de la sala; tancar la clau; empènyer fins a 35, 30, 25 i 20 mL i llegir; estirar fins a 50 i 60 mL i llegir; calcular P · V a cada mesura; dibuixar la gràfica P davant 1/V i traçar la recta; predir la pressió amb 45 mL i comprovar-la, i explicar-ho amb partícules.
 
 ### Instruments del nivell lliure
 
@@ -40,12 +40,14 @@ Els nou passos del nivell guiat són: posar l’èmbol a 40 mL amb la clau obert
 | Manòmetre absolut | De 0 a 200 kPa | 2 kPa |
 | Manòmetre relatiu, amb baròmetre de paret | De −100 a 100 kPa | 2 kPa |
 
-El manòmetre relatiu marca quant passa la pressió de l’aire de l’atmosfèrica (o quant li falta, amb nombres negatius), com el de les rodes d’una bici. Per tenir la pressió absoluta cal sumar-hi la que marca el baròmetre de la paret, que és en hPa.
+El manòmetre relatiu marca quant passa la pressió de l’aire de l’atmosfèrica (o quant li falta, amb nombres negatius), com el de les rodes d’una bici. Per tenir la pressió absoluta cal sumar-hi la que marca el baròmetre de la paret.
 
 ### El que cal saber de la mesura
 
-- **Ni la pressió ni el volum no aparixen escrits.** Es llegixen amb la lupa a l’escala del manòmetre i a la de la xeringa.
-- **El volum es llegix a la vora de la goma que toca l’aire,** la de l’esquerra. L’altra vora dona uns mil·lilitres de més.
+- **Ni la pressió ni el volum no aparixen escrits.** Es lligen a la vista ampliada, sobre l’escala del manòmetre i la de la xeringa.
+- **El volum es llig al llavi de la goma que toca l’aire,** el de l’esquerra. L’altre llavi dona uns mil·lilitres de més.
+- **La pressió es llig amb l’ull de front.** L’agulla està separada de l’escala, així que des d’un costat sembla que marca 1 o 2 kPa de més o de menys (error de paral·laxi). L’ull que hi ha sobre el manòmetre s’arrossega: és de front quan l’agulla tapa el seu reflex a l’espill. Si s’apunta la lectura torta, el quadern mana mirar el reflex.
+- **L’èmbol recula un poc en deixar-lo anar.** Amb la clau tancada, l’aire comprimit l’espenta arrere unes dècimes de mil·lilitre. Cal passar-se un poc de la ratlla, com en una xeringa real.
 - **L’agulla es passa si l’èmbol es mou de pressa.** En empènyer ràpid, l’aire s’escalfa una mica i la pressió puja de més; en estirar ràpid, es refreda. En uns 4 segons torna a la temperatura de la sala i l’agulla s’atura. La primera vegada, un avís ho explica. És la raó que la llei demani temperatura constant, i es pot comentar a classe.
 - **Cada número de muntatge és sempre el mateix dia de laboratori:** la pressió atmosfèrica (l’habitual a Madrid, de 93 a 96 kPa, per l’altitud; al nivell del mar seria d’uns 101 kPa, 1 atm) i la temperatura de la sala. En obrir la pràctica surt un muntatge a l’atzar; se’n pot triar un altre al desplegable o amb «Un altre a l’atzar».
 - **Al nivell guiat** es dona per bo el volum exacte i la pressió a menys de mitja divisió (1 kPa). Amb estes lectures, P · V surt igual a totes les mesures amb menys d’un 3,5 % de diferència.
@@ -58,7 +60,8 @@ Els errors de procediment no es castiguen de manera arbitrària: cadascun espatl
 | --- | --- |
 | Mesurar amb la clau oberta | L’aire entra i surt per la clau: la pressió és sempre la de la sala i no canvia amb el volum. Al nivell guiat, la simulació no deixa tancar la clau abans de llegir la pressió de la sala |
 | Llegir sense esperar que l’agulla s’ature | La lectura surt alta en empènyer i baixa en estirar, i P · V no es repetix |
-| Llegir el volum per la vora equivocada de la goma | Tots els volums surten uns mil·lilitres de més i P · V creix amb el volum |
+| Llegir el volum pel llavi equivocat de la goma | Tots els volums ixen uns mil·lilitres de més i P · V creix amb el volum |
+| Llegir la pressió amb l’ull a un costat de l’agulla | La lectura ix 1 o 2 kPa alta o baixa segons el costat, i P · V no es repetix |
 | Empènyer fins a passar del final de l’escala del manòmetre | El tub es deixa anar, s’escapa aire i cal començar de nou amb el mateix muntatge |
 | Estirar l’èmbol més enllà de l’última ratlla | L’èmbol surt de la xeringa, hi entra aire i cal començar de nou |
 | Obrir la clau després de començar a mesurar (nivell guiat) | Entra o surt aire, ja no és el mateix gas i cal començar de nou |
@@ -66,7 +69,7 @@ Els errors de procediment no es castiguen de manera arbitrària: cadascun espatl
 
 ### Repartir la pràctica ja preparada
 
-L’adreça de la pràctica admet quatre paràmetres, que es poden combinar i enganxar a Classroom, Moodle o Teams:
+L’adreça de la pràctica admet sis paràmetres, que es poden combinar i enganxar a Classroom, Moodle o Teams:
 
 | Paràmetre | Efecte | Exemple |
 | --- | --- | --- |
@@ -74,6 +77,8 @@ L’adreça de la pràctica admet quatre paràmetres, que es poden combinar i en
 | `montaje=N` | Comença amb el muntatge N (d’1 a 12) | …/practica-boyle/?nivel=libre&montaje=7 |
 | `jeringa=20` | Al nivell lliure, comença amb la xeringa de 20 mL | …/practica-boyle/?nivel=libre&jeringa=20 |
 | `manometro=relativo` | Al nivell lliure, comença amb el manòmetre relatiu i el baròmetre | …/practica-boyle/?nivel=libre&manometro=relativo |
+| `curso=bach` | Afig la incertesa de l’aparell (classe 0,6) a la de lectura: ± 1,6 kPa en lloc de ± 1 kPa | …/practica-boyle/?curso=bach |
+| `fijo=1` | Juntament amb `montaje`, no deixa canviar el nivell, el curs ni el muntatge. És el que fa «Copiar l’enllaç per a classe», al menú de l’engranatge | …/practica-boyle/?nivel=libre&montaje=7&fijo=1 |
 
 ## Clau dels muntatges
 
@@ -94,7 +99,7 @@ Per corregir. Si es tanca la clau amb V₀ mL d’aire a la pressió de la sala,
 | 11 | 96,0 | 23 | 3840 | 192,0 | 128,0 | 85,3 | 64,0 |
 | 12 | 93,9 | 22 | 3756 | 187,8 | 125,2 | 83,5 | 62,6 |
 
-Amb el manòmetre d’agulla, la pressió es llegix a 1 kPa com a molt, així que el raonable és acceptar P · V amb un 3 o 4 % de diferència respecte de la clau. Amb la xeringa de 20 mL el guió demana tancar a 15 mL, així que P · V val P<sub>atm</sub> × 15. Si un alumne tanca la clau en un altre volum, el seu P · V és P<sub>atm</sub> per este volum. Amb el manòmetre relatiu, la lectura més la pressió del baròmetre (passada d’hPa a kPa) ha de donar els valors de la taula.
+Amb el manòmetre d’agulla, la pressió es llegix a 1 kPa com a molt, així que el raonable és acceptar P · V amb un 3 o 4 % de diferència respecte de la clau. Amb la xeringa de 20 mL el guió demana tancar a 15 mL, així que P · V val P<sub>atm</sub> · 15. Si un alumne tanca la clau en un altre volum, el seu P · V és P<sub>atm</sub> per este volum. Amb el manòmetre relatiu, la lectura més la pressió del baròmetre ha de donar els valors de la taula.
 
 ## Ús a cada curs
 
@@ -165,7 +170,7 @@ Cada muntatge té el seu propi P · V, i al nivell lliure l’alumnat tria els v
 ## Simplificacions que convé conèixer
 
 1. **Sense volum mort.** L’aire del tub i del manòmetre no compta: tot l’aire tancat és a la xeringa. En una xeringa real, l’aire del tub fa que P · V sorte una mica diferent de l’esperat.
-2. **Sense fuites ni fregament.** La goma de l’èmbol tanca perfectament i l’èmbol es queda on es deixa, encara que la pressió de dins siga molt diferent de la de fora.
+2. **Sense fuites.** La goma de l’èmbol tanca perfectament. El fregament de la goma només es nota en el fet que l’èmbol, en deixar-lo anar, recula unes dècimes de mil·lilitre i s’hi queda, encara que la pressió de dins siga molt diferent de la de fora.
 3. **Gas ideal.** L’aire complix la llei exactament en tot l’interval de pressions de la pràctica, com passa en la realitat amb molt bona aproximació.
 4. **Escalfament suavitzat.** En moure l’èmbol de pressa l’aire s’escalfa o es refreda només una fracció del que ho faria sense intercanvi de calor, i torna a la temperatura de la sala en uns 4 segons.
 5. **Escales perfectes.** El manòmetre no té error de zero ni histèresi, i l’agulla no té joc.

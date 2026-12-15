@@ -24,8 +24,8 @@ Praktika [simulaciencia.es/eu/simulazioak/practica-boyle](https://simulaciencia.
 
 - 60 mL-ko xiringa (marra bakoitzak 1 mL balio du) edo 20 mL-ko xiringa (marra bakoitzak 0,5 mL balio du).
 - Manometro absolutua, 0tik 200 kPa-ra (marra bakoitzak 2 kPa balio du). Zure irakasleak hala esaten badizu, manometro erlatiboa, −100etik 100 kPa-ra, horman barometro batekin.
-- Hiru bideko giltza. Palankak ixten duen irteerara seinalatzen du: **gorantz**, xiringa gelako airera irekita dago; **beherantz**, xiringako airea itxita geratzen da.
-- Lupa, eskalak irakurtzeko.
+- Hiru bideko giltza. Sakatzean biratzen da: **irekita**, xiringa gelako airearekin lotuta dago; **itxita**, xiringako airea itxita geratzen da.
+- Ikuspegi handitua, eskalak irakurtzeko, eta barometro digitala horman, gelako presioa ematen duena.
 - Zure irakasleak adierazten dizun muntaiaren zenbakia.
 
 ## Hasi aurretik
@@ -45,15 +45,15 @@ Erantzun neurtu aurretik.
 ## Prozedura
 
 1. Aukeratu panelean zure muntaiaren zenbakia, eta adierazten dizkizuten xiringa eta manometroa.
-2. Giltza **irekita** dagoela, eraman airea ukitzen duen gomaren ertza (ezkerrekoa) **40 mL**-ra. 20 mL-ko xiringa erabiltzen baduzu, eraman **15 mL**-ra.
-3. Eraman lupa orratzera, irakurri presioa eta idatzi 1. neurketan. Giltza irekita dagoenez, xiringako airea gelako airearekin lotuta dago eta presio bera du: gelako presioa da. Manometro erlatiboa erabiltzen baduzu, idatzi hormako barometroak markatzen duena ere.
-4. Itxi giltza (palanka beherantz). Hemendik aurrera, ez ireki berriro.
-5. Bultzatu enboloa **poliki** beste bolumen bateraino. Itxaron orratza gelditu arte, irakurri lupaz bolumena eta presioa eta idatzi.
+2. Giltza **irekita** dagoela, eraman airea ukitzen duen gomaren ezpaina (ezkerrekoa) **40 mL**-ra. 20 mL-ko xiringa erabiltzen baduzu, eraman **15 mL**-ra.
+3. Jarri ikuspegi handitua manometroan eta mugitu begia orratzak ispiluko bere isla estali arte. Irakurri presioa eta idatzi 1. neurketan. Giltza irekita dagoenez, xiringako airea gelako airearekin lotuta dago eta presio bera du: gelako presioa da. Manometro erlatiboa erabiltzen baduzu, idatzi hormako barometroak markatzen duena ere.
+4. Itxi giltza. Hemendik aurrera, ez ireki berriro.
+5. Bultzatu enboloa **poliki** beste bolumen bateraino. Askatzean pixka bat atzera egiten du: pasatu hamarren batzuk. Itxaron orratza gelditu arte, irakurri bolumena eta presioa ikuspegi handituan, begia aurrez aurre dagoela, eta idatzi.
 6. Errepikatu 5. urratsa gutxienez lau neurketa enboloa bultzatuz eta bi tiratuz izan arte, hasierako bolumenaren gainetik. Ez bultzatu hainbeste orratzak eskalaren amaiera gainditzeko moduan, eta ez tiratu xiringaren azken marratik harago.
 
 ## Datu-taula
 
-**Barometroaren presioa** (manometro erlatiboarekin bakarrik): ……………… hPa = ……………… kPa
+**Barometroaren presioa** (manometro erlatiboarekin bakarrik): ……………… kPa
 
 | Neurketa | Bolumena V (mL) | Manometroak markatzen duen presioa (kPa) | Presio absolutua P (kPa) | P · V (kPa·mL) | 1/V (L⁻¹) |
 | --- | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ Erantzun neurtu aurretik.
 | 6 |  |  |  |  |  |
 | 7 |  |  |  |  |  |
 
-Manometro absolutuarekin, presio absolutua markatzen duena da. Erlatiboarekin, gehitu barometroarena kPa-tan (1 kPa = 10 hPa). 1/V L⁻¹-etan lortzeko, zatitu 1000 bolumenaz (mL-tan).
+Manometro absolutuarekin, presio absolutua markatzen duena da. Erlatiboarekin, gehitu barometroarena. 1/V L⁻¹-etan lortzeko, zatitu 1000 bolumenaz (mL-tan).
 
 ## Kalkuluak
 
