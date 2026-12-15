@@ -1,6 +1,7 @@
-// Portada «Puertas vivas»: lema, las tres puertas animadas (Simulaciones, Prácticas
-// y Formulación), el buscador común, «Por temas» y «Por cursos» con el recuento de
-// cada familia, y «Pensado para el aula».
+// Portada: «SimulaCiencia» con el lema a boli y el buscador, las tres puertas que se
+// pueden tocar (Simulaciones, Prácticas virtuales y Entrenador de formulación; ver
+// components/doors.js), los temas y los cursos con el recuento de cada familia, y
+// «Pensado para el aula».
 //
 // Temas: cada tarjeta es un enlace a la página del tema (/temas/…); en el ordenador
 // y la tableta lleva además un botón pequeño, «Ver aquí», que despliega sus recursos
@@ -16,13 +17,15 @@ import { thumbSvgMarkup } from '../components/thumbs.js';
 import { footerMarkup } from '../components/footer.js';
 import { siteHeaderMarkup } from '../components/site-header.js';
 import { bottomBarMarkup } from '../components/bottom-bar.js';
-import { doorsMarkup, startDoors } from '../components/doors.js';
+import { heroMarkup, doorsMarkup, startDoors } from '../components/doors.js';
 import { familyChips, resourceRow } from '../components/family-ui.js';
 import { FAMILIES, FAMILY_IDS, resourcesIn, byFamily, topicResources, courseResources, familyOf } from '../data/families.js';
 import { saveCatalogPlace, takeCatalogPlace } from '../catalog-place.js';
 import { getLang, L } from '../i18n.js';
 
 const TEXT_LINK = 'inline-flex min-h-11 items-center gap-1 rounded-md px-1 text-base font-bold text-[#0369a1] underline-offset-4 hover:underline';
+// Ancho de la portada: el de las puertas (1240 px), no el del resto de la web.
+const WIDE = 'mx-auto max-w-[1240px] px-[14px] min-[861px]:px-6';
 const H2 = 'font-display text-[1.75rem] font-bold text-[#0f172a] sm:text-[2rem]';
 
 // Cursos que abarca una lista de recursos: «2.º ESO – 4.º ESO».
@@ -147,7 +150,7 @@ function renewedNoticeMarkup(lang) {
   const close = L('Cerrar aviso', 'Close notice', 'Tanca l’avís', 'Itxi oharra', 'Pechar aviso', 'Tanca l’avís', 'Fechar aviso');
   return `
       <div id="aviso-renovadas" data-print-hide class="border-b border-[#bae6fd] bg-[#f0f9ff]">
-        <div class="mx-auto flex max-w-6xl items-center gap-2 px-4 py-1">
+        <div class="${WIDE} flex items-center gap-2 py-1">
           <i data-lucide="sparkles" class="h-5 w-5 shrink-0 text-[#0369a1]"></i>
           <p class="flex-1 text-[0.95rem] text-[#0f172a]">${text} <a href="${pagePath('news', lang)}" data-route class="whitespace-nowrap font-bold text-[#0369a1] underline underline-offset-4 hover:text-[#075985]">${more}</a></p>
           <button type="button" id="cerrar-renovadas" class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-[#475569] hover:bg-[#e0f2fe] hover:text-[#0f172a]" aria-label="${close}"><i data-lucide="x" class="h-5 w-5"></i></button>
@@ -224,43 +227,22 @@ export function renderCatalog(root) {
 
   root.innerHTML = `
   <div class="min-h-screen">
-    ${siteHeaderMarkup()}
+    ${siteHeaderMarkup({ brand: false, wide: true })}
 
     <main>
       ${renewedNoticeMarkup(lang)}
-      <section class="paper border-b border-[#e2e8f0]">
-        <div class="mx-auto max-w-6xl px-4 py-6 sm:py-9 md:py-11">
-          <h1 class="text-center text-[2.15rem] font-extrabold leading-[1.04] text-balance text-[#0f172a] sm:text-5xl md:text-[3.375rem] xl:whitespace-nowrap">${L(
-            'La física y la química, <span class="text-[#0369a1]">para ver lo invisible.</span>',
-            'Physics and chemistry, <span class="text-[#0369a1]">made visible.</span>',
-            'La física i la química, <span class="text-[#0369a1]">per veure l’invisible.</span>',
-            'Fisika eta kimika, <span class="text-[#0369a1]">ikusezina ikusteko.</span>',
-            'A física e a química, <span class="text-[#0369a1]">para ver o invisible.</span>', 'La física i la química, <span class="text-[#0369a1]">per veure l’invisible.</span>', 'A física e a química, <span class="text-[#0369a1]">para ver o invisível.</span>',
-          )}</h1>
+      <div class="pv">
+        <div class="pv-w">
+          ${heroMarkup({ lang, courses })}
+          ${doorsMarkup({ lang })}
         </div>
-      </section>
+      </div>
 
-      <div id="catalogo" class="mx-auto max-w-6xl px-4 pb-12 pt-4 sm:pt-8">
-        <h2 class="sr-only">${L('Tres maneras de aprender', 'Three ways to learn')}</h2>
-        ${doorsMarkup({ nSim: counts.sim, nLab: counts.lab, nFor: counts.for, lang })}
-
-        <div data-print-hide class="relative mt-5 sm:mt-7" id="buscar">
-          <label for="search" class="sr-only">${L('Buscar', 'Search', 'Cerca', 'Bilatu', 'Buscar', 'Cerca', 'Buscar')}</label>
-          <i data-lucide="search" class="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-[#64748b]"></i>
-          <input
-            id="search"
-            name="q"
-            type="search"
-            placeholder="${L('Buscar en simulaciones, prácticas y entrenadores…', 'Search simulations, practicals and trainers…')}"
-            autocomplete="off"
-            class="min-h-[3.25rem] w-full rounded-xl border border-[#cbd5e1] bg-white py-3 pl-12 pr-4 text-[1.05rem] text-[#1e293b] placeholder:text-[#64748b] focus:border-[#0369a1] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0369a1]/40"
-          />
-        </div>
-
+      <div id="catalogo" class="${WIDE} pb-12">
         <div id="browse">
           <section class="pt-9 sm:pt-11" aria-labelledby="temas-titulo">
             <div class="flex flex-wrap items-baseline justify-between gap-2">
-              <h2 id="temas-titulo" class="${H2}">${L('Por temas', 'By topic', 'Per temes', 'Gaika', 'Por temas', 'Per temes', 'Por temas')}</h2>
+              <h2 id="temas-titulo" class="${H2}">${L('O entra por un tema', 'Or start from a topic')}</h2>
               <p class="text-[0.95rem] text-[#64748b] max-sm:hidden">${L('Pulsa un tema para abrir su página, o «Ver aquí» para echar un vistazo')}</p>
             </div>
             <div id="temas" class="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4 lg:gap-[1.125rem]">
@@ -295,7 +277,7 @@ export function renderCatalog(root) {
       </div>
 
       <section data-print-hide class="bg-[#0f172a]" aria-labelledby="aula-titulo">
-        <div class="mx-auto max-w-6xl px-4 py-14">
+        <div class="${WIDE} py-14">
           <h2 id="aula-titulo" class="text-center text-3xl font-bold text-white">${L('Simulaciones de física y química para el aula', 'Physics and chemistry simulations for the classroom', 'Simulacions de física i química per a l’aula', 'Fisika eta kimikako simulazioak ikasgelarako', 'Simulacións de física e química para a aula', 'Simulacions de física i química per a l’aula', 'Simuladores de física e química para a sala de aula')}</h2>
           <div class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">${features}</div>
         </div>
@@ -312,7 +294,7 @@ export function renderCatalog(root) {
     root.querySelector('#aviso-renovadas')?.remove();
   });
 
-  const stopDoors = startDoors(root.querySelector('.doors'));
+  const stopDoors = startDoors(root.querySelector('.pv'));
 
   const browse = root.querySelector('#browse');
   const all = root.querySelector('#all');
@@ -320,8 +302,6 @@ export function renderCatalog(root) {
   const empty = root.querySelector('#empty');
   const count = root.querySelector('#count');
   const search = root.querySelector('#search');
-  // En el móvil la frase larga no cabe en la caja.
-  if (matchMedia('(max-width: 480px)').matches) search.placeholder = L('Buscar en todo el catálogo…', 'Search the whole catalogue…');
 
   let term = '';
   let showAll = false;
@@ -331,6 +311,8 @@ export function renderCatalog(root) {
   function apply() {
     const list = showAll || Boolean(term);
     browse.classList.toggle('hidden', list);
+    // Al buscar, las puertas se apartan: los resultados quedan justo bajo el buscador.
+    root.querySelector('.pv .doors').hidden = Boolean(term);
     all.classList.toggle('hidden', !list);
     let visible = 0;
     grid.querySelectorAll('[data-sim-id]').forEach((el) => {

@@ -70,7 +70,7 @@ function familyBlocks(groups, lang) {
     lab: () => `
       <section id="familia-lab" class="lab-band scroll-mt-28" aria-labelledby="t-lab">
         <div class="mx-auto max-w-6xl px-4 pb-10 pt-10">
-          <p class="flex items-center gap-2 text-[0.95rem] font-extrabold uppercase tracking-[0.1em] text-[#7c2d4f]">${L('Laboratorio virtual')}</p>
+          <p class="flex items-center gap-2 text-[0.95rem] font-extrabold uppercase tracking-[0.1em] text-[#0369a1]">${L('Laboratorio virtual')}</p>
           ${title('lab', 'mt-1 text-[#0f172a]')}
           <div class="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">${groups.lab.map((p) => labCard(p, lang)).join('')}</div>
         </div>

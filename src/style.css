@@ -264,7 +264,7 @@ main[tabindex='-1']:focus,
   height: 2.5rem;
 }
 
-/* ===== Familias: Simulaciones (azul), Prácticas (ciruela) y Formulación (índigo) ===== */
+/* ===== Familias: Simulaciones, Prácticas virtuales y Entrenador de formulación, en la gama de azules ===== */
 /* Fredoka: la letra de los entrenadores de formulación (puerta, tarjetas y /formulacion/). */
 @font-face {
   font-family: 'Fredoka';
@@ -275,17 +275,6 @@ main[tabindex='-1']:focus,
 .font-fredoka {
   font-family: 'Fredoka', var(--font-sans);
 }
-
-/* Puertas de la portada */
-.door-sim .door-tag { background: rgba(3, 105, 161, 0.1); color: #0369a1; }
-.door-sim .door-button { background: #0369a1; }
-.door-sim .door-button:hover { background: #075985; }
-.door-lab .door-tag { background: rgba(255, 255, 255, 0.88); color: #7c2d4f; }
-.door-lab .door-button { background: #7c2d4f; }
-.door-lab .door-button:hover { background: #65213f; }
-.door-for .door-tag { background: rgba(255, 255, 255, 0.13); color: #fff; font-family: 'Fredoka', var(--font-sans); font-weight: 500; }
-.door-for .door-button { background: #2a2470; box-shadow: 0 3px 0 #120f3a; font-family: 'Fredoka', var(--font-sans); font-weight: 600; letter-spacing: 0.01em; }
-.door-for .door-button:hover { background: #352e8a; }
 
 /* Despliegue de un tema en la portada: pico que señala su tarjeta */
 .tema-pico {
@@ -323,13 +312,13 @@ main[tabindex='-1']:focus,
   opacity: 0.8;
 }
 
-/* Formulación: el índigo de los entrenadores, con un cielo de puntos */
+/* Entrenador de formulación: azul oscuro con un cielo de puntos */
 .for-band {
-  background-color: #191b4a;
+  background-color: #0a3d5c;
   background-image:
-    radial-gradient(circle at 12% 22%, rgba(185, 189, 232, 0.5) 0 1px, transparent 1.6px),
-    radial-gradient(circle at 74% 14%, rgba(185, 189, 232, 0.45) 0 1px, transparent 1.6px),
-    radial-gradient(circle at 46% 70%, rgba(185, 189, 232, 0.35) 0 1px, transparent 1.6px),
-    radial-gradient(120% 90% at 30% 0%, #2a2470, #191b4a);
+    radial-gradient(circle at 12% 22%, rgba(186, 230, 253, 0.5) 0 1px, transparent 1.6px),
+    radial-gradient(circle at 74% 14%, rgba(186, 230, 253, 0.45) 0 1px, transparent 1.6px),
+    radial-gradient(circle at 46% 70%, rgba(186, 230, 253, 0.35) 0 1px, transparent 1.6px),
+    radial-gradient(120% 90% at 30% 0%, #0369a1, #0a3d5c);
   background-size: 220px 160px, 260px 190px, 180px 150px, 100% 100%;
 }

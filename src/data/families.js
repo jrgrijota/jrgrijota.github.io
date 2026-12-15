@@ -1,12 +1,15 @@
 // Las tres familias de recursos de SimulaCiencia y los entrenadores de formulación.
 //
-//   Simulaciones (azul)    «ver lo invisible»               /simulaciones/
-//   Prácticas (ciruela)    «medir como en el laboratorio»   /practicas/
-//   Formulación (índigo)   «formular hasta dominarlo»       /formulacion/
+//   Simulaciones                «probar qué pasa si…»            /simulaciones/
+//   Prácticas virtuales         «medir como en el laboratorio»   /practicas/
+//   Entrenador de formulación   «practica todo lo que quieras»   /formulacion/
+//
+// Las tres van en la gama de azules de la web (oscuro, medio y claro). `short` es
+// el nombre que cabe en la barra de abajo del móvil.
 //
 // Las simulaciones y las prácticas están en src/data/simulations.js (una práctica
 // lleva kind: 'practica'). Los entrenadores viven fuera, en su propio despliegue de
-// GitHub Pages, con su aspecto propio (índigo y Fredoka): la web enseña su ficha y
+// GitHub Pages: la web enseña su ficha y
 // los abre en su dirección. Por ahora solo en español (`langs`).
 import { simulationsIn, isPractical, TOPICS } from './simulations.js';
 import { L } from '../i18n.js';
@@ -15,8 +18,8 @@ export const FAMILY_IDS = ['sim', 'lab', 'for'];
 
 export const FAMILIES = {
   sim: {
-    color: '#0369a1',
-    soft: '#f0f7fc',
+    color: '#0c4a6e',
+    soft: '#eef4f8',
     icon: 'monitor-play',
     page: 'simulaciones',
     name: () => L('Simulaciones', 'Simulations', 'Simulacions', 'Simulazioak', 'Simulacións', 'Simulacions', 'Simuladores'),
@@ -24,20 +27,22 @@ export const FAMILIES = {
     many: () => L('simulaciones', 'simulations', 'simulacions', 'simulazio', 'simulacións', 'simulacions', 'simuladores'),
   },
   lab: {
-    color: '#7c2d4f',
-    soft: '#f8eef3',
+    color: '#0369a1',
+    soft: '#eef6fc',
     icon: 'flask-conical',
     page: 'practicas',
-    name: () => L('Prácticas', 'Practicals', 'Pràctiques', 'Praktikak', 'Prácticas', 'Pràctiques', 'Práticas'),
+    name: () => L('Prácticas virtuales', 'Virtual practicals', 'Pràctiques virtuals', 'Praktika birtualak', 'Prácticas virtuais', 'Pràctiques virtuals', 'Práticas virtuais'),
+    short: () => L('Prácticas', 'Practicals', 'Pràctiques', 'Praktikak', 'Prácticas', 'Pràctiques', 'Práticas'),
     one: () => L('práctica', 'practical', 'pràctica', 'praktika', 'práctica', 'pràctica', 'prática'),
     many: () => L('prácticas', 'practicals', 'pràctiques', 'praktika', 'prácticas', 'pràctiques', 'práticas'),
   },
   for: {
-    color: '#2a2470',
-    soft: '#ecebfa',
+    color: '#0b78b6',
+    soft: '#eaf6fd',
     icon: 'puzzle',
     page: 'formulacion',
-    name: () => L('Formulación', 'Formulation', 'Formulació', 'Formulazioa', 'Formulación', 'Formulació', 'Nomenclatura'),
+    name: () => L('Entrenador de formulación', 'Formulation trainer', 'Entrenador de formulació', 'Formulazio-entrenatzailea', 'Adestrador de formulación', 'Entrenador de formulació', 'Treinador de nomenclatura'),
+    short: () => L('Formulación', 'Formulation', 'Formulació', 'Formulazioa', 'Formulación', 'Formulació', 'Nomenclatura'),
     one: () => L('entrenador', 'trainer', 'entrenador', 'entrenatzaile', 'adestrador', 'entrenador', 'treinador'),
     many: () => L('entrenadores', 'trainers', 'entrenadors', 'entrenatzaile', 'adestradores', 'entrenadors', 'treinadores'),
   },

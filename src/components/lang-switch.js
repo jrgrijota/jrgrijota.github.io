@@ -37,7 +37,7 @@ export function flag(lang) {
 }
 
 const BUTTON =
-  'inline-flex min-h-9 shrink-0 items-center gap-2 rounded-md border border-[#e2e8f0] bg-white px-2.5 py-1.5 text-sm font-medium max-sm:gap-1.5 max-sm:px-2 text-[#1e293b] transition-colors hover:border-[#0369a1] hover:text-[#0369a1] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0369a1]';
+  'inline-flex min-h-11 shrink-0 items-center gap-2 rounded-lg border border-[#cbd5e1] bg-white px-2.5 py-1.5 text-[0.95rem] font-bold max-sm:gap-1.5 max-sm:px-2 text-[#1e293b] transition-colors hover:border-[#0369a1] hover:text-[#0369a1] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0369a1]';
 const ITEM =
   'flex min-h-11 items-center gap-2.5 rounded px-3 py-2 text-sm text-[#1e293b] hover:bg-[#f1f5f9] focus:bg-[#f1f5f9] focus:outline-none';
 

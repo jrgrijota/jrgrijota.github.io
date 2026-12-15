@@ -279,7 +279,7 @@ function relatedMarkup(sim, lang) {
     const note = own.length ? '' : `<p class="mt-1 text-[0.95rem] text-[#64748b]">${L('Del mismo tema no hay; para los mismos cursos:')}</p>`;
     return `
         <section>
-          <h3 class="flex items-center gap-2 text-[0.95rem] font-bold uppercase tracking-wide" style="color:${f === 'for' ? '#4b3fb8' : F.color}"><span aria-hidden="true" class="h-2.5 w-2.5 rounded-[3px]" style="background:${F.color}"></span><a href="${familyPath(F.page, lang)}" data-route class="underline-offset-4 hover:underline">${F.name()}</a></h3>
+          <h3 class="flex items-center gap-2 text-[0.95rem] font-bold uppercase tracking-wide" style="color:${f === 'for' ? '#0369a1' : F.color}"><span aria-hidden="true" class="h-2.5 w-2.5 rounded-[3px]" style="background:${F.color}"></span><a href="${familyPath(F.page, lang)}" data-route class="underline-offset-4 hover:underline">${F.name()}</a></h3>
           ${note}
           <ul class="mt-2.5 grid gap-2">${list.map((r) => `<li>${resourceRow(r, lang, { compact: cols3 })}</li>`).join('')}</ul>
         </section>`;

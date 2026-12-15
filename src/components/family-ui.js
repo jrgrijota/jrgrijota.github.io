@@ -34,7 +34,7 @@ export function familyChips(groups, { short = false, cls = '' } = {}) {
 export function resourceRow(r, lang, { compact = false } = {}) {
   const ext = isExternal(r);
   return `<a href="${resourceHref(r, lang)}"${ext ? '' : ' data-route'} class="group flex items-center gap-3 rounded-xl border border-[#e2e8f0] bg-white p-2 pr-3 transition-colors hover:border-[#94a3b8]">
-      <span class="${familyOf(r) === 'for' ? 'bg-[#211d5c] ' : ''}block aspect-[16/9] ${compact ? 'w-[4.5rem]' : 'w-24'} shrink-0 overflow-hidden rounded-lg border border-[#e2e8f0]">${thumbMarkup(r.id)}</span>
+      <span class="${familyOf(r) === 'for' ? 'bg-[#0c4a6e] ' : ''}block aspect-[16/9] ${compact ? 'w-[4.5rem]' : 'w-24'} shrink-0 overflow-hidden rounded-lg border border-[#e2e8f0]">${thumbMarkup(r.id)}</span>
       <span class="min-w-0">
         <span class="block font-bold leading-snug text-[#0f172a] underline-offset-4 group-hover:underline">${resourceTitle(r, lang)}</span>
         <span class="mt-0.5 block text-[0.95rem] text-[#64748b]${compact ? ' whitespace-nowrap' : ''}">${courseSpan(r, lang)}</span>
