@@ -17,6 +17,7 @@ const TEXT = {
   en: { msg: 'This page is also available in English.', go: 'View in English', close: 'Close' },
   ca: { msg: 'Aquesta pàgina també està disponible en català.', go: 'Veure-la en català', close: 'Tanca' },
   va: { msg: 'Esta pàgina també està disponible en valencià.', go: 'Veure-la en valencià', close: 'Tanca' },
+  pt: { msg: 'Esta página também está disponível em português.', go: 'Ver em português', close: 'Fechar' },
   eu: { msg: 'Orri hau euskaraz ere badago.', go: 'Ikusi euskaraz', close: 'Itxi' },
   gl: { msg: 'Esta páxina tamén está dispoñible en galego.', go: 'Ver en galego', close: 'Pechar' },
 };
