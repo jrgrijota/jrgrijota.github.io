@@ -40,12 +40,13 @@
 
 /* Nombre, lema y buscador */
 .pv .hero { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 16px; align-items: end; padding: 30px 0 26px; }
-.pv .mast { display: grid; grid-template-columns: auto auto; justify-content: start; align-items: center; }
+/* El lema va centrado bajo el conjunto de logo y nombre */
+.pv .mast { display: flex; flex-direction: column; align-items: center; justify-self: start; max-width: 100%; }
 .pv .letters { display: flex; }
-.pv .brand { display: contents; font: 700 clamp(40px, 6.4vw, 84px)/.95 var(--font-display); letter-spacing: -.025em; color: #0f172a; white-space: nowrap; }
+.pv .brand { display: flex; align-items: center; margin: 0; font: 700 clamp(40px, 6.4vw, 84px)/.95 var(--font-display); letter-spacing: -.025em; color: #0f172a; white-space: nowrap; }
 .pv .brand img { width: .82em; height: .82em; max-width: none; margin-right: .14em; flex: none; }
 .pv .brand .cie { color: var(--sim); }
-.pv .lema { grid-column: 2; text-align: center; margin: 10px 0 0; font: 700 clamp(26px, 2.6vw, 37px)/1.15 'Caveat', var(--font-sans); letter-spacing: .005em; color: var(--pen); rotate: -1.2deg; }
+.pv .lema { text-align: center; text-wrap: balance; margin: 10px 0 0; font: 700 clamp(26px, 2.6vw, 37px)/1.15 'Caveat', var(--font-sans); letter-spacing: .005em; color: var(--pen); rotate: -1.2deg; }
 .pv .lema .pw { display: inline-block; }
 .pv.anim .lema .pw { animation: pv-escribe var(--wd, .4s) linear var(--dl, 0s) both; }
 .pv .sub-boli { position: relative; white-space: nowrap; }
@@ -145,7 +146,8 @@
 @media (max-width: 860px) {
   .pv-w { padding: 0 14px 30px; }
   .pv .hero { grid-template-columns: 1fr; gap: 16px; padding: 14px 0 18px; }
-  .pv .brand { font-size: clamp(34px, 11.2vw, 56px); }
+  .pv .mast { justify-self: center; }
+  .pv .brand { font-size: clamp(30px, 10.4vw, 56px); }
   .pv .lema { font-size: 26px; margin-top: 8px; rotate: none; line-height: 1.3; }
   .pv .search { height: 54px; }
   .pv .search kbd { display: none; }

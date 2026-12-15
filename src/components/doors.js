@@ -468,7 +468,7 @@ function labScene(LAB) {
   { const d = el('defs', {}, svg), g = el('linearGradient', { id: 'repisa', x1: 0, y1: 0, x2: 0, y2: 1 }, d); el('stop', { offset: 0, 'stop-color': '#dfe6ee' }, g); el('stop', { offset: .25, 'stop-color': '#aab6c4' }, g); el('stop', { offset: 1, 'stop-color': '#7b8794' }, g);
     el('rect', { x: -3000, y: 552, width: 8000, height: 16, fill: 'url(#repisa)' }, svg); }
   const layer = el('g', {}, svg), front = el('g', {}, svg);
-  let stable = true, gB, gP, state = 'mesa', reading = 0, vol = 50, pos = { ...REST }, turn = 0, anim = null, dirty = true;
+  let stable = true, weighed = false, gB, gP, state = 'mesa', reading = 0, vol = 50, pos = { ...REST }, turn = 0, anim = null, dirty = true;
   const sample = el('g', { style: 'cursor:grab;touch-action:none' }, front); noScroll(sample);
   el('rect', { x: -48, y: -100, width: 96, height: 112, fill: 'transparent' }, sample);
   LAB.muestraDensidad(sample, { x: 0, y: 0, ancho: 34, alto: 64, forma: 1 });
@@ -491,7 +491,7 @@ function labScene(LAB) {
   function place() { sample.setAttribute('transform', `translate(${pos.x.toFixed(1)} ${pos.y.toFixed(1)}) rotate(${turn.toFixed(1)})`); sample.style.display = state === 'dentro' ? 'none' : ''; }
   function go(to, ms, then, arc = 0) { const from = { ...pos }, t0 = performance.now(); anim = { step(now) { const k = Math.min(1, (now - t0) / (STILL ? 1 : ms)), e = ease(k); pos.x = from.x + (to.x - from.x) * e; pos.y = from.y + (to.y - from.y) * e - Math.sin(e * Math.PI) * arc; if (k >= 1) { anim = null; then && then(); } } }; }
   const SETTLE = [0, 31.2, 25.9, 28.1, 27.1, 27.6, 27.3, 27.4, 27.4];   // una balanza real refresca la pantalla a saltos, se pasa y se asienta
-  function onPlate() { state = 'balanza'; stable = false; const t0 = performance.now(); anim = { step(now) { const i = STILL ? SETTLE.length : Math.floor((now - t0) / 140); if (i >= SETTLE.length) { anim = null; reading = MASS; stable = true; dirty = true; return; } if (reading !== SETTLE[i]) { reading = SETTLE[i]; dirty = true; } } }; }
+  function onPlate() { state = 'balanza'; stable = false; const t0 = performance.now(); anim = { step(now) { const i = STILL ? SETTLE.length : Math.floor((now - t0) / 140); if (i >= SETTLE.length) { anim = null; reading = MASS; stable = true; weighed = true; dirty = true; return; } if (reading !== SETTLE[i]) { reading = SETTLE[i]; dirty = true; } } }; }
   function drop() {
     if (state === 'balanza') { reading = 0; stable = true; dirty = true; }
     state = 'cayendo'; const from = { ...pos }, t0 = performance.now();
@@ -502,7 +502,7 @@ function labScene(LAB) {
       if (k >= 1) { anim = null; vol = 60; dirty = true; showRes(true); again.classList.add('on'); }
     } };
   }
-  function reset() { state = 'mesa'; stable = true; reading = 0; vol = 50; pos = { ...REST }; turn = 0; anim = null; dirty = true; showRes(false); again.classList.remove('on'); }
+  function reset() { weighed = false; state = 'mesa'; stable = true; reading = 0; vol = 50; pos = { ...REST }; turn = 0; anim = null; dirty = true; showRes(false); again.classList.remove('on'); }
   function showRes(on) { res.hidden = !on; }
   again.addEventListener('click', () => { reset(); touch(); kick(); });
   function touch() {}
@@ -512,7 +512,8 @@ function labScene(LAB) {
   sample.addEventListener('pointermove', e => { if (!drag) return; const p = toSvg(e); pos.x = p.x + drag.dx; pos.y = Math.min(BENCH, p.y + drag.dy); turn = clamp((p.x + drag.dx - pos.x) * .2, -8, 8); touch(); kick(); });
   const release = () => {
     if (!drag) return; drag = null; sample.style.cursor = 'grab';
-    if (Math.abs(pos.x - XP) < 70 && pos.y < BENCH - 300) { pos.x = XP; drop(); }
+    // primero se pesa: hasta entonces la probeta no admite la muestra (vuelve a la mesa)
+    if (weighed && Math.abs(pos.x - XP) < 70 && pos.y < BENCH - 300) { pos.x = XP; drop(); }
     else if (Math.abs(pos.x - XB) < 130 && pos.y < PLATE + 90 && pos.y > PLATE - 170) go({ x: XB, y: PLATE }, 260, onPlate);
     else go({ ...REST }, 380, () => { state = 'mesa'; });
     kick();
@@ -521,32 +522,32 @@ function labScene(LAB) {
   stage.tabIndex = 0; stage.setAttribute('role', 'button'); stage.setAttribute('aria-label', TX.labAria);
   let kb = false; stage.addEventListener('focus', () => { kb = stage.matches(':focus-visible'); kick(); }); stage.addEventListener('blur', () => { kb = false; kick(); });
   stage.addEventListener('keydown', e => { if (e.key !== 'Enter' && e.key !== ' ') return; e.preventDefault(); touch(); next(); kick(); });
-  function next() { if (anim) return; if (state === 'mesa') go({ x: XB, y: PLATE }, 900, onPlate, 60); else if (state === 'balanza') go({ x: XP, y: MOUTH - 40 }, 1000, drop, 90); else if (state === 'dentro') reset(); }
+  function next() { if (anim) return; if (state === 'mesa' && !weighed) go({ x: XB, y: PLATE }, 900, onPlate, 60); else if (state === 'mesa' || state === 'balanza') go({ x: XP, y: MOUTH - 40 }, 1000, drop, 90); else if (state === 'dentro') reset(); }
   const door = stage.parentElement;
   // notas del profe, siempre sobre la balanza: «Pesa la muestra», después «A la probeta» y, mientras tanto, los apuntes a boli: m, V y el cálculo de ρ
   const note = penNote(door, hint, 3.2), ap = $('labNote'), apL = ap.children; let mute = NOHINT, apKey = ''; if (STILL) ap.classList.add('quieto');
   function placeHint() {
     const m = svg.getScreenCTM(), d = door.getBoundingClientRect(); if (!m || !gP) return;
-    const side = getComputedStyle(stage).position === 'absolute', haveM = !mute && ((state === 'balanza' && stable) || state === 'cayendo' || state === 'dentro'), haveV = !mute && state === 'dentro' && !anim;
+    const side = getComputedStyle(stage).position === 'absolute', haveM = !mute && weighed, haveV = !mute && state === 'dentro' && !anim;
     const apX = side ? d.width * .5 + 14 : 14, room = gP.getBoundingClientRect().left - d.left - 12 - apX, key = Math.round(room) + (side ? 's' : 'c');
     if (key !== apKey) { apKey = key; ap.style.fontSize = ''; const f0 = parseFloat(getComputedStyle(ap).fontSize); ap.style.fontSize = clamp(f0 * room / (ap.scrollWidth + 4), 17, f0).toFixed(1) + 'px'; }   // los apuntes nunca llegan a la probeta
     ap.style.left = apX + 'px'; ap.style.top = (side ? 14 : 10) + 'px'; apL[0].classList.toggle('on', haveM); apL[1].classList.toggle('on', haveV); apL[2].classList.toggle('on', haveV); apL[3].classList.toggle('on', haveV);
     if (mute || anim || drag || (state !== 'mesa' && state !== 'balanza')) { note.set(null); return; }
     const P = (x, y) => { const p = svg.createSVGPoint(); p.x = x; p.y = y; const q = p.matrixTransform(m); return { x: q.x - d.left, y: q.y - d.top }; };
     const minX = side ? d.width * .5 + 10 : 8, maxX = gP.getBoundingClientRect().left - d.left - 7, c = P(XB + 30, PLATE - 205);
-    if (state === 'mesa') note.set({ html: kb ? TX.enter : TX.mass, x: c.x, y: c.y, minX, maxX, fx: .75, fy: 1, to: P(REST.x - 6, BENCH - 80), bend: -.22 });
+    if (state === 'mesa') note.set({ html: kb ? TX.enter : weighed ? TX.cyl : TX.mass, x: c.x, y: c.y, minX, maxX, fx: .75, fy: 1, to: P(REST.x - 6, BENCH - 80), bend: -.22 });
     else note.set({ html: kb ? TX.enter : TX.cyl, x: c.x, y: c.y, minX, maxX, fx: -.35, fy: 1, to: P(XB - 8, PLATE - 76), bend: .14 });
   }
   return {
     el: stage, layout() { frame(); placeHint(); },
     rects() { const B = (n, g) => { const r = g.getBoundingClientRect(); return { n, x0: r.left, y0: r.top, x1: r.right, y1: r.bottom }; }; const out = [B('balanza', gB), B('probeta', gP)]; if (state !== 'dentro') out.push(B('muestra', sample.lastChild)); return out; },
-    set(st) { anim = null; reset(); if (st !== 'mesa') { pos = { x: XB, y: PLATE }; state = 'balanza'; reading = MASS; stable = true; } if (st === 'dentro') { state = 'dentro'; vol = 60; reading = 0; showRes(true); again.classList.add('on'); } dirty = true; drawInstruments(); place(); placeHint(); },
+    set(st) { anim = null; reset(); if (st !== 'mesa') { pos = { x: XB, y: PLATE }; state = 'balanza'; reading = MASS; stable = true; weighed = true; } if (st === 'dentro') { state = 'dentro'; vol = 60; reading = 0; showRes(true); again.classList.add('on'); } dirty = true; drawInstruments(); place(); placeHint(); },
     tick(dt, now) {
       if (anim) anim.step(now); if (dirty) drawInstruments(); place(); placeHint();
       return !!anim || !!drag || !STILL;
     },
     prime(ms) { // fotograma fijo: estado de la secuencia a los ms dados
-      const p = ms % 9000; if (p > 2000) { pos = { x: XB, y: PLATE }; state = 'balanza'; reading = MASS; stable = true; } if (p > 4200) { state = 'dentro'; vol = 60; reading = 0; showRes(true); again.classList.add('on'); }
+      const p = ms % 9000; if (p > 2000) { pos = { x: XB, y: PLATE }; state = 'balanza'; reading = MASS; stable = true; weighed = true; } if (p > 4200) { state = 'dentro'; vol = 60; reading = 0; showRes(true); again.classList.add('on'); }
       dirty = true; drawInstruments(); place(); placeHint();
     },
     hideHint() { mute = true; placeHint(); },
@@ -679,7 +680,10 @@ function add(name, sc) {
   for (const n of [...lema.childNodes]) {
     const put = w => { const wd = Math.max(.12, w.textContent.length * .05); w.style.setProperty('--wd', wd.toFixed(2) + 's'); w.style.setProperty('--dl', t.toFixed(2) + 's'); t += wd + .07; };
     if (n.nodeType === 3) { const fr = document.createDocumentFragment(); for (const part of n.textContent.split(/(\s+)/)) { if (!part) continue; if (/^\s+$/.test(part)) { fr.append(' '); continue; } const w = document.createElement('span'); w.className = 'pw'; w.textContent = part; put(w); fr.append(w); } n.replaceWith(fr); }
-    else { n.classList.add('pw'); put(n); lema.style.setProperty('--ul', (t + .1).toFixed(2) + 's'); } } }
+    else { n.classList.add('pw'); put(n); lema.style.setProperty('--ul', (t + .1).toFixed(2) + 's'); } } 
+  // el signo que sigue a la palabra subrayada no se queda solo en otra línea
+  const sub = lema.querySelector('.sub-boli'), after = sub?.nextSibling;
+  if (after && after.nodeType === 1) { const nb = document.createElement('span'); nb.style.whiteSpace = 'nowrap'; sub.before(nb); nb.append(sub, after); } }
 
 // El borde inferior del buscador coincide con la base de las letras de «SimulaCiencia».
 const hero = pvEl.querySelector('.hero'), col = hero.lastElementChild, sr = col.querySelector('.search'), probe = document.createElement('b');
