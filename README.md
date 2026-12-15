@@ -32,6 +32,7 @@ proyecto en [Sobre el proyecto](https://simulaciencia.es/sobre-el-proyecto/).
 | [Ondas](https://simulaciencia.es/simulaciones/ondas/) | Física | ESO, Bachillerato | Ondas transversales y longitudinales, amplitud, longitud de onda, período y energía. |
 | [Gráficas del Movimiento](https://simulaciencia.es/simulaciones/cinematica/) | Física | ESO | MRU y MRUA con gráficas x‑t, v‑t y a‑t en vivo, 10 retos y modo para moverlo con la mano. |
 | [Caída Libre y Tiro Parabólico](https://simulaciencia.es/simulaciones/caida-libre/) | Física | ESO, Bachillerato | Caída libre, tiro vertical, tiro horizontal y oblicuo, con y sin aire; estela, vectores, gráficas y retos. |
+| [Fuerzas y leyes de Newton](https://simulaciencia.es/simulaciones/fuerzas/) | Física | ESO | Empuja una caja con distintos suelos y ve fuerzas, resultante y velocidad; acción y reacción con dos patinadores. |
 | [Órbitas y Gravitación](https://simulaciencia.es/simulaciones/orbitas/) | Física | Bachillerato | Bala de cañón de Newton, Sistema Solar, leyes de Kepler y estrellas binarias. |
 
 ## Cómo usarlas en clase

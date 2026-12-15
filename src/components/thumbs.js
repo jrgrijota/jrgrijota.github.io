@@ -294,6 +294,18 @@ const THUMBS = {
     <text x="28" y="74" ${MONO} font-size="13" fill="#0f172a">x</text>
     <text x="286" y="176" ${MONO} font-size="13" fill="#0f172a">t</text>`,
 
+  // Caja sobre el suelo con las fuerzas: tu fuerza, el rozamiento y la resultante.
+  'sim-fuerzas': `
+    <path d="M24 130H296" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="118" y="82" width="64" height="48" rx="3" fill="#fcd9a8" stroke="#0f172a" stroke-width="2"/>
+    <path d="M124 124L176 88" stroke="#b9783a" stroke-width="3" stroke-linecap="round"/>
+    ${arrow(182, 106, 270, 106, '#be185d', 3)}
+    ${arrow(118, 106, 72, 106, '#c2410c', 3)}
+    ${arrow(132, 52, 214, 52, '#0369a1', 2.4)}
+    <text x="274" y="111" ${MONO} font-size="13" fill="#be185d">F</text>
+    <text x="52" y="111" ${MONO} font-size="13" fill="#c2410c">R</text>
+    <text x="220" y="56" ${MONO} font-size="13" fill="#0369a1">ΣF</text>
+    <path d="M60 150H260" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 4"/>`,
   // Escalera de energía con subniveles y flechas de espín (1s, 2s, 2p) y, a la derecha,
   // un trozo de la tabla periódica coloreado por bloques.
   'sim-configuracion-electronica': (() => {
@@ -395,7 +407,7 @@ export function thumbSvgMarkup(simId) {
 // simulaciones que no tienen captura siguen con su esquema SVG.
 const PHOTOS = new Set([
   'sim-arquimedes', 'sim-atomo-real', 'sim-caida-libre', 'sim-cambios-estado', 'sim-cinematica', 'sim-circuitos',
-  'sim-configuracion-electronica', 'sim-densidad', 'sim-isomeros', 'sim-orbitales', 'sim-energia-mecanica', 'sim-enlaces-quimicos', 'sim-espectros', 'sim-gases', 'sim-modelos', 'sim-ondas', 'sim-orbitas',
+  'sim-configuracion-electronica', 'sim-densidad', 'sim-isomeros', 'sim-orbitales', 'sim-energia-mecanica', 'sim-enlaces-quimicos', 'sim-espectros', 'sim-fuerzas', 'sim-gases', 'sim-modelos', 'sim-ondas', 'sim-orbitas',
   'sim-velocidad-reaccion', 'sim-practica-boyle', 'sim-practica-densidad', 'sim-practica-gay-lussac', 'sim-practica-hooke',
 ]);
 
