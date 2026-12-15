@@ -24,8 +24,8 @@ A práctica faise no laboratorio simulado de [simulaciencia.es/gl/simulacions/pr
 
 - Xiringa de 60 mL (cada raia vale 1 mL) ou de 20 mL (cada raia vale 0,5 mL).
 - Manómetro absoluto, de 0 a 200 kPa (cada raia vale 2 kPa). Se o teu profesor ou profesora cho indica, manómetro relativo, de −100 a 100 kPa, cun barómetro na parede.
-- Chave de tres vías. A panca apunta á saída que pecha: **cara arriba**, a xiringa está aberta ao aire da sala; **cara abaixo**, o aire da xiringa queda encerrado.
-- Lupa para ler as escalas.
+- Chave de tres vías. Xira ao premela: **aberta**, a xiringa está unida ao aire da sala; **pechada**, o aire da xiringa queda encerrado.
+- Vista ampliada para ler as escalas e barómetro dixital na parede, que dá a presión da sala.
 - O número de montaxe que che indique o teu profesor ou profesora.
 
 ## Antes de comezar
@@ -45,15 +45,15 @@ Contesta antes de medir.
 ## Procedemento
 
 1. Escolle no panel o teu número de montaxe, a xiringa e o manómetro que che indiquen.
-2. Coa chave **aberta**, leva o bordo da goma que toca o aire (o da esquerda) a **40 mL**. Se usas a xiringa de 20 mL, lévao a **15 mL**.
-3. Leva a lupa á agulla, le a presión e apúntaa na medida 1. Como a chave está aberta, o aire da xiringa está unido ao da sala e ten a súa mesma presión: é a presión da sala. Se usas o manómetro relativo, apunta tamén o que marca o barómetro da parede.
-4. Pecha a chave (panca cara abaixo). Desde agora, non a volvas abrir.
-5. Empurra o émbolo **amodo** ata outro volume. Agarda a que a agulla pare, le o volume e a presión coa lupa e apúntaos.
+2. Coa chave **aberta**, leva o labio da goma que toca o aire (o da esquerda) a **40 mL**. Se usas a xiringa de 20 mL, lévao a **15 mL**.
+3. Pon a vista ampliada no manómetro e move o ollo ata que a agulla tape o seu reflexo no espello. Le a presión e apúntaa na medida 1. Como a chave está aberta, o aire da xiringa está unido ao da sala e ten a súa mesma presión: é a presión da sala. Se usas o manómetro relativo, apunta tamén o que marca o barómetro da parede.
+4. Pecha a chave. Desde agora, non a volvas abrir.
+5. Empurra o émbolo **amodo** ata outro volume. Ao soltalo recúa un pouco: pásate unhas décimas. Agarda a que a agulla pare, le o volume e a presión na vista ampliada, co ollo de fronte, e apúntaos.
 6. Repite o paso 5 ata ter polo menos catro medidas empurrando e dúas tirando do émbolo, por riba do volume inicial. Non empurres tanto que a agulla pase do final da escala, nin tires máis alá da última raia da xiringa.
 
 ## Táboa de datos
 
-**Presión do barómetro** (só co manómetro relativo): ……………… hPa = ……………… kPa
+**Presión do barómetro** (só co manómetro relativo): ……………… kPa
 
 | Medida | Volume V (mL) | Presión que marca o manómetro (kPa) | Presión absoluta P (kPa) | P · V (kPa·mL) | 1/V (L⁻¹) |
 | --- | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ Contesta antes de medir.
 | 6 |  |  |  |  |  |
 | 7 |  |  |  |  |  |
 
-Co manómetro absoluto, a presión absoluta é o que marca. Co relativo, súmalle a do barómetro en kPa (1 kPa = 10 hPa). Para 1/V en L⁻¹, divide 1000 entre o volume en mL.
+Co manómetro absoluto, a presión absoluta é o que marca. Co relativo, súmalle a do barómetro. Para 1/V en L⁻¹, divide 1000 entre o volume en mL.
 
 ## Cálculos
 

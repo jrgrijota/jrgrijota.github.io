@@ -18,9 +18,9 @@ Práctica de laboratorio simulada en la que el alumnado encierra aire en una jer
 
 ## Cómo funciona la práctica
 
-En la mesa hay un manómetro de aguja, una llave de tres vías, una jeringa tumbada y una lupa. El mango del émbolo y la lupa se arrastran con el ratón o con el dedo, y la palanca de la llave se pulsa. En el móvil, unos botones bajo la mesa abren y cierran la llave y mueven el émbolo.
+En el banco hay un manómetro de aguja con una banda de espejo bajo la escala, una llave de tres vías, una jeringa tumbada sobre un carril, un barómetro digital en la pared y una vista ampliada 5x. El émbolo se arrastra con el ratón o con el dedo y la llave se gira al pulsarla. Al tocar la jeringa o el manómetro, la vista ampliada pasa a ese instrumento. En el móvil, el banco se ve por partes y unos botones abren y cierran la llave, mueven el émbolo y cambian la vista.
 
-La llave tiene tres salidas: el manómetro, la jeringa y el aire de la sala. La palanca apunta a la salida que cierra. **Hacia arriba**, todo está abierto al aire y la presión es la de la sala. **Hacia abajo**, el aire de la jeringa queda encerrado con el manómetro y, desde ese momento, siempre es el mismo aire.
+Con la llave **abierta**, la jeringa y el manómetro están unidos al aire de la sala y la presión es la que marca el barómetro. Con la llave **cerrada**, el aire de la jeringa queda encerrado con el manómetro y, desde ese momento, siempre es el mismo aire.
 
 ### Dos niveles
 
@@ -29,7 +29,7 @@ La llave tiene tres salidas: el manómetro, la jeringa y el aire de la sala. La 
 | Guiada (paso a paso) | Sigue nueve pasos numerados y apunta siete medidas en un cuaderno de laboratorio en pantalla (40, 35, 30, 25, 20, 50 y 60 mL). Ve sus puntos en las gráficas P–V y P–1/V, predice la presión con 45 mL y responde una pregunta de partículas | Cada lectura y cada cálculo al apuntarlo, la predicción y la respuesta. Siempre usa la jeringa de 60 mL y el manómetro absoluto |
 | Libre (con guion) | Sigue el guion del alumnado, elige la jeringa y el manómetro, decide dónde cierra la llave y a qué volúmenes mide, y hace los cálculos y las gráficas en la hoja | Nada. Solo pone los instrumentos y el número del montaje. Corrige el profesorado con la clave de esta guía |
 
-Los nueve pasos del nivel guiado son: poner el émbolo en 40 mL con la llave abierta; leer la presión de la sala; cerrar la llave; empujar hasta 35, 30, 25 y 20 mL y leer; tirar hasta 50 y 60 mL y leer; calcular P · V en cada medida; mirar la gráfica P frente a 1/V; predecir la presión con 45 mL y comprobarla, y explicarlo con partículas.
+Los nueve pasos del nivel guiado son: poner el émbolo en 40 mL con la llave abierta; leer la presión de la sala; cerrar la llave; empujar hasta 35, 30, 25 y 20 mL y leer; tirar hasta 50 y 60 mL y leer; calcular P · V en cada medida; dibujar la gráfica P frente a 1/V y trazar la recta; predecir la presión con 45 mL y comprobarla, y explicarlo con partículas.
 
 ### Instrumentos del nivel libre
 
@@ -40,12 +40,14 @@ Los nueve pasos del nivel guiado son: poner el émbolo en 40 mL con la llave abi
 | Manómetro absoluto | De 0 a 200 kPa | 2 kPa |
 | Manómetro relativo, con barómetro de pared | De −100 a 100 kPa | 2 kPa |
 
-El manómetro relativo marca lo que la presión del aire se pasa de la atmosférica (o lo que le falta, con números negativos), como el de las ruedas de una bici. Para tener la presión absoluta hay que sumarle la que marca el barómetro de la pared, que está en hPa.
+El manómetro relativo marca lo que la presión del aire se pasa de la atmosférica (o lo que le falta, con números negativos), como el de las ruedas de una bici. Para tener la presión absoluta hay que sumarle la que marca el barómetro de la pared.
 
 ### Lo que hay que saber de la medida
 
-- **Ni la presión ni el volumen aparecen escritos.** Se leen con la lupa en la escala del manómetro y en la de la jeringa.
-- **El volumen se lee en el borde de la goma que toca el aire,** el de la izquierda. El otro borde da unos mililitros de más.
+- **Ni la presión ni el volumen aparecen escritos.** Se leen en la vista ampliada, sobre la escala del manómetro y la de la jeringa.
+- **El volumen se lee en el labio de la goma que toca el aire,** el de la izquierda. El otro labio da unos mililitros de más.
+- **La presión se lee con el ojo de frente.** La aguja está separada de la escala, así que desde un lado parece marcar 1 o 2 kPa de más o de menos (error de paralaje). El ojo que hay sobre el manómetro se arrastra: está de frente cuando la aguja tapa su reflejo en el espejo. Si se apunta la lectura torcida, el cuaderno manda mirar el reflejo.
+- **El émbolo retrocede un poco al soltarlo.** Con la llave cerrada, el aire comprimido lo empuja hacia atrás unas décimas de mililitro. Hay que pasarse un poco de la raya, como en una jeringa real.
 - **La aguja se pasa si el émbolo se mueve deprisa.** Al empujar rápido, el aire se calienta un poco y la presión sube de más; al tirar rápido, se enfría. En unos 4 segundos vuelve a la temperatura de la sala y la aguja se para. La primera vez, un aviso lo explica. Es la razón de que la ley pida temperatura constante, y se puede comentar en clase.
 - **Cada número de montaje es siempre el mismo día de laboratorio:** la presión atmosférica (la habitual en Madrid, de 93 a 96 kPa, por la altitud; al nivel del mar sería de unos 101 kPa, 1 atm) y la temperatura de la sala. Al abrir la práctica sale un montaje al azar; se puede elegir otro en el desplegable o con «Otro al azar».
 - **En el nivel guiado** se da por bueno el volumen exacto y la presión a menos de media división (1 kPa). Con esas lecturas, P · V sale igual en todas las medidas con menos de un 3,5 % de diferencia.
@@ -58,7 +60,8 @@ Los errores de procedimiento no se castigan de forma arbitraria: cada uno estrop
 | --- | --- |
 | Medir con la llave abierta | El aire entra y sale por la llave: la presión es siempre la de la sala y no cambia con el volumen. En el nivel guiado, la simulación no deja cerrar la llave antes de leer la presión de la sala |
 | Leer sin esperar a que la aguja se pare | La lectura sale alta al empujar y baja al tirar, y P · V no se repite |
-| Leer el volumen por el borde equivocado de la goma | Todos los volúmenes salen unos mililitros de más y P · V crece con el volumen |
+| Leer el volumen por el labio equivocado de la goma | Todos los volúmenes salen unos mililitros de más y P · V crece con el volumen |
+| Leer la presión con el ojo a un lado de la aguja | La lectura sale 1 o 2 kPa alta o baja según el lado, y P · V no se repite |
 | Empujar hasta pasar del final de la escala del manómetro | El tubo se suelta, se escapa aire y hay que empezar de nuevo con el mismo montaje |
 | Tirar del émbolo más allá de la última raya | El émbolo se sale de la jeringa, entra aire y hay que empezar de nuevo |
 | Abrir la llave después de empezar a medir (nivel guiado) | Entra o sale aire, ya no es el mismo gas y hay que empezar de nuevo |
@@ -66,7 +69,7 @@ Los errores de procedimiento no se castigan de forma arbitraria: cada uno estrop
 
 ### Repartir la práctica ya preparada
 
-La dirección de la práctica admite cuatro parámetros, que se pueden combinar y pegar en Classroom, Moodle o Teams:
+La dirección de la práctica admite seis parámetros, que se pueden combinar y pegar en Classroom, Moodle o Teams:
 
 | Parámetro | Efecto | Ejemplo |
 | --- | --- | --- |
@@ -74,6 +77,8 @@ La dirección de la práctica admite cuatro parámetros, que se pueden combinar 
 | `montaje=N` | Empieza con el montaje N (de 1 a 12) | …/practica-boyle/?nivel=libre&montaje=7 |
 | `jeringa=20` | En el nivel libre, empieza con la jeringa de 20 mL | …/practica-boyle/?nivel=libre&jeringa=20 |
 | `manometro=relativo` | En el nivel libre, empieza con el manómetro relativo y el barómetro | …/practica-boyle/?nivel=libre&manometro=relativo |
+| `curso=bach` | Añade la incertidumbre del aparato (clase 0,6) a la de lectura: ± 1,6 kPa en vez de ± 1 kPa | …/practica-boyle/?curso=bach |
+| `fijo=1` | Junto con `montaje`, no deja cambiar el nivel, el curso ni el montaje. Es lo que hace «Copiar enlace para clase», en el menú del engranaje | …/practica-boyle/?nivel=libre&montaje=7&fijo=1 |
 
 ## Clave de los montajes
 
@@ -94,7 +99,7 @@ Para corregir. Si se cierra la llave con V₀ mL de aire a la presión de la sal
 | 11 | 96,0 | 23 | 3840 | 192,0 | 128,0 | 85,3 | 64,0 |
 | 12 | 93,9 | 22 | 3756 | 187,8 | 125,2 | 83,5 | 62,6 |
 
-Con el manómetro de aguja, la presión se lee a 1 kPa como mucho, así que lo razonable es aceptar P · V con un 3 o 4 % de diferencia respecto a la clave. Con la jeringa de 20 mL el guion pide cerrar en 15 mL, así que P · V vale P<sub>atm</sub> × 15. Si un alumno cierra la llave en otro volumen, su P · V es P<sub>atm</sub> por ese volumen. Con el manómetro relativo, la lectura más la presión del barómetro (pasada de hPa a kPa) tiene que dar los valores de la tabla.
+Con el manómetro de aguja, la presión se lee a 1 kPa como mucho, así que lo razonable es aceptar P · V con un 3 o 4 % de diferencia respecto a la clave. Con la jeringa de 20 mL el guion pide cerrar en 15 mL, así que P · V vale P<sub>atm</sub> · 15. Si un alumno cierra la llave en otro volumen, su P · V es P<sub>atm</sub> por ese volumen. Con el manómetro relativo, la lectura más la presión del barómetro tiene que dar los valores de la tabla.
 
 ## Uso en cada curso
 
@@ -157,7 +162,7 @@ Cada montaje tiene su propio P · V, y en el nivel libre el alumnado elige los v
 ## Simplificaciones que conviene conocer
 
 1. **Sin volumen muerto.** El aire del tubo y del manómetro no cuenta: todo el aire encerrado está en la jeringa. En una jeringa real, el aire del tubo hace que P · V salga algo distinto del esperado.
-2. **Sin fugas ni rozamiento.** La goma del émbolo cierra perfectamente y el émbolo se queda donde se deja, aunque la presión de dentro sea muy distinta de la de fuera.
+2. **Sin fugas.** La goma del émbolo cierra perfectamente. El rozamiento de la goma solo se nota en que el émbolo, al soltarlo, retrocede unas décimas de mililitro y se queda ahí, aunque la presión de dentro sea muy distinta de la de fuera.
 3. **Gas ideal.** El aire cumple la ley exactamente en todo el intervalo de presiones de la práctica, como pasa en la realidad con muy buena aproximación.
 4. **Calentamiento suavizado.** Al mover el émbolo deprisa el aire se calienta o se enfría solo una fracción de lo que lo haría sin intercambio de calor, y vuelve a la temperatura de la sala en unos 4 segundos.
 5. **Escalas perfectas.** El manómetro no tiene error de cero ni histéresis, y la aguja no tiene holgura.
