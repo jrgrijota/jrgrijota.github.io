@@ -2,7 +2,7 @@
 // La web NO descarga ni copia los archivos de las simulaciones: cada `url`
 // apunta directamente a su despliegue independiente en GitHub Pages.
 //
-// `en`, `ca`, `eu`, `gl`: título y descripción en inglés, catalán, euskera y gallego,
+// `en`, `ca`, `va`, `eu`, `gl`, `pt`: título y descripción en inglés, catalán, valenciano, euskera, gallego y portugués de Brasil,
 //            para /en/, /ca/, /eu/ y /gl/ (la simulación se abre con ?lang=en, ca, eu o gl).
 // `courses`: cursos en los que la guía docente la propone como uso principal o
 //            aplicación (no los de uso o repaso puntual). Alimentan el filtro.
@@ -42,6 +42,11 @@ export const simulations = [
       description:
       "Deixa caure un bloc en un dipòsit: mira quant líquid desplaça, d'on surt l'empenta i per què sura o s'enfonsa, amb valors lliures o amb materials i líquids reals.",
     },
+    pt: {
+      title: "Princípio de Arquimedes",
+      description:
+        "Solte um bloco num tanque: veja quanto líquido ele desloca, de onde vem o empuxo e por que flutua ou afunda, com valores livres ou com materiais e líquidos reais.",
+    },
     eu: {
       title: 'Arkimedesen printzipioa',
       description:
@@ -77,6 +82,11 @@ export const simulations = [
       title: 'Densitat',
       description:
         "Massa, volum i densitat: compara materials com el suro, l'aigua o el plom, mira quanta massa té cada litre i comprova-ho amb una balança de braços.",
+    },
+    pt: {
+      title: "Densidade",
+      description:
+        "Massa, volume e densidade: compare materiais como a cortiça, a água ou o chumbo, veja quanta massa tem cada litro e confira numa balança de dois pratos.",
     },
     eu: {
       title: 'Dentsitatea',
@@ -114,6 +124,11 @@ export const simulations = [
       description:
       "Una làmpada, un canó d’electrons i un tub de gas amb prisma i espectroscopi: descobrix com l’àtom de Bohr absorbix i emet només uns colors, l’empremta de cada element.",
     },
+    pt: {
+      title: "Espectros atômicos",
+      description:
+        "Uma lâmpada, um canhão de elétrons e um tubo de gás com prisma e espectroscópio: descubra como o átomo de Bohr absorve e emite só algumas cores, a impressão digital de cada elemento.",
+    },
     eu: {
       title: 'Espektro atomikoak',
       description:
@@ -149,6 +164,11 @@ export const simulations = [
       title: 'Cinètica dels gasos',
       description:
       "Mira per dins un globus i un cilindre amb èmbol: les molècules xoquen contra les parets i estos xocs són la pressió. Comprova les lleis de Boyle, Charles, Gay-Lussac i Avogadro.",
+    },
+    pt: {
+      title: "Teoria cinética dos gases",
+      description:
+        "Olhe por dentro um balão e um cilindro com êmbolo: as moléculas colidem com as paredes e essas colisões são a pressão. Verifique as leis de Boyle, Charles, Gay-Lussac e Avogadro.",
     },
     eu: {
       title: 'Gasen zinetika',
@@ -186,6 +206,11 @@ export const simulations = [
       description:
       "Repetix l'experiment de Geiger i Marsden: llança partícules α contra una làmina de metall i mira com els seus espurneigs van obligar a passar del model de Thomson al de Rutherford.",
     },
+    pt: {
+      title: "Modelos atômicos",
+      description:
+        "Repita o experimento de Geiger e Marsden: lance partículas α contra uma lâmina de metal e veja como seus lampejos obrigaram a passar do modelo de Thomson ao de Rutherford.",
+    },
     eu: {
       title: 'Eredu atomikoak',
       description:
@@ -221,6 +246,11 @@ export const simulations = [
       title: 'Velocitat de reacció',
       description:
       "Com afecten la temperatura, la concentració, el catalitzador i la forma de les molècules a la rapidesa d'una reacció, amb curses de comparació i un mode xoc que mostra per què calen energia i orientació.",
+    },
+    pt: {
+      title: "Velocidade de reação",
+      description:
+        "Como a temperatura, a concentração, o catalisador e a forma das moléculas afetam a rapidez de uma reação, com corridas de comparação e um modo colisão que mostra por que são necessárias energia e orientação.",
     },
     eu: {
       title: 'Erreakzio-abiadura',
@@ -258,6 +288,11 @@ export const simulations = [
       description:
       "Construïx àtoms amb protons, neutrons i electrons: descobrix què és un element, un isòtop o un ió, mira com es transforma un nucli radioactiu i compara el nucli amb l'àtom a escala real.",
     },
+    pt: {
+      title: "O átomo por dentro",
+      description:
+        "Construa átomos com prótons, nêutrons e elétrons: descubra o que é um elemento, um isótopo ou um íon, veja um núcleo radioativo se transformar e compare o núcleo com o átomo em escala real.",
+    },
     eu: {
       title: 'Atomoa barrutik',
       description:
@@ -293,6 +328,11 @@ export const simulations = [
       title: 'Configuració electrònica',
       description:
         'Omple un àtom electró a electró en una escala d’energia i mira com s’acolorix la taula periòdica; amb les regles de menor energia, Hund i Pauli, ions i excepcions reals.',
+    },
+    pt: {
+      title: "Configuração eletrônica",
+      description:
+        "Preencha um átomo elétron por elétron numa escada de energia e veja a tabela periódica se colorir; com as regras de menor energia, de Hund e de Pauli, íons e exceções reais.",
     },
     eu: {
       title: 'Konfigurazio elektronikoa',
@@ -330,6 +370,11 @@ export const simulations = [
       description:
         'Visor d’orbitals calculats, no dibuixats: isosuperfície amb la fase, densitat o punts sortejats amb |ψ|², talls amb els nodes i gràfiques radials. De l’1s al 6f i els àtoms d’H a Kr.',
     },
+    pt: {
+      title: "Orbitais atômicos",
+      description:
+        "Visualizador de orbitais calculados, não desenhados: isossuperfície com a fase, densidade ou pontos sorteados com |ψ|², cortes com nós e gráficos radiais. Do 1s ao 6f e os átomos de H a Kr.",
+    },
     eu: {
       title: 'Orbital atomikoak',
       description:
@@ -365,6 +410,11 @@ export const simulations = [
       title: 'Isòmers',
       description:
         'Compara dos isòmers fila a fila: model 3D de geometria calculada i fórmules semidesenvolupada, desenvolupada i esquelètica. Isomeria de cadena, posició i funció, cis-trans i enantiòmers.',
+    },
+    pt: {
+      title: "Isômeros",
+      description:
+        "Compare dois isômeros linha a linha: modelo 3D com geometria calculada e fórmulas condensada, estrutural plana e de bastão. Isomeria de cadeia, posição e função, cis-trans e enantiômeros.",
     },
     eu: {
       title: 'Isomeroak',
@@ -402,6 +452,11 @@ export const simulations = [
       description:
       "Enllaç iònic, covalent i metàl·lic: forma enllaços àtom a àtom, mira la xarxa del cristall i posa a prova la substància: conduir, empènyer, deformar o escalfar. Amb reptes i àlbum de compostos.",
     },
+    pt: {
+      title: "Ligações químicas",
+      description:
+        "Ligação iônica, covalente e metálica: forme ligações átomo por átomo, veja a rede do cristal e ponha a substância à prova: conduzir, empurrar, deformar ou aquecer. Com desafios e álbum de compostos.",
+    },
     eu: {
       title: 'Lotura kimikoak',
       description:
@@ -437,6 +492,11 @@ export const simulations = [
       title: 'Òrbites i gravitació',
       description:
       "Dispara la bala de Newton fins a posar-la en òrbita i recorre les lleis de Kepler, el Sistema Solar i les estrelles binàries, amb gràfiques, ritme de temps i reptes.",
+    },
+    pt: {
+      title: "Órbitas e gravitação",
+      description:
+        "Dispare a bala de canhão de Newton até colocá-la em órbita e percorra as leis de Kepler, o Sistema Solar e as estrelas duplas, com gráficos, ritmo do tempo e desafios.",
     },
     eu: {
       title: 'Orbitak eta grabitazioa',
@@ -474,6 +534,11 @@ export const simulations = [
       description:
         "Escalfa i refreda una substància veient-ne les partícules i la corba d'escalfament, i mira amb el diagrama de fases per què l'aigua bull a uns 72 °C a l'Everest.",
     },
+    pt: {
+      title: "Mudanças de estado físico",
+      description:
+        "Aqueça e resfrie uma substância vendo suas partículas e sua curva de aquecimento, e veja no diagrama de fases por que a água ferve a uns 72 °C no Everest.",
+    },
     eu: {
       title: 'Egoera-aldaketak',
       description:
@@ -509,6 +574,11 @@ export const simulations = [
       title: 'Ajust de reaccions',
       description:
         "Ajusta equacions veient com es reordenen els àtoms, comprova amb una balança les lleis de Lavoisier i Proust, i descobrix el reactiu limitant i el rendiment.",
+    },
+    pt: {
+      title: "Balanceamento de reações",
+      description:
+        "Balanceie equações vendo como os átomos se reorganizam, verifique numa balança as leis de Lavoisier e Proust e encontre o reagente limitante e o rendimento.",
     },
     eu: {
       title: 'Erreakzioen doikuntza',
@@ -546,6 +616,11 @@ export const simulations = [
       description:
         "Muntanya russa i pèndol: mira com l'energia potencial es convertix en cinètica, fes una cursa entre vagonetes de massa diferent i descobrix on va l'energia amb fregament.",
     },
+    pt: {
+      title: "Energia mecânica",
+      description:
+        "Montanha-russa e pêndulo: veja como a energia potencial se transforma em cinética, faça uma corrida entre carrinhos de massas diferentes e descubra para onde vai a energia com atrito.",
+    },
     eu: {
       title: 'Energia mekanikoa',
       description:
@@ -581,6 +656,11 @@ export const simulations = [
       title: 'Circuits elèctrics',
       description:
       "Font d'alimentació, bombetes o resistències, amperímetres i voltímetre: comprova la llei d'Ohm, compara sèrie i paral·lel i mira com es mouen els electrons dins del cable.",
+    },
+    pt: {
+      title: "Circuitos elétricos",
+      description:
+        "Fonte de alimentação, lâmpadas ou resistores, amperímetros e voltímetro: verifique a lei de Ohm, compare série e paralelo e veja como os elétrons se movem dentro do fio.",
     },
     eu: {
       title: 'Zirkuitu elektrikoak',
@@ -618,6 +698,11 @@ export const simulations = [
       description:
       "Corda i molla: distingix ones transversals i longitudinals, mesura amplitud, longitud d'ona i període amb la regla i el cronòmetre, i comprova que l'ona transporta energia, no matèria.",
     },
+    pt: {
+      title: "Ondas",
+      description:
+        "Corda e mola: distinga ondas transversais e longitudinais, meça amplitude, comprimento de onda e período com régua e cronômetro, e verifique que a onda transporta energia, não matéria.",
+    },
     eu: {
       title: 'Uhinak',
       description:
@@ -654,6 +739,11 @@ export const simulations = [
       description:
       "Un cotxe o una persona en un carrer amb cinta mètrica i les gràfiques x‑t, v‑t i a‑t a la vista: MRU i MRUA, 10 gràfiques per copiar, reptes ★ i un mode per moure’l tu.",
     },
+    pt: {
+      title: "Gráficos do movimento",
+      description:
+        "Um carro ou uma pessoa numa rua com fita métrica e seus gráficos x‑t, v‑t e a‑t à vista: MRU e MRUV, 10 gráficos para reproduzir, desafios ★ e um modo para você mesmo mover.",
+    },
     eu: {
       title: 'Mugimenduaren grafikoak',
       description:
@@ -689,6 +779,11 @@ export const simulations = [
       title: 'Caiguda lliure i tir parabòlic',
       description:
       "Llança objectes a la Terra, la Lluna, Mart o Júpiter, amb aire i sense: estela, vectors, gràfiques sempre a la vista i problemes per calcular i comprovar el resultat.",
+    },
+    pt: {
+      title: "Queda livre e lançamento oblíquo",
+      description:
+        "Lance objetos na Terra, na Lua, em Marte ou em Júpiter, com e sem ar: rastro, vetores, gráficos sempre à vista e problemas para calcular e conferir o resultado.",
     },
     eu: {
       title: 'Erorketa askea eta jaurtiketa parabolikoa',
@@ -763,6 +858,11 @@ export const simulations = [
       description:
         "Pràctica de laboratori: pesa una mostra desconeguda, mesura el seu volum en una proveta, calcula la seua densitat i identifica el material. Nivell guiat i nivell lliure.",
     },
+    pt: {
+      title: "Densidade de um sólido",
+      description:
+        "Prática de laboratório: pese uma amostra desconhecida, meça seu volume numa proveta, calcule sua densidade e identifique o material. Nível guiado e nível livre.",
+    },
     eu: {
       title: "Solido baten dentsitatea",
       description:
@@ -799,6 +899,11 @@ export const simulations = [
       title: "Llei de Hooke",
       description:
         "Pràctica de laboratori: penja pesos d'un moll, llegix-ne l'allargament a la regla sense paral·laxi, dibuixa la gràfica F–Δl, troba la constant k i fes servir el moll per pesar un objecte misteriós. Nivell guiat i nivell lliure.",
+    },
+    pt: {
+      title: "Lei de Hooke",
+      description:
+        "Prática de laboratório: pendure massas numa mola, leia seu alongamento na régua sem paralaxe, desenhe o gráfico F–Δl, encontre a constante k e use a mola para pesar um objeto misterioso. Nível guiado e nível livre.",
     },
     eu: {
       title: "Hooke-ren legea",
@@ -837,6 +942,11 @@ export const simulations = [
       description:
         "Pràctica de laboratori: tanca aire en una xeringa, canvia el seu volum amb l’èmbol, llegix la pressió al manòmetre i comprova que P · V és constant. Nivell guiat i nivell lliure.",
     },
+    pt: {
+      title: "Lei de Boyle-Mariotte",
+      description:
+        "Prática de laboratório: prenda ar numa seringa, mude seu volume com o êmbolo, leia a pressão no manômetro e verifique que P · V é constante. Nível guiado e nível livre.",
+    },
     eu: {
       title: "Boyle-Mariotteren legea",
       description:
@@ -874,6 +984,11 @@ export const simulations = [
       description:
         "Pràctica de laboratori: escalfa aire tancat en un matràs, llegix la temperatura i la pressió, comprova que P / T és constant en kelvin i arriba al zero absolut. Nivell guiat i nivell lliure.",
     },
+    pt: {
+      title: "Lei de Gay-Lussac",
+      description:
+        "Prática de laboratório: aqueça ar preso num balão, leia a temperatura e a pressão, verifique que P / T é constante em kelvin e chegue ao zero absoluto. Nível guiado e nível livre.",
+    },
     eu: {
       title: "Gay-Lussacen legea",
       description:
@@ -893,37 +1008,37 @@ export const simulations = [
 export const TOPICS = [
   {
     id: 'movimiento',
-    label: { es: 'Movimiento', en: 'Motion', ca: 'Moviment', va: 'Moviment', eu: 'Mugimendua', gl: 'Movemento' },
+    label: { es: 'Movimiento', en: 'Motion', ca: 'Moviment', va: 'Moviment', pt: 'Movimento', eu: 'Mugimendua', gl: 'Movemento' },
     sims: ['sim-cinematica', 'sim-caida-libre'],
   },
   {
     id: 'fuerzas',
-    label: { es: 'Fuerzas y gravitación', en: 'Forces and gravity', ca: 'Forces i gravitació', va: 'Forces i gravitació', eu: 'Indarrak eta grabitazioa', gl: 'Forzas e gravitación' },
+    label: { es: 'Fuerzas y gravitación', en: 'Forces and gravity', ca: 'Forces i gravitació', va: 'Forces i gravitació', pt: 'Forças e gravitação', eu: 'Indarrak eta grabitazioa', gl: 'Forzas e gravitación' },
     sims: ['sim-fuerzas', 'sim-arquimedes', 'sim-practica-hooke', 'sim-orbitas'],
   },
   {
     id: 'energia',
-    label: { es: 'Energía y electricidad', en: 'Energy and electricity', ca: 'Energia i electricitat', va: 'Energia i electricitat', eu: 'Energia eta elektrizitatea', gl: 'Enerxía e electricidade' },
+    label: { es: 'Energía y electricidad', en: 'Energy and electricity', ca: 'Energia i electricitat', va: 'Energia i electricitat', pt: 'Energia e eletricidade', eu: 'Energia eta elektrizitatea', gl: 'Enerxía e electricidade' },
     sims: ['sim-energia-mecanica', 'sim-circuitos'],
   },
   {
     id: 'ondas',
-    label: { es: 'Ondas y luz', en: 'Waves and light', ca: 'Ones i llum', va: 'Ones i llum', eu: 'Uhinak eta argia', gl: 'Ondas e luz' },
+    label: { es: 'Ondas y luz', en: 'Waves and light', ca: 'Ones i llum', va: 'Ones i llum', pt: 'Ondas e luz', eu: 'Uhinak eta argia', gl: 'Ondas e luz' },
     sims: ['sim-ondas', 'sim-espectros'],
   },
   {
     id: 'materia',
-    label: { es: 'La materia y sus estados', en: 'Matter and its states', ca: 'La matèria i els seus estats', va: 'La matèria i els seus estats', eu: 'Materia eta haren egoerak', gl: 'A materia e os seus estados' },
+    label: { es: 'La materia y sus estados', en: 'Matter and its states', ca: 'La matèria i els seus estats', va: 'La matèria i els seus estats', pt: 'A matéria e seus estados', eu: 'Materia eta haren egoerak', gl: 'A materia e os seus estados' },
     sims: ['sim-densidad', 'sim-practica-densidad', 'sim-cambios-estado', 'sim-gases', 'sim-practica-boyle', 'sim-practica-gay-lussac'],
   },
   {
     id: 'atomo',
-    label: { es: 'El átomo', en: 'The atom', ca: "L'àtom", va: "L'àtom", eu: 'Atomoa', gl: 'O átomo' },
+    label: { es: 'El átomo', en: 'The atom', ca: "L'àtom", va: "L'àtom", pt: 'O átomo', eu: 'Atomoa', gl: 'O átomo' },
     sims: ['sim-modelos', 'sim-atomo-real', 'sim-configuracion-electronica', 'sim-orbitales', 'sim-espectros'],
   },
   {
     id: 'reacciones',
-    label: { es: 'Enlaces y reacciones', en: 'Bonds and reactions', ca: 'Enllaços i reaccions', va: 'Enllaços i reaccions', eu: 'Loturak eta erreakzioak', gl: 'Enlaces e reaccións' },
+    label: { es: 'Enlaces y reacciones', en: 'Bonds and reactions', ca: 'Enllaços i reaccions', va: 'Enllaços i reaccions', pt: 'Ligações e reações', eu: 'Loturak eta erreakzioak', gl: 'Enlaces e reaccións' },
     sims: ['sim-enlaces-quimicos', 'sim-isomeros', 'sim-ajuste-reaccion', 'sim-velocidad-reaccion'],
   },
 ];
@@ -932,11 +1047,11 @@ export const TOPICS = [
 // equivalente por edad en Reino Unido (Year) y EE. UU. (grade); `enTitle`
 // recuerda el curso español en el tooltip.
 export const COURSES = [
-  { id: '2ESO', label: '2.º ESO', en: 'Year 9 (8th grade)', enTitle: 'ESO 2 in Spain · ages 13–14', ca: '2n ESO', va: '2n ESO', eu: 'DBH 2.', gl: '2.º ESO' },
-  { id: '3ESO', label: '3.º ESO', en: 'Year 10 (9th grade)', enTitle: 'ESO 3 in Spain · ages 14–15', ca: '3r ESO', va: '3r ESO', eu: 'DBH 3.', gl: '3.º ESO' },
-  { id: '4ESO', label: '4.º ESO', en: 'Year 11 (10th grade)', enTitle: 'ESO 4 in Spain · ages 15–16', ca: '4t ESO', va: '4t ESO', eu: 'DBH 4.', gl: '4.º ESO' },
-  { id: '1BACH', label: '1.º Bach.', en: 'Year 12 (11th grade)', enTitle: 'Bachillerato 1 in Spain · ages 16–17', ca: '1r Batx.', va: '1r Batx.', eu: 'Batx. 1.', gl: '1.º Bach.' },
-  { id: '2BACH', label: '2.º Bach.', en: 'Year 13 (12th grade)', enTitle: 'Bachillerato 2 in Spain · ages 17–18', ca: '2n Batx.', va: '2n Batx.', eu: 'Batx. 2.', gl: '2.º Bach.' },
+  { id: '2ESO', label: '2.º ESO', en: 'Year 9 (8th grade)', enTitle: 'ESO 2 in Spain · ages 13–14', ca: '2n ESO', va: '2n ESO', pt: '8º ano', eu: 'DBH 2.', gl: '2.º ESO' },
+  { id: '3ESO', label: '3.º ESO', en: 'Year 10 (9th grade)', enTitle: 'ESO 3 in Spain · ages 14–15', ca: '3r ESO', va: '3r ESO', pt: '9º ano', eu: 'DBH 3.', gl: '3.º ESO' },
+  { id: '4ESO', label: '4.º ESO', en: 'Year 11 (10th grade)', enTitle: 'ESO 4 in Spain · ages 15–16', ca: '4t ESO', va: '4t ESO', pt: '1ª série EM', eu: 'DBH 4.', gl: '4.º ESO' },
+  { id: '1BACH', label: '1.º Bach.', en: 'Year 12 (11th grade)', enTitle: 'Bachillerato 1 in Spain · ages 16–17', ca: '1r Batx.', va: '1r Batx.', pt: '2ª série EM', eu: 'Batx. 1.', gl: '1.º Bach.' },
+  { id: '2BACH', label: '2.º Bach.', en: 'Year 13 (12th grade)', enTitle: 'Bachillerato 2 in Spain · ages 17–18', ca: '2n Batx.', va: '2n Batx.', pt: '3ª série EM', eu: 'Batx. 2.', gl: '2.º Bach.' },
 ];
 
 export function courseLabel(id, lang = 'es') {
@@ -962,6 +1077,7 @@ const TAGS = {
   en: { Física: 'Physics', Química: 'Chemistry' },
   ca: { Física: 'Física', Química: 'Química' },
   va: { Física: 'Física', Química: 'Química' },
+  pt: { Física: 'Física', Química: 'Química' },
   eu: { Física: 'Fisika', Química: 'Kimika' },
   gl: { Física: 'Física', Química: 'Química' },
 };
@@ -985,8 +1101,8 @@ export function getSimulationById(id) {
 
 // Tipos de recurso del filtro «Tipo»: simulaciones y prácticas de laboratorio.
 export const KINDS = [
-  { id: 'simulacion', label: { es: 'Simulaciones', en: 'Simulations', ca: 'Simulacions', va: 'Simulacions', eu: 'Simulazioak', gl: 'Simulacións' } },
-  { id: 'practica', label: { es: 'Prácticas de laboratorio', en: 'Lab practicals', ca: 'Pràctiques de laboratori', va: 'Pràctiques de laboratori', eu: 'Laborategiko praktikak', gl: 'Prácticas de laboratorio' } },
+  { id: 'simulacion', label: { es: 'Simulaciones', en: 'Simulations', ca: 'Simulacions', va: 'Simulacions', pt: 'Simuladores', eu: 'Simulazioak', gl: 'Simulacións' } },
+  { id: 'practica', label: { es: 'Prácticas de laboratorio', en: 'Lab practicals', ca: 'Pràctiques de laboratori', va: 'Pràctiques de laboratori', pt: 'Práticas de laboratório', eu: 'Laborategiko praktikak', gl: 'Prácticas de laboratorio' } },
 ];
 
 export const simKind = (sim) => sim.kind || 'simulacion';
@@ -1014,6 +1130,9 @@ const FICHA_TEXT = {
   gl: { label: 'Ficha de actividades', the: 'a ficha de actividades', toc: 'Nesta ficha de actividades', loading: 'Cargando a ficha de actividades…',
     adapt: 'Descárgaa en Word ou LibreOffice para adaptala á túa clase antes de repartila.',
     license: 'Ficha de actividades baixo licenza', licenseEnd: 'podes adaptala e compartila citando a autoría e coa mesma licenza.' },
+  pt: { label: 'Ficha de atividades', the: 'a ficha de atividades', toc: 'Nesta ficha de atividades', loading: 'Carregando a ficha de atividades…',
+    adapt: 'Baixe em Word ou LibreOffice para adaptá-la à sua turma antes de distribuí-la.',
+    license: 'Ficha de atividades sob licença', licenseEnd: 'você pode adaptá-la e compartilhá-la citando a autoria e com a mesma licença.' },
 };
 const GUION_TEXT = {
   es: { title: 'Guion de la práctica', label: 'Guion del alumnado', short: 'Guion', the: 'el guion', type: 'Guion de prácticas',
@@ -1040,6 +1159,10 @@ const GUION_TEXT = {
     toc: 'Neste guión', loading: 'Cargando o guión…',
     adapt: 'Descárgao en Word ou LibreOffice para adaptalo á túa clase antes de repartilo.',
     license: 'Guión baixo licenza', licenseEnd: 'podes adaptalo e compartilo citando a autoría e coa mesma licenza.' },
+  pt: { title: 'Roteiro da prática', label: 'Roteiro dos alunos', short: 'Roteiro', the: 'o roteiro', type: 'Roteiro de práticas',
+    toc: 'Neste roteiro', loading: 'Carregando o roteiro…',
+    adapt: 'Baixe em Word ou LibreOffice para adaptá-lo à sua turma antes de distribuí-lo.',
+    license: 'Roteiro sob licença', licenseEnd: 'você pode adaptá-lo e compartilhá-lo citando a autoria e com a mesma licença.' },
 };
 export function studentDoc(sim, lang = 'es') {
   if (isPractical(sim)) return { ...(GUION_TEXT[lang] || GUION_TEXT.es), file: 'guion' };
