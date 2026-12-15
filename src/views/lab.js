@@ -275,7 +275,7 @@ function aboutMarkup(sim, lang, guide) {
 // simulación de gases, te propone la práctica de Boyle. Una familia sin nada del
 // tema propone lo suyo del mismo curso. Así el alumno que aterriza en un recurso
 // encuentra el siguiente, y los buscadores recorren el catálogo desde cualquier página.
-function relatedMarkup(sim, lang) {
+export function relatedMarkup(sim, lang) {
   const topics = topicsOf(sim);
   const sameTopic = byFamily(
     resourcesIn(lang).filter((r) => r.id !== sim.id && topics.some((t) => t.sims.includes(r.id) || r.topics?.includes(t.id))),

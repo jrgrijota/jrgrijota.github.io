@@ -13,6 +13,8 @@
 //   /novedades/                => Novedades (selección de lo nuevo; canal RSS en /novedades.xml)
 //   /cursos/<curso>/           => Simulaciones y prácticas de un curso (2-eso, 1-bachillerato…)
 //   /temas/<tema>/             => Simulaciones y prácticas de un bloque temático
+//   /formulacion/inorganica/  /formulacion/organica/  => Entrenadores de formulación, dentro de la web
+//     (en cada idioma, bajo la página de su familia: TRAINER_SLUGS)
 //   /simulaciones/  /practicas/  /formulacion/  => Página de cada familia
 //     (en: /en/simulations/ /en/practicals/ /en/formulation/; ca y va: /simulacions/ /practiques/ /formulacio/;
 //      eu: /simulazioak/ /praktikak/ /formulazioa/; gl: /simulacions/ /practicas/ /formulacion/;
@@ -107,7 +109,7 @@ export const topicPath = (topicId, lang = 'es') =>
 // Todas las páginas por curso y por tema de un idioma (sitemap y páginas pregeneradas).
 export const collectionPaths = (lang = 'es') =>
   [...COURSES.map((c) => coursePath(c.id, lang)), ...TOPICS.map((t) => topicPath(t.id, lang))].filter(Boolean);
-const bySlug = (slugs, lang, value) => Object.keys(slugs).find((id) => slugs[id][lang] === value) || null;
+const bySlug = (slugs, lang, value) => (value && Object.keys(slugs).find((id) => slugs[id][lang] === value)) || null;
 
 export const PAGE_PATHS = {
   about: '/sobre-el-proyecto/', news: '/novedades/', legal: '/aviso-legal/', insertar: '/insertar-en-tu-aula/', recursos: '/recursos/',
@@ -128,6 +130,15 @@ const PAGES = {
   gl: { about: '/gl/sobre-o-proxecto/', news: '/gl/novidades/', simulaciones: '/gl/simulacions/', practicas: '/gl/practicas/', formulacion: '/gl/formulacion/' },
 };
 
+// Entrenadores de formulación: cada uno tiene su página bajo la de su familia
+// (/formulacion/inorganica/, /en/formulation/inorganic/…), que lo muestra dentro de la web.
+export const TRAINER_SLUGS = {
+  'ent-inorganica': { es: 'inorganica', en: 'inorganic', ca: 'inorganica', va: 'inorganica', pt: 'inorganica', eu: 'ez-organikoa', gl: 'inorganica' },
+  'ent-organica': { es: 'organica', en: 'organic', ca: 'organica', va: 'organica', pt: 'organica', eu: 'organikoa', gl: 'organica' },
+};
+export const trainerPath = (id, lang = 'es') => (TRAINER_SLUGS[id] ? `${PAGES[lang].formulacion}${TRAINER_SLUGS[id][lang]}/` : null);
+export const trainerPaths = (lang = 'es') => Object.keys(TRAINER_SLUGS).map((id) => trainerPath(id, lang));
+
 // Páginas fijas de un idioma (para el sitemap y las páginas pregeneradas).
 export const pagePaths = (lang) => Object.values(PAGES[lang]);
 
@@ -142,6 +153,8 @@ export function parsePath(pathname) {
   const path = pathname.endsWith('/') ? pathname : pathname + '/';
   const lang = LANGS.find((l) => l !== 'es' && path.startsWith(HOME[l])) || 'es';
   const page = Object.keys(PAGES[lang]).find((k) => PAGES[lang][k] === path) || null;
+  const forDir = PAGES[lang].formulacion;
+  const trainerId = bySlug(TRAINER_SLUGS, lang, path.startsWith(forDir) ? path.slice(forDir.length).match(/^([a-z0-9-]+)\/$/)?.[1] : null);
   if (lang !== 'es') {
     const under = (dir) => (dir && path.startsWith(dir) ? path.slice(dir.length).match(/^([a-z0-9-]+)\/$/)?.[1] : null);
     const sim = under(SIM_DIR[lang]);
@@ -149,7 +162,7 @@ export function parsePath(pathname) {
     const ficha = under(FICHA_DIR[lang]) || under(GUION_DIR[lang]);
     const courseId = bySlug(COURSE_SLUGS, lang, under(COURSE_DIR[lang]));
     const topicId = bySlug(TOPIC_SLUGS, lang, under(TOPIC_DIR[lang]));
-    return { lang, simId: sim ? `sim-${sim}` : null, guideId: guide ? `sim-${guide}` : null, guionId: ficha ? `sim-${ficha}` : null, courseId, topicId, page };
+    return { lang, simId: sim ? `sim-${sim}` : null, guideId: guide ? `sim-${guide}` : null, guionId: ficha ? `sim-${ficha}` : null, courseId, topicId, trainerId, page };
   }
   const m = path.match(/^\/(simulaciones|guias|guiones|fichas|cursos|temas)\/([a-z0-9-]+)\/$/);
   return {
@@ -159,6 +172,7 @@ export function parsePath(pathname) {
     guionId: m?.[1] === 'guiones' || m?.[1] === 'fichas' ? `sim-${m[2]}` : null,
     courseId: m?.[1] === 'cursos' ? bySlug(COURSE_SLUGS, 'es', m[2]) : null,
     topicId: m?.[1] === 'temas' ? bySlug(TOPIC_SLUGS, 'es', m[2]) : null,
+    trainerId,
     page,
   };
 }
@@ -166,7 +180,8 @@ export function parsePath(pathname) {
 // La misma página en el otro idioma, o null si no existe (el aviso legal fuera del
 // español; las guías docentes, las fichas y los guiones están en todos).
 // Sirve para el selector de idioma y para las etiquetas hreflang.
-export function translatedPath({ simId, guideId, guionId, courseId, topicId, page }, lang) {
+export function translatedPath({ simId, guideId, guionId, courseId, topicId, trainerId, page }, lang) {
+  if (trainerId) return trainerPath(trainerId, lang);
   if (courseId) return coursePath(courseId, lang);
   if (topicId) return topicPath(topicId, lang);
   if (guionId) {
