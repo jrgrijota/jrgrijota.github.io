@@ -8,6 +8,10 @@ import { cardMarkup } from '../components/card.js';
 import { footerMarkup } from '../components/footer.js';
 import { siteHeaderMarkup } from '../components/site-header.js';
 import { getLang, L } from '../i18n.js';
+import { bottomBarMarkup } from '../components/bottom-bar.js';
+import { trainerCardMarkup } from '../components/trainer-card.js';
+import { labCard } from './family.js';
+import { FAMILIES, FAMILY_IDS, byFamily, topicResources, courseResources } from '../data/families.js';
 
 const CHIP =
   'inline-flex min-h-9 items-center rounded-full border border-[#cbd5e1] bg-white px-3.5 py-1.5 text-sm font-bold text-[#334155] transition-colors hover:border-[#0369a1] hover:text-[#0369a1]';
@@ -41,10 +45,53 @@ export function collectionNav(lang, { courseId = null, topicId = null } = {}) {
     </nav>`;
 }
 
+// Recursos de la página en un bloque por familia, cada uno con su ambientación, y
+// botones para saltar de uno a otro cuando hay más de una familia.
+function familyBlocks(groups, lang) {
+  const fams = FAMILY_IDS.filter((f) => groups[f].length);
+  const JUMP = 'inline-flex min-h-11 items-center gap-2 rounded-full border bg-white px-4 text-[0.95rem] font-bold transition-colors';
+  const jump =
+    fams.length > 1
+      ? `
+      <nav aria-label="${L('Saltar a', 'Jump to')}" data-print-hide class="sticky top-[3.75rem] z-10 border-b border-[#e2e8f0] bg-[#f8fafc]/95 backdrop-blur">
+        <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-2 px-4 py-2.5">
+          ${fams.map((f) => `<a href="#familia-${f}" class="${JUMP}" style="border-color:${FAMILIES[f].color}40;color:${FAMILIES[f].color}"><i data-lucide="${FAMILIES[f].icon}" class="h-4 w-4"></i>${FAMILIES[f].name()}<span class="rounded-full px-2 text-[0.9rem]" style="background:${FAMILIES[f].soft}">${groups[f].length}</span></a>`).join('')}
+        </div>
+      </nav>`
+      : '';
+  const title = (f, extra = '') =>
+    `<h2 id="t-${f}" class="flex flex-wrap items-baseline gap-x-2 text-2xl font-bold sm:text-[1.75rem] ${extra}"><i data-lucide="${FAMILIES[f].icon}" class="h-6 w-6 self-center" style="color:${f === 'for' ? '#ffc23d' : FAMILIES[f].color}"></i>${FAMILIES[f].name()}<span class="text-lg font-bold opacity-70">${groups[f].length}</span></h2>`;
+  const blocks = {
+    sim: () => `
+      <section id="familia-sim" class="mx-auto max-w-6xl scroll-mt-32 px-4 pb-12 pt-8" aria-labelledby="t-sim">
+        ${fams.length > 1 ? title('sim', 'text-[#0f172a]') : `<h2 id="t-sim" class="sr-only">${FAMILIES.sim.name()}</h2>`}
+        <div class="${fams.length > 1 ? 'mt-5 ' : ''}grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">${groups.sim.map((s) => cardMarkup(s)).join('')}</div>
+      </section>`,
+    lab: () => `
+      <section id="familia-lab" class="lab-band scroll-mt-28" aria-labelledby="t-lab">
+        <div class="mx-auto max-w-6xl px-4 pb-10 pt-10">
+          <p class="flex items-center gap-2 text-[0.95rem] font-extrabold uppercase tracking-[0.1em] text-[#7c2d4f]">${L('Laboratorio virtual')}</p>
+          ${title('lab', 'mt-1 text-[#0f172a]')}
+          <div class="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">${groups.lab.map((p) => labCard(p, lang)).join('')}</div>
+        </div>
+        <div aria-hidden="true" class="lab-bench"></div>
+      </section>`,
+    for: () => `
+      <section id="familia-for" class="for-band scroll-mt-28 text-white" aria-labelledby="t-for">
+        <div class="mx-auto max-w-6xl px-4 pb-12 pt-10">
+          <p class="font-fredoka text-[1.05rem] font-medium text-[#ffc23d]">${L('Entrenadores de formulación')}</p>
+          ${title('for', 'font-fredoka mt-1 font-semibold tracking-normal')}
+          <div class="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">${groups.for.map((t) => trainerCardMarkup(t, { showKind: false })).join('')}</div>
+        </div>
+      </section>`,
+  };
+  return jump + fams.map((f) => blocks[f]()).join('');
+}
+
 export function renderCollection(root, { courseId = null, topicId = null }) {
   const lang = getLang();
   const info = collectionInfo({ courseId, topicId }, lang);
-  const mixed = info.sims.some(isPractical) && info.sims.some((s) => !isPractical(s));
+  const groups = byFamily(courseId ? courseResources(courseId, lang) : topicResources(topicId, lang));
 
   root.innerHTML = `
   <div class="min-h-screen">
@@ -63,16 +110,12 @@ export function renderCollection(root, { courseId = null, topicId = null }) {
           <h1 class="mt-3 text-3xl font-extrabold leading-[1.1] text-balance text-[#0f172a] sm:text-4xl md:text-5xl lg:text-wrap">${info.h1}</h1>
           ${info.text ? `<p class="mt-5 text-lg leading-relaxed text-[#334155] lg:text-xl">${info.text}</p>` : ''}
           <p class="${info.text ? 'mt-3 leading-relaxed text-[#475569] lg:text-lg' : 'mt-5 text-lg leading-relaxed text-[#334155] lg:text-xl'}">${info.intro}</p>
+          ${groups.for.length ? `<p class="mt-3 leading-relaxed text-[#475569] lg:text-lg">${L(`Y ${groups.for.length === 1 ? 'un entrenador' : `${groups.for.length} entrenadores`} de formulación para practicar la nomenclatura química hasta dominarla.`)}</p>` : ''}
           ${info.note ? `<p class="mt-3 text-sm text-[#64748b]">${info.note}</p>` : ''}
         </div>
       </section>
 
-      <section class="mx-auto max-w-6xl px-4 pb-12 pt-8" aria-labelledby="coleccion-lista">
-        <h2 id="coleccion-lista" class="sr-only">${L('Simulaciones', 'Simulations', 'Simulacions', 'Simulazioak', 'Simulacións', 'Simulacions', 'Simuladores')}</h2>
-        <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          ${info.sims.map((sim) => cardMarkup(sim, { showKind: mixed })).join('')}
-        </div>
-      </section>
+      ${familyBlocks(groups, lang)}
 
       <section data-print-hide class="border-t border-[#e2e8f0] bg-white">
         <div class="mx-auto max-w-6xl px-4 py-10">
@@ -81,6 +124,7 @@ export function renderCollection(root, { courseId = null, topicId = null }) {
       </section>
     </main>
     ${footerMarkup()}
+    ${bottomBarMarkup()}
   </div>`;
 
   return null;

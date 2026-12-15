@@ -1,155 +1,131 @@
-// Portada: título, buscador, tarjetas por tema y por curso (cada una lleva a su
-// página, /temas/… o /cursos/…, y enlaza ya sus simulaciones) y «Pensado para el
-// aula». El catálogo completo, con todas las tarjetas, sigue en la página: se
-// enseña al buscar o con «Ver las 15 juntas» (?todas en la dirección).
-import { simulationsIn, COURSES, TOPICS, courseLabel, simTitle, isPractical } from '../data/simulations.js';
-import { topicSims, courseSims, topicPath, coursePath, simPath, pagePath, PAGE_PATHS } from '../paths.js';
+// Portada «Puertas vivas»: lema, las tres puertas animadas (Simulaciones, Prácticas
+// y Formulación), el buscador común, «Por temas» y «Por cursos» con el recuento de
+// cada familia, y «Pensado para el aula».
+//
+// Temas: cada tarjeta es un enlace a la página del tema (/temas/…); en el ordenador
+// y la tableta lleva además un botón pequeño, «Ver aquí», que despliega sus recursos
+// por familia en el sitio, debajo de su fila, sin ventana encima y sin que la página
+// salte (una sola abierta a la vez). En el móvil los temas son filas compactas.
+// El catálogo completo sigue en la página: se enseña al buscar o con «Todo el
+// catálogo» (?todas en la dirección).
+import { COURSES, TOPICS, courseLabel, isPractical } from '../data/simulations.js';
+import { topicPath, coursePath, pagePath, PAGE_PATHS } from '../paths.js';
 import { cardMarkup } from '../components/card.js';
-import { thumbSvgMarkup as thumbMarkup } from '../components/thumbs.js';
+import { trainerCardMarkup } from '../components/trainer-card.js';
+import { thumbSvgMarkup } from '../components/thumbs.js';
 import { footerMarkup } from '../components/footer.js';
 import { siteHeaderMarkup } from '../components/site-header.js';
+import { bottomBarMarkup } from '../components/bottom-bar.js';
+import { doorsMarkup, startDoors } from '../components/doors.js';
+import { familyChips, resourceRow } from '../components/family-ui.js';
+import { FAMILIES, FAMILY_IDS, resourcesIn, byFamily, topicResources, courseResources, familyOf } from '../data/families.js';
 import { saveCatalogPlace, takeCatalogPlace } from '../catalog-place.js';
 import { getLang, L } from '../i18n.js';
 
-const BUTTON =
-  'inline-flex min-h-11 w-full items-center justify-center gap-1.5 rounded-lg bg-[#0369a1] px-3 py-2 text-sm font-bold text-white transition-colors hover:bg-[#075985]';
-const LIST_LINK = 'flex items-center gap-2 rounded-md py-1 text-base font-bold text-[#1e293b] hover:text-[#0369a1]';
-const KICKER = 'text-xs font-bold uppercase tracking-wide text-[#0369a1]';
-const CARD = 'flex flex-col overflow-hidden rounded-xl border border-[#e2e8f0] bg-white shadow-sm';
-const TEXT_LINK = 'inline-flex min-h-11 items-center gap-1 rounded-md px-1 text-sm font-bold text-[#0369a1] underline-offset-4 hover:underline';
+const TEXT_LINK = 'inline-flex min-h-11 items-center gap-1 rounded-md px-1 text-base font-bold text-[#0369a1] underline-offset-4 hover:underline';
+const H2 = 'font-display text-[1.75rem] font-bold text-[#0f172a] sm:text-[2rem]';
 
-// «4 simulaciones · 1 práctica».
-function countText(sims) {
-  const n = sims.filter((s) => !isPractical(s)).length;
-  const p = sims.length - n;
-  const a = L(
-    `${n} ${n === 1 ? 'simulación' : 'simulaciones'}`,
-    `${n} ${n === 1 ? 'simulation' : 'simulations'}`,
-    `${n} ${n === 1 ? 'simulació' : 'simulacions'}`,
-    `${n} simulazio`,
-    `${n} ${n === 1 ? 'simulación' : 'simulacións'}`, `${n} ${n === 1 ? 'simulació' : 'simulacions'}`, `${n} ${n === 1 ? 'simulador' : 'simuladores'}`,
-  );
-  const b = L(
-    `${p} ${p === 1 ? 'práctica' : 'prácticas'}`,
-    `${p} ${p === 1 ? 'practical' : 'practicals'}`,
-    `${p} ${p === 1 ? 'pràctica' : 'pràctiques'}`,
-    `${p} praktika`,
-    `${p} ${p === 1 ? 'práctica' : 'prácticas'}`, `${p} ${p === 1 ? 'pràctica' : 'pràctiques'}`, `${p} ${p === 1 ? 'prática' : 'práticas'}`,
-  );
-  return p ? `${a} · ${b}` : a;
-}
-
-// Cursos que abarca un tema: «2.º ESO – 4.º ESO».
-function courseRange(sims, lang) {
-  const cs = COURSES.filter((c) => sims.some((s) => s.courses.includes(c.id)));
+// Cursos que abarca una lista de recursos: «2.º ESO – 4.º ESO».
+function courseRange(list, lang) {
+  const cs = COURSES.filter((c) => list.some((s) => s.courses.includes(c.id)));
   if (!cs.length) return '';
   const first = courseLabel(cs[0].id, lang);
   return cs.length > 1 ? `${first} – ${courseLabel(cs[cs.length - 1].id, lang)}` : first;
 }
 
-// Mosaico con las miniaturas de las simulaciones del tema (de 1 a 4).
-function mosaic(sims) {
-  const ids = sims.map((s) => s.id).slice(0, 4);
-  const tile = (id, extra = '') => `<div class="paper flex items-center overflow-hidden ${extra}">${thumbMarkup(id)}</div>`;
-  if (ids.length === 1) return `<div class="paper h-full">${thumbMarkup(ids[0])}</div>`;
+// Mosaico con los dibujos de los recursos del tema (de 1 a 4).
+function mosaic(list) {
+  const ids = list.map((s) => s.id).slice(0, 4);
+  const tile = (id, extra = '') => `<div class="${id.startsWith('ent-') ? 'bg-[#211d5c]' : 'paper'} flex items-center overflow-hidden ${extra}">${thumbSvgMarkup(id)}</div>`;
+  if (ids.length === 1) return `<div class="paper h-full">${thumbSvgMarkup(ids[0])}</div>`;
   if (ids.length === 2) return `<div class="grid h-full grid-cols-2 gap-px bg-[#e2e8f0]">${ids.map((id) => tile(id)).join('')}</div>`;
   if (ids.length === 3)
     return `<div class="grid h-full grid-cols-3 grid-rows-2 gap-px bg-[#e2e8f0]">${tile(ids[0], 'col-span-2 row-span-2')}${tile(ids[1])}${tile(ids[2])}</div>`;
   return `<div class="grid h-full grid-cols-2 grid-rows-2 gap-px bg-[#e2e8f0]">${ids.map((id) => tile(id)).join('')}</div>`;
 }
 
-// Tarjeta de un tema: mosaico, recuento, nombre, cursos, sus simulaciones (cada una
-// enlazada) y el botón a la página del tema.
-function topicCard(t, lang, wide = false) {
-  const sims = topicSims(t.id, lang);
+// Tarjeta de un tema. Todo la tarjeta lleva a la página del tema (el enlace del
+// título se estira sobre ella); «Ver aquí» queda encima, aparte.
+function topicCard(t, lang) {
+  const list = topicResources(t.id, lang);
   const href = topicPath(t.id, lang);
   const label = t.label[lang] ?? t.label.es;
-  const items = sims
-    .map((s) => {
-      const p = isPractical(s);
-      return `
-        <li><a href="${simPath(s.id, lang)}" data-route class="${LIST_LINK} group">
-          <i data-lucide="${p ? 'flask-conical' : 'play'}" class="h-4 w-4 shrink-0 ${p ? 'text-[#7c2d4f]' : 'text-[#0369a1]'}"></i>
-          <span class="underline-offset-4 group-hover:underline">${simTitle(s, lang)}${p ? `<span class="sr-only"> (${L('práctica de laboratorio', 'lab practical', 'pràctica de laboratori', 'laborategiko praktika', 'práctica de laboratorio', 'pràctica de laboratori', 'prática de laboratório')})</span>` : ''}</span>
-        </a></li>`;
-    })
-    .join('');
   return `
-  <article class="${CARD}${wide ? ' sm:col-span-2 sm:flex-row lg:col-span-3' : ''}" data-place="tema-${t.id}">
-    <div class="aspect-[2/1] border-b border-[#e2e8f0] sm:aspect-[16/9]${wide ? ' sm:w-1/2 sm:shrink-0 sm:self-start sm:border-r lg:w-[calc((100%-2.5rem)/3)]' : ''}">${mosaic(sims)}</div>
-    <div class="flex flex-1 flex-col p-4 sm:p-5">
-      <p class="${KICKER}">${countText(sims)}</p>
-      <h3 class="mt-2 text-lg font-bold text-pretty text-[#0f172a] sm:text-xl">
-        <a href="${href}" data-route class="rounded-sm underline-offset-4 hover:text-[#0369a1] hover:underline">${label}</a>
+  <article class="topic-card group relative flex overflow-hidden rounded-xl border border-[#e2e8f0] bg-white shadow-sm transition-[box-shadow,transform] max-sm:items-center sm:flex-col sm:hover:-translate-y-0.5 sm:hover:shadow-[0_14px_28px_-18px_rgba(15,23,42,.4)]" data-place="tema-${t.id}" data-topic="${t.id}">
+    <div aria-hidden="true" class="shrink-0 overflow-hidden border-[#e2e8f0] max-sm:m-2 max-sm:aspect-[16/10] max-sm:w-[6.5rem] max-sm:rounded-lg max-sm:border sm:aspect-[16/9] sm:border-b">${mosaic(list)}</div>
+    <div class="flex min-w-0 flex-1 flex-col py-3 pr-3 sm:p-4">
+      <h3 class="font-display text-[1.15rem] font-bold leading-tight text-[#0f172a] sm:text-xl">
+        <a href="${href}" data-route class="topic-link rounded-sm underline-offset-4 after:absolute after:inset-0 after:content-[''] group-hover:underline">${label}</a>
       </h3>
-      <p class="mt-1 text-sm font-bold text-[#475569]"><span class="sr-only">${L('Cursos:', 'Years:', 'Cursos:', 'Mailak:', 'Cursos:', 'Cursos:', 'Séries:')} </span>${courseRange(sims, lang)}</p>
-      <ul class="mt-3 grid gap-0.5 border-t border-[#e2e8f0] pt-3">${items}
-      </ul>
-      <div class="mt-auto pt-4">
-        <a href="${href}" data-route class="${BUTTON}" aria-label="${L('Ver el tema', 'View topic', 'Veure el tema', 'Ikusi gaia', 'Ver o tema', 'Veure el tema', 'Ver o tema')}: ${label}">
-          <i data-lucide="layout-grid" class="h-4 w-4"></i>${L('Ver el tema', 'View topic', 'Veure el tema', 'Ikusi gaia', 'Ver o tema', 'Veure el tema', 'Ver o tema')}
-        </a>
+      <div class="mt-1.5 flex flex-wrap gap-1.5 sm:mt-2">${familyChips(byFamily(list), { short: true, cls: 'sm:hidden' })}${familyChips(byFamily(list), { cls: 'max-sm:hidden' })}</div>
+      <p class="mt-2 text-[0.95rem] font-bold text-[#64748b] max-sm:hidden"><span class="sr-only">${L('Cursos:', 'Years:')} </span>${courseRange(list, lang)}</p>
+      <div class="mt-auto pt-3 max-sm:hidden">
+        <button type="button" data-expand="${t.id}" aria-expanded="false" aria-controls="tema-panel" class="relative z-[1] inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-[#cbd5e1] bg-white px-3 text-[0.95rem] font-bold text-[#334155] transition-colors hover:border-[#0369a1] hover:text-[#0369a1]">
+          <i data-lucide="chevron-down" class="expand-chevron h-4 w-4 transition-transform"></i>${L('Ver aquí', 'Preview')}<span class="sr-only"> ${label}</span>
+        </button>
       </div>
     </div>
+    <i data-lucide="chevron-right" class="mr-3 h-5 w-5 shrink-0 text-[#94a3b8] sm:hidden"></i>
   </article>`;
 }
 
-// El curso en grande: la cifra en azul y la etapa al lado («2.º ESO», «DBH 2.»,
-// «Year 9 (8th grade)»).
-function courseHeading(c, lang) {
-  if (lang === 'en') {
-    const [main, rest] = c.en.split(' (');
-    return `<span class="font-display text-4xl font-extrabold leading-none text-[#0369a1]">${main}</span>${rest ? `<span class="font-display text-lg font-bold text-[#475569]">${rest.replace(')', '')}</span>` : ''}`;
-  }
+// Octava tarjeta: todo el catálogo en una lista.
+function allCard(counts, total) {
+  const parts = FAMILY_IDS.filter((f) => counts[f]).map((f) => `${counts[f]} ${counts[f] === 1 ? FAMILIES[f].one() : FAMILIES[f].many()}`);
+  const text = parts.length > 1 ? `${parts.slice(0, -1).join(', ')} y ${parts.at(-1)}` : parts[0];
+  return `
+  <article class="topic-card group relative flex overflow-hidden rounded-xl border border-[#bae6fd] bg-[linear-gradient(160deg,#f0f7fc,#fff_60%)] shadow-sm max-sm:items-center sm:flex-col" data-place="todo">
+    <div class="flex flex-1 flex-col px-4 py-3 sm:p-5">
+      <p aria-hidden="true" class="font-display text-[2.25rem] font-extrabold leading-none text-[#0369a1] max-sm:hidden sm:text-[3.25rem]">${total}</p>
+      <h3 class="font-display text-[1.15rem] font-bold text-[#0f172a] sm:mt-1 sm:text-xl">
+        <a href="?todas" id="show-all" class="rounded-sm underline-offset-4 after:absolute after:inset-0 after:content-[''] group-hover:underline">${L('Todo el catálogo', 'The whole catalogue')}</a>
+      </h3>
+      <p class="mt-1 text-[0.95rem] leading-snug text-[#475569]">${L(`${text} en una sola lista, con buscador.`)}</p>
+      <p class="mt-auto pt-3 font-bold text-[#0369a1] max-sm:hidden">${L('Ver todo', 'See all')} →</p>
+    </div>
+    <i data-lucide="chevron-right" class="mr-3 h-5 w-5 shrink-0 text-[#94a3b8] sm:hidden"></i>
+  </article>`;
+}
+
+// Tarjeta de un curso: el curso en grande y el recuento de cada familia.
+function courseCard(c, lang) {
+  const list = courseResources(c.id, lang);
   const label = courseLabel(c.id, lang);
   const parts = label.split(' ');
   const num = parts.find((p) => /\d/.test(p)) || parts[0];
   const stage = parts.filter((p) => p !== num).join(' ');
-  return `<span class="font-display text-5xl font-extrabold leading-none text-[#0369a1]">${num}</span><span class="font-display text-2xl font-extrabold text-[#0f172a]">${stage}</span>`;
+  return `
+  <a href="${coursePath(c.id, lang)}" data-route data-place="curso-${c.id}" class="group flex flex-col rounded-xl border border-[#e2e8f0] bg-white p-3 shadow-sm transition-colors hover:border-[#0369a1] sm:p-4">
+    <span class="flex items-baseline gap-1.5"><span class="font-display text-[1.9rem] font-extrabold leading-none text-[#0f172a] sm:text-[2.25rem]">${num}</span><span class="font-display text-lg font-bold text-[#475569] sm:text-xl">${stage}</span></span>
+    <span class="sr-only">: </span>
+    <span class="mt-2.5 flex flex-wrap gap-1">${familyChips(byFamily(list), { short: true, cls: '!px-2' })}</span>
+  </a>`;
 }
 
-// Tarjeta de un curso: el curso en grande con una tira de miniaturas y, dentro, los
-// temas que se tratan en él con cuántos recursos tiene cada uno.
-function courseCard(c, lang, span) {
-  const sims = courseSims(c.id, lang);
-  const href = coursePath(c.id, lang);
-  const label = courseLabel(c.id, lang);
-  const SHOWN = 4;
-  const strip = sims
-    .slice(0, SHOWN)
-    .map((s) => `<div class="paper h-9 w-16 shrink-0 overflow-hidden rounded border border-[#e2e8f0]">${thumbMarkup(s.id)}</div>`)
-    .join('');
-  const more = sims.length > SHOWN ? `<span class="text-sm font-bold text-[#475569]">+${sims.length - SHOWN}</span>` : '';
-  const topics = TOPICS.map((t) => ({ t, n: sims.filter((s) => t.sims.includes(s.id)).length }))
-    .filter(({ t, n }) => n && topicPath(t.id, lang))
-    .map(
-      ({ t, n }) => `
-        <li><a href="${topicPath(t.id, lang)}" data-route class="${LIST_LINK} justify-between gap-3">
-          <span>${t.label[lang] ?? t.label.es}</span><span class="rounded-full bg-[#f1f5f9] px-2 py-0.5 text-xs text-[#475569]">${n}</span>
-        </a></li>`,
-    )
-    .join('');
-  const title = L(`Simulaciones para ${label}`, `Simulations for ${label}`, `Simulacions per a ${label}`, `${label} mailarako simulazioak`, `Simulacións para ${label}`, `Simulacions per a ${label}`, `Simuladores para ${label}`);
+// Contenido del despliegue de un tema: sus recursos por familia.
+function topicPanelMarkup(topicId, lang) {
+  const t = TOPICS.find((x) => x.id === topicId);
+  const groups = byFamily(topicResources(topicId, lang));
+  const fams = FAMILY_IDS.filter((f) => groups[f].length);
+  const label = t.label[lang] ?? t.label.es;
   return `
-  <article class="${CARD} ${span}" data-place="curso-${c.id}">
-    <div class="paper flex flex-col gap-3 border-b border-[#e2e8f0] p-4 sm:p-5" aria-hidden="true">
-      <div class="flex flex-wrap items-baseline gap-x-2">${courseHeading(c, lang)}</div>
-      <div class="flex items-center gap-1.5 overflow-hidden">${strip}${more}</div>
-    </div>
-    <div class="flex flex-1 flex-col p-4 sm:p-5">
-      <p class="${KICKER}">${countText(sims)}</p>
-      <h3 class="mt-2 text-lg font-bold text-pretty text-[#0f172a] sm:text-xl">
-        <a href="${href}" data-route class="rounded-sm underline-offset-4 hover:text-[#0369a1] hover:underline"${lang === 'en' ? ` title="${c.enTitle}"` : ''}>${title}</a>
-      </h3>
-      <ul class="mt-3 grid gap-0.5 border-t border-[#e2e8f0] pt-3" aria-label="${L('Temas', 'Topics', 'Temes', 'Gaiak', 'Temas', 'Temes', 'Temas')}">${topics}
-      </ul>
-      <div class="mt-auto pt-4">
-        <a href="${href}" data-route class="${BUTTON}" aria-label="${L('Ver el curso', 'View year group', 'Veure el curs', 'Ikusi maila', 'Ver o curso', 'Veure el curs', 'Ver a série')}: ${label}">
-          <i data-lucide="graduation-cap" class="h-4 w-4"></i>${L('Ver el curso', 'View year group', 'Veure el curs', 'Ikusi maila', 'Ver o curso', 'Veure el curs', 'Ver a série')}
-        </a>
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <h3 class="font-display text-2xl font-bold text-[#0f172a]">${label}</h3>
+      <div class="flex items-center gap-1">
+        <a href="${topicPath(topicId, lang)}" data-route class="${TEXT_LINK}">${L('Abrir la página del tema', 'Open the topic page')}<i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+        <button type="button" data-close-panel class="inline-flex h-11 w-11 items-center justify-center rounded-lg text-[#475569] hover:bg-[#f1f5f9]"><i data-lucide="x" class="h-5 w-5"></i><span class="sr-only">${L('Cerrar', 'Close')}</span></button>
       </div>
     </div>
-  </article>`;
+    <div class="mt-3 grid gap-5" style="grid-template-columns:repeat(${Math.min(fams.length, 3)},minmax(0,1fr))">
+      ${fams
+        .map(
+          (f) => `<section>
+        <h4 class="flex items-center gap-2 text-[0.95rem] font-bold uppercase tracking-wide" style="color:${FAMILIES[f].color}"><span aria-hidden="true" class="h-2.5 w-2.5 rounded-[3px]" style="background:${FAMILIES[f].color}"></span>${FAMILIES[f].name()} · ${groups[f].length}</h4>
+        <ul class="mt-2.5 grid gap-2 ${fams.length === 1 ? 'md:grid-cols-2' : ''}">${groups[f].map((r) => `<li>${resourceRow(r, lang)}</li>`).join('')}</ul>
+      </section>`,
+        )
+        .join('')}
+    </div>`;
 }
 
 // Aviso fino de las escenas renovadas: se puede cerrar (se recuerda en este
@@ -194,12 +170,12 @@ export function renderCatalog(root) {
       window.dispatchEvent(new PopStateEvent('popstate'));
     });
   }
-  const simulations = simulationsIn(lang);
-  const total = simulations.length;
-  const mixed = simulations.some(isPractical) && simulations.some((s) => !isPractical(s));
+  const resources = resourcesIn(lang);
+  const total = resources.length;
+  const counts = { sim: 0, lab: 0, for: 0 };
+  resources.forEach((r) => counts[familyOf(r)]++);
   const topics = TOPICS.filter((t) => topicPath(t.id, lang));
   const courses = COURSES.filter((c) => coursePath(c.id, lang));
-  const H2 = 'text-2xl font-bold text-[#0f172a] sm:text-3xl';
 
   const features = [
     {
@@ -253,62 +229,67 @@ export function renderCatalog(root) {
     <main>
       ${renewedNoticeMarkup(lang)}
       <section class="paper border-b border-[#e2e8f0]">
-        <div class="mx-auto max-w-6xl px-4 py-8 md:py-14">
-          <div class="text-center">
-            <h1 class="text-4xl font-extrabold leading-[1.05] text-balance text-[#0f172a] sm:text-5xl md:text-6xl xl:whitespace-nowrap xl:text-[3.375rem]">${L(
-              'La física y la química, <span class="text-[#0369a1]">para ver lo invisible.</span>',
-              'Physics and chemistry, <span class="text-[#0369a1]">made visible.</span>',
-              'La física i la química, <span class="text-[#0369a1]">per veure l’invisible.</span>',
-              'Fisika eta kimika, <span class="text-[#0369a1]">ikusezina ikusteko.</span>',
-              'A física e a química, <span class="text-[#0369a1]">para ver o invisible.</span>', 'La física i la química, <span class="text-[#0369a1]">per veure l’invisible.</span>', 'A física e a química, <span class="text-[#0369a1]">para ver o invisível.</span>',
-            )}</h1>
-          </div>
+        <div class="mx-auto max-w-6xl px-4 py-6 sm:py-9 md:py-11">
+          <h1 class="text-center text-[2.15rem] font-extrabold leading-[1.04] text-balance text-[#0f172a] sm:text-5xl md:text-[3.375rem] xl:whitespace-nowrap">${L(
+            'La física y la química, <span class="text-[#0369a1]">para ver lo invisible.</span>',
+            'Physics and chemistry, <span class="text-[#0369a1]">made visible.</span>',
+            'La física i la química, <span class="text-[#0369a1]">per veure l’invisible.</span>',
+            'Fisika eta kimika, <span class="text-[#0369a1]">ikusezina ikusteko.</span>',
+            'A física e a química, <span class="text-[#0369a1]">para ver o invisible.</span>', 'La física i la química, <span class="text-[#0369a1]">per veure l’invisible.</span>', 'A física e a química, <span class="text-[#0369a1]">para ver o invisível.</span>',
+          )}</h1>
         </div>
       </section>
 
-      <div id="catalogo" class="mx-auto max-w-6xl px-4 pb-12 pt-8">
-        <div data-print-hide class="relative">
+      <div id="catalogo" class="mx-auto max-w-6xl px-4 pb-12 pt-4 sm:pt-8">
+        <h2 class="sr-only">${L('Tres maneras de aprender', 'Three ways to learn')}</h2>
+        ${doorsMarkup({ nSim: counts.sim, nLab: counts.lab, nFor: counts.for, lang })}
+
+        <div data-print-hide class="relative mt-5 sm:mt-7" id="buscar">
           <label for="search" class="sr-only">${L('Buscar', 'Search', 'Cerca', 'Bilatu', 'Buscar', 'Cerca', 'Buscar')}</label>
-          <i data-lucide="search" class="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-[#64748b]"></i>
+          <i data-lucide="search" class="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-[#64748b]"></i>
           <input
             id="search"
             name="q"
             type="search"
-            placeholder="${L('Buscar por nombre, tema o nivel…', 'Search by name, topic or year…', 'Cerca per nom, tema o nivell…', 'Bilatu izenaren, gaiaren edo mailaren arabera…', 'Buscar por nome, tema ou nivel…', 'Cerca per nom, tema o nivell…', 'Buscar por nome, tema ou série…')}"
+            placeholder="${L('Buscar en simulaciones, prácticas y entrenadores…', 'Search simulations, practicals and trainers…')}"
             autocomplete="off"
-            class="min-h-12 w-full rounded-lg border border-[#cbd5e1] bg-white py-3 pl-11 pr-4 text-[#1e293b] placeholder:text-[#64748b] focus:border-[#0369a1] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0369a1]/40"
+            class="min-h-[3.25rem] w-full rounded-xl border border-[#cbd5e1] bg-white py-3 pl-12 pr-4 text-[1.05rem] text-[#1e293b] placeholder:text-[#64748b] focus:border-[#0369a1] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0369a1]/40"
           />
         </div>
 
         <div id="browse">
-          <section class="pt-10" aria-labelledby="temas-titulo">
-            <div class="flex flex-wrap items-end justify-between gap-2">
+          <section class="pt-9 sm:pt-11" aria-labelledby="temas-titulo">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
               <h2 id="temas-titulo" class="${H2}">${L('Por temas', 'By topic', 'Per temes', 'Gaika', 'Por temas', 'Per temes', 'Por temas')}</h2>
-              <a href="?todas" id="show-all" class="${TEXT_LINK}">${L(`Ver todas (${total})`, `See all (${total})`, `Veure-les totes (${total})`, `Ikusi guztiak (${total})`, `Ver todas (${total})`, `Veure-les totes (${total})`, `Ver todos (${total})`)}<i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+              <p class="text-[0.95rem] text-[#64748b] max-sm:hidden">${L('Pulsa un tema para abrir su página, o «Ver aquí» para echar un vistazo')}</p>
             </div>
-            <div class="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">${topics.map((t, i) => topicCard(t, lang, topics.length % 3 === 1 && i === topics.length - 1)).join('')}</div>
+            <div id="temas" class="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4 lg:gap-[1.125rem]">
+              ${topics.map((t) => topicCard(t, lang)).join('')}
+              ${allCard(counts, total)}
+            </div>
+            <div id="tema-panel" role="region" aria-label="${L('Recursos del tema', 'Topic resources')}" hidden class="tema-panel relative col-span-full rounded-2xl border border-[#cbd5e1] bg-[#f8fafc] p-4 shadow-[inset_0_1px_0_#fff] sm:p-5"></div>
           </section>
 
-          <section class="pt-12" aria-labelledby="cursos-titulo">
+          <section class="pt-10 sm:pt-12" aria-labelledby="cursos-titulo">
             <h2 id="cursos-titulo" class="${H2}">${L('Por cursos', 'By year group', 'Per cursos', 'Mailaka', 'Por cursos', 'Per cursos', 'Por séries')}</h2>
-            <div class="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-6">
-              ${courses.map((c) => courseCard(c, lang, c.id.endsWith('ESO') ? 'lg:col-span-2' : 'lg:col-span-3')).join('')}
+            <div class="mt-4 grid grid-cols-3 gap-2.5 sm:gap-3 lg:grid-cols-5">
+              ${courses.map((c) => courseCard(c, lang)).join('')}
             </div>
           </section>
         </div>
 
         <section id="all" class="hidden pt-8" aria-labelledby="todas-titulo">
           <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
-            <h2 id="todas-titulo" tabindex="-1" class="${H2}">${mixed ? 'Simulaciones y prácticas de laboratorio' : L('Todas las simulaciones', 'All simulations', 'Totes les simulacions', 'Simulazio guztiak', 'Todas as simulacións', 'Totes les simulacions', 'Todos os simuladores')}</h2>
+            <h2 id="todas-titulo" tabindex="-1" class="${H2}">${L('Todo el catálogo', 'The whole catalogue')}</h2>
             <a href="./" id="back-browse" class="${TEXT_LINK}"><i data-lucide="arrow-left" class="h-4 w-4"></i>${L('Por temas y cursos', 'By topic and year group', 'Per temes i cursos', 'Gaika eta mailaka', 'Por temas e cursos', 'Per temes i cursos', 'Por temas e séries')}</a>
           </div>
-          <p id="count" class="mt-2 text-sm font-bold text-[#334155]" aria-live="polite"></p>
+          <p id="count" class="mt-2 text-[0.95rem] font-bold text-[#334155]" aria-live="polite"></p>
           <div id="grid" class="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            ${simulations.map((sim) => cardMarkup(sim, { showKind: mixed })).join('')}
+            ${resources.map((r) => (familyOf(r) === 'for' ? trainerCardMarkup(r) : cardMarkup(r, { showKind: true }))).join('')}
           </div>
           <div id="empty" class="hidden flex-col items-center gap-3 py-20 text-center text-[#475569]">
             <i data-lucide="search-x" class="h-8 w-8"></i>
-            <p>${mixed ? 'No hay simulaciones ni prácticas que coincidan con tu búsqueda.' : L('No hay simulaciones que coincidan con tu búsqueda.', 'No simulations match your search.', 'No hi ha cap simulació que coincideixi amb la cerca.', 'Ez dago bilaketarekin bat datorren simulaziorik.', 'Non hai simulacións que coincidan coa túa busca.', 'No hi ha cap simulació que coincideixi amb la cerca.', 'Nenhum simulador corresponde à sua busca.')}</p>
+            <p>${L('No hay simulaciones, prácticas ni entrenadores que coincidan con tu búsqueda.', 'Nothing matches your search.')}</p>
           </div>
         </section>
       </div>
@@ -321,6 +302,7 @@ export function renderCatalog(root) {
       </section>
     </main>
     ${footerMarkup()}
+    ${bottomBarMarkup()}
   </div>`;
 
   root.querySelector('#cerrar-renovadas')?.addEventListener('click', () => {
@@ -330,18 +312,22 @@ export function renderCatalog(root) {
     root.querySelector('#aviso-renovadas')?.remove();
   });
 
+  const stopDoors = startDoors(root.querySelector('.doors'));
+
   const browse = root.querySelector('#browse');
   const all = root.querySelector('#all');
   const grid = root.querySelector('#grid');
   const empty = root.querySelector('#empty');
   const count = root.querySelector('#count');
   const search = root.querySelector('#search');
+  // En el móvil la frase larga no cabe en la caja.
+  if (matchMedia('(max-width: 480px)').matches) search.placeholder = L('Buscar en todo el catálogo…', 'Search the whole catalogue…');
 
   let term = '';
   let showAll = false;
 
-  // Con búsqueda o con «Ver las 15 juntas» se enseñan las tarjetas de simulación;
-  // si no, los temas y los cursos.
+  // Con búsqueda o con «Todo el catálogo» se enseñan las tarjetas; si no, los temas
+  // y los cursos.
   function apply() {
     const list = showAll || Boolean(term);
     browse.classList.toggle('hidden', list);
@@ -354,18 +340,14 @@ export function renderCatalog(root) {
     });
     empty.classList.toggle('hidden', visible !== 0);
     empty.classList.toggle('flex', visible === 0);
-    count.textContent = term && visible ? countLine(visible) : '';
-  }
-
-  function countLine(visible) {
-    if (mixed) return `${visible} de ${total} recursos`;
-    return L(`${visible} de ${total} simulaciones`, `${visible} of ${total} simulations`, `${visible} de ${total} simulacions`, `${total} simulaziotatik ${visible}`, `${visible} de ${total} simulacións`, `${visible} de ${total} simulacions`, `${visible} de ${total} simuladores`);
+    count.textContent = term && visible ? `${visible} de ${total} ${L('recursos', 'resources')}` : '';
   }
 
   // La búsqueda y «todas» van en la dirección (?q=… o ?todas), para compartirlas y
   // para volver al mismo sitio con Atrás.
   function syncUrl() {
     const url = new URL(location.href);
+    url.hash = '';
     if (term) url.searchParams.set('q', search.value.trim());
     else url.searchParams.delete('q');
     if (showAll) url.searchParams.set('todas', '');
@@ -399,6 +381,68 @@ export function renderCatalog(root) {
     search.focus({ preventScroll: true });
   });
 
+  // ===== «Ver aquí»: el tema se despliega debajo de su fila =====
+  const temas = root.querySelector('#temas');
+  const panel = root.querySelector('#tema-panel');
+  let openTopic = null;
+  function closePanel({ focus = false } = {}) {
+    if (!openTopic) return;
+    const btn = temas.querySelector(`[data-expand="${openTopic}"]`);
+    btn?.setAttribute('aria-expanded', 'false');
+    btn?.querySelector('.expand-chevron')?.classList.remove('rotate-180');
+    panel.hidden = true;
+    panel.innerHTML = '';
+    root.querySelector('#temas-titulo').parentElement.parentElement.append(panel);
+    openTopic = null;
+    if (focus) btn?.focus();
+  }
+  function openPanel(id) {
+    const card = temas.querySelector(`[data-topic="${id}"]`);
+    const before = card.getBoundingClientRect().top;
+    closePanel();
+    // Se mete en la rejilla justo después de la última tarjeta de su fila.
+    const cards = [...temas.children].filter((el) => el.matches('.topic-card'));
+    const rowTop = card.offsetTop;
+    const lastInRow = cards.filter((el) => el.offsetTop === rowTop).at(-1);
+    lastInRow.after(panel);
+    panel.innerHTML = topicPanelMarkup(id, lang) + '<span aria-hidden="true" class="tema-pico"></span>';
+    window.lucide?.createIcons({ attrs: {} });
+    panel.hidden = false;
+    const pico = panel.querySelector('.tema-pico');
+    const r = card.getBoundingClientRect();
+    pico.style.left = `${r.left + r.width / 2 - temas.getBoundingClientRect().left - 10}px`;
+    // Si se cerró otro tema de más arriba, la tarjeta no se mueve en la pantalla.
+    window.scrollBy({ top: card.getBoundingClientRect().top - before, behavior: 'instant' });
+    const btn = card.querySelector('[data-expand]');
+    btn.setAttribute('aria-expanded', 'true');
+    btn.querySelector('.expand-chevron')?.classList.add('rotate-180');
+    openTopic = id;
+  }
+  temas.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-expand]');
+    if (btn) {
+      e.preventDefault();
+      if (openTopic === btn.dataset.expand) closePanel();
+      else openPanel(btn.dataset.expand);
+      return;
+    }
+    if (e.target.closest('[data-close-panel]')) closePanel({ focus: true });
+  });
+  panel.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closePanel({ focus: true });
+  });
+  // Al cambiar el ancho, las filas cambian: se vuelve a colocar.
+  let lastWidth = innerWidth;
+  const onResize = () => {
+    if (innerWidth === lastWidth) return;
+    lastWidth = innerWidth;
+    const id = openTopic;
+    if (!id) return;
+    closePanel();
+    if (matchMedia('(min-width: 640px)').matches) openPanel(id);
+  };
+  addEventListener('resize', onResize);
+
   const params = new URLSearchParams(location.search);
   if (params.has('todas')) showAll = true;
   if (params.get('q')) {
@@ -408,6 +452,13 @@ export function renderCatalog(root) {
   apply();
   if (location.hash === '#catalogo') {
     requestAnimationFrame(() => root.querySelector('#catalogo').scrollIntoView({ block: 'start' }));
+  }
+  // «Buscar» de la barra de abajo: lleva al buscador y lo deja listo para escribir.
+  if (location.hash === '#buscar') {
+    requestAnimationFrame(() => {
+      search.scrollIntoView({ block: 'center' });
+      search.focus({ preventScroll: true });
+    });
   }
 
   // Al salir a una simulación, una guía, un tema o un curso se guarda dónde estaba la
@@ -423,10 +474,12 @@ export function renderCatalog(root) {
   if (place) {
     requestAnimationFrame(() => {
       window.scrollTo(0, place.y);
-      if (place.place) root.querySelector(`${place.place} h3 a`)?.focus({ preventScroll: true });
+      if (place.place) root.querySelector(`${place.place} h3 a, a${place.place}`)?.focus({ preventScroll: true });
     });
   }
 
-  // La portada no instala listeners globales: nada que limpiar.
-  return null;
+  return () => {
+    stopDoors();
+    removeEventListener('resize', onResize);
+  };
 }

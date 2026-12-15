@@ -13,6 +13,7 @@
 //   /novedades/                => Novedades (selección de lo nuevo; canal RSS en /novedades.xml)
 //   /cursos/<curso>/           => Simulaciones y prácticas de un curso (2-eso, 1-bachillerato…)
 //   /temas/<tema>/             => Simulaciones y prácticas de un bloque temático
+//   /simulaciones/  /practicas/  /formulacion/  => Página de cada familia (solo en español, de momento)
 //
 // En inglés, catalán, euskera y gallego (el aviso legal solo existe en español; las guías
 // en catalán, euskera y gallego están adaptadas al currículo de Cataluña, Euskadi y Galicia):
@@ -105,7 +106,14 @@ export const collectionPaths = (lang = 'es') =>
   [...COURSES.map((c) => coursePath(c.id, lang)), ...TOPICS.map((t) => topicPath(t.id, lang))].filter(Boolean);
 const bySlug = (slugs, lang, value) => Object.keys(slugs).find((id) => slugs[id][lang] === value) || null;
 
-export const PAGE_PATHS = { about: '/sobre-el-proyecto/', news: '/novedades/', legal: '/aviso-legal/', insertar: '/insertar-en-tu-aula/', recursos: '/recursos/' };
+export const PAGE_PATHS = {
+  about: '/sobre-el-proyecto/', news: '/novedades/', legal: '/aviso-legal/', insertar: '/insertar-en-tu-aula/', recursos: '/recursos/',
+  // Páginas de cada familia (por ahora solo en español).
+  simulaciones: '/simulaciones/', practicas: '/practicas/', formulacion: '/formulacion/',
+};
+export const FAMILY_PAGES = ['simulaciones', 'practicas', 'formulacion'];
+// Página de una familia en un idioma; si aún no existe en él, la española.
+export const familyPath = (page, lang = 'es') => pagePath(page, lang) || PAGE_PATHS[page];
 const PAGES = {
   es: PAGE_PATHS,
   en: { about: '/en/about/', news: '/en/news/' },

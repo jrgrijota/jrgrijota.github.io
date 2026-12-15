@@ -69,6 +69,11 @@ const EMBED_DESCRIPTION = {
 const RESOURCES_DESCRIPTION = {
   es: 'Recursos recomendados para el profesorado de Física y Química de ESO y Bachillerato: simulaciones, apuntes, problemas resueltos, vídeos y comunidad docente.',
 };
+const FAMILY_DESCRIPTION = {
+  simulaciones: { es: 'Simulaciones interactivas y gratuitas de Física y Química para ver lo invisible: moléculas, átomos, campos y fuerzas, ordenadas por tema y con guía docente y ficha.' },
+  practicas: { es: 'Prácticas de laboratorio virtual de Física y Química para ESO y Bachillerato: medidas con su instrumento e incertidumbre, guion del alumnado y guía docente.' },
+  formulacion: { es: 'Entrenadores gratuitos para practicar formulación y nomenclatura química inorgánica y orgánica: corrigen al momento y explican el fallo. Sin registro.' },
+};
 const NEWS_DESCRIPTION = {
   es: 'Novedades de SimulaCiencia: simulaciones y prácticas de laboratorio nuevas, guías y fichas para el aula y mejoras de las simulaciones de Física y Química.',
   en: 'What’s new in SimulaCiencia: new Physics and Chemistry simulations, classroom guides and worksheets, and improvements to the simulations.',
@@ -245,6 +250,9 @@ const PAGES = {
   legal: { es: `Aviso legal y privacidad · ${SITE}` },
   insertar: { es: `Cómo insertar las simulaciones en Moodle, Google Sites o tu web · ${SITE}` },
   recursos: { es: `Recursos recomendados para Física y Química · ${SITE}` },
+  simulaciones: { es: `Simulaciones de Física y Química para ESO y Bachillerato · ${SITE}` },
+  practicas: { es: `Prácticas de laboratorio virtual de Física y Química · ${SITE}` },
+  formulacion: { es: `Formulación química: entrenadores de inorgánica y orgánica · ${SITE}` },
   news: { es: `Novedades · ${SITE}`, en: `What’s new · ${SITE}`, ca: `Novetats · ${SITE}`, va: `Novetats · ${SITE}`, pt: `Novidades · ${SITE}`, eu: `Berriak · ${SITE}`, gl: `Novidades · ${SITE}` },
 };
 
@@ -377,7 +385,7 @@ export function updateHead({ sim, guideSim, guionSim, courseId = null, topicId =
   }
   if (PAGES[page]) {
     const url = absoluteUrl(pagePath(page, lang));
-    return set(lang, PAGES[page][lang], (page === 'about' && ABOUT_DESCRIPTION[lang]) || (page === 'news' && NEWS_DESCRIPTION[lang]) || (page === 'insertar' && EMBED_DESCRIPTION[lang]) || (page === 'recursos' && RESOURCES_DESCRIPTION[lang]) || DEFAULT_DESCRIPTION[lang], url, { '@type': 'WebPage', url, inLanguage: htmlLang(lang) });
+    return set(lang, PAGES[page][lang], (page === 'about' && ABOUT_DESCRIPTION[lang]) || (page === 'news' && NEWS_DESCRIPTION[lang]) || (page === 'insertar' && EMBED_DESCRIPTION[lang]) || (page === 'recursos' && RESOURCES_DESCRIPTION[lang]) || FAMILY_DESCRIPTION[page]?.[lang] || DEFAULT_DESCRIPTION[lang], url, { '@type': 'WebPage', url, inLanguage: htmlLang(lang) });
   }
   const home = absoluteUrl(homePath(lang));
   set(lang, DEFAULT_TITLE[lang], DEFAULT_DESCRIPTION[lang], home, {
