@@ -22,6 +22,10 @@ function exists(path) {
   return clean.endsWith('/') ? existsSync(join(file, 'index.html')) : existsSync(file);
 }
 
+// Cada simulación, práctica y entrenador se publica desde su propio repositorio en
+// simulaciencia.es/<repo>/ (no está en dist/): esos enlaces no se comprueban aquí.
+const OTHER_REPO = /^\/(simulacion|entrenador|juego)-[a-z0-9-]+\//;
+
 const broken = [];
 const pages = htmlFiles(OUT).filter((f) => !f.endsWith('404.html'));
 for (const file of pages) {
@@ -29,7 +33,7 @@ for (const file of pages) {
   for (const [, attr, raw] of html.matchAll(/\s(href|src)="([^"]+)"/g)) {
     const url = raw.replace(/&amp;/g, '&');
     const path = url.startsWith(SITE_URL) ? '/' + url.slice(SITE_URL.length) : url;
-    if (!path.startsWith('/') || path.startsWith('//')) continue;
+    if (!path.startsWith('/') || path.startsWith('//') || OTHER_REPO.test(path)) continue;
     if (!exists(path)) broken.push(`${relative(OUT, file)}: ${attr}="${raw}"`);
   }
 }

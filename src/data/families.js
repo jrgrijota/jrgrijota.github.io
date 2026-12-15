@@ -60,7 +60,7 @@ export const TRAINERS = [
     short: 'Inorgánica',
     description:
       'Binarios (óxidos, hidruros, sales, peróxidos) y ternarios (hidróxidos, oxoácidos y oxisales) con piezas de carga que encajan: se ve por qué la fórmula es MgCl₂ y no MgCl. Corrige el nombre y la fórmula y explica el fallo.',
-    url: 'https://jrgrijota.github.io/entrenador-formulacion/',
+    url: 'https://simulaciencia.es/entrenador-formulacion/',
     courses: ['3ESO', '4ESO', '1BACH', '2BACH'],
     topics: ['reacciones'],
     includes: ['Practicar, Reto de 10 y modo Clase por equipos para el proyector', 'Nombres con prefijos y de Stock (IUPAC 2005); la forma antigua sale en ámbar', '«Ver por qué» con las cargas que se anulan'],
@@ -107,7 +107,7 @@ export const TRAINERS = [
     short: 'Orgánica',
     description:
       'Construye la molécula pieza a pieza y mira cómo se escribe sola la semidesarrollada. Nombra y formula 16 familias, con la cadena principal numerada y el modelo en 3D.',
-    url: 'https://jrgrijota.github.io/entrenador-formulacion-organica/',
+    url: 'https://simulaciencia.es/entrenador-formulacion-organica/',
     courses: ['4ESO', '1BACH', '2BACH'],
     topics: ['reacciones'],
     includes: ['16 familias, de alcanos a amidas, con ciclos', 'Hoja imprimible con solucionario y versiones A y B', '«Ver por qué» con la cadena principal iluminada'],
