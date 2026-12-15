@@ -172,6 +172,9 @@ const fmt = (x, d = 2) => (getLang() === 'en' ? x.toFixed(d) : x.toFixed(d).repl
 const ease = k => k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const NS = 'http://www.w3.org/2000/svg';
+// Lo que se arrastra con el dedo no desplaza la página: touch-action no basta dentro de un SVG
+// en todos los móviles, así que se anula el gesto del navegador en cuanto el dedo toca la pieza.
+function noScroll(node) { for (const t of ['touchstart', 'touchmove']) node.addEventListener(t, e => { if (e.cancelable) e.preventDefault(); }, { passive: false }); }
 function el(t, a, p) { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }
 
 /* Notas del profe: texto que se escribe, flecha trazada a boli hacia lo que se toca y «ok» rodeado en verde */
@@ -404,6 +407,7 @@ function gasScene() {
   let drag = false;
   const fromPtr = e => { const r = stage.getBoundingClientRect(); pTarget = clamp(e.clientY - r.top + (G.bot - G.top) * .2 + 10 * G.s, G.pMin, G.pMax); };
   const grip = $('gasGrip');
+  noScroll(grip);
   grip.addEventListener('pointerdown', e => { drag = true; grip.setPointerCapture(e.pointerId); fromPtr(e); touch(); kick(); });
   grip.addEventListener('pointermove', e => { if (drag) { fromPtr(e); touch(); kick(); } });
   grip.addEventListener('pointerup', () => drag = false); grip.addEventListener('pointercancel', () => drag = false);
@@ -465,7 +469,7 @@ function labScene(LAB) {
     el('rect', { x: -3000, y: 552, width: 8000, height: 16, fill: 'url(#repisa)' }, svg); }
   const layer = el('g', {}, svg), front = el('g', {}, svg);
   let stable = true, gB, gP, state = 'mesa', reading = 0, vol = 50, pos = { ...REST }, turn = 0, anim = null, dirty = true;
-  const sample = el('g', { style: 'cursor:grab;touch-action:none' }, front);
+  const sample = el('g', { style: 'cursor:grab;touch-action:none' }, front); noScroll(sample);
   el('rect', { x: -48, y: -100, width: 96, height: 112, fill: 'transparent' }, sample);
   LAB.muestraDensidad(sample, { x: 0, y: 0, ancho: 34, alto: 64, forma: 1 });
   function frame() {
@@ -575,7 +579,7 @@ function forScene() {
   // huecos libres en rojo mientras falta el catión
   const holes = el('g', {}, s);
   for (let i = 0; i < 4; i++) el('circle', { cx: x0 + (i + .5) * u, cy: yJ + 4, r: u * .2 - 2, fill: 'none', stroke: '#dc2626', 'stroke-width': 3, 'stroke-dasharray': '5 4' }, holes);
-  const cat = el('g', { style: 'cursor:grab;touch-action:none' }, s);
+  const cat = el('g', { style: 'cursor:grab;touch-action:none' }, s); noScroll(cat);
   el('rect', { x: x0 - 20, y: yJ - h - 30, width: 4 * u + 40, height: h + 50, fill: 'transparent' }, cat);
   piece(cat, x0, yJ - h, 4, u, h, 'cat', 'C', '+4');
   const card = el('g', { opacity: 0 }, s);
