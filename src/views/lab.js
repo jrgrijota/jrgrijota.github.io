@@ -32,6 +32,17 @@ const hasStudentDoc = (sim, lang) => hasGuion(sim.id, lang);
 // Nombre corto de la simulación para los eventos de GoatCounter («insertar/densidad»).
 const simSlug = (sim) => sim.id.replace(/^sim-/, '');
 
+// Compartir con el menú del propio dispositivo (WhatsApp, Classroom, Teams, correo…).
+// En el móvil y la tableta el botón «Compartir» lo abre directamente, que es lo que
+// espera quien toca ese icono; en el ordenador se abre el diálogo con el enlace ya
+// copiado, y desde él también se llega a este menú si el navegador lo tiene.
+const canNativeShare = () => typeof navigator.share === 'function';
+const prefersNativeShare = () => canNativeShare() && matchMedia('(pointer: coarse)').matches;
+function shareData(sim) {
+  const lang = getLang();
+  return { title: simTitle(sim, lang), text: `${simTitle(sim, lang)} · SimulaCiencia`, url: withSimParams(sim, buildShareUrl(sim.id)) };
+}
+
 // El código de inserción lleva debajo del iframe una línea con enlace a la página de la
 // simulación: quien la inserta en Moodle, Classroom o su web lleva al alumnado y a otros
 // docentes a la guía y la ficha, y la web gana un enlace.
@@ -124,6 +135,7 @@ function createModal(sim, view) {
             <input id="share-url" type="text" readonly value="${shareUrl}" class="${FIELD} h-9 min-w-0 flex-1 px-3" />
             ${copyButton('share-url', L('Copiar', 'Copy', 'Copia', 'Kopiatu', 'Copiar', 'Copia', 'Copiar'))}
           </div>
+          ${canNativeShare() ? `<button id="share-native" type="button" class="mt-2 inline-flex items-center gap-1.5 rounded-md px-1 py-1 text-xs font-semibold text-[#0369a1] underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0369a1]"><i data-lucide="send" class="h-3.5 w-3.5"></i>${L('Enviar con otra aplicación', 'Send with another app', 'Envia-la amb una altra aplicació', 'Bidali beste aplikazio batekin', 'Enviar con outra aplicación', 'Envia-la amb una altra aplicació', 'Enviar por outro app')}</button>` : ''}
         </div>
         <div class="flex items-center gap-3 rounded-md border border-[#bae6fd] bg-[#f0f9ff] p-3">
           <i data-lucide="code-xml" class="h-5 w-5 shrink-0 text-[#0369a1]"></i>
@@ -356,7 +368,7 @@ export function renderLab(root, sim) {
         <i data-lucide="code-xml" class="h-4 w-4"></i>
         <span class="sr-only lg:not-sr-only">${L('Insertar', 'Embed', 'Insereix', 'Txertatu', 'Inserir', 'Inserix', 'Incorporar')}</span>
       </button>
-      <button id="lab-share" class="inline-flex shrink-0 items-center gap-1.5 rounded-md bg-[#0369a1] px-3 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-[#075985]">
+      <button id="lab-share" title="${L('Compartir el enlace', 'Share the link', 'Comparteix l’enllaç', 'Partekatu esteka', 'Compartir a ligazón', 'Compartix l’enllaç', 'Compartilhar o link')}" class="inline-flex shrink-0 items-center gap-1.5 rounded-md bg-[#0369a1] px-3 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-[#075985]">
         <i data-lucide="share-2" class="h-4 w-4"></i>
         <span class="sr-only lg:not-sr-only">${L('Compartir', 'Share', 'Comparteix', 'Partekatu', 'Compartir', 'Compartix', 'Compartilhar')}</span>
       </button>
@@ -478,6 +490,9 @@ export function renderLab(root, sim) {
     modal.querySelector('#share-close').addEventListener('click', closeModal);
     modal.querySelector('#share-backdrop').addEventListener('click', closeModal);
     modal.querySelector('#share-to-embed')?.addEventListener('click', () => openModal('embed', '#lab-share'));
+    modal.querySelector('#share-native')?.addEventListener('click', () => {
+      nativeShare().then((done) => done && closeModal(), () => {});
+    });
     // El enlace de ayuda lleva a otra página: el diálogo se cierra al salir.
     modal.querySelector('a[data-route]')?.addEventListener('click', closeModal);
 
@@ -540,7 +555,36 @@ export function renderLab(root, sim) {
     root.querySelector(opener)?.focus();
   }
 
-  root.querySelector('#lab-share').addEventListener('click', () => openModal('share'));
+  // Devuelve true si se compartió. Si la persona cierra el menú sin elegir nada
+  // (AbortError) no se hace nada más; si el navegador lo rechaza, se cae al diálogo.
+  async function nativeShare() {
+    try {
+      await navigator.share(shareData(sim));
+      trackEvent(`compartir-menu/${simSlug(sim)}`, `Compartido con el menú del dispositivo: ${sim.title}`);
+      return true;
+    } catch (err) {
+      if (err?.name === 'AbortError') return false;
+      throw err;
+    }
+  }
+
+  root.querySelector('#lab-share').addEventListener('click', async () => {
+    if (prefersNativeShare()) {
+      try {
+        await nativeShare();
+        return;
+      } catch {
+        // Sin permiso o sin menú: se abre el diálogo de siempre.
+      }
+    }
+    openModal('share');
+    // En el ordenador el enlace queda copiado al abrir: basta con pegarlo.
+    const btn = modal?.querySelector('[data-copy="share-url"]');
+    if (!btn) return;
+    await copyText(modal.querySelector('#share-url').value);
+    flashCopied(btn, L('Enlace copiado', 'Link copied', 'Enllaç copiat', 'Esteka kopiatuta', 'Ligazón copiada', 'Enllaç copiat', 'Link copiado'));
+    trackEvent(`copiar-enlace/${simSlug(sim)}`, `Enlace copiado al abrir: ${sim.title}`);
+  });
   root.querySelector('#lab-embed').addEventListener('click', () => openModal('embed'));
 
   // Ajuste inicial + en cada redimensionado de ventana (proyector, rotación…).
