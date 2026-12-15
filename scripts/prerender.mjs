@@ -98,6 +98,8 @@ async function snapshot(origin, route) {
       // Tiempo virtual para que terminen las cargas diferidas (el Markdown de las guías).
       '--virtual-time-budget=10000',
       '--window-size=1280,800',
+      // La portada se guarda sin lo que depende del ancho de la pantalla (ver src/components/doors.js).
+      '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 SimulaCienciaPrerender',
       ...(process.env.CI ? ['--no-sandbox'] : []),
       '--dump-dom',
       origin + route,

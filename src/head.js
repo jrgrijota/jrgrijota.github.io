@@ -81,6 +81,35 @@ const RESOURCES_DESCRIPTION = {
   eu: 'DBHko eta Batxilergoko Fisika eta Kimikako irakasleentzako baliabide gomendatuak: simulazioak, apunteak, ariketa ebatziak, bideoak eta irakasle-komunitatea.',
   gl: 'Recursos recomendados para o profesorado de Física e Química de ESO e Bacharelato: simulacións, apuntamentos, problemas resoltos, vídeos e comunidade docente.',
 };
+const FAMILY_DESCRIPTION = {
+  simulaciones: {
+    es: 'Simulaciones interactivas y gratuitas de Física y Química para ver lo invisible: moléculas, átomos, campos y fuerzas, ordenadas por tema y con guía docente y ficha.',
+    en: 'Free interactive Physics and Chemistry simulations to see the invisible: molecules, atoms, fields and forces, sorted by topic, with a teacher’s guide and a worksheet.',
+    ca: 'Simulacions interactives i gratuïtes de Física i Química per veure l’invisible: molècules, àtoms, camps i forces, ordenades per tema i amb guia docent i fitxa.',
+    va: 'Simulacions interactives i gratuïtes de Física i Química per a veure l’invisible: molècules, àtoms, camps i forces, ordenades per tema i amb guia docent i fitxa.',
+    eu: 'Fisika eta Kimikako simulazio interaktibo eta doakoak ikusezina ikusteko: molekulak, atomoak, eremuak eta indarrak, gaika ordenatuta, irakasle-gida eta fitxarekin.',
+    gl: 'Simulacións interactivas e gratuítas de Física e Química para ver o invisible: moléculas, átomos, campos e forzas, ordenadas por tema e con guía docente e ficha.',
+    pt: 'Simuladores interativos e gratuitos de Física e Química para ver o invisível: moléculas, átomos, campos e forças, organizados por tema e com guia do professor e ficha.',
+  },
+  practicas: {
+    es: 'Prácticas de laboratorio virtual de Física y Química para ESO y Bachillerato: medidas con su instrumento e incertidumbre, guion del alumnado y guía docente.',
+    en: 'Virtual Physics and Chemistry lab practicals for secondary school: measurements with their instrument and uncertainty, a student lab sheet and a teacher’s guide.',
+    ca: 'Pràctiques de laboratori virtual de Física i Química per a ESO i Batxillerat: mesures amb el seu instrument i incertesa, guió de l’alumnat i guia docent.',
+    va: 'Pràctiques de laboratori virtual de Física i Química per a ESO i Batxillerat: mesures amb el seu instrument i incertesa, guió de l’alumnat i guia docent.',
+    eu: 'Fisika eta Kimikako laborategi birtualeko praktikak DBH eta Batxilergorako: neurketak beren tresna eta ziurgabetasunarekin, ikasleen gidoia eta irakasle-gida.',
+    gl: 'Prácticas de laboratorio virtual de Física e Química para ESO e Bacharelato: medidas co seu instrumento e incerteza, guión do alumnado e guía docente.',
+    pt: 'Práticas de laboratório virtual de Física e Química para os Ensinos Fundamental e Médio: medições com seu instrumento e incerteza, roteiro do aluno e guia do professor.',
+  },
+  formulacion: {
+    es: 'Entrenadores gratuitos para practicar formulación y nomenclatura química inorgánica y orgánica: corrigen al momento y explican el fallo. Sin registro.',
+    en: 'Free trainers to practise inorganic and organic chemical nomenclature: they mark your answer straight away and explain the mistake. No sign-up.',
+    ca: 'Entrenadors gratuïts per practicar formulació i nomenclatura química inorgànica i orgànica: corregeixen al moment i expliquen l’error. Sense registre.',
+    va: 'Entrenadors gratuïts per a practicar formulació i nomenclatura química inorgànica i orgànica: corregixen al moment i expliquen l’error. Sense registre.',
+    eu: 'Doako entrenatzaileak formulazio eta nomenklatura kimiko ez-organikoa eta organikoa praktikatzeko: berehala zuzentzen dute eta akatsa azaltzen dute. Erregistrorik gabe.',
+    gl: 'Adestradores gratuítos para practicar formulación e nomenclatura química inorgánica e orgánica: corrixen ao momento e explican o erro. Sen rexistro.',
+    pt: 'Treinadores gratuitos para praticar nomenclatura química inorgânica e orgânica: corrigem na hora e explicam o erro. Sem cadastro.',
+  },
+};
 const NEWS_DESCRIPTION = {
   es: 'Novedades de SimulaCiencia: simulaciones y prácticas de laboratorio nuevas, guías y fichas para el aula y mejoras de las simulaciones de Física y Química.',
   en: 'What’s new in SimulaCiencia: new Physics and Chemistry simulations, classroom guides and worksheets, and improvements to the simulations.',
@@ -257,6 +286,33 @@ const PAGES = {
   legal: { es: `Aviso legal y privacidad · ${SITE}` },
   insertar: { es: `Cómo insertar las simulaciones en Moodle, Google Sites o tu web · ${SITE}`, en: `How to embed the simulations in Moodle, Google Sites or your website · ${SITE}`, ca: `Com inserir les simulacions a Moodle, Google Sites o la teva web · ${SITE}`, va: `Com inserir les simulacions en Moodle, Google Sites o la teua web · ${SITE}`, pt: `Como incorporar os simuladores no Moodle, no Google Sites ou no seu site · ${SITE}`, eu: `Nola txertatu simulazioak Moodle, Google Sites edo zure webgunean · ${SITE}`, gl: `Como inserir as simulacións en Moodle, Google Sites ou a túa web · ${SITE}` },
   recursos: { es: `Recursos recomendados para Física y Química · ${SITE}`, en: `Recommended resources for Physics and Chemistry · ${SITE}`, ca: `Recursos recomanats per a Física i Química · ${SITE}`, va: `Recursos recomanats per a Física i Química · ${SITE}`, pt: `Recursos recomendados de Física e Química · ${SITE}`, eu: `Fisika eta Kimikarako baliabide gomendatuak · ${SITE}`, gl: `Recursos recomendados para Física e Química · ${SITE}` },
+  simulaciones: {
+    es: `Simulaciones de Física y Química para ESO y Bachillerato · ${SITE}`,
+    en: `Physics and Chemistry simulations for secondary school · ${SITE}`,
+    ca: `Simulacions de Física i Química per a ESO i Batxillerat · ${SITE}`,
+    va: `Simulacions de Física i Química per a ESO i Batxillerat · ${SITE}`,
+    eu: `Fisika eta Kimikako simulazioak DBH eta Batxilergorako · ${SITE}`,
+    gl: `Simulacións de Física e Química para ESO e Bacharelato · ${SITE}`,
+    pt: `Simuladores de Física e Química para os Ensinos Fundamental e Médio · ${SITE}`,
+  },
+  practicas: {
+    es: `Prácticas de laboratorio virtual de Física y Química · ${SITE}`,
+    en: `Virtual Physics and Chemistry lab practicals · ${SITE}`,
+    ca: `Pràctiques de laboratori virtual de Física i Química · ${SITE}`,
+    va: `Pràctiques de laboratori virtual de Física i Química · ${SITE}`,
+    eu: `Fisika eta Kimikako laborategi birtualeko praktikak · ${SITE}`,
+    gl: `Prácticas de laboratorio virtual de Física e Química · ${SITE}`,
+    pt: `Práticas de laboratório virtual de Física e Química · ${SITE}`,
+  },
+  formulacion: {
+    es: `Formulación química: entrenadores de inorgánica y orgánica · ${SITE}`,
+    en: `Chemical nomenclature: inorganic and organic trainers · ${SITE}`,
+    ca: `Formulació química: entrenadors d’inorgànica i orgànica · ${SITE}`,
+    va: `Formulació química: entrenadors d’inorgànica i orgànica · ${SITE}`,
+    eu: `Formulazio kimikoa: ez-organikoaren eta organikoaren entrenatzaileak · ${SITE}`,
+    gl: `Formulación química: adestradores de inorgánica e orgánica · ${SITE}`,
+    pt: `Nomenclatura química: treinadores de inorgânica e orgânica · ${SITE}`,
+  },
   news: { es: `Novedades · ${SITE}`, en: `What’s new · ${SITE}`, ca: `Novetats · ${SITE}`, va: `Novetats · ${SITE}`, pt: `Novidades · ${SITE}`, eu: `Berriak · ${SITE}`, gl: `Novidades · ${SITE}` },
 };
 
@@ -389,7 +445,7 @@ export function updateHead({ sim, guideSim, guionSim, courseId = null, topicId =
   }
   if (PAGES[page]) {
     const url = absoluteUrl(pagePath(page, lang));
-    return set(lang, PAGES[page][lang], (page === 'about' && ABOUT_DESCRIPTION[lang]) || (page === 'news' && NEWS_DESCRIPTION[lang]) || (page === 'insertar' && EMBED_DESCRIPTION[lang]) || (page === 'recursos' && RESOURCES_DESCRIPTION[lang]) || DEFAULT_DESCRIPTION[lang], url, { '@type': 'WebPage', url, inLanguage: htmlLang(lang) });
+    return set(lang, PAGES[page][lang], (page === 'about' && ABOUT_DESCRIPTION[lang]) || (page === 'news' && NEWS_DESCRIPTION[lang]) || (page === 'insertar' && EMBED_DESCRIPTION[lang]) || (page === 'recursos' && RESOURCES_DESCRIPTION[lang]) || FAMILY_DESCRIPTION[page]?.[lang] || DEFAULT_DESCRIPTION[lang], url, { '@type': 'WebPage', url, inLanguage: htmlLang(lang) });
   }
   const home = absoluteUrl(homePath(lang));
   set(lang, DEFAULT_TITLE[lang], DEFAULT_DESCRIPTION[lang], home, {

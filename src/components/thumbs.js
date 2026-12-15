@@ -18,6 +18,32 @@ function arrow(x1, y1, x2, y2, color, width = 2.5) {
 }
 
 const THUMBS = {
+  // Entrenadores de formulación: fondo índigo como el entrenador, piezas de carga
+  // (catión naranja con salientes abajo, aniones azules con huecos arriba).
+  'ent-inorganica': `
+    <rect width="320" height="180" fill="#211d5c"/>
+    <circle cx="40" cy="30" r="1.4" fill="#b9bde8" opacity=".5"/><circle cx="282" cy="44" r="1.4" fill="#b9bde8" opacity=".5"/><circle cx="262" cy="150" r="1" fill="#b9bde8" opacity=".5"/><circle cx="58" cy="140" r="1" fill="#b9bde8" opacity=".5"/>
+    <path d="M110 52H210V88H197A10 10 0 0 0 177 88H143A10 10 0 0 0 123 88H110Z" fill="#ff9b54" stroke="#0d0f2e" stroke-width="3" stroke-linejoin="round"/>
+    <text x="160" y="80" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="24" font-weight="600" fill="#4a1d00">Mg<tspan font-size="14" dy="-10">2+</tspan></text>
+    <path d="M110 92H123A10 10 0 0 0 143 92H160V128H110Z" fill="#58b9ff" stroke="#0d0f2e" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M160 92H177A10 10 0 0 0 197 92H210V128H160Z" fill="#58b9ff" stroke="#0d0f2e" stroke-width="3" stroke-linejoin="round"/>
+    <text x="135" y="119" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="20" font-weight="600" fill="#06284d">Cl<tspan font-size="13" dy="-8">−</tspan></text>
+    <text x="185" y="119" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="20" font-weight="600" fill="#06284d">Cl<tspan font-size="13" dy="-8">−</tspan></text>
+    <rect x="124" y="140" width="72" height="26" rx="8" fill="#fff8ec"/>
+    <text x="160" y="159" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="17" font-weight="600" fill="#24203f">MgCl<tspan font-size="11" dy="4">2</tspan></text>`,
+
+  // Butan-2-ol: cadena principal numerada en dorado y el –OH en rojo.
+  'ent-organica': `
+    <rect width="320" height="180" fill="#211d5c"/>
+    <circle cx="40" cy="30" r="1.4" fill="#b9bde8" opacity=".5"/><circle cx="286" cy="150" r="1.4" fill="#b9bde8" opacity=".5"/>
+    <path d="M70 118L125 88L180 118L235 88" fill="none" stroke="#ffc23d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M125 88V46" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="70" cy="118" r="15" fill="#3a3f63" stroke="#0d0f2e" stroke-width="2.5"/><circle cx="125" cy="88" r="15" fill="#3a3f63" stroke="#0d0f2e" stroke-width="2.5"/><circle cx="180" cy="118" r="15" fill="#3a3f63" stroke="#0d0f2e" stroke-width="2.5"/><circle cx="235" cy="88" r="15" fill="#3a3f63" stroke="#0d0f2e" stroke-width="2.5"/>
+    <g font-family="Fredoka, sans-serif" font-weight="600" text-anchor="middle"><text x="70" y="124" font-size="16" fill="#fff">C</text><text x="125" y="94" font-size="16" fill="#fff">C</text><text x="180" y="124" font-size="16" fill="#fff">C</text><text x="235" y="94" font-size="16" fill="#fff">C</text>
+    <text x="70" y="152" font-size="13" fill="#ffc23d">1</text><text x="125" y="122" font-size="13" fill="#ffc23d">2</text><text x="180" y="152" font-size="13" fill="#ffc23d">3</text><text x="235" y="122" font-size="13" fill="#ffc23d">4</text></g>
+    <circle cx="125" cy="34" r="17" fill="#e4572e" stroke="#0d0f2e" stroke-width="2.5"/>
+    <text x="125" y="39" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="13" font-weight="600" fill="#fff">OH</text>`,
+
   // Bloque en un líquido: empuje hacia arriba y peso hacia abajo.
   'sim-arquimedes': `
     <rect x="70" y="86" width="180" height="74" fill="#bae6fd"/>

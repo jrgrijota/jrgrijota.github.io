@@ -13,6 +13,10 @@
 //   /novedades/                => Novedades (selección de lo nuevo; canal RSS en /novedades.xml)
 //   /cursos/<curso>/           => Simulaciones y prácticas de un curso (2-eso, 1-bachillerato…)
 //   /temas/<tema>/             => Simulaciones y prácticas de un bloque temático
+//   /simulaciones/  /practicas/  /formulacion/  => Página de cada familia
+//     (en: /en/simulations/ /en/practicals/ /en/formulation/; ca y va: /simulacions/ /practiques/ /formulacio/;
+//      eu: /simulazioak/ /praktikak/ /formulazioa/; gl: /simulacions/ /practicas/ /formulacion/;
+//      pt: /simuladores/ /praticas/ /nomenclatura/)
 //
 // En inglés, catalán, euskera y gallego (el aviso legal solo existe en español; las guías
 // en catalán, euskera y gallego están adaptadas al currículo de Cataluña, Euskadi y Galicia):
@@ -108,15 +112,23 @@ export const collectionPaths = (lang = 'es') =>
   [...COURSES.map((c) => coursePath(c.id, lang)), ...TOPICS.map((t) => topicPath(t.id, lang))].filter(Boolean);
 const bySlug = (slugs, lang, value) => Object.keys(slugs).find((id) => slugs[id][lang] === value) || null;
 
-export const PAGE_PATHS = { about: '/sobre-el-proyecto/', news: '/novedades/', legal: '/aviso-legal/', insertar: '/insertar-en-tu-aula/', recursos: '/recursos/' };
+export const PAGE_PATHS = {
+  about: '/sobre-el-proyecto/', news: '/novedades/', legal: '/aviso-legal/', insertar: '/insertar-en-tu-aula/', recursos: '/recursos/',
+  // Páginas de cada familia (en los demás idiomas, abajo en PAGES; la de Simulaciones es
+  // la carpeta de las simulaciones de cada idioma).
+  simulaciones: '/simulaciones/', practicas: '/practicas/', formulacion: '/formulacion/',
+};
+export const FAMILY_PAGES = ['simulaciones', 'practicas', 'formulacion'];
+// Página de una familia en un idioma.
+export const familyPath = (page, lang = 'es') => pagePath(page, lang) || PAGE_PATHS[page];
 const PAGES = {
   es: PAGE_PATHS,
-  en: { about: '/en/about/', news: '/en/news/', recursos: '/en/resources/', insertar: '/en/embed/' },
-  ca: { about: '/ca/sobre-el-projecte/', news: '/ca/novetats/', recursos: '/ca/recursos/', insertar: '/ca/inserir/' },
-  va: { about: '/va/sobre-el-projecte/', news: '/va/novetats/', recursos: '/va/recursos/', insertar: '/va/inserir/' },
-  pt: { about: '/pt/sobre-o-projeto/', news: '/pt/novidades/', recursos: '/pt/recursos/', insertar: '/pt/incorporar/' },
-  eu: { about: '/eu/proiektuari-buruz/', news: '/eu/berriak/', recursos: '/eu/baliabideak/', insertar: '/eu/txertatu/' },
-  gl: { about: '/gl/sobre-o-proxecto/', news: '/gl/novidades/', recursos: '/gl/recursos/', insertar: '/gl/inserir/' },
+  en: { about: '/en/about/', news: '/en/news/', simulaciones: '/en/simulations/', practicas: '/en/practicals/', formulacion: '/en/formulation/', recursos: '/en/resources/', insertar: '/en/embed/' },
+  ca: { about: '/ca/sobre-el-projecte/', news: '/ca/novetats/', simulaciones: '/ca/simulacions/', practicas: '/ca/practiques/', formulacion: '/ca/formulacio/', recursos: '/ca/recursos/', insertar: '/ca/inserir/' },
+  va: { about: '/va/sobre-el-projecte/', news: '/va/novetats/', simulaciones: '/va/simulacions/', practicas: '/va/practiques/', formulacion: '/va/formulacio/', recursos: '/va/recursos/', insertar: '/va/inserir/' },
+  pt: { about: '/pt/sobre-o-projeto/', news: '/pt/novidades/', simulaciones: '/pt/simuladores/', practicas: '/pt/praticas/', formulacion: '/pt/nomenclatura/', recursos: '/pt/recursos/', insertar: '/pt/incorporar/' },
+  eu: { about: '/eu/proiektuari-buruz/', news: '/eu/berriak/', simulaciones: '/eu/simulazioak/', practicas: '/eu/praktikak/', formulacion: '/eu/formulazioa/', recursos: '/eu/baliabideak/', insertar: '/eu/txertatu/' },
+  gl: { about: '/gl/sobre-o-proxecto/', news: '/gl/novidades/', simulaciones: '/gl/simulacions/', practicas: '/gl/practicas/', formulacion: '/gl/formulacion/', recursos: '/gl/recursos/', insertar: '/gl/inserir/' },
 };
 
 // Páginas fijas de un idioma (para el sitemap y las páginas pregeneradas).
