@@ -24,6 +24,7 @@ const FICHA_FILE = {
   en: 'en/worksheets/worksheet-',
   ca: 'ca/fitxes/fitxa-',
   va: 'va/fitxes/fitxa-',
+  pt: 'pt/fichas/ficha-',
   eu: 'eu/fitxak/fitxa-',
   gl: 'gl/fichas/ficha-',
 };
@@ -33,6 +34,7 @@ const GUION_FILE = {
   en: 'en/lab-sheets/lab-sheet-',
   ca: 'ca/guions/guio-',
   va: 'va/guions/guio-',
+  pt: 'pt/roteiros/roteiro-',
   eu: 'eu/gidoiak/gidoia-',
   gl: 'gl/guions/guion-',
 };
@@ -42,6 +44,7 @@ const GUIDE_FILE = {
   en: 'en/guides/teacher-guide-',
   ca: 'ca/guies/guia-docent-',
   va: 'va/guies/guia-docent-',
+  pt: 'pt/guias/guia-do-professor-',
   eu: 'eu/gidak/irakaslearen-gida-',
   gl: 'gl/guias/guia-docente-',
 };
@@ -70,7 +73,7 @@ export function guideTitle(md) {
 // descripción para Google.
 export function guideSummary(md) {
   const m = md.match(
-    /^##\s+(?:Ficha rápida|Quick reference|Fitxa ràpida|Laburpena|Objetivo|Qué vas a aprender|What you will learn|Què aprendràs|Zer ikasiko duzu|Que vas aprender)\s*\n+([^\n#|][^\n]*)/m,
+    /^##\s+(?:Ficha rápida|Quick reference|Fitxa ràpida|Laburpena|Objetivo|Qué vas a aprender|What you will learn|Què aprendràs|Zer ikasiko duzu|Que vas aprender|O que você vai aprender)\s*\n+([^\n#|][^\n]*)/m,
   );
   return m ? m[1].trim() : '';
 }
@@ -99,7 +102,7 @@ const md = new Marked({
   },
 });
 
-const TABLE = { es: 'Tabla', en: 'Table', ca: 'Taula', va: 'Taula', eu: 'Taula', gl: 'Táboa' };
+const TABLE = { es: 'Tabla', en: 'Table', ca: 'Taula', va: 'Taula', pt: 'Tabela', eu: 'Taula', gl: 'Táboa' };
 
 export function renderGuideHtml(markdown, lang = 'es') {
   let n = 0;
@@ -145,6 +148,11 @@ const FICHA_NOTE = {
     'Podes adaptala á túa clase e compartila citando a autoría e coa mesma licenza.',
     'Simulación',
   ],
+  pt: [
+    'Ficha de atividades publicada sob licença Creative Commons Atribuição-CompartilhaIgual 4.0 (CC BY-SA 4.0)',
+    'Você pode adaptá-la à sua turma e compartilhá-la citando a autoria e com a mesma licença.',
+    'Simulador',
+  ],
 };
 
 // Nota de licencia de los guiones de las prácticas fuera del español.
@@ -174,6 +182,11 @@ const GUION_NOTE = {
     'Podes adaptalo á túa clase e compartilo citando a autoría e coa mesma licenza.',
     'Práctica',
   ],
+  pt: [
+    'Roteiro publicado sob licença Creative Commons Atribuição-CompartilhaIgual 4.0 (CC BY-SA 4.0)',
+    'Você pode adaptá-lo à sua turma e compartilhá-lo citando a autoria e com a mesma licença.',
+    'Prática',
+  ],
 };
 
 // Nota de licencia de las guías docentes en catalán, euskera y gallego.
@@ -193,6 +206,10 @@ const GUIDE_NOTE = {
   gl: [
     'Guía publicada baixo licenza Creative Commons Recoñecemento-CompartirIgual 4.0 (CC BY-SA 4.0)',
     'Podes adaptala e compartila citando a autoría e mantendo a mesma licenza. Versión actualizada e simulación en',
+  ],
+  pt: [
+    'Guia publicado sob licença Creative Commons Atribuição-CompartilhaIgual 4.0 (CC BY-SA 4.0)',
+    'Você pode adaptá-lo e compartilhá-lo citando a autoria e mantendo a mesma licença. Versão atualizada e simulador em',
   ],
 };
 

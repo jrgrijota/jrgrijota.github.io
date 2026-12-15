@@ -12,8 +12,8 @@ import { getRoute } from '../router.js';
 import { getLang, htmlLang } from '../i18n.js';
 import { LANGS, translatedPath, homePath } from '../paths.js';
 
-const NAMES = { es: 'Español', en: 'English', ca: 'Català', va: 'Valencià', eu: 'Euskara', gl: 'Galego' };
-const LABEL = { es: 'Idioma', en: 'Language', ca: 'Idioma', va: 'Idioma', eu: 'Hizkuntza', gl: 'Idioma' };
+const NAMES = { es: 'Español', en: 'English', ca: 'Català', va: 'Valencià', pt: 'Português (Brasil)', eu: 'Euskara', gl: 'Galego' };
+const LABEL = { es: 'Idioma', en: 'Language', ca: 'Idioma', va: 'Idioma', pt: 'Idioma', eu: 'Hizkuntza', gl: 'Idioma' };
 
 let uid = 0;
 
@@ -28,10 +28,11 @@ export function flag(lang) {
     en: `<clipPath id="${id}"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><clipPath id="${id}u"><path d="M0 0H60L0 30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#${id})" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/><g clip-path="url(#${id}u)"><rect width="60" height="30" fill="#fff"/><g fill="#B22234"><rect y="0.00" width="60" height="2.31"/><rect y="4.62" width="60" height="2.31"/><rect y="9.23" width="60" height="2.31"/><rect y="13.85" width="60" height="2.31"/><rect y="18.46" width="60" height="2.31"/><rect y="23.08" width="60" height="2.31"/><rect y="27.69" width="60" height="2.31"/></g><rect width="24" height="16.15" fill="#3C3B6E"/><g fill="#fff"><circle cx="2.4" cy="2.02" r=".9"/><circle cx="7.2" cy="2.02" r=".9"/><circle cx="12.0" cy="2.02" r=".9"/><circle cx="16.8" cy="2.02" r=".9"/><circle cx="21.6" cy="2.02" r=".9"/><circle cx="2.4" cy="6.06" r=".9"/><circle cx="7.2" cy="6.06" r=".9"/><circle cx="12.0" cy="6.06" r=".9"/><circle cx="16.8" cy="6.06" r=".9"/><circle cx="21.6" cy="6.06" r=".9"/><circle cx="2.4" cy="10.10" r=".9"/><circle cx="7.2" cy="10.10" r=".9"/><circle cx="12.0" cy="10.10" r=".9"/><circle cx="16.8" cy="10.10" r=".9"/><circle cx="21.6" cy="10.10" r=".9"/><circle cx="2.4" cy="14.13" r=".9"/><circle cx="7.2" cy="14.13" r=".9"/><circle cx="12.0" cy="14.13" r=".9"/><circle cx="16.8" cy="14.13" r=".9"/><circle cx="21.6" cy="14.13" r=".9"/></g></g>`,
     ca: `<rect width="9" height="9" fill="#FCDD09"/><path d="M0 1.5h9m0 2H0m0 2h9m0 2H0" stroke="#DA121A"/>`,
     va: `<rect width="12" height="9" fill="#FCDD09"/><path d="M3 1.5h9m0 2H3m0 2h9m0 2H3" stroke="#DA121A"/><rect width="3" height="9" fill="#0B5EA8"/>`,
+    pt: `<rect width="20" height="14" fill="#009C3B"/><path d="M10 1.6 18.4 7 10 12.4 1.6 7z" fill="#FFDF00"/><circle cx="10" cy="7" r="3.5" fill="#002776"/><path d="M6.6 6.3Q10 5.4 13.4 7.7" stroke="#fff" stroke-width=".7" fill="none"/>`,
     eu: `<rect width="50" height="28" fill="#D52B1E"/><path d="M0 0l50 28M50 0L0 28" stroke="#009B48" stroke-width="4.3"/><path d="M25 0v28M0 14h50" stroke="#fff" stroke-width="4.3"/>`,
     gl: `<rect width="3" height="2" fill="#fff"/><path d="M0 0L3 2" stroke="#0099CC" stroke-width=".55"/>`,
   }[lang];
-  const box = { es: '0 0 3 2', en: '0 0 60 30', ca: '0 0 9 9', va: '0 0 12 9', eu: '0 0 50 28', gl: '0 0 3 2' }[lang];
+  const box = { es: '0 0 3 2', en: '0 0 60 30', ca: '0 0 9 9', va: '0 0 12 9', pt: '0 0 20 14', eu: '0 0 50 28', gl: '0 0 3 2' }[lang];
   return `<svg viewBox="${box}" preserveAspectRatio="none" aria-hidden="true" focusable="false" class="h-3.5 w-5 shrink-0 rounded-[2px] ring-1 ring-black/10">${svg}</svg>`;
 }
 

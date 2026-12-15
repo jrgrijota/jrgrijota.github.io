@@ -1,5 +1,5 @@
 // Título y descripción para Google (el <title> y la meta description) de las
-// simulaciones y de sus guías docentes, en español y en inglés.
+// simulaciones y de sus guías docentes, en español, inglés y portugués de Brasil.
 //
 // No cambian lo que se ve en la web (tarjetas, cabecera, H1): solo lo que sale en
 // el resultado de búsqueda. Se escriben con las palabras que la gente busca de
@@ -9,7 +9,8 @@
 // Pautas: título de unos 50-60 caracteres (Google añade « · SimulaCiencia» y corta
 // hacia los 60), con la palabra «simulador»/«simulación» o «simulation» junto al tema;
 // descripción de 120-160 caracteres que diga qué se hace en la simulación y para
-// qué cursos. En catalán, euskera y gallego se usan el título y la descripción del
+// qué cursos. En portugués, con las palabras que se buscan en Brasil («simulador»,
+// «estados físicos da matéria», «distribuição eletrônica»…). En catalán, valenciano, euskera y gallego se usan el título y la descripción del
 // catálogo (src/data/simulations.js).
 //
 // `guideTitle` y `guideDescription` son los de la guía docente (/guias/<sim>/):
@@ -29,6 +30,12 @@ export const SIM_SEO = {
       guideTitle: "Teaching Archimedes' Principle: Guide for Ages 14–16",
       guideDescription: 'How to teach buoyancy and upthrust with a free simulation: lesson sequence, common student misconceptions and simplifications. PDF and Word.',
     },
+    pt: {
+      title: "Simulador do princípio de Arquimedes: empuxo e flutuação",
+      description: "Simulador grátis do princípio de Arquimedes: veja quando um corpo flutua ou afunda e compare o peso com o empuxo, com materiais e líquidos reais.",
+      guideTitle: "Princípio de Arquimedes: guia do professor para o 9º ano e o Ensino Médio",
+      guideDescription: "Como ensinar empuxo e flutuação com um simulador: sequência de aula, ideias prévias dos alunos e simplificações. Grátis, em PDF e Word.",
+    },
   },
   'sim-densidad': {
     es: {
@@ -42,6 +49,12 @@ export const SIM_SEO = {
       description: 'Free density simulation: compare cork, water, ice or lead, see how much mass each litre has and check it on a two-pan balance. For ages 13–16.',
       guideTitle: 'Teaching Density with a Simulation: Guide for Ages 13–16',
       guideDescription: 'How to teach density with a free simulation: mass, volume and floating, a lesson sequence and common student misconceptions. PDF and Word.',
+    },
+    pt: {
+      title: "Simulador de densidade: massa, volume e balança",
+      description: "Simulador de densidade grátis: compare cortiça, água, gelo ou chumbo, veja quanta massa tem cada litro e confira numa balança. Do 8º ano ao Ensino Médio.",
+      guideTitle: "Densidade: guia do professor com simulador para o Ensino Fundamental",
+      guideDescription: "Como ensinar densidade com um simulador: massa, volume e flutuação, sequência de aula e ideias prévias dos alunos. Grátis, em PDF e Word.",
     },
   },
   'sim-espectros': {
@@ -57,6 +70,12 @@ export const SIM_SEO = {
       guideTitle: 'Teaching Atomic Spectra: Simulation Guide for Ages 15–18',
       guideDescription: 'How to teach emission and absorption spectra and energy levels with a free simulation: lesson sequence and common misconceptions. PDF and Word.',
     },
+    pt: {
+      title: "Simulador de espectros atômicos de emissão e absorção",
+      description: "Simulador grátis de espectros de emissão e absorção: escolha um elemento e veja qual salto do elétron produz cada linha. Para o Ensino Médio.",
+      guideTitle: "Espectros atômicos: guia do professor para o Ensino Médio",
+      guideDescription: "Como ensinar espectros atômicos com um simulador: emissão, absorção e níveis de energia, sequência de aula e ideias prévias. Em PDF e Word.",
+    },
   },
   'sim-gases': {
     es: {
@@ -70,6 +89,12 @@ export const SIM_SEO = {
       description: 'Free particle simulation of a gas: change pressure, volume and temperature and test Boyle’s and Gay-Lussac’s laws with kinetic theory. For ages 13–16.',
       guideTitle: 'Teaching Kinetic Theory and Gas Laws: Guide for Ages 13–16',
       guideDescription: 'How to teach gas pressure and the gas laws with a free particle simulation: lesson sequence and common student misconceptions. PDF and Word.',
+    },
+    pt: {
+      title: "Simulador de gases: pressão, volume e temperatura",
+      description: "Simulador grátis da teoria cinética dos gases: veja as moléculas colidirem com as paredes e verifique as leis de Boyle, Charles e Gay-Lussac. 9º ano e Ensino Médio.",
+      guideTitle: "Teoria cinética dos gases: guia do professor com simulador",
+      guideDescription: "Como ensinar pressão e leis dos gases com o modelo de partículas: sequência de aula, ideias prévias e simplificações. Grátis, em PDF e Word.",
     },
   },
   'sim-modelos': {
@@ -85,6 +110,12 @@ export const SIM_SEO = {
       guideTitle: 'Teaching Atomic Models: Rutherford Simulation Guide',
       guideDescription: 'How to teach the move from Thomson’s to Rutherford’s model with a free simulation of the experiment: lesson sequence and misconceptions. PDF and Word.',
     },
+    pt: {
+      title: "Simulador do experimento de Rutherford: modelos atômicos",
+      description: "Simulador grátis do experimento de Rutherford: lance partículas α contra uma lâmina de ouro e veja por que o modelo de Thomson foi abandonado. 9º ano e Ensino Médio.",
+      guideTitle: "Modelos atômicos de Thomson e Rutherford: guia do professor",
+      guideDescription: "Como ensinar a história dos modelos atômicos com o experimento de Geiger e Marsden: sequência de aula e ideias prévias. Grátis, em PDF e Word.",
+    },
   },
   'sim-velocidad-reaccion': {
     es: {
@@ -98,6 +129,12 @@ export const SIM_SEO = {
       description: 'Free reaction rate simulation: change temperature, concentration and catalyst and see, collision by collision, why the reaction speeds up.',
       guideTitle: 'Teaching Reaction Rate and Collision Theory: Simulation Guide',
       guideDescription: 'How to teach reaction rate and collision theory with a free simulation: lesson sequence and common student misconceptions. PDF and Word.',
+    },
+    pt: {
+      title: "Simulador de velocidade de reação e catalisadores",
+      description: "Simulador grátis de cinética química: veja como temperatura, concentração e catalisador mudam a rapidez de uma reação, com a teoria das colisões. 9º ano e Ensino Médio.",
+      guideTitle: "Velocidade de reação: guia do professor com simulador",
+      guideDescription: "Como ensinar cinética química e teoria das colisões com um simulador: sequência de aula, ideias prévias e simplificações. Em PDF e Word.",
     },
   },
   'sim-atomo-real': {
@@ -113,6 +150,12 @@ export const SIM_SEO = {
       guideTitle: 'Teaching Atomic Structure: Simulation Guide for Ages 13–16',
       guideDescription: 'How to teach atomic number, isotopes, ions and the size of the nucleus with a free interactive simulation: lesson sequence and misconceptions. PDF and Word.',
     },
+    pt: {
+      title: "Simulador do átomo: prótons, nêutrons, elétrons e íons",
+      description: "Simulador grátis do átomo: monte átomos, descubra isótopos e íons, veja um núcleo radioativo se transformar e compare núcleo e átomo em escala. 9º ano e Ensino Médio.",
+      guideTitle: "Estrutura do átomo: guia do professor com simulador",
+      guideDescription: "Como ensinar número atômico, isótopos e íons com um simulador: sequência de aula, ideias prévias dos alunos e simplificações. Em PDF e Word.",
+    },
   },
   'sim-enlaces-quimicos': {
     es: {
@@ -126,6 +169,12 @@ export const SIM_SEO = {
       description: 'Free chemical bonding simulation: see how atoms gain, share or delocalise electrons in ionic, covalent and metallic bonds. For ages 14–17.',
       guideTitle: 'Teaching Chemical Bonding: Simulation Guide for Ages 14–17',
       guideDescription: 'How to teach ionic, covalent and metallic bonding with a free interactive simulation: lesson sequence and common misconceptions. PDF and Word.',
+    },
+    pt: {
+      title: "Simulador de ligações químicas: iônica, covalente e metálica",
+      description: "Simulador grátis de ligações químicas: forme ligações iônicas, covalentes e metálicas átomo por átomo e teste as propriedades da substância. 9º ano e Ensino Médio.",
+      guideTitle: "Ligações químicas: guia do professor com simulador",
+      guideDescription: "Como ensinar ligação iônica, covalente e metálica com um simulador: sequência de aula, ideias prévias e simplificações. Grátis, em PDF e Word.",
     },
   },
   'sim-orbitas': {
@@ -141,6 +190,12 @@ export const SIM_SEO = {
       guideTitle: 'Teaching Gravity and Orbits: Simulation Guide for Ages 14–18',
       guideDescription: 'How to teach gravitation and Kepler’s laws with a free orbit simulation: lesson sequence and common student misconceptions. PDF and Word.',
     },
+    pt: {
+      title: "Simulador de órbitas e gravitação: leis de Kepler",
+      description: "Simulador grátis de gravitação: ponha a bala de canhão de Newton em órbita e verifique as leis de Kepler no Sistema Solar e em estrelas duplas. Ensino Médio.",
+      guideTitle: "Gravitação e leis de Kepler: guia do professor com simulador",
+      guideDescription: "Como ensinar gravitação, órbitas e as leis de Kepler com um simulador: sequência de aula e ideias prévias. Grátis, em PDF e Word.",
+    },
   },
   'sim-cambios-estado': {
     es: {
@@ -154,6 +209,12 @@ export const SIM_SEO = {
       description: 'Free changes of state simulation: heat and cool water and other substances, watch the particles and the heating curve, and explore the phase diagram.',
       guideTitle: 'Teaching Changes of State: Simulation Guide for Ages 13–16',
       guideDescription: 'How to teach melting, boiling and heating curves with a free particle simulation, including phase diagrams and common misconceptions. PDF and Word.',
+    },
+    pt: {
+      title: "Simulador de mudanças de estado físico da matéria",
+      description: "Simulador grátis dos estados físicos da matéria: aqueça e resfrie uma substância, veja suas partículas e a curva de aquecimento e use o diagrama de fases.",
+      guideTitle: "Estados físicos da matéria: guia do professor com simulador",
+      guideDescription: "Como ensinar mudanças de estado com o modelo de partículas e a curva de aquecimento: sequência de aula e ideias prévias. Em PDF e Word.",
     },
   },
   'sim-ajuste-reaccion': {
@@ -169,6 +230,12 @@ export const SIM_SEO = {
       guideTitle: 'Teaching Balancing Equations: Simulation Guide for Ages 14–17',
       guideDescription: 'How to teach balancing equations, conservation of mass and limiting reactants with a free simulation: lesson sequence and misconceptions.',
     },
+    pt: {
+      title: "Simulador de balanceamento de equações químicas",
+      description: "Simulador grátis de balanceamento de equações: veja os átomos se reorganizarem, verifique as leis de Lavoisier e Proust e encontre o reagente limitante.",
+      guideTitle: "Balanceamento de equações: guia do professor com simulador",
+      guideDescription: "Como ensinar balanceamento, conservação da massa e reagente limitante com um simulador: sequência de aula e ideias prévias. Em PDF e Word.",
+    },
   },
   'sim-energia-mecanica': {
     es: {
@@ -182,6 +249,12 @@ export const SIM_SEO = {
       description: 'Free energy simulation: watch potential energy turn into kinetic energy on a roller coaster and a pendulum, race carts of different mass and see what friction does. For ages 14–17.',
       guideTitle: 'Teaching Kinetic and Potential Energy: Simulation Guide',
       guideDescription: 'How to teach kinetic and potential energy and their conservation with a free roller coaster simulation: lesson sequence and misconceptions.',
+    },
+    pt: {
+      title: "Simulador de energia mecânica: montanha-russa e pêndulo",
+      description: "Simulador grátis de energia mecânica: veja a energia potencial virar cinética numa montanha-russa e num pêndulo, com e sem atrito. 9º ano e Ensino Médio.",
+      guideTitle: "Energia mecânica: guia do professor com simulador",
+      guideDescription: "Como ensinar a conservação da energia mecânica com uma montanha-russa e um pêndulo: sequência de aula e ideias prévias. Grátis, em PDF e Word.",
     },
   },
   'sim-circuitos': {
@@ -197,6 +270,12 @@ export const SIM_SEO = {
       guideTitle: 'Teaching Electric Circuits: Simulation Guide for Ages 13–15',
       guideDescription: 'How to teach voltage, current and Ohm’s law with a free circuit simulation: lesson sequence and common student misconceptions. PDF and Word.',
     },
+    pt: {
+      title: "Simulador de circuitos elétricos: lei de Ohm, série e paralelo",
+      description: "Simulador grátis de circuitos elétricos: monte circuitos em série e em paralelo, meça tensão e corrente, verifique a lei de Ohm e veja os elétrons no fio.",
+      guideTitle: "Circuitos elétricos: guia do professor com simulador",
+      guideDescription: "Como ensinar corrente, tensão, resistência e a lei de Ohm com um simulador: sequência de aula e ideias prévias. Grátis, em PDF e Word.",
+    },
   },
   'sim-cinematica': {
     es: {
@@ -210,6 +289,12 @@ export const SIM_SEO = {
       description: 'Free motion graphs simulation: a car on a track with live position-time, velocity-time and acceleration-time graphs, plus 10 graph-matching challenges. Ages 13–16.',
       guideTitle: 'Teaching Motion Graphs: Simulation Guide for Ages 13–16',
       guideDescription: 'How to teach distance-time and velocity-time graphs, constant velocity and acceleration with a free simulation: lesson sequence and misconceptions. PDF and Word.',
+    },
+    pt: {
+      title: "Simulador de gráficos do movimento: MRU e MRUV",
+      description: "Simulador grátis de cinemática: veja os gráficos x‑t, v‑t e a‑t do MRU e do MRUV desenhados enquanto o móvel avança, com 10 desafios. 9º ano e Ensino Médio.",
+      guideTitle: "Gráficos do movimento (MRU e MRUV): guia do professor",
+      guideDescription: "Como ensinar a ler gráficos posição × tempo e velocidade × tempo com um simulador: sequência de aula e ideias prévias. Grátis, em PDF e Word.",
     },
   },
   'sim-ondas': {
@@ -225,6 +310,12 @@ export const SIM_SEO = {
       guideTitle: 'Teaching Waves: Simulation Guide for Ages 15–18',
       guideDescription: 'How to teach transverse and longitudinal waves, wavelength and period with a free simulation: lesson sequence and misconceptions. PDF and Word.',
     },
+    pt: {
+      title: "Simulador de ondas: transversais, longitudinais e grandezas",
+      description: "Simulador grátis de ondas numa corda e numa mola: distinga ondas transversais e longitudinais e meça amplitude, comprimento de onda e período. 9º ano e Ensino Médio.",
+      guideTitle: "Ondas mecânicas: guia do professor com simulador",
+      guideDescription: "Como ensinar ondas transversais e longitudinais e suas grandezas com um simulador: sequência de aula e ideias prévias. Grátis, em PDF e Word.",
+    },
   },
   'sim-configuracion-electronica': {
     es: {
@@ -238,6 +329,12 @@ export const SIM_SEO = {
       description: 'Free electron configuration simulation: fill an atom electron by electron, see Hund’s rule, the Pauli principle and the Moeller diagram, and watch the periodic table. Ages 15–18.',
       guideTitle: 'Teaching Electron Configuration: Simulation Guide for Ages 15–18',
       guideDescription: 'How to teach electron configuration, Hund’s rule, the Pauli principle and filling order with a free simulation: lesson sequence and common misconceptions. PDF and Word.',
+    },
+    pt: {
+      title: "Simulador de configuração eletrônica e diagrama de Pauling",
+      description: "Simulador grátis de distribuição eletrônica: preencha um átomo elétron por elétron, com as regras de Hund e Pauli, íons e exceções, e veja a tabela periódica.",
+      guideTitle: "Configuração eletrônica: guia do professor com simulador",
+      guideDescription: "Como ensinar a distribuição eletrônica, as regras de Hund e Pauli e a tabela periódica com um simulador: sequência de aula e ideias prévias. Em PDF e Word.",
     },
   },
   'sim-orbitales': {
@@ -253,6 +350,12 @@ export const SIM_SEO = {
       guideTitle: 'Teaching Atomic Orbitals: Simulation Guide for Ages 16–18',
       guideDescription: 'How to teach the orbital concept, quantum numbers and nodes with a 3D viewer: lesson sequence and common misconceptions. PDF and Word.',
     },
+    pt: {
+      title: "Orbitais atômicos em 3D: visualizador de s, p, d e f",
+      description: "Visualizador grátis de orbitais atômicos calculados com a equação de Schrödinger: isossuperfície com fase, nuvem de densidade, nós e gráficos radiais. Ensino Médio e universidade.",
+      guideTitle: "Orbitais atômicos: guia do professor com simulador",
+      guideDescription: "Como ensinar orbitais, números quânticos e nós com um visualizador 3D: sequência de aula e ideias prévias. Grátis, em PDF e Word.",
+    },
   },
   'sim-isomeros': {
     es: {
@@ -267,6 +370,12 @@ export const SIM_SEO = {
       guideTitle: 'Teaching Isomerism: Simulation Guide for Ages 16–18',
       guideDescription: 'How to teach structural isomerism and stereoisomerism (cis-trans and enantiomers) with a 3D viewer: lesson sequence and common misconceptions. PDF and Word.',
     },
+    pt: {
+      title: "Visualizador de isomeria: isômeros em 3D e suas fórmulas",
+      description: "Visualizador grátis de isomeria: compare dois isômeros com seu modelo 3D e as fórmulas condensada, estrutural e de bastão. Cadeia, posição, função, cis-trans e enantiômeros.",
+      guideTitle: "Isomeria: guia do professor com simulador para o Ensino Médio",
+      guideDescription: "Como ensinar isomeria plana e espacial (cis-trans e enantiômeros) com um visualizador 3D: sequência de aula e ideias prévias. Em PDF e Word.",
+    },
   },
   'sim-caida-libre': {
     es: {
@@ -280,6 +389,12 @@ export const SIM_SEO = {
       description: 'Free simulation of free fall, vertical throws and projectile motion with a strobe trail, vectors, graphs and an air on/off switch. For ages 15–17.',
       guideTitle: 'Teaching Free Fall and Projectiles: Simulation Guide for Ages 15–17',
       guideDescription: 'How to teach free fall and projectile motion with a free simulation: lesson sequence, challenges and common student misconceptions. PDF and Word.',
+    },
+    pt: {
+      title: "Simulador de queda livre e lançamento oblíquo",
+      description: "Simulador grátis de queda livre, lançamento vertical e lançamento oblíquo com rastro, vetores, gráficos e botão para tirar o ar. Para o Ensino Médio.",
+      guideTitle: "Queda livre e lançamento oblíquo: guia do professor",
+      guideDescription: "Como ensinar queda livre e lançamento oblíquo com um simulador: sequência de aula, desafios e ideias prévias dos alunos. Em PDF e Word.",
     },
   },
 };
