@@ -1,0 +1,94 @@
+/* ===== Pósit de Juanra pidiendo que se comparta SimulaCiencia (src/components/postit.js) =====
+   Papel amarillo con un trozo de celo y todo el texto a mano (Caveat). En el ordenador
+   flota abajo a la derecha; en el móvil va dentro de la página. */
+@font-face {
+  font-family: 'Caveat';
+  src: url('../caveat.woff2') format('woff2');
+  font-weight: 700;
+  font-display: block;
+}
+
+#postit-wrap { --pen: #1d3fae; }
+#postit-wrap.inline { padding: 22px 14px 26px; }
+#postit-wrap.float { position: fixed; right: 30px; bottom: 30px; width: 420px; max-width: calc(100vw - 40px); z-index: 45; }
+@media print { #postit-wrap { display: none !important; } }
+
+.postit {
+  position: relative;
+  font-family: 'Caveat', cursive;
+  color: #23264a;
+  background: linear-gradient(180deg, #fff7b1 0%, #ffef85 55%, #fde96f 100%);
+  padding: 26px 22px 16px 24px;
+  rotate: -1.4deg;
+  box-shadow: 0 1px 1px rgba(80, 60, 0, .12), 0 14px 22px -14px rgba(60, 45, 0, .55);
+  border-radius: 2px 2px 3px 28px / 2px 2px 3px 6px;
+  transform-origin: 50% 0;
+}
+/* Sombra suave en el borde de abajo: la esquina que se levanta un poco. */
+.postit::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 22px; pointer-events: none;
+  background: linear-gradient(180deg, transparent, rgba(160, 120, 0, .10));
+  border-radius: 0 0 3px 28px / 0 0 3px 6px;
+}
+.postit .cinta {
+  position: absolute; top: -11px; left: 50%; width: 92px; height: 24px; translate: -50% 0; rotate: 2.5deg;
+  background: rgba(226, 232, 240, .62); box-shadow: 0 1px 2px rgba(0, 0, 0, .08);
+  clip-path: polygon(3% 0, 97% 4%, 100% 50%, 96% 100%, 2% 96%, 0 45%);
+  backdrop-filter: blur(1px);
+}
+.postit p { margin: 0; font-size: 24px; line-height: 1.12; font-weight: 700; padding-right: 18px; }
+.postit p b { font-weight: 700; color: #141632; }
+.postit .grac { font-size: 30px; color: var(--pen); display: inline-block; rotate: -4deg; margin-left: 4px; }
+.postit .cerrar {
+  position: absolute; top: 6px; right: 6px; width: 34px; height: 34px; border: 0; cursor: pointer;
+  background: transparent; color: #6b5d1a; border-radius: 999px; display: grid; place-items: center;
+}
+.postit .cerrar:hover { background: rgba(107, 93, 26, .12); color: #3d3410; }
+.postit .acc { display: flex; align-items: center; gap: 7px; margin-top: 12px; flex-wrap: wrap; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; }
+.postit .comp {
+  display: inline-flex; align-items: center; gap: 7px; min-height: 38px; padding: 0 15px; border-radius: 999px; border: 0; cursor: pointer;
+  background: #0369a1; color: #fff; font-weight: 700; font-size: 15px; transition: background-color .15s;
+}
+.postit .comp:hover { background: #075985; }
+.postit .red {
+  display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 999px;
+  border: 1.5px solid rgba(35, 38, 74, .35); color: #23264a; background: rgba(255, 255, 255, .35); transition: background-color .15s;
+}
+.postit .red:hover { background: rgba(255, 255, 255, .75); }
+.postit .arr { font: 500 13px 'JetBrains Mono', monospace; color: #4a4a35; margin-left: 2px; }
+.postit :focus-visible { outline: 3px solid #1d3fae; outline-offset: 2px; }
+
+@media (max-width: 767px) {
+  .postit p { font-size: 21px; line-height: 1.08; }
+  .postit .grac { font-size: 27px; }
+}
+@media (max-width: 400px) {
+  .postit { padding: 24px 16px 14px 18px; }
+  .postit p { font-size: 20.5px; }
+  .postit .arr { display: none; }
+  .postit .acc { gap: 4px; flex-wrap: nowrap; }
+  .postit .comp { padding: 0 10px; font-size: 14.5px; }
+  .postit .red { width: 34px; height: 34px; }
+}
+
+/* Pegar: cae desde un poco más arriba, ladeado y con la sombra lejos, y se aplasta
+   contra la página. Despegar: se levanta desde una esquina y se va. */
+@keyframes postit-pegar {
+  0% { opacity: 0; transform: translateY(-26px) rotate(-7deg) scale(1.06); box-shadow: 0 30px 40px -18px rgba(60, 45, 0, .45); }
+  60% { opacity: 1; transform: translateY(3px) rotate(.6deg) scale(.99); }
+  80% { transform: translateY(-1px) rotate(-.3deg) scale(1.003); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes postit-despegar {
+  0% { opacity: 1; transform: none; }
+  30% { transform: translateY(-6px) rotate(3deg) skewY(-1.5deg); box-shadow: 0 24px 30px -16px rgba(60, 45, 0, .5); }
+  100% { opacity: 0; transform: translate(40px, -70px) rotate(14deg) scale(.92); }
+}
+.postit.pegando { animation: postit-pegar .7s cubic-bezier(.2, .7, .25, 1) both; }
+.postit.despegando { transform-origin: 0 0; animation: postit-despegar .45s cubic-bezier(.5, 0, .75, .2) both; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) {
+  .postit.pegando { animation: postit-aparecer .25s ease-out both; }
+  .postit.despegando { animation: postit-desaparecer .2s ease-in both; }
+  @keyframes postit-aparecer { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes postit-desaparecer { from { opacity: 1; } to { opacity: 0; } }
+}

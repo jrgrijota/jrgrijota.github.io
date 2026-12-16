@@ -67,6 +67,7 @@ import { FAMILY_PAGES } from './paths.js';
 import { renderGuide } from './views/guide.js';
 import { hasGuide, hasGuion } from './data/guides.js';
 import { updateLangNotice } from './components/lang-notice.js';
+import { updatePostit } from './components/postit.js';
 import { trackPageview } from './analytics.js';
 import { installContact } from './components/contact.js';
 import { installSubscribe } from './components/subscribe.js';
@@ -168,6 +169,7 @@ function render() {
   updateHead({ trainer, sim, guideSim, guionSim, courseId, topicId, page: trainer || sim || guideSim || guionSim ? null : page, lang: route.lang });
   setNotFound(notFound);
   updateLangNotice();
+  updatePostit(route);
   window.scrollTo(0, 0);
   skipLink.textContent = L('Saltar al contenido', 'Skip to content', 'Salta al contingut', 'Joan edukira', 'Saltar ao contido', 'Salta al contingut', 'Pular para o conteúdo');
   if (!firstRender) {
