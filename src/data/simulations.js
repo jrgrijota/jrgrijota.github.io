@@ -23,7 +23,7 @@ export const simulations = [
     description:
       "Suelta un bloque en un depósito: mira cuánto líquido aparta, de dónde sale el empuje y por qué flota o se hunde, con valores libres o con materiales y líquidos reales.",
     tags: ['Física', 'ESO', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-arquimedes/',
+    url: 'https://simulaciencia.es/simulacion-arquimedes/',
     responsive: true,
     params: ['modo', 'masa', 'volumen', 'densidad', 'material', 'liquido', 'fuerzas', 'presion', 'retos', 'tema'],
     courses: ['3ESO', '4ESO'],
@@ -64,7 +64,7 @@ export const simulations = [
     description:
       'Masa, volumen y densidad: compara materiales como el corcho, el agua o el plomo, mira cuánta masa tiene cada litro y compruébalo con una balanza de brazos.',
     tags: ['Física', 'Química', 'ESO'],
-    url: 'https://jrgrijota.github.io/simulacion-densidad/',
+    url: 'https://simulaciencia.es/simulacion-densidad/',
     responsive: true,
     params: ['modo', 'material', 'volumen', 'masa', 'comparar', 'a', 'b', 'valor', 'retos', 'tema'],
     courses: ['2ESO', '3ESO', '4ESO'],
@@ -105,7 +105,7 @@ export const simulations = [
     description:
       "Una lámpara, un cañón de electrones y un tubo de gas con prisma y espectroscopio: descubre cómo el átomo de Bohr absorbe y emite solo unos colores, la huella de cada elemento.",
     tags: ['Química', 'ESO', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-espectros/',
+    url: 'https://simulaciencia.es/simulacion-espectros/',
     responsive: true,
     params: ['modo', 'elemento', 'luz', 'onda', 'fotones', 'flujo', 'energia', 'disparo', 'voltaje', 'densidad', 'retos', 'tema'],
     courses: ['4ESO', '1BACH', '2BACH'],
@@ -146,7 +146,7 @@ export const simulations = [
     description:
       "Mira por dentro un globo y un cilindro con émbolo: las moléculas chocan contra las paredes y esos choques son la presión. Comprueba las leyes de Boyle, Charles, Gay-Lussac y Avogadro.",
     tags: ['Física', 'ESO', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-gases/',
+    url: 'https://simulaciencia.es/simulacion-gases/',
     responsive: true,
     params: ['recipiente', 'moleculas', 'particulas', 'temperatura', 'volumen', 'grafica', 'retos', 'tema'],
     courses: ['2ESO', '3ESO', '4ESO'],
@@ -187,7 +187,7 @@ export const simulations = [
     description:
       "Repite el experimento de Geiger y Marsden: lanza partículas α contra una lámina de metal y mira cómo sus destellos obligaron a pasar del modelo de Thomson al de Rutherford.",
     tags: ['Física', 'Química', 'ESO', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-modelos/',
+    url: 'https://simulaciencia.es/simulacion-modelos/',
     responsive: true,
     params: ['modelo', 'vista', 'z', 'lanzamiento', 'ritmo', 'velocidad', 'emision', 'retos', 'tema'],
     courses: ['2ESO', '3ESO', '4ESO', '2BACH'],
@@ -228,7 +228,7 @@ export const simulations = [
     description:
       "Cómo afectan temperatura, concentración, catalizador y forma de las moléculas a la rapidez de una reacción, con carreras de comparación y un modo choque que muestra por qué hacen falta energía y orientación.",
     tags: ['Química', 'ESO', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-velocidad-reaccion/',
+    url: 'https://simulaciencia.es/simulacion-velocidad-reaccion/',
     responsive: true,
     params: ['modo', 'comparar', 'temperatura', 'catalizador', 'a', 'b', 'izquierda', 'derecha', 'energia', 'retos', 'tema'],
     courses: ['3ESO', '4ESO', '2BACH'],
@@ -269,7 +269,7 @@ export const simulations = [
     description:
       "Construye átomos con protones, neutrones y electrones: descubre qué es un elemento, un isótopo o un ion, mira un núcleo radiactivo transformarse y compara el núcleo con el átomo a escala real.",
     tags: ['Física', 'Química', 'ESO', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-atomo-real/',
+    url: 'https://simulaciencia.es/simulacion-atomo-real/',
     responsive: true,
     params: ['p', 'n', 'e', 'a', 'escala', 'aumento', 'electrones', 'vista', 'elemento', 'zoom', 'retos', 'tema'],
     courses: ['2ESO', '3ESO', '4ESO', '2BACH'],
@@ -310,7 +310,7 @@ export const simulations = [
     description:
       'Llena un átomo electrón a electrón en una escalera de energía y mira cómo se colorea la tabla periódica; con las reglas de menor energía, Hund y Pauli, iones y excepciones reales.',
     tags: ['Química', 'ESO', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-configuracion-electronica/',
+    url: 'https://simulaciencia.es/simulacion-configuracion-electronica/',
     responsive: true,
     params: ['modo', 'z', 'elemento', 'carga', 'vista', 'lento', 'ver', 'atomo', 'retos', 'tema'],
     courses: ['4ESO', '1BACH', '2BACH'],
@@ -351,7 +351,7 @@ export const simulations = [
     description:
       'Visor de orbitales calculados, no dibujados: isosuperficie con la fase, densidad o puntos sorteados con |ψ|², cortes con nodos y gráficas radiales. Del 1s al 6f y los átomos de H a Kr.',
     tags: ['Química', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-orbitales/',
+    url: 'https://simulaciencia.es/simulacion-orbitales/',
     responsive: true,
     params: ['vista', 'nivel', 'n', 'l', 'k', 'Z', 'rep', 'p', 'exp', 'fase', 'ejes', 'nodos', 'fondo', 'corte', 'plano', 'cs', 'curvas', 'yaw', 'pitch', 'zoom', 'el', 'sub', 'ka', 'zef', 'esc', 'acum'],
     courses: ['1BACH', '2BACH'],
@@ -392,7 +392,7 @@ export const simulations = [
     description:
       'Compara dos isómeros fila a fila: modelo 3D de geometría calculada y fórmulas semidesarrollada, desarrollada y esquemática. Isomería de cadena, posición y función, cis-trans y enantiómeros.',
     tags: ['Química', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-isomeros/',
+    url: 'https://simulaciencia.es/simulacion-isomeros/',
     responsive: true,
     params: ['f', 'a', 'b', 'dif', 'sup', 'pol', 'modelo', 'modo', 'ea', 'eb'],
     courses: ['1BACH', '2BACH'],
@@ -433,7 +433,7 @@ export const simulations = [
     description:
       "Enlace iónico, covalente y metálico: forma enlaces átomo a átomo, mira la red del cristal y pon a prueba la sustancia: conducir, empujar, deformar o calentar. Con retos y álbum de compuestos.",
     tags: ['Química', 'ESO', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-enlaces-quimicos/',
+    url: 'https://simulaciencia.es/simulacion-enlaces-quimicos/',
     responsive: true,
     params: ['modo', 'a', 'b', 'c', 'metal', 'cristal', 'retos', 'tema'],
     courses: ['3ESO', '4ESO', '1BACH'],
@@ -474,7 +474,7 @@ export const simulations = [
     description:
       "Dispara la bala de Newton hasta ponerla en órbita y recorre las leyes de Kepler, el Sistema Solar y las estrellas dobles, con gráficas, ritmo de tiempo y retos.",
     tags: ['Física', 'ESO', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-orbitas/',
+    url: 'https://simulaciencia.es/simulacion-orbitas/',
     responsive: true,
     params: ['modo', 'velocidad', 'ejemplo', 'estela', 'ley', 'a', 'e', 'tierra', 'planeta', 'zoom', 'm1', 'm2', 'separacion', 'flechas', 'ritmo', 't', 'pausa', 'vectores', 'rotulos', 'retos', 'tema'],
     courses: ['3ESO', '4ESO', '1BACH', '2BACH'],
@@ -515,7 +515,7 @@ export const simulations = [
     description:
       'Calienta y enfría una sustancia viendo sus partículas y su curva de calentamiento, y mira con el diagrama de fases por qué el agua hierve a unos 72 °C en el Everest.',
     tags: ['Física', 'Química', 'ESO'],
-    url: 'https://jrgrijota.github.io/simulacion-cambios-estado/',
+    url: 'https://simulaciencia.es/simulacion-cambios-estado/',
     responsive: true,
     params: ['modo', 'sustancia', 'potencia', 'placa', 'uniones', 'estelas', 'temperatura', 'presion', 'retos', 'tema'],
     courses: ['2ESO', '3ESO', '4ESO'],
@@ -556,7 +556,7 @@ export const simulations = [
     description:
       'Ajusta ecuaciones viendo cómo se reordenan los átomos, comprueba en una balanza las leyes de Lavoisier y Proust y halla el reactivo limitante y el rendimiento.',
     tags: ['Química', 'ESO', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-ajuste-reaccion/',
+    url: 'https://simulaciencia.es/simulacion-ajuste-reaccion/',
     responsive: true,
     params: ['modo', 'reaccion', 'escala', 'recuento', 'reactivo1', 'reactivo2', 'rendimiento'],
     courses: ['3ESO', '4ESO', '1BACH'],
@@ -597,7 +597,7 @@ export const simulations = [
     description:
       'Montaña rusa y péndulo: mira cómo la energía potencial se convierte en cinética, echa una carrera entre vagonetas de distinta masa y descubre adónde va la energía con rozamiento.',
     tags: ['Física', 'ESO', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-energia-mecanica/',
+    url: 'https://simulaciencia.es/simulacion-energia-mecanica/',
     responsive: true,
     params: ['modo', 'perfil', 'altura', 'velocidad', 'masa', 'longitud', 'angulo', 'gravedad', 'rozamiento', 'mu', 'b', 'vector', 'carrera', 'clavo', 'cero', 'posicion', 'lado', 'aire', 'ritmo', 'retos', 'tema'],
     courses: ['3ESO', '4ESO', '1BACH'],
@@ -638,7 +638,7 @@ export const simulations = [
     description:
       "Fuente de alimentación, bombillas o resistencias, amperímetros y voltímetro: comprueba la ley de Ohm, compara serie y paralelo y mira cómo se mueven los electrones dentro del cable.",
     tags: ['Física', 'ESO'],
-    url: 'https://jrgrijota.github.io/simulacion-circuitos/',
+    url: 'https://simulaciencia.es/simulacion-circuitos/',
     responsive: true,
     params: ['modo', 'voltaje', 'r', 'receptores', 'r1', 'r2', 'r3', 'quitar', 'interruptor', 'receptor', 'vista', 'electrones', 'tema', 'retos'],
     courses: ['2ESO', '3ESO'],
@@ -679,7 +679,7 @@ export const simulations = [
     description:
       "Cuerda y muelle: distingue ondas transversales y longitudinales, mide amplitud, longitud de onda y período con regla y cronómetro, y comprueba que la onda transporta energía, no materia.",
     tags: ['Física', 'ESO', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-ondas/',
+    url: 'https://simulaciencia.es/simulacion-ondas/',
     responsive: true,
     params: ['modo', 'onda', 'amplitud', 'f', 'v', 'ritmo', 'rotulos', 'bach', 'dx', 'retos', 'tema'],
     courses: ['4ESO', '2BACH'],
@@ -720,7 +720,7 @@ export const simulations = [
     description:
       "Un coche o una persona en una calle con cinta métrica y sus gráficas x‑t, v‑t y a‑t a la vista: MRU y MRUA, 10 gráficas para copiar, retos ★ y un modo para moverlo tú.",
     tags: ['Física', 'ESO'],
-    url: 'https://jrgrijota.github.io/simulacion-cinematica/',
+    url: 'https://simulaciencia.es/simulacion-cinematica/',
     responsive: true,
     params: ['modo', 'tipo', 'ejemplo', 'x0', 'v', 'a', 'para', 'reto', 'tramos', 'seguir', 'movil', 'marcas', 'pendiente', 'area', 'anterior', 'pausar', 'vectores', 'velocidad', 'ritmo', 't', 'pausa', 'retos', 'tema'],
     courses: ['2ESO', '3ESO', '4ESO'],
@@ -761,7 +761,7 @@ export const simulations = [
     description:
       "Lanza objetos en la Tierra, la Luna, Marte o Júpiter, con y sin aire: estela, vectores, gráficas siempre a la vista y problemas para calcular y comprobar el resultado.",
     tags: ['Física', 'ESO', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-caida-libre/',
+    url: 'https://simulaciencia.es/simulacion-caida-libre/',
     responsive: true,
     params: ['modo', 'h', 'v', 'angulo', 'objeto', 'lugar', 'aire', 'comparar', 'objeto2', 'soltar', 'conservar', 'vectores', 'componentes', 'estela', 'pausa', 'ocultar', 'velocidad', 'ritmo', 'reto', 'retos', 'tema'],
     courses: ['4ESO', '1BACH'],
@@ -803,7 +803,7 @@ export const simulations = [
     description:
       'Práctica de laboratorio: pesa una muestra desconocida, mide su volumen en una probeta, calcula su densidad e identifica el material. Nivel guiado y nivel libre.',
     tags: ['Física', 'Química', 'ESO'],
-    url: 'https://jrgrijota.github.io/simulacion-practica-densidad/',
+    url: 'https://simulaciencia.es/simulacion-practica-densidad/',
     responsive: true,
     params: ['nivel', 'muestra', 'probeta'],
     courses: ['2ESO', '3ESO'],
@@ -845,7 +845,7 @@ export const simulations = [
     description:
       'Práctica de laboratorio: cuelga pesas de un muelle, lee su alargamiento en la regla sin paralaje, dibuja la gráfica F–Δl, halla la constante k y usa el muelle para pesar un objeto misterioso. Nivel guiado y nivel libre.',
     tags: ['Física', 'ESO', 'Bachillerato'],
-    url: 'https://jrgrijota.github.io/simulacion-practica-hooke/',
+    url: 'https://simulaciencia.es/simulacion-practica-hooke/',
     responsive: true,
     params: ['nivel', 'curso', 'muelle'],
     courses: ['2ESO', '3ESO', '1BACH'],
@@ -887,7 +887,7 @@ export const simulations = [
     description:
       'Práctica de laboratorio: encierra aire en una jeringa, cambia su volumen con el émbolo, lee la presión en el manómetro y comprueba que P · V es constante. Nivel guiado y nivel libre.',
     tags: ['Física', 'Química', 'ESO'],
-    url: 'https://jrgrijota.github.io/simulacion-practica-boyle/',
+    url: 'https://simulaciencia.es/simulacion-practica-boyle/',
     responsive: true,
     params: ['nivel', 'montaje', 'jeringa', 'manometro'],
     courses: ['3ESO', '4ESO'],
@@ -929,9 +929,9 @@ export const simulations = [
     description:
       'Práctica de laboratorio: calienta aire encerrado en un matraz, lee la temperatura y la presión, comprueba que P / T es constante en kelvin y llega al cero absoluto. Nivel guiado y nivel libre.',
     tags: ['Física', 'Química', 'ESO'],
-    url: 'https://jrgrijota.github.io/simulacion-practica-gay-lussac/',
+    url: 'https://simulaciencia.es/simulacion-practica-gay-lussac/',
     responsive: true,
-    params: ['nivel', 'montaje'],
+    params: ['nivel', 'curso', 'montaje', 'fijo'],
     courses: ['3ESO', '4ESO'],
     en: {
       title: "Gay-Lussac's Law",

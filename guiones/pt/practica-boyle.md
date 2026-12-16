@@ -24,8 +24,8 @@ A prática é feita no laboratório simulado de [simulaciencia.es/pt/simuladores
 
 - Seringa de 60 mL (cada traço vale 1 mL) ou de 20 mL (cada traço vale 0,5 mL).
 - Manômetro absoluto, de 0 a 200 kPa (cada traço vale 2 kPa). Se o seu professor ou professora indicar, manômetro relativo, de −100 a 100 kPa, com um barômetro na parede.
-- Torneira de três vias. A alavanca aponta para a saída que ela fecha: **para cima**, a seringa está aberta para o ar da sala; **para baixo**, o ar da seringa fica preso.
-- Lupa para ler as escalas.
+- Torneira de três vias. Gira ao ser tocada: **aberta**, a seringa fica ligada ao ar da sala; **fechada**, o ar da seringa fica preso.
+- Vista ampliada para ler as escalas e barômetro digital na parede, que dá a pressão da sala.
 - O número de montagem que o seu professor ou professora indicar.
 
 ## Antes de começar
@@ -45,15 +45,15 @@ Responda antes de medir.
 ## Procedimento
 
 1. Escolha no painel o número da sua montagem, a seringa e o manômetro indicados.
-2. Com a torneira **aberta**, leve a borda da borracha que toca o ar (a da esquerda) até **40 mL**. Se usar a seringa de 20 mL, leve-a até **15 mL**.
-3. Leve a lupa até o ponteiro, leia a pressão e anote-a na medida 1. Como a torneira está aberta, o ar da seringa está ligado ao da sala e tem a mesma pressão: é a pressão da sala. Se usar o manômetro relativo, anote também o que o barômetro da parede marca.
-4. Feche a torneira (alavanca para baixo). A partir de agora, não a abra mais.
-5. Empurre o êmbolo **devagar** até outro volume. Espere o ponteiro parar, leia o volume e a pressão com a lupa e anote-os.
+2. Com a torneira **aberta**, leve o lábio da borracha que toca o ar (o da esquerda) até **40 mL**. Se usar a seringa de 20 mL, leve-o até **15 mL**.
+3. Ponha a vista ampliada no manômetro e mova o olho até o ponteiro cobrir seu reflexo no espelho. Leia a pressão e anote-a na medida 1. Como a torneira está aberta, o ar da seringa está ligado ao da sala e tem a mesma pressão: é a pressão da sala. Se usar o manômetro relativo, anote também o que o barômetro da parede marca.
+4. Feche a torneira. A partir de agora, não a abra mais.
+5. Empurre o êmbolo **devagar** até outro volume. Ao soltar, ele recua um pouco: passe alguns décimos. Espere o ponteiro parar, leia o volume e a pressão na vista ampliada, com o olho de frente, e anote-os.
 6. Repita o passo 5 até ter pelo menos quatro medidas empurrando e duas puxando o êmbolo, acima do volume inicial. Não empurre tanto que o ponteiro passe do fim da escala, nem puxe além do último traço da seringa.
 
 ## Tabela de dados
 
-**Pressão do barômetro** (só com o manômetro relativo): ……………… hPa = ……………… kPa
+**Pressão do barômetro** (só com o manômetro relativo): ……………… kPa
 
 | Medida | Volume V (mL) | Pressão que o manômetro marca (kPa) | Pressão absoluta P (kPa) | P · V (kPa·mL) | 1/V (L⁻¹) |
 | --- | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ Responda antes de medir.
 | 6 |  |  |  |  |  |
 | 7 |  |  |  |  |  |
 
-Com o manômetro absoluto, a pressão absoluta é o que ele marca. Com o relativo, some a do barômetro em kPa (1 kPa = 10 hPa). Para 1/V em L⁻¹, divida 1000 pelo volume em mL.
+Com o manômetro absoluto, a pressão absoluta é o que ele marca. Com o relativo, some a do barômetro. Para 1/V em L⁻¹, divida 1000 pelo volume em mL.
 
 ## Cálculos
 

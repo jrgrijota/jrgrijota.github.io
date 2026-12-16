@@ -41,7 +41,7 @@ export function footerMarkup({ subscribe = true } = {}) {
         · <a href="${pagePath('news', lang)}" data-route class="${LINK}">${L('Novedades', 'What’s new', 'Novetats', 'Berriak', 'Novidades', 'Novetats', 'Novidades')}</a>
         · <a href="${pagePath('insertar', lang)}" data-route class="${LINK}">${L('Insértalas en tu aula virtual', 'Embed them in your virtual classroom', 'Insereix-les a la teva aula virtual', 'Txertatu zure ikasgela birtualean', 'Insíreas na túa aula virtual', 'Inserix-les a la teua aula virtual', 'Incorpore os simuladores no seu ambiente virtual')}</a>
         · <a href="${pagePath('recursos', lang)}" data-route class="${LINK}">${L('Recursos recomendados', 'Recommended resources', 'Recursos recomanats', 'Gomendatutako baliabideak', 'Recursos recomendados', 'Recursos recomanats', 'Recursos recomendados')}</a>
-        · <a href="https://github.com/jrgrijota/simulaciencia" target="_blank" rel="noopener" class="${LINK}">GitHub</a>
+        · <a href="https://github.com/jrgrijota/jrgrijota.github.io" target="_blank" rel="noopener" class="${LINK}">GitHub</a>
         · <a href="${PAGE_PATHS.legal}" data-route${lang !== 'es' ? ' hreflang="es"' : ''} class="${LINK}">${L('Aviso legal y privacidad', 'Legal notice and privacy (in Spanish)', 'Avís legal i privacitat (en castellà)', 'Lege-oharra eta pribatutasuna (gaztelaniaz)', 'Aviso legal e privacidade (en castelán)', 'Avís legal i privacitat (en castellà)', 'Aviso legal e privacidade (em espanhol)')}</a>
         <div class="mt-3 flex justify-center">${langSwitchMarkup({ up: true })}</div>
       </div>

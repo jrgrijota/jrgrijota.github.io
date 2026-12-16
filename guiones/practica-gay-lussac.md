@@ -26,11 +26,11 @@ Para comprobarla, se encierra aire en un matraz, se mete en un baño de agua, se
 
 La práctica se hace en el laboratorio simulado de [simulaciencia.es/simulaciones/practica-gay-lussac](https://simulaciencia.es/simulaciones/practica-gay-lussac/?nivel=libre), en el nivel **Libre**.
 
-- Matraz de 250 mL cerrado con un tapón y unido por un tubo a una llave de tres vías. La palanca apunta a la salida que cierra: **hacia arriba**, el matraz está abierto al aire de la sala; **hacia abajo**, el aire del matraz queda encerrado.
+- Matraz de 250 mL cerrado con un tapón y unido por un tubo a una llave de paso con maneta azul: **en línea con el tubo**, el matraz está abierto al aire de la sala; **atravesada**, el aire del matraz queda encerrado.
 - Manómetro digital de presión absoluta (aprecia 0,1 kPa).
-- Termómetro de −10 a 110 °C (cada raya vale 1 °C) y lupa para leerlo.
-- Vaso de 600 mL con agua y hielo, sobre una placa calefactora con agitador.
-- Elevador con tres alturas: abajo, a media altura y arriba.
+- Termómetro de −10 a 110 °C (cada raya vale 1 °C), con una vista ampliada para leerlo.
+- Vaso de 1 L sobre una placa calefactora con agitador.
+- Jarra con 500 mL de agua y hielo.
 - El número de montaje que te indique tu profesor o profesora.
 
 ## Antes de empezar
@@ -38,7 +38,7 @@ La práctica se hace en el laboratorio simulado de [simulaciencia.es/simulacione
 Contesta antes de medir.
 
 1. ¿Por qué hay que cerrar la llave antes de calentar? ¿Qué pasaría si se quedara abierta?
-2. ¿Por qué hay que subir el elevador hasta arriba, de forma que el agua cubra el matraz entero?
+2. ¿Por qué hay que echar toda el agua de la jarra, de forma que cubra el matraz entero?
 3. La placa sigue caliente después de apagarla. ¿Cuándo la apagarás si quieres medir a unos 40 °C? ¿Por qué hay que esperar antes de leer?
 
 | Respuestas |
@@ -50,10 +50,10 @@ Contesta antes de medir.
 ## Procedimiento
 
 1. Elige en el panel tu número de montaje.
-2. Con la llave **abierta** y el elevador **abajo**, lleva la lupa al termómetro y lee la temperatura de la sala. Pon la línea amarilla de los ojos en el final de la columna roja. Lee también el manómetro: como la llave está abierta, marca la presión de la sala. Apunta las dos en la medida 1.
-3. Cierra la llave (palanca hacia abajo). Desde ahora, no la vuelvas a abrir.
-4. Sube el elevador hasta **arriba** para que el agua con hielo cubra el matraz. Espera a que el termómetro y el manómetro se paren y apunta la medida 2.
-5. Enciende la placa y el **agitador**. Cuando el agua esté unos grados por debajo de la temperatura que buscas, apaga la placa. Espera a que el termómetro y el manómetro se paren, y apunta la medida.
+2. Con la llave **abierta** y el vaso **vacío**, lee la temperatura de la sala: arrastra el ojo hasta la altura del final de la columna roja y mira la vista ampliada. Lee también el manómetro: como la llave está abierta, marca la presión de la sala. Apunta las dos en la medida 1.
+3. Cierra la llave: toca la maneta azul para que quede atravesada. Desde ahora, no la vuelvas a abrir.
+4. Lleva la jarra al borde del vaso y echa **toda** el agua con hielo, para que cubra el matraz. Pon en marcha el **agitador**, espera a que el termómetro y el manómetro se paren y apunta la medida 2.
+5. Gira el mando del **calor**, con el agitador en marcha. Cuando el agua esté unos grados por debajo de la temperatura que buscas, apaga la placa. Espera a que el termómetro y el manómetro se paren, y apunta la medida.
 6. Repite el paso 5 hasta tener medidas cerca de 20, 40, 60 y 80 °C. La placa se apaga sola a 90 °C.
 
 ## Tabla de datos
@@ -88,7 +88,7 @@ En papel milimetrado, dibuja la presión (eje vertical, de 0 a 120 kPa) frente a
 1. ¿Sale lo mismo P / t con la temperatura en °C? ¿Y P / T en kelvin? ¿Por qué crees que hace falta usar kelvin?
 2. ¿A qué temperatura corta tu recta el eje de P = 0? ¿Qué significaría enfriar el aire por debajo de esa temperatura?
 3. Mientras quedaba hielo, la placa daba calor, pero el agua no pasaba de 0 °C. ¿Adónde iba ese calor?
-4. ¿Qué habría pasado con tus medidas si no hubieras esperado a que el termómetro y el manómetro se pararan? ¿Y si hubieras dejado el elevador a media altura?
+4. ¿Qué habría pasado con tus medidas si no hubieras esperado a que el termómetro y el manómetro se pararan? ¿Y si hubieras echado solo la mitad del agua de la jarra?
 5. Explica con el modelo de partículas por qué sube la presión del aire al calentarlo.
 
 | Respuestas |

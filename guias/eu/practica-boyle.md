@@ -18,9 +18,9 @@ Laborategiko praktika simulatua da: ikasleek airea xiringa batean ixten dute hir
 
 ## Nola dabil praktika
 
-Mahaian orratzdun manometro bat, hiru bideko giltza bat, etzanda dagoen xiringa bat eta lupa bat daude. Enboloaren heldulekua eta lupa saguarekin edo hatzarekin arrastatzen dira, eta giltzaren palanka sakatu egiten da. Mugikorrean, mahaiaren azpiko botoi batzuek giltza ireki eta ixten dute eta enboloa mugitzen dute.
+Mahaian orratzdun manometro bat dago, eskalaren azpian ispilu-banda duena, hiru bideko giltza bat, errail baten gainean etzanda dagoen xiringa bat, barometro digital bat horman eta 5x ikuspegi handitu bat. Enboloa saguarekin edo hatzarekin arrastatzen da, eta giltza sakatzean biratzen da. Xiringa edo manometroa ukitzean, ikuspegi handitua tresna horretara pasatzen da. Mugikorrean, mahaia zatika ikusten da eta botoi batzuek giltza ireki eta ixten dute, enboloa mugitzen dute eta ikuspegia aldatzen dute.
 
-Giltzak hiru irteera ditu: manometroa, xiringa eta gelako airea. Palankak ixten duen irteerara seinalatzen du. **Gorantz**, dena airera irekita dago eta presioa gelakoa da. **Beherantz**, xiringako airea manometroarekin itxita geratzen da eta, une horretatik aurrera, beti aire bera da.
+Giltza **irekita** dagoela, xiringa eta manometroa gelako airearekin lotuta daude eta presioa barometroak markatzen duena da. Giltza **itxita** dagoela, xiringako airea manometroarekin batera itxita geratzen da eta, une horretatik aurrera, beti aire bera da.
 
 ### Bi maila
 
@@ -29,7 +29,7 @@ Giltzak hiru irteera ditu: manometroa, xiringa eta gelako airea. Palankak ixten 
 | Gidatua (urratsez urrats) | Bederatzi urrats zenbakidun jarraitzen dituzte eta zazpi neurketa idazten dituzte pantailako laborategi-koaderno batean (40, 35, 30, 25, 20, 50 eta 60 mL). Beren puntuak P–V eta P–1/V grafikoetan ikusten dituzte, presioa 45 mL-rekin iragartzen dute eta partikulei buruzko galdera bati erantzuten diote | Irakurketa eta kalkulu bakoitza idaztean, iragarpena eta erantzuna. Beti 60 mL-ko xiringa eta manometro absolutua erabiltzen ditu |
 | Librea (gidoiarekin) | Ikaslearen gidoia jarraitzen dute, xiringa eta manometroa aukeratzen dituzte, erabakitzen dute non ixten duten giltza eta zer bolumenetan neurtzen duten, eta kalkuluak eta grafikoak orrian egiten dituzte | Ezer ez. Tresnak eta muntaiaren zenbakia baino ez ditu jartzen. Irakasleak zuzentzen du, gida honetako gakoarekin |
 
-Maila gidatuaren bederatzi urratsak hauek dira: enboloa 40 mL-ra eraman giltza irekita dagoela; gelako presioa irakurri; giltza itxi; 35, 30, 25 eta 20 mL-raino bultzatu eta irakurri; 50 eta 60 mL-raino tiratu eta irakurri; neurketa bakoitzean P · V kalkulatu; P eta 1/V grafikoa begiratu; presioa 45 mL-rekin iragarri eta egiaztatu, eta partikulekin azaldu.
+Maila gidatuaren bederatzi urratsak hauek dira: enboloa 40 mL-ra eraman giltza irekita dagoela; gelako presioa irakurri; giltza itxi; 35, 30, 25 eta 20 mL-raino bultzatu eta irakurri; 50 eta 60 mL-raino tiratu eta irakurri; neurketa bakoitzean P · V kalkulatu; P eta 1/V grafikoa marraztu eta zuzena trazatu; presioa 45 mL-rekin iragarri eta egiaztatu, eta partikulekin azaldu.
 
 ### Maila libreko tresnak
 
@@ -40,12 +40,14 @@ Maila gidatuaren bederatzi urratsak hauek dira: enboloa 40 mL-ra eraman giltza i
 | Manometro absolutua | 0tik 200 kPa-ra | 2 kPa |
 | Manometro erlatiboa, hormako barometroarekin | −100etik 100 kPa-ra | 2 kPa |
 
-Manometro erlatiboak markatzen du airearen presioa atmosferikoa baino zenbat handiagoa den (edo zenbat txikiagoa, zenbaki negatiboekin), bizikleta baten gurpiletakoak bezala. Presio absolutua lortzeko, hormako barometroak markatzen duena gehitu behar zaio, hPa-tan dagoena.
+Manometro erlatiboak markatzen du airearen presioa atmosferikoa baino zenbat handiagoa den (edo zenbat txikiagoa, zenbaki negatiboekin), bizikleta baten gurpiletakoak bezala. Presio absolutua lortzeko, hormako barometroak markatzen duena gehitu behar zaio.
 
 ### Neurketari buruz jakin behar dena
 
-- **Presioa eta bolumena ez dira inoiz idatzita agertzen.** Lupaz irakurtzen dira manometroaren eskalan eta xiringarenean.
-- **Bolumena airea ukitzen duen gomaren ertzean irakurtzen da,** ezkerrekoan. Beste ertzak mililitro batzuk gehiago ematen ditu.
+- **Presioa eta bolumena ez dira inoiz idatzita agertzen.** Ikuspegi handituan irakurtzen dira, manometroaren eskalan eta xiringarenean.
+- **Bolumena airea ukitzen duen gomaren ezpainean irakurtzen da,** ezkerrekoan. Beste ezpainak mililitro batzuk gehiago ematen ditu.
+- **Presioa begia aurrez aurre dagoela irakurtzen da.** Orratza eskalatik bereizita dago; beraz, albo batetik 1 edo 2 kPa gehiago edo gutxiago markatzen duela dirudi (paralaxi-errorea). Manometroaren gaineko begia arrastatu egiten da: aurrez aurre dago orratzak ispiluko bere isla estaltzen duenean. Irakurketa okerra idazten bada, koadernoak islari begiratzeko eskatzen du.
+- **Enboloak pixka bat atzera egiten du askatzean.** Giltza itxita dagoela, aire konprimituak mililitro-hamarren batzuk atzera bultzatzen du. Marra pixka bat gainditu behar da, benetako xiringa batean bezala.
 - **Orratza pasatu egiten da enboloa azkar mugitzen bada.** Azkar bultzatzean, airea pixka bat berotzen da eta presioa gehiegi igotzen da; azkar tiratzean, hoztu egiten da. 4 segundo ingurutan gelako tenperaturara itzultzen da eta orratza gelditu egiten da. Lehen aldian, abisu batek azaltzen du. Horregatik eskatzen du legeak tenperatura konstantea, eta gelan komenta daiteke.
 - **Muntaia-zenbaki bakoitza beti laborategiko egun bera da:** presio atmosferikoa (Madrilen ohikoa, 93tik 96 kPa-ra, altitudearengatik; itsasoaren mailan 101 kPa ingurukoa litzateke) eta gelako tenperatura. Praktika irekitzean, ausazko muntaia bat ateratzen da; beste bat aukera daiteke zerrenda zabalgarrian edo «Beste bat ausaz» botoiarekin.
 - **Maila gidatuan** bolumen zehatza onartzen da, eta presioa zatiketa-erdia baino gutxiagora (1 kPa). Irakurketa horiekin, P · V berdina ateratzen da neurketa guztietan, % 3,5 baino diferentzia txikiagoarekin.
@@ -58,7 +60,8 @@ Prozedura-akatsak ez dira modu arbitrarioan zigortzen: bakoitzak neurketa hondat
 | --- | --- |
 | Giltza irekita dagoela neurtzea | Airea giltzatik sartu eta irteten da: presioa beti gelakoa da eta ez da bolumenarekin aldatzen. Maila gidatuan, simulazioak ez du uzten giltza ixten gelako presioa irakurri aurretik |
 | Orratza gelditu arte itxaron gabe irakurtzea | Irakurketa altua ateratzen da bultzatzean eta baxua tiratzean, eta P · V ez da errepikatzen |
-| Bolumena gomaren ertz okerretik irakurtzea | Bolumen guztiak mililitro batzuk handiagoak ateratzen dira eta P · V bolumenarekin hazten da |
+| Bolumena gomaren ezpain okerretik irakurtzea | Bolumen guztiak mililitro batzuk handiago ateratzen dira eta P · V bolumenarekin hazten da |
+| Presioa begia orratzaren albo batean dagoela irakurtzea | Irakurketa 1 edo 2 kPa altu edo baxu ateratzen da, alboaren arabera, eta P · V ez da errepikatzen |
 | Manometroaren eskalaren amaiera gainditu arte bultzatzea | Hodia askatu egiten da, airea ihes egiten du eta berriro hasi behar da muntaia berarekin |
 | Enboloa azken marratik harago tiratzea | Enboloa xiringatik ateratzen da, airea sartzen da eta berriro hasi behar da |
 | Neurtzen hasi ondoren giltza irekitzea (maila gidatua) | Airea sartu edo irteten da, jada ez da gas bera eta berriro hasi behar da |
@@ -66,7 +69,7 @@ Prozedura-akatsak ez dira modu arbitrarioan zigortzen: bakoitzak neurketa hondat
 
 ### Praktika prestatuta banatzea
 
-Praktikaren helbideak lau parametro onartzen ditu; konbinatu eta Classroom, Moodle edo Teams-en itsats daitezke:
+Praktikaren helbideak sei parametro onartzen ditu; konbinatu eta Classroom, Moodle edo Teams-en itsats daitezke:
 
 | Parametroa | Efektua | Adibidea |
 | --- | --- | --- |
@@ -74,6 +77,8 @@ Praktikaren helbideak lau parametro onartzen ditu; konbinatu eta Classroom, Mood
 | `montaje=N` | N muntaiarekin hasten da (1etik 12ra) | …/practica-boyle/?nivel=libre&montaje=7 |
 | `jeringa=20` | Maila librean, 20 mL-ko xiringarekin hasten da | …/practica-boyle/?nivel=libre&jeringa=20 |
 | `manometro=relativo` | Maila librean, manometro erlatiboarekin eta barometroarekin hasten da | …/practica-boyle/?nivel=libre&manometro=relativo |
+| `curso=bach` | Tresnaren ziurgabetasuna (0,6 klasea) gehitzen dio irakurketarenari: ± 1,6 kPa, ± 1 kPa-ren ordez | …/practica-boyle/?curso=bach |
+| `fijo=1` | `montaje` parametroarekin batera, ez du maila, ikasmaila eta muntaia aldatzen uzten. Hori egiten du engranajearen menuko «Klaserako esteka kopiatu» aukerak | …/practica-boyle/?nivel=libre&montaje=7&fijo=1 |
 
 ## Muntaien gakoa
 
@@ -94,7 +99,7 @@ Zuzentzeko. Giltza gelako presioan dagoen V₀ mL airearekin ixten bada, neurket
 | 11 | 96,0 | 23 | 3840 | 192,0 | 128,0 | 85,3 | 64,0 |
 | 12 | 93,9 | 22 | 3756 | 187,8 | 125,2 | 83,5 | 62,6 |
 
-Orratzdun manometroarekin presioa gehienez 1 kPa-ra irakurtzen da; beraz, zentzuzkoa da P · V onartzea gakoarekiko % 3 edo 4ko diferentziarekin. 20 mL-ko xiringarekin gidoiak 15 mL-tan ixteko eskatzen du; beraz, P · V = P<sub>atm</sub> × 15. Ikasle batek giltza beste bolumen batean ixten badu, haren P · V P<sub>atm</sub> bider bolumen hori da. Manometro erlatiboarekin, irakurketak gehi barometroaren presioak (hPa-tik kPa-ra pasatuta) taulako balioak eman behar ditu.
+Orratzdun manometroarekin presioa gehienez 1 kPa-ra irakurtzen da; beraz, zentzuzkoa da P · V onartzea gakoarekiko % 3 edo 4ko diferentziarekin. 20 mL-ko xiringarekin gidoiak 15 mL-tan ixteko eskatzen du; beraz, P · V = P<sub>atm</sub> · 15. Ikasle batek giltza beste bolumen batean ixten badu, haren P · V P<sub>atm</sub> bider bolumen hori da. Manometro erlatiboarekin, irakurketak gehi barometroaren presioak taulako balioak eman behar ditu.
 
 ## Maila bakoitzean nola erabili
 
@@ -165,7 +170,7 @@ Muntaia bakoitzak bere P · V du, eta maila librean ikasleek aukeratzen dituzte 
 ## Ezagutzea komeni diren sinplifikazioak
 
 1. **Bolumen hilik gabe.** Hodiko eta manometroko aireak ez du kontatzen: itxitako aire guztia xiringan dago. Benetako xiringa batean, hodiko aireak eragiten du P · V espero zena baino zertxobait desberdina ateratzea.
-2. **Ihesik eta marruskadurarik gabe.** Enboloaren gomak ezin hobeto ixten du, eta enboloa uzten den tokian geratzen da, barruko presioa kanpokoa baino oso desberdina izan arren.
+2. **Ihesik gabe.** Enboloaren gomak primeran ixten du. Gomaren marruskadura honetan bakarrik nabaritzen da: enboloak, askatzean, mililitro-hamarren batzuk atzera egiten du eta hor geratzen da, barruko presioa kanpokoaren oso desberdina izan arren.
 3. **Gas ideala.** Aireak legea zehazki betetzen du praktikako presio-tarte osoan, errealitatean oso hurbilketa onarekin gertatzen den bezala.
 4. **Berotze leundua.** Enboloa azkar mugitzean, airea bero-trukerik gabe berotuko edo hoztuko litzatekeenaren zati bat baino ez da berotzen edo hozten, eta gelako tenperaturara itzultzen da 4 segundo ingurutan.
 5. **Eskala perfektuak.** Manometroak ez du zero-errorerik ez histeresirik, eta orratzak ez du huts-tarterik.

@@ -13,6 +13,7 @@
 import { L, getLang } from '../i18n.js';
 import { PAGE_PATHS } from '../paths.js';
 import { COURSES, courseLabel, getSimulationById, simTitle } from '../data/simulations.js';
+import { TRAINERS } from '../data/families.js';
 import { trackEvent } from '../analytics.js';
 import { copyText, flashCopied } from './copy.js';
 
@@ -192,7 +193,7 @@ function dialogMarkup(from, sim) {
 }
 
 export function openContact({ from = 'general', simId = null } = {}) {
-  const sim = simId ? getSimulationById(simId) : null;
+  const sim = simId ? getSimulationById(simId) || TRAINERS.find((x) => x.id === simId) || null : null;
   const dialog = document.createElement('dialog');
   dialog.setAttribute('aria-labelledby', 'contact-title');
   dialog.className =

@@ -3,7 +3,7 @@
 // WhatsApp o Classroom. scripts/prerender.mjs guarda el resultado en el HTML de
 // cada página; al cargarla, este módulo reutiliza esas etiquetas.
 // Además, el <head> enlaza la versión de cada idioma (hreflang).
-import { simPath, guidePath, guionPath, homePath, pagePath, absoluteUrl, translatedPath, coursePath, topicPath, LANGS, GUIDE_LANGS } from './paths.js';
+import { trainerPath, simPath, guidePath, guionPath, homePath, pagePath, absoluteUrl, translatedPath, coursePath, topicPath, LANGS, GUIDE_LANGS } from './paths.js';
 import { collectionInfo } from './data/collections.js';
 import { htmlLang } from './i18n.js';
 import { thumbSvgMarkup as thumbMarkup } from './components/thumbs.js';
@@ -281,6 +281,7 @@ function withBreadcrumb(data, lang, trail) {
   };
 }
 
+const TRAINER_KIND = { es: 'Entrenador de formulación', en: 'Nomenclature trainer', ca: 'Entrenador de formulació', va: 'Entrenador de formulació', eu: 'Formulazio-entrenatzailea', gl: 'Adestrador de formulación', pt: 'Treinador de nomenclatura' };
 const PAGES = {
   about: { es: `Quién hace SimulaCiencia y por qué · Sobre el proyecto`, en: `Who makes SimulaCiencia and why · About the project`, ca: `Sobre el projecte · ${SITE}`, va: `Sobre el projecte · ${SITE}`, pt: `Quem faz o SimulaCiencia e por quê · Sobre o projeto`, eu: `Proiektuari buruz · ${SITE}`, gl: `Sobre o proxecto · ${SITE}` },
   legal: { es: `Aviso legal y privacidad · ${SITE}` },
@@ -347,8 +348,42 @@ function set(lang, title, description, url, data, locales = LANGS, image = DEFAU
   jsonLd.textContent = JSON.stringify({ '@context': 'https://schema.org', ...data });
 }
 
-export function updateHead({ sim, guideSim, guionSim, courseId = null, topicId = null, page, lang = 'es' }) {
-  setAlternates({ simId: sim?.id, guideId: guideSim?.id, guionId: guionSim?.id, courseId, topicId, page });
+export function updateHead({ trainer, sim, guideSim, guionSim, courseId = null, topicId = null, page, lang = 'es' }) {
+  setAlternates({ trainerId: trainer?.id, simId: sim?.id, guideId: guideSim?.id, guionId: guionSim?.id, courseId, topicId, page });
+  if (trainer) {
+    const url = absoluteUrl(trainerPath(trainer.id, lang));
+    const family = PAGES.formulacion[lang].split(':')[0];
+    const image = { url: absoluteUrl(`/miniaturas/${trainer.id}.webp`), alt: `${trainer.title} · ${SITE}` };
+    return set(
+      lang,
+      `${trainer.title} · ${TRAINER_KIND[lang]} · ${SITE}`,
+      shortDescription(trainer.description),
+      url,
+      withBreadcrumb({
+        '@type': 'LearningResource',
+        name: trainer.title,
+        description: trainer.description,
+        url,
+        learningResourceType: TRAINER_KIND[lang],
+        educationalLevel: levels(trainer, lang),
+        typicalAgeRange: ageRange(trainer),
+        interactivityType: 'active',
+        audience: [
+          { '@type': 'EducationalAudience', educationalRole: 'student' },
+          { '@type': 'EducationalAudience', educationalRole: 'teacher' },
+        ],
+        inLanguage: htmlLang(lang),
+        isAccessibleForFree: true,
+        author: AUTHOR,
+        license: LICENSE[lang],
+        publisher: PUBLISHER,
+        isPartOf: WEBSITE,
+        image: image.url,
+      }, lang, [[family, absoluteUrl(pagePath('formulacion', lang))], [trainer.title, url]]),
+      LANGS,
+      image,
+    );
+  }
   if (courseId || topicId) {
     const info = collectionInfo({ courseId, topicId }, lang);
     const url = absoluteUrl(courseId ? coursePath(courseId, lang) : topicPath(topicId, lang));

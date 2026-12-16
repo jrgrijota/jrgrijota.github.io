@@ -10,7 +10,7 @@
 // El catálogo completo sigue en la página: se enseña al buscar o con «Todo el
 // catálogo» (?todas en la dirección).
 import { COURSES, TOPICS, courseLabel, isPractical } from '../data/simulations.js';
-import { topicPath, coursePath, pagePath, PAGE_PATHS } from '../paths.js';
+import { topicPath, coursePath, PAGE_PATHS } from '../paths.js';
 import { cardMarkup } from '../components/card.js';
 import { trainerCardMarkup } from '../components/trainer-card.js';
 import { thumbSvgMarkup } from '../components/thumbs.js';
@@ -132,33 +132,6 @@ function topicPanelMarkup(topicId, lang) {
     </div>`;
 }
 
-// Aviso fino de las escenas renovadas: se puede cerrar (se recuerda en este
-// navegador) y deja de salir solo el 31-01-2027.
-const RENEWED_KEY = 'aviso-renovadas-2026-12';
-function renewedNoticeMarkup(lang) {
-  if (new Date() > new Date('2027-01-31T23:59:59')) return '';
-  try {
-    if (localStorage.getItem(RENEWED_KEY)) return '';
-  } catch {}
-  const text = L(
-    '<strong>Nuevo:</strong> 13 simulaciones renovadas, con letra grande, retos y gráficas que se amplían.',
-    '<strong>New:</strong> 13 simulations redesigned, with large text, challenges and graphs that enlarge.',
-    '<strong>Novetat:</strong> 13 simulacions renovades, amb lletra gran, reptes i gràfiques que s’amplien.',
-    '<strong>Berria:</strong> 13 simulazio berritu, letra handiarekin, erronkekin eta handitu daitezkeen grafikoekin.',
-    '<strong>Novidade:</strong> 13 simulacións renovadas, con letra grande, retos e gráficas que se amplían.', '<strong>Novetat:</strong> 13 simulacions renovades, amb lletra gran, reptes i gràfiques que s’amplien.', '<strong>Novo:</strong> 13 simuladores renovados, com letra grande, desafios e gráficos que se ampliam.',
-  );
-  const more = L('Ver novedades', 'See what’s new', 'Veure novetats', 'Ikusi berriak', 'Ver novidades', 'Veure novetats', 'Ver novidades');
-  const close = L('Cerrar aviso', 'Close notice', 'Tanca l’avís', 'Itxi oharra', 'Pechar aviso', 'Tanca l’avís', 'Fechar aviso');
-  return `
-      <div id="aviso-renovadas" data-print-hide class="border-b border-[#bae6fd] bg-[#f0f9ff]">
-        <div class="${WIDE} flex items-center gap-2 py-1">
-          <i data-lucide="sparkles" class="h-5 w-5 shrink-0 text-[#0369a1]"></i>
-          <p class="flex-1 text-[0.95rem] text-[#0f172a]">${text} <a href="${pagePath('news', lang)}" data-route class="whitespace-nowrap font-bold text-[#0369a1] underline underline-offset-4 hover:text-[#075985]">${more}</a></p>
-          <button type="button" id="cerrar-renovadas" class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-[#475569] hover:bg-[#e0f2fe] hover:text-[#0f172a]" aria-label="${close}"><i data-lucide="x" class="h-5 w-5"></i></button>
-        </div>
-      </div>`;
-}
-
 export function renderCatalog(root) {
   const lang = getLang();
   // Las direcciones del catálogo con filtros de antes (?tema=ondas, ?curso=3eso)
@@ -231,7 +204,6 @@ export function renderCatalog(root) {
     ${siteHeaderMarkup({ brand: false, wide: true })}
 
     <main>
-      ${renewedNoticeMarkup(lang)}
       <div class="pv">
         <div class="pv-w">
           ${heroMarkup({ lang, courses })}
@@ -287,13 +259,6 @@ export function renderCatalog(root) {
     ${footerMarkup()}
     ${bottomBarMarkup()}
   </div>`;
-
-  root.querySelector('#cerrar-renovadas')?.addEventListener('click', () => {
-    try {
-      localStorage.setItem(RENEWED_KEY, '1');
-    } catch {}
-    root.querySelector('#aviso-renovadas')?.remove();
-  });
 
   const stopDoors = startDoors(root.querySelector('.pv'));
 

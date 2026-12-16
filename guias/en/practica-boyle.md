@@ -18,9 +18,9 @@ A simulated lab practical in which students trap air in a syringe with a three-w
 
 ## How the practical works
 
-On the bench there is a dial pressure gauge, a three-way valve, a syringe lying on its side and a magnifier. The plunger handle and the magnifier are dragged with the mouse or a finger, and the valve lever is pressed. On a phone, buttons under the bench open and close the valve and move the plunger.
+On the bench there is a dial pressure gauge with a mirror band under the scale, a three-way valve, a syringe lying on a rail, a digital barometer on the wall and a 5x magnified view. The plunger is dragged with the mouse or a finger and the valve turns when pressed. Tapping the syringe or the gauge moves the magnified view to that instrument. On a phone, the bench is shown in parts and buttons open and close the valve, move the plunger and switch the view.
 
-The valve has three outlets: the gauge, the syringe and the room air. The lever points to the outlet it closes. **Pointing up**, everything is open to the air and the pressure is that of the room. **Pointing down**, the air in the syringe is trapped with the gauge and, from then on, it is always the same air.
+With the valve **open**, the syringe and the gauge are connected to the room air and the pressure is the one the barometer shows. With the valve **closed**, the air in the syringe is trapped together with the gauge and, from then on, it is always the same air.
 
 ### Two levels
 
@@ -29,7 +29,7 @@ The valve has three outlets: the gauge, the syringe and the room air. The lever 
 | Guided (step by step) | They follow nine numbered steps and record seven measurements in an on-screen lab notebook (40, 35, 30, 25, 20, 50 and 60 mL). They see their points on the P–V and P–1/V graphs, predict the pressure at 45 mL and answer a particle question | Each reading and each calculation as it is entered, the prediction and the answer. It always uses the 60 mL syringe and the absolute gauge |
 | Open (with a lab sheet) | They follow the student lab sheet, choose the syringe and the gauge, decide where to close the valve and at which volumes to measure, and do the calculations and graphs on the sheet | Nothing. It only sets out the instruments and the set-up number. The teacher marks the work with the key in this guide |
 
-The nine steps of the guided level are: set the plunger to 40 mL with the valve open; read the room pressure; close the valve; push in to 35, 30, 25 and 20 mL and read; pull out to 50 and 60 mL and read; calculate P · V for each measurement; look at the graph of P against 1/V; predict the pressure at 45 mL and check it; and explain it with particles.
+The nine steps of the guided level are: set the plunger to 40 mL with the valve open; read the room pressure; close the valve; push in to 35, 30, 25 and 20 mL and read; pull out to 50 and 60 mL and read; calculate P · V for each measurement; plot the graph of P against 1/V and draw the line; predict the pressure at 45 mL and check it; and explain it with particles.
 
 ### Instruments at the open level
 
@@ -40,12 +40,14 @@ The nine steps of the guided level are: set the plunger to 40 mL with the valve 
 | Absolute pressure gauge | 0 to 200 kPa | 2 kPa |
 | Relative (gauge pressure) gauge, with a wall barometer | −100 to 100 kPa | 2 kPa |
 
-The relative gauge shows how much the pressure of the air is above atmospheric pressure (or below it, with negative numbers), like a bicycle tyre gauge. To get the absolute pressure, add the reading of the wall barometer, which is in hPa.
+The relative gauge shows how much the pressure of the air is above atmospheric pressure (or below it, with negative numbers), like a bicycle tyre gauge. To get the absolute pressure, add the reading of the wall barometer.
 
 ### What to know about the measurement
 
-- **Neither the pressure nor the volume appears in writing.** They are read with the magnifier on the scale of the gauge and on that of the syringe.
-- **The volume is read at the edge of the rubber touching the air,** the left-hand one. The other edge gives a few millilitres too many.
+- **Neither the pressure nor the volume appears in writing.** They are read in the magnified view, on the gauge scale and on the syringe scale.
+- **The volume is read at the lip of the rubber touching the air,** the left-hand one. The other lip gives a few millilitres too many.
+- **The pressure is read with the eye straight in front.** The needle stands away from the scale, so from one side it seems to show 1 or 2 kPa too much or too little (parallax error). The eye above the gauge can be dragged: it is straight in front when the needle hides its reflection in the mirror. If the skewed reading is written down, the notebook asks the student to look at the reflection.
+- **The plunger springs back a little when released.** With the valve closed, the compressed air pushes it back a few tenths of a millilitre. You have to go slightly past the mark, as with a real syringe.
 - **The needle overshoots if the plunger is moved quickly.** When you push quickly, the air warms up a little and the pressure rises too much; when you pull quickly, it cools down. In about 4 seconds it returns to room temperature and the needle stops. The first time, a message explains this. It is the reason the law requires constant temperature, and it can be discussed in class.
 - **Each set-up number is always the same day in the lab:** the atmospheric pressure (typical for Madrid, 93 to 96 kPa, because of the altitude; at sea level it would be about 101 kPa, 1 atm) and the room temperature. When the practical opens, a random set-up appears; another can be chosen from the drop-down list or with “Random set-up”.
 - **At the guided level** the exact volume is accepted, and the pressure to within half a division (1 kPa). With those readings, P · V comes out the same in every measurement to within 3.5 %.
@@ -58,7 +60,8 @@ Procedural mistakes are not punished arbitrarily: each one spoils the measuremen
 | --- | --- |
 | Measuring with the valve open | Air goes in and out through the valve: the pressure is always that of the room and does not change with the volume. At the guided level, the simulation does not let students close the valve before reading the room pressure |
 | Reading without waiting for the needle to stop | The reading is too high when pushing and too low when pulling, and P · V is not repeated |
-| Reading the volume at the wrong edge of the rubber | All the volumes come out a few millilitres too large and P · V grows with the volume |
+| Reading the volume at the wrong lip of the rubber | All the volumes come out a few millilitres too large and P · V grows with the volume |
+| Reading the pressure with the eye to one side of the needle | The reading comes out 1 or 2 kPa high or low depending on the side, and P · V does not repeat |
 | Pushing until the gauge goes past the end of its scale | The tube comes off, air escapes and you have to start again with the same set-up |
 | Pulling the plunger beyond the last mark | The plunger comes out of the syringe, air gets in and you have to start again |
 | Opening the valve after starting to measure (guided level) | Air gets in or out, it is no longer the same gas and you have to start again |
@@ -66,7 +69,7 @@ Procedural mistakes are not punished arbitrarily: each one spoils the measuremen
 
 ### Handing out the practical ready set up
 
-The address of the practical accepts four parameters, which can be combined and pasted into Google Classroom, Moodle or Teams:
+The address of the practical accepts six parameters, which can be combined and pasted into Google Classroom, Moodle or Teams:
 
 | Parameter | Effect | Example |
 | --- | --- | --- |
@@ -74,6 +77,8 @@ The address of the practical accepts four parameters, which can be combined and 
 | `montaje=N` | Starts with set-up N (from 1 to 12) | …/practica-boyle/?nivel=libre&montaje=7 |
 | `jeringa=20` | At the open level, starts with the 20 mL syringe | …/practica-boyle/?nivel=libre&jeringa=20 |
 | `manometro=relativo` | At the open level, starts with the relative gauge and the barometer | …/practica-boyle/?nivel=libre&manometro=relativo |
+| `curso=bach` | Adds the instrument's uncertainty (class 0.6) to the reading uncertainty: ± 1.6 kPa instead of ± 1 kPa | …/practica-boyle/?curso=bach |
+| `fijo=1` | Together with `montaje`, prevents changing the level, the year group and the set-up. This is what “Copy link for class”, in the gear menu, does | …/practica-boyle/?nivel=libre&montaje=7&fijo=1 |
 
 ## Key to the set-ups
 
@@ -94,7 +99,7 @@ For marking. If the valve is closed with V₀ mL of air at room pressure, every 
 | 11 | 96.0 | 23 | 3840 | 192.0 | 128.0 | 85.3 | 64.0 |
 | 12 | 93.9 | 22 | 3756 | 187.8 | 125.2 | 83.5 | 62.6 |
 
-With a dial gauge, pressure can be read to 1 kPa at best, so it is reasonable to accept P · V within 3 or 4 % of the key. With the 20 mL syringe the lab sheet asks students to close at 15 mL, so P · V is P<sub>atm</sub> × 15. If a student closes the valve at another volume, their P · V is P<sub>atm</sub> times that volume. With the relative gauge, the reading plus the barometer pressure (converted from hPa to kPa) should give the values in the table.
+With a dial gauge, pressure can be read to 1 kPa at best, so it is reasonable to accept P · V within 3 or 4 % of the key. With the 20 mL syringe the lab sheet asks students to close at 15 mL, so P · V is P<sub>atm</sub> · 15. If a student closes the valve at another volume, their P · V is P<sub>atm</sub> times that volume. With the relative gauge, the reading plus the barometer pressure should give the values in the table.
 
 ## Use in each year group
 
@@ -157,7 +162,7 @@ Each set-up has its own P · V, and at the open level students choose the volume
 ## Simplifications worth knowing
 
 1. **No dead volume.** The air in the tube and the gauge does not count: all the trapped air is in the syringe. In a real syringe, the air in the tube makes P · V come out somewhat different from what is expected.
-2. **No leaks or friction.** The rubber of the plunger seals perfectly and the plunger stays where it is left, even when the pressure inside is very different from the pressure outside.
+2. **No leaks.** The rubber of the plunger seals perfectly. The friction of the rubber only shows in that the plunger, when released, springs back a few tenths of a millilitre and stays there, even if the pressure inside is very different from the pressure outside.
 3. **Ideal gas.** Air follows the law exactly over the whole range of pressures in the practical, as it does in reality to a very good approximation.
 4. **Smoothed heating.** When the plunger is moved quickly, the air warms up or cools down only a fraction of what it would without heat exchange, and returns to room temperature in about 4 seconds.
 5. **Perfect scales.** The gauge has no zero error or hysteresis, and the needle has no play.

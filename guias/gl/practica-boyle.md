@@ -18,9 +18,9 @@ Práctica de laboratorio simulada na que o alumnado pecha aire nunha xeringa cun
 
 ## Como funciona a práctica
 
-Na mesa hai un manómetro de agulla, unha chave de tres vías, unha xeringa deitada e unha lupa. O mango do émbolo e a lupa arrástranse co rato ou co dedo, e a panca da chave prémese. No móbil, uns botóns debaixo da mesa abren e pechan a chave e moven o émbolo.
+No banco hai un manómetro de agulla cunha banda de espello baixo a escala, unha chave de tres vías, unha xiringa deitada sobre un carril, un barómetro dixital na parede e unha vista ampliada 5x. O émbolo arrástrase co rato ou co dedo e a chave xira ao premela. Ao tocar a xiringa ou o manómetro, a vista ampliada pasa a ese instrumento. No móbil, o banco vese por partes e uns botóns abren e pechan a chave, moven o émbolo e cambian a vista.
 
-A chave ten tres saídas: o manómetro, a xeringa e o aire da sala. A panca apunta á saída que pecha. **Cara arriba**, todo está aberto ao aire e a presión é a da sala. **Cara abaixo**, o aire da xeringa queda pechado co manómetro e, desde ese momento, sempre é o mesmo aire.
+Coa chave **aberta**, a xiringa e o manómetro están unidos ao aire da sala e a presión é a que marca o barómetro. Coa chave **pechada**, o aire da xiringa queda encerrado co manómetro e, desde ese momento, sempre é o mesmo aire.
 
 ### Dous niveis
 
@@ -29,7 +29,7 @@ A chave ten tres saídas: o manómetro, a xeringa e o aire da sala. A panca apun
 | Guiada (paso a paso) | Segue nove pasos numerados e anota sete medidas nun caderno de laboratorio na pantalla (40, 35, 30, 25, 20, 50 e 60 mL). Ve os seus puntos nas gráficas P–V e P–1/V, predí a presión con 45 mL e responde unha pregunta de partículas | Cada lectura e cada cálculo ao anotalo, a predición e a resposta. Sempre usa a xeringa de 60 mL e o manómetro absoluto |
 | Libre (con guión) | Segue o guión do alumnado, elixe a xeringa e o manómetro, decide onde pecha a chave e a que volumes mide, e fai os cálculos e as gráficas na folla | Nada. Só pon os instrumentos e o número da montaxe. Corrixe o profesorado coa clave desta guía |
 
-Os nove pasos do nivel guiado son: poñer o émbolo en 40 mL coa chave aberta; ler a presión da sala; pechar a chave; empurrar ata 35, 30, 25 e 20 mL e ler; tirar ata 50 e 60 mL e ler; calcular P · V en cada medida; mirar a gráfica P fronte a 1/V; predicir a presión con 45 mL e comprobala, e explicalo con partículas.
+Os nove pasos do nivel guiado son: poñer o émbolo en 40 mL coa chave aberta; ler a presión da sala; pechar a chave; empurrar ata 35, 30, 25 e 20 mL e ler; tirar ata 50 e 60 mL e ler; calcular P · V en cada medida; debuxar a gráfica P fronte a 1/V e trazar a recta; predicir a presión con 45 mL e comprobala, e explicalo con partículas.
 
 ### Instrumentos do nivel libre
 
@@ -40,12 +40,14 @@ Os nove pasos do nivel guiado son: poñer o émbolo en 40 mL coa chave aberta; l
 | Manómetro absoluto | De 0 a 200 kPa | 2 kPa |
 | Manómetro relativo, con barómetro de parede | De −100 a 100 kPa | 2 kPa |
 
-O manómetro relativo marca canto pasa a presión do aire da atmosférica (ou canto lle falta, con números negativos), como o das rodas dunha bici. Para ter a presión absoluta hai que sumarlle a que marca o barómetro da parede, que está en hPa.
+O manómetro relativo marca canto pasa a presión do aire da atmosférica (ou canto lle falta, con números negativos), como o das rodas dunha bici. Para ter a presión absoluta hai que sumarlle a que marca o barómetro da parede.
 
 ### O que hai que saber da medida
 
-- **Nin a presión nin o volume aparecen escritos.** Lense coa lupa na escala do manómetro e na da xeringa.
-- **O volume lese no bordo da goma que toca o aire,** o da esquerda. O outro bordo dá uns mililitros de máis.
+- **Nin a presión nin o volume aparecen escritos.** Lense na vista ampliada, sobre a escala do manómetro e a da xiringa.
+- **O volume lese no labio da goma que toca o aire,** o da esquerda. O outro labio dá uns mililitros de máis.
+- **A presión lese co ollo de fronte.** A agulla está separada da escala, así que desde un lado parece marcar 1 ou 2 kPa de máis ou de menos (erro de paralaxe). O ollo que hai sobre o manómetro arrástrase: está de fronte cando a agulla tapa o seu reflexo no espello. Se se apunta a lectura torta, o caderno manda mirar o reflexo.
+- **O émbolo recúa un pouco ao soltalo.** Coa chave pechada, o aire comprimido empúrrao cara atrás unhas décimas de mililitro. Hai que pasarse un pouco da raia, coma nunha xiringa real.
 - **A agulla pásase se o émbolo se move rápido.** Ao empurrar rápido, o aire quéntase un pouco e a presión sobe de máis; ao tirar rápido, arrefría. En uns 4 segundos volve á temperatura da sala e a agulla párase. A primeira vez, un aviso explícao. É a razón de que a lei pida temperatura constante, e pode comentarse na aula.
 - **Cada número de montaxe é sempre o mesmo día de laboratorio:** a presión atmosférica (a habitual en Madrid, de 93 a 96 kPa, pola altitude; ao nivel do mar sería duns 101 kPa) e a temperatura da sala. Ao abrir a práctica sae unha montaxe ao chou; pódese elixir outra no despregable ou con «Outro ao chou».
 - **No nivel guiado** dáse por bo o volume exacto e a presión a menos de media división (1 kPa). Con esas lecturas, P · V sae igual en todas as medidas con menos dun 3,5 % de diferenza.
@@ -58,7 +60,8 @@ Os erros de procedemento non se castigan de forma arbitraria: cada un estraga a 
 | --- | --- |
 | Medir coa chave aberta | O aire entra e sae pola chave: a presión é sempre a da sala e non cambia co volume. No nivel guiado, a simulación non deixa pechar a chave antes de ler a presión da sala |
 | Ler sen esperar a que a agulla se pare | A lectura sae alta ao empurrar e baixa ao tirar, e P · V non se repite |
-| Ler o volume polo bordo equivocado da goma | Todos os volumes saen uns mililitros de máis e P · V crece co volume |
+| Ler o volume polo labio equivocado da goma | Todos os volumes saen uns mililitros de máis e P · V medra co volume |
+| Ler a presión co ollo a un lado da agulla | A lectura sae 1 ou 2 kPa alta ou baixa segundo o lado, e P · V non se repite |
 | Empurrar ata pasar do final da escala do manómetro | O tubo sóltase, escapa aire e hai que empezar de novo coa mesma montaxe |
 | Tirar do émbolo máis alá da última raia | O émbolo sae da xeringa, entra aire e hai que empezar de novo |
 | Abrir a chave despois de empezar a medir (nivel guiado) | Entra ou sae aire, xa non é o mesmo gas e hai que empezar de novo |
@@ -66,7 +69,7 @@ Os erros de procedemento non se castigan de forma arbitraria: cada un estraga a 
 
 ### Repartir a práctica xa preparada
 
-O enderezo da práctica admite catro parámetros, que se poden combinar e pegar en Classroom, Moodle ou Teams:
+O enderezo da práctica admite seis parámetros, que se poden combinar e pegar en Classroom, Moodle ou Teams:
 
 | Parámetro | Efecto | Exemplo |
 | --- | --- | --- |
@@ -74,6 +77,8 @@ O enderezo da práctica admite catro parámetros, que se poden combinar e pegar 
 | `montaje=N` | Empeza coa montaxe N (de 1 a 12) | …/practica-boyle/?nivel=libre&montaje=7 |
 | `jeringa=20` | No nivel libre, empeza coa xeringa de 20 mL | …/practica-boyle/?nivel=libre&jeringa=20 |
 | `manometro=relativo` | No nivel libre, empeza co manómetro relativo e o barómetro | …/practica-boyle/?nivel=libre&manometro=relativo |
+| `curso=bach` | Engade a incerteza do aparello (clase 0,6) á de lectura: ± 1,6 kPa en vez de ± 1 kPa | …/practica-boyle/?curso=bach |
+| `fijo=1` | Xunto con `montaje`, non deixa cambiar o nivel, o curso nin a montaxe. É o que fai «Copiar ligazón para clase», no menú da engrenaxe | …/practica-boyle/?nivel=libre&montaje=7&fijo=1 |
 
 ## Clave das montaxes
 
@@ -94,7 +99,7 @@ Para corrixir. Se se pecha a chave con V₀ mL de aire á presión da sala, en t
 | 11 | 96,0 | 23 | 3840 | 192,0 | 128,0 | 85,3 | 64,0 |
 | 12 | 93,9 | 22 | 3756 | 187,8 | 125,2 | 83,5 | 62,6 |
 
-Co manómetro de agulla, a presión lese a 1 kPa como moito, así que o razoable é aceptar P · V cun 3 ou 4 % de diferenza respecto da clave. Coa xeringa de 20 mL o guión pide pechar en 15 mL, así que P · V vale P<sub>atm</sub> × 15. Se un alumno pecha a chave noutro volume, o seu P · V é P<sub>atm</sub> por ese volume. Co manómetro relativo, a lectura máis a presión do barómetro (pasada de hPa a kPa) ten que dar os valores da táboa.
+Co manómetro de agulla, a presión lese a 1 kPa como moito, así que o razoable é aceptar P · V cun 3 ou 4 % de diferenza respecto da clave. Coa xeringa de 20 mL o guión pide pechar en 15 mL, así que P · V vale P<sub>atm</sub> · 15. Se un alumno pecha a chave noutro volume, o seu P · V é P<sub>atm</sub> por ese volume. Co manómetro relativo, a lectura máis a presión do barómetro ten que dar os valores da táboa.
 
 ## Uso en cada curso
 
@@ -167,7 +172,7 @@ Cada montaxe ten o seu propio P · V, e no nivel libre o alumnado elixe os volum
 ## Simplificacións que convén coñecer
 
 1. **Sen volume morto.** O aire do tubo e do manómetro non conta: todo o aire pechado está na xeringa. Nunha xeringa real, o aire do tubo fai que P · V saia algo distinto do esperado.
-2. **Sen fugas nin rozamento.** A goma do émbolo pecha perfectamente e o émbolo queda onde se deixa, aínda que a presión de dentro sexa moi distinta da de fóra.
+2. **Sen fugas.** A goma do émbolo pecha perfectamente. O rozamento da goma só se nota en que o émbolo, ao soltalo, recúa unhas décimas de mililitro e queda aí, aínda que a presión de dentro sexa moi distinta da de fóra.
 3. **Gas ideal.** O aire cumpre a lei exactamente en todo o intervalo de presións da práctica, como ocorre na realidade con moi boa aproximación.
 4. **Quecemento suavizado.** Ao mover o émbolo rápido o aire quéntase ou arrefría só unha fracción do que o faría sen intercambio de calor, e volve á temperatura da sala en uns 4 segundos.
 5. **Escalas perfectas.** O manómetro non ten erro de cero nin histérese, e a agulla non ten folgura.

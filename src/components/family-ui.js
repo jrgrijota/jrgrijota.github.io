@@ -1,15 +1,15 @@
 // Piezas comunes de las tres familias: chips de recuento con su color, enlace de
 // cualquier recurso y fila compacta con miniatura (despliegue de un tema en la
 // portada y «Sigue explorando»).
-import { simPath } from '../paths.js';
+import { simPath, trainerPath } from '../paths.js';
 import { simTitle, courseLabel } from '../data/simulations.js';
 import { FAMILIES, FAMILY_IDS, familyOf, familyCount } from '../data/families.js';
 import { thumbMarkup } from './thumbs.js';
 
-// Recurso => dirección. Los entrenadores se abren en la suya (fuera de la web).
-export const resourceHref = (r, lang) => (r.url && familyOf(r) === 'for' ? r.url : simPath(r.id, lang));
+// Recurso => dirección de su página en la web.
+export const resourceHref = (r, lang) => (familyOf(r) === 'for' ? trainerPath(r.id, lang) : simPath(r.id, lang));
 export const resourceTitle = (r, lang) => (familyOf(r) === 'for' ? r.title : simTitle(r, lang));
-export const isExternal = (r) => familyOf(r) === 'for';
+export const isExternal = () => false;
 
 // «Cursos 2.º ESO – 4.º ESO» de un recurso.
 export function courseSpan(r, lang) {

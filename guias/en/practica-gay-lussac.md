@@ -2,7 +2,7 @@
 
 ## Quick reference
 
-A simulated lab practical in which students trap air in a flask with a three-way valve, cool it in ice water and heat it with a hot plate to about 80 °C. They read the temperature on a thermometer and the pressure on a digital pressure gauge, check that, at constant volume, P / T does not change if the temperature is in kelvin and, by extending the line of P against t to P = 0, reach absolute zero. It is not an explanation projected for the class but a practical that each student or pair carries out: the temperature never appears in writing and has to be read off the thermometer, and procedural mistakes have the same consequences as in the lab. Its main use is in ESO 3 (Year 10 in the UK, 9th grade in the US), with applications in ESO 4.
+A simulated lab practical in which students trap air in a flask with a stopcock, cool it in ice water and heat it with a hot plate to about 80 °C. They read the temperature on a thermometer and the pressure on a digital pressure gauge, check that, at constant volume, P / T does not change if the temperature is in kelvin and, by extending the line of P against t to P = 0, reach absolute zero. It is not an explanation projected for the class but a practical that each student or pair carries out: the temperature never appears in writing and has to be read off the thermometer, and procedural mistakes have the same consequences as in the lab. Its main use is in ESO 3 (Year 10 in the UK, 9th grade in the US), with applications in ESO 4.
 
 | Item | Details |
 | --- | --- |
@@ -14,34 +14,34 @@ A simulated lab practical in which students trap air in a flask with a three-way
 | Grouping | Individually or in pairs, with a computer, tablet or phone per group |
 | Equipment | A browser, with nothing to install. The lab sheet, printed or digital, for the open level, graph paper and a ruler |
 | Prior knowledge | Pressure and its units (kPa), temperature in °C, the particle model of a gas. The Kelvin scale can be introduced with the practical itself |
-| Accessibility | Dark, light and high-contrast themes (gear button). It can be used with a mouse, a finger or the keyboard, and “Describe the instruments” says which marks the thermometer liquid is between, what the gauge shows and the state of the hot plate and the lab jack |
+| Accessibility | Dark, light and high-contrast themes (gear button). It can be used with a mouse, a finger or the keyboard, and “Describe the instruments” says which marks the thermometer liquid is between, what the gauge shows and the state of the stopcock, the hot plate and the bath |
 
 ## How the practical works
 
-On the bench there is a digital pressure gauge, a three-way valve, a 250 mL flask closed with a stopper and held by a clamp stand, a thermometer and a 600 mL beaker of ice water on a hot plate with a magnetic stirrer. The hot plate sits on a lab jack. The magnifier is dragged with the mouse or a finger; the valve lever, the lab jack arrows and the hot plate buttons are pressed. On a phone, buttons under the bench do the same as the controls.
+On the bench there is a digital pressure gauge, a stopcock, a 250 mL flask closed with a stopper and clamped to a stand, a thermometer and a 1 L beaker, empty at the start, on a hot plate with a stirrer. Next to it waits a jug with 500 mL of ice water. Everything is handled through the equipment itself, as in the lab: the eye is dragged to read the thermometer, the stopcock handle is tapped, the hot plate dials are turned or tapped, and the jug is taken to the rim of the beaker. The keyboard does the same on each object. On a phone, the bench is shown in parts and slides with a finger, and buttons under the bench do the same as the controls.
 
-- **The valve** points to the outlet it closes. **Pointing up**, the flask is open to the room air; **pointing down**, the air in the flask is trapped and, from then on, it is always the same air, in the same volume.
-- **The lab jack** has three heights: down (the water does not touch the flask), halfway (it only covers the bottom) and up (it covers the whole flask).
-- **The hot plate** has three buttons: on/off, with a red light; power (low, medium or high); and stirrer. When it is switched off it stays hot and the water still rises 2 or 3 °C. It switches itself off at 90 °C so that the water does not boil.
+- **The stopcock** has a blue handle. **In line with the tube**, the flask is open to the room air; **across it**, the air in the flask is trapped and, from that moment on, it is always the same air, in the same volume.
+- **The jug** holds 500 mL of ice water. It is taken to the rim of the beaker and pours while it is held there; with a tap, it pours by itself. Almost all of it (about 440 mL) is needed for the water to cover the whole flask. The beaker cannot be emptied: to repeat, start again with ↺.
+- **The hot plate** has two rotary dials: heat, with four positions (off, low, medium and high), and stirrer. When it is switched off it stays hot and the water still rises 2 or 3 °C. The thermostat cuts out at 90 °C, so that the water does not boil.
 - **Time runs ten times faster,** and a clock shows how much lab time would have passed. The whole guided run takes about 30 minutes of lab time.
 
 ### Two levels
 
 | Level | What students do | What the simulation checks |
 | --- | --- | --- |
-| Guided (step by step) | They follow nine numbered steps and record six measurements in an on-screen lab notebook: the room, the ice water and near 20, 40, 60 and 80 °C. They calculate P / t in °C and see that it is not constant; they convert to kelvin and calculate P / T. They place a ruler over their points to reach P = 0, look at the graph in kelvin and answer a particle question | Each reading and each calculation as it is entered, where the ruler crosses P = 0, and the answer. The stirrer switches on with the hot plate and the power is medium |
-| Open (with a lab sheet) | They follow the student lab sheet, use the five controls (valve, lab jack, on/off, power and stirrer), decide at which temperatures to measure and do the calculations and the graph on the sheet | Nothing. It only sets out the instruments and the set-up number. The teacher marks the work with the key in this guide |
+| Guided (step by step) | They follow nine numbered steps and record six measurements in an on-screen lab notebook: the room, the ice water and near 20, 40, 60 and 80 °C. They calculate P / t in °C and see that it is not constant; they convert to kelvin and calculate P / T. They place a ruler over their points to reach P = 0, look at the graph in kelvin and answer a particle question | Each reading and each calculation as it is entered, where the ruler crosses P = 0, and the answer. Before accepting a measurement it also checks the conditions: stopcock closed, flask covered, stirrer running and readings steady |
+| Open (with a lab sheet) | They follow the student lab sheet, handle the equipment (stopcock, jug, heat and stirrer), decide at which temperatures to measure and do the calculations and the graph on the sheet | Nothing. It only provides the instruments and the set-up number. The teacher marks it with the key in this guide |
 
-The nine steps of the guided level are: with the valve open, read the room temperature and pressure; close the valve; raise the ice water to cover the flask and read; heat, switch off near 20, 40, 60 and 80 °C and read; try P / t with the temperature in °C; convert to kelvin and calculate P / T; extend the line of P against t to P = 0; look at the graph of P against T in kelvin; and explain it with particles.
+The nine steps of the guided level are: with the stopcock open, read the room temperature and pressure; close the stopcock; fill the bath with ice water until it covers the flask and read; heat, switch off near 20, 40, 60 and 80 °C and read; try P / t with the temperature in °C; convert to kelvin and calculate P / T; extend the line of P against t to P = 0; look at the graph of P against T in kelvin; and explain it with particles.
 
 ### What to know about the measurement
 
-- **The temperature never appears in writing.** The thermometer goes from −10 to 110 °C with 1 °C divisions. It is read with the magnifier, whose yellow line marks eye level and is placed at the end of the red column.
+- **The temperature never appears in writing.** The thermometer goes from −10 to 110 °C with 1 °C divisions. It is read in the magnified view, after dragging the eye level with the top of the red column. If the eye is higher or lower, the column appears shifted and the reading is too low or too high: this is parallax error.
 - **The pressure gauge is digital,** reading to 0.1 kPa, and shows absolute pressure. With a dial gauge, absolute zero would come out several tens of degrees off.
 - **You have to wait for everything to settle.** The air in the flask takes a few seconds to reach the temperature of the water, and so does the thermometer. That is why the hot plate is switched off a few degrees before the target temperature and the reading is taken when neither the thermometer nor the gauge is changing.
 - **While there is ice left, the water does not go above 0 °C.** The ice cubes shrink and a message explains that the heat is being used to melt them.
-- **Each set-up number is always the same day in the lab:** the atmospheric pressure (typical for Madrid, 93 to 96 kPa), the room temperature and the amount of ice. When the practical opens, a random set-up appears; another can be chosen from the drop-down list or with “Random set-up”.
-- **At the guided level** the temperature is accepted to within half a degree of the thermometer reading, and the pressure shown on the display. The hot rows are accepted within a range (the 20 °C row, between 15 and 30 °C), and if the water overshoots a row, that row is skipped. T is accepted as t + 273 or t + 273.15. P / T is taken as constant with less than 2 % difference, and the point where the ruler crosses P = 0, within 15 °C of the line through the student’s data.
+- **Each set-up number is always the same day in the lab:** the atmospheric pressure (typical for Madrid, 93 to 96 kPa), the room temperature and the amount of ice. When the practical opens, a random set-up appears; another can be chosen from the drop-down list or with “Another random set-up”, under the gear button.
+- **At the guided level** the temperature is accepted to within half a degree of the thermometer reading, and the pressure shown on the display. The hot rows are accepted within a range (the 20 °C row, between 15 and 30 °C), and if the water overshoots a row, that row is skipped. T is accepted as t + 273 or t + 273.15. P / T is taken as constant with less than 2 % difference, and the ruler counts as well placed when it passes, on average, within 1.3 kPa of the student’s points. The accepted value, −273.15 °C, only appears after the ruler is fixed.
 
 ### Mistakes with consequences
 
@@ -49,25 +49,27 @@ The law holds exactly in the simulation: what moves the result away are procedur
 
 | Mistake | What happens in the simulation |
 | --- | --- |
-| Opening the valve after closing it, with the air warmer or colder than when it was closed | Air gets out or in and it is no longer the same gas. At the guided level a red warning appears and you have to start again with the same set-up. At the open level, the pressure goes back to room pressure without a warning |
+| Opening the stopcock after closing it, with the air warmer or colder than when it was closed | Air gets out or in and it is no longer the same gas. At the guided level a red warning appears and you have to start again with the same set-up. At the open level, the pressure goes back to room pressure without a warning |
 | Reading with the hot plate on or without waiting | The air lags behind the water, and so does the thermometer: temperature and pressure do not correspond to the same moment, and P / T is not constant |
-| Leaving the lab jack halfway | The water only covers the bottom of the flask and the air does not reach the temperature of the water. The pressure comes out low |
-| Reading the thermometer without the eyes level with the liquid | You read one degree too many or too few. At the guided level, the hint explains this |
-| Heating without stirring (open level) | The water at the bottom heats up before the water at the top, where the thermometer is, and the temperature read is not that of the water around the flask |
+| Pouring in only part of the water from the jug | The water does not cover the whole flask and the air at the top does not reach the bath temperature. The pressure comes out low. At the guided level, the measurement is not accepted |
+| Reading the thermometer with the eye above or below the top of the column | Because of parallax the reading is too low or too high, more so the further away the eye is. At the guided level, the hint explains this |
+| Heating without stirring | The water at the bottom heats up before the water at the top, where the thermometer is, and the temperature read is not that of the water around the flask. At the guided level, the measurement is not accepted |
 | Switching off the hot plate exactly at the target temperature | The hot plate holds heat and the water keeps rising 2 or 3 °C |
 
 ### Handing out the practical ready set up
 
-The address of the practical accepts two parameters, which can be combined and pasted into Google Classroom, Moodle or Teams:
+The “Copy class link” button (under the gear button) gives an address that opens the practical with this level, this year group and this set-up, without letting them be changed. It can be pasted into Classroom, Moodle or Teams. It can also be written by hand with these parameters:
 
 | Parameter | Effect | Example |
 | --- | --- | --- |
 | `nivel=libre` | Opens the open level | simulaciencia.es/en/simulations/practica-gay-lussac/?nivel=libre |
 | `montaje=N` | Starts with set-up N (from 1 to 12) | …/practica-gay-lussac/?nivel=libre&montaje=7 |
+| `curso=bach` | In the guided notebook it adds the uncertainties: ± 0.2 kPa for the pressure gauge and the margin of P / T | …/practica-gay-lussac/?curso=bach |
+| `fijo=1` | Fixes the level, year group and set-up: students cannot change them | …/practica-gay-lussac/?nivel=libre&montaje=7&fijo=1 |
 
 ## Key to the set-ups
 
-For marking. If the valve is closed at room temperature, every measurement satisfies **P / T = P<sub>atm</sub> / (t<sub>room</sub> + 273.15)**, with T in kelvin. The table gives that constant and the pressure the gauge shows at some temperatures.
+For marking. If the stopcock is closed at room temperature, every measurement satisfies **P / T = P<sub>atm</sub> / (t<sub>room</sub> + 273.15)**, with T in kelvin. The table gives that constant and the pressure the gauge shows at some temperatures.
 
 | Set-up | P<sub>atm</sub> (kPa) | Room (°C) | P / T (kPa/K) | P at 0 °C (kPa) | P at 40 °C (kPa) | P at 80 °C (kPa) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -84,7 +86,7 @@ For marking. If the valve is closed at room temperature, every measurement satis
 | 11 | 96.0 | 23 | 0.324 | 88.5 | 101.5 | 114.5 |
 | 12 | 93.9 | 21 | 0.319 | 87.2 | 100.0 | 112.7 |
 
-With good readings, P / T is constant to within 1 % and the line of P against t crosses the P = 0 axis near −273 °C. A result between −250 and −300 °C is reasonable when the line is drawn by hand; if it is very far off, the usual cause is reading without waiting or with the flask not covered. If a student closes the valve at another temperature, their constant is P<sub>atm</sub> divided by the temperature of the air when it was closed, in kelvin.
+With good readings, P / T is constant to within 1 % and the line of P against t crosses the P = 0 axis near −273 °C. A result between −250 and −300 °C is reasonable when the line is drawn by hand; if it is very far off, the usual cause is reading without waiting or with the flask not covered. If a student closes the stopcock at another temperature, their constant is P<sub>atm</sub> divided by the temperature of the air when it was closed, in kelvin.
 
 ## Use in each year group
 
@@ -115,8 +117,8 @@ In ESO 3 the practical is used to discover Gay-Lussac’s law and the need for t
 
 **Suggested lesson (50 min).**
 
-1. **Planning (10 min).** Before measuring, answer the questions on the lab sheet: why the valve is closed at room temperature, why the flask must be covered and the water stirred, and when to switch off the hot plate.
-2. **Open level with deliberate mistakes (20 min).** Half the pairs measure properly; the other half without the stirrer or with the lab jack halfway. Each group calculates its absolute zero.
+1. **Planning (10 min).** Before measuring, answer the questions on the lab sheet: why the stopcock is closed at room temperature, why the flask must be covered and the water stirred, and when to switch off the hot plate.
+2. **Open level with deliberate mistakes (20 min).** Half the pairs measure properly; the other half without the stirrer or pouring in only half the jug of water. Each group calculates its absolute zero.
 3. **Analysis (20 min).** Compare the crossing points. Calculate the gradient of P against t and the crossing point at P = 0 as −P(0 °C) / gradient. Discuss why an error of one degree in the readings moves the crossing point by tens of degrees: the line is extended about three times the measured range.
 
 ## Assessment
@@ -125,7 +127,7 @@ Each set-up has its own constant, and at the open level students choose the temp
 
 | Criterion | What to look for |
 | --- | --- |
-| Procedure | Closes the valve at room temperature and does not open it again, covers the flask, stirs, switches off the hot plate before the target temperature and waits for everything to settle. If they had to start again because of a mistake, they explain what it was |
+| Procedure | Closes the stopcock at room temperature and does not open it again, covers the flask, stirs, switches off the hot plate before the target temperature and waits for everything to settle. If they had to start again because of a mistake, they explain what it was |
 | Measurement | Temperatures to the division of the thermometer (1 °C) and pressures to that of the gauge (0.1 kPa), with units |
 | Calculation | Conversion to kelvin done correctly and P / T to three decimal places, with units |
 | Graph | Axes with quantity and unit, temperature axis down to −300 °C, line drawn properly and crossing point at P = 0 read off |
@@ -136,7 +138,7 @@ Each set-up has its own constant, and at the open level students choose the temp
 | Students’ idea | Correct idea | How to show it |
 | --- | --- | --- |
 | “When air is heated, its particles expand” | Particles do not change size: they move faster | The particle question at the guided level, which explains each wrong answer |
-| “Heating makes more particles appear” | The flask is closed: the particles are the same | The valve stays closed for the whole practical; when it is opened, air comes out |
+| “Heating makes more particles appear” | The flask is closed: the particles are the same | The stopcock stays closed for the whole practical; when it is opened, air comes out |
 | “Heat is a substance that gets in and pushes” | Heat is energy that passes from the water to the air and makes its particles move faster | When the hot plate is switched off, the pressure stops rising once the air reaches the temperature of the water |
 | “Pressure is proportional to temperature in °C” | It is proportional to absolute temperature, in kelvin | Step 5: P / t in °C is not constant. At 0 °C, P / t makes no sense and the pressure is not zero |
 | “Temperature and heat are the same thing” | Temperature measures how fast the particles move; heat is the energy that is transferred | While there is ice left, the hot plate supplies heat and the temperature does not rise above 0 °C |

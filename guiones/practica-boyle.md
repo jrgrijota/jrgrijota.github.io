@@ -24,8 +24,8 @@ La práctica se hace en el laboratorio simulado de [simulaciencia.es/simulacione
 
 - Jeringa de 60 mL (cada raya vale 1 mL) o de 20 mL (cada raya vale 0,5 mL).
 - Manómetro absoluto, de 0 a 200 kPa (cada raya vale 2 kPa). Si tu profesor o profesora te lo indica, manómetro relativo, de −100 a 100 kPa, con un barómetro en la pared.
-- Llave de tres vías. La palanca apunta a la salida que cierra: **hacia arriba**, la jeringa está abierta al aire de la sala; **hacia abajo**, el aire de la jeringa queda encerrado.
-- Lupa para leer las escalas.
+- Llave de tres vías. Se gira al pulsarla: **abierta**, la jeringa está unida al aire de la sala; **cerrada**, el aire de la jeringa queda encerrado.
+- Vista ampliada para leer las escalas y barómetro digital en la pared, que da la presión de la sala.
 - El número de montaje que te indique tu profesor o profesora.
 
 ## Antes de empezar
@@ -45,15 +45,15 @@ Contesta antes de medir.
 ## Procedimiento
 
 1. Elige en el panel tu número de montaje, la jeringa y el manómetro que te indiquen.
-2. Con la llave **abierta**, lleva el borde de la goma que toca el aire (el de la izquierda) a **40 mL**. Si usas la jeringa de 20 mL, llévalo a **15 mL**.
-3. Lleva la lupa a la aguja, lee la presión y apúntala en la medida 1. Como la llave está abierta, el aire de la jeringa está unido al de la sala y tiene su misma presión: es la presión de la sala. Si usas el manómetro relativo, apunta también lo que marca el barómetro de la pared.
-4. Cierra la llave (palanca hacia abajo). Desde ahora, no la vuelvas a abrir.
-5. Empuja el émbolo **despacio** hasta otro volumen. Espera a que la aguja se pare, lee el volumen y la presión con la lupa y apúntalos.
+2. Con la llave **abierta**, lleva el labio de la goma que toca el aire (el de la izquierda) a **40 mL**. Si usas la jeringa de 20 mL, llévalo a **15 mL**.
+3. Pon la vista ampliada en el manómetro y mueve el ojo hasta que la aguja tape su reflejo en el espejo. Lee la presión y apúntala en la medida 1. Como la llave está abierta, el aire de la jeringa está unido al de la sala y tiene su misma presión: es la presión de la sala. Si usas el manómetro relativo, apunta también lo que marca el barómetro de la pared.
+4. Cierra la llave. Desde ahora, no la vuelvas a abrir.
+5. Empuja el émbolo **despacio** hasta otro volumen. Al soltarlo retrocede un poco: pásate unas décimas. Espera a que la aguja se pare, lee el volumen y la presión en la vista ampliada, con el ojo de frente, y apúntalos.
 6. Repite el paso 5 hasta tener al menos cuatro medidas empujando y dos tirando del émbolo, por encima del volumen inicial. No empujes tanto que la aguja pase del final de la escala, ni tires más allá de la última raya de la jeringa.
 
 ## Tabla de datos
 
-**Presión del barómetro** (solo con el manómetro relativo): ……………… hPa = ……………… kPa
+**Presión del barómetro** (solo con el manómetro relativo): ……………… kPa
 
 | Medida | Volumen V (mL) | Presión que marca el manómetro (kPa) | Presión absoluta P (kPa) | P · V (kPa·mL) | 1/V (L⁻¹) |
 | --- | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ Contesta antes de medir.
 | 6 |  |  |  |  |  |
 | 7 |  |  |  |  |  |
 
-Con el manómetro absoluto, la presión absoluta es lo que marca. Con el relativo, súmale la del barómetro en kPa (1 kPa = 10 hPa). Para 1/V en L⁻¹, divide 1000 entre el volumen en mL.
+Con el manómetro absoluto, la presión absoluta es lo que marca. Con el relativo, súmale la del barómetro. Para 1/V en L⁻¹, divide 1000 entre el volumen en mL.
 
 ## Cálculos
 

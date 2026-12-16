@@ -2,7 +2,7 @@
 
 ## Fitxa ràpida
 
-Pràctica de laboratori simulada en què l’alumnat tanca aire en un matràs amb una clau de tres vies, el refreda en aigua amb gel i l’escalfa amb una placa calefactora fins a uns 80 °C. Llegix la temperatura en un termòmetre i la pressió en un manòmetre digital, comprova que, a volum constant, P / T no canvia si la temperatura és en kelvin i, en allargar la recta de P davant t fins a P = 0, arriba al zero absolut. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella: la temperatura mai no aparix escrita i cal llegir-la al termòmetre, i els errors de procediment tenen les mateixes conseqüències que al laboratori. A la Comunitat Valenciana el seu ús principal és 4t d’ESO, amb aplicació a Física i Química de 1r de Batxillerat.
+Pràctica de laboratori simulada en què l’alumnat tanca aire en un matràs amb una clau de pas, el refreda en aigua amb gel i l’escalfa amb una placa calefactora fins a uns 80 °C. Llegix la temperatura en un termòmetre i la pressió en un manòmetre digital, comprova que, a volum constant, P / T no canvia si la temperatura és en kelvin i, en allargar la recta de P davant t fins a P = 0, arriba al zero absolut. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella: la temperatura mai no aparix escrita i cal llegir-la al termòmetre, i els errors de procediment tenen les mateixes conseqüències que al laboratori. A la Comunitat Valenciana el seu ús principal és 4t d’ESO, amb aplicació a Física i Química de 1r de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
@@ -14,34 +14,34 @@ Pràctica de laboratori simulada en què l’alumnat tanca aire en un matràs am
 | Agrupament | Individual o per parelles, amb un ordinador, tauleta o mòbil per grup |
 | Material | Navegador, sense instal·lar res. El guió imprès o en digital per al nivell lliure, paper mil·limetrat i un regle |
 | Coneixements previs | Pressió i les seues unitats (kPa), temperatura en °C, model de partícules d’un gas. L’escala Kelvin es pot introduir amb la mateixa pràctica |
-| Accessibilitat | Tema fosc, clar i d’alt contrast (botó de l’engranatge). Es fa servir amb ratolí, amb el dit o amb el teclat, i «Descriure els instruments» diu entre quines ratlles és el líquid del termòmetre, què marca el manòmetre i com són la placa i l’elevador |
+| Accessibilitat | Tema fosc, clar i d’alt contrast (botó de l’engranatge). Es fa servir amb ratolí, amb el dit o amb el teclat, i «Descriure els instruments» diu entre quines ratlles és el líquid del termòmetre, què marca el manòmetre i com són la clau, la placa i el bany |
 
 ## Com funciona la pràctica
 
-A la taula hi ha un manòmetre digital, una clau de tres vies, un matràs de 250 mL tancat amb un tap i subjecte a un suport, un termòmetre i un got de 600 mL amb aigua i gel sobre una placa calefactora amb agitador. La placa és damunt d’un elevador. La lupa s’arrossega amb el ratolí o amb el dit; la palanca de la clau, les fletxes de l’elevador i els botons de la placa es premen. Al mòbil, uns botons sota la taula fan el mateix que els comandaments.
+Al banc hi ha un manòmetre digital, una clau de pas, un matràs de 250 mL tancat amb un tap i subjecte amb una pinça a un suport, un termòmetre i un got d’1 L, buit en començar, sobre una placa calefactora amb agitador. Al costat espera una gerra amb 500 mL d’aigua i gel. Tot es fa servir amb el mateix material, com al laboratori: l’ull s’arrossega per a llegir el termòmetre, la maneta de la clau es toca, els comandaments de la placa es giren o es toquen i la gerra es porta a la vora del got. Amb el teclat es fa el mateix sobre cada objecte. Al mòbil, el banc es veu per parts i es fa lliscar amb el dit, i uns botons davall del banc fan el mateix que els comandaments.
 
-- **La clau** apunta a la sortida que tanca. **Cap amunt**, el matràs és obert a l’aire de la sala; **cap avall**, l’aire del matràs queda tancat i, des d’aquell moment, sempre és el mateix aire, en el mateix volum.
-- **L’elevador** té tres altures: a baix (l’aigua no toca el matràs), a mitja altura (només en cobrix el fons) i a dalt (cobrix tot el matràs).
-- **La placa** té tres botons: encesa, amb un pilot vermell; potència (baixa, mitjana o alta), i agitador. En apagar-la continua calenta i l’aigua encara puja 2 o 3 °C. S’apaga sola a 90 °C, perquè l’aigua no bolle.
+- **La clau** és una clau de pas amb una maneta blava. **En línia amb el tub**, el matràs és obert a l’aire de la sala; **travessada**, l’aire del matràs queda tancat i, des d’aquell moment, sempre és el mateix aire, en el mateix volum.
+- **La gerra** porta 500 mL d’aigua amb gel. Es porta a la vora del got i aboca mentre s’hi aguanta; amb un toc, aboca sola. Cal quasi tota (uns 440 mL) perquè l’aigua cobrisca tot el matràs. El got no es pot buidar: per a repetir, es torna a començar amb ↺.
+- **La placa** té dos comandaments giratoris: el de la calor, amb quatre posicions (apagada, baixa, mitjana i alta), i el de l’agitador. En apagar-la continua calenta i l’aigua encara puja 2 o 3 °C. El termòstat talla a 90 °C, perquè l’aigua no bulla.
 - **El temps va deu vegades més de pressa,** i un rellotge diu quant de temps de laboratori hauria passat. El recorregut guiat complet són uns 30 minuts de laboratori.
 
 ### Dos nivells
 
 | Nivell | Què fa l’alumnat | Què comprova la simulació |
 | --- | --- | --- |
-| Guiada (pas a pas) | Seguix nou passos numerats i apunta sis mesures en un quadern de laboratori a la pantalla: la sala, l’aigua amb gel i prop de 20, 40, 60 i 80 °C. Calcula P / t en °C i veu que no es repetix; passa a kelvin i calcula P / T. Col·loca un regle sobre els seus punts per arribar a P = 0, mira la gràfica en kelvin i respon una pregunta de partícules | Cada lectura i cada càlcul en apuntar-lo, el tall del regle amb P = 0 i la resposta. L’agitador s’encén sol amb la placa i la potència és mitjana |
-| Lliure (amb guió) | Seguix el guió de l’alumnat, fa servir els cinc comandaments (clau, elevador, encesa, potència i agitador), decidix a quines temperatures mesura i fa els càlculs i la gràfica al full | Res. Només posa els instruments i el número del muntatge. Corregix el professorat amb la clau d’esta guia |
+| Guiada (pas a pas) | Seguix nou passos numerats i apunta sis mesures en un quadern de laboratori a la pantalla: la sala, l’aigua amb gel i prop de 20, 40, 60 i 80 °C. Calcula P / t en °C i veu que no es repetix; passa a kelvin i calcula P / T. Col·loca un regle sobre els seus punts per arribar a P = 0, mira la gràfica en kelvin i respon una pregunta de partícules | Cada lectura i cada càlcul en apuntar-lo, el tall del regle amb P = 0 i la resposta. Abans d’acceptar una mesura mira també les condicions: clau tancada, matràs cobert, agitador en marxa i lectures parades |
+| Lliure (amb guió) | Seguix el guió de l’alumnat, fa servir el material (clau, gerra, calor i agitador), decidix a quines temperatures mesura i fa els càlculs i la gràfica al full | Res. Només posa els instruments i el número del muntatge. Corregix el professorat amb la clau d’esta guia |
 
-Els nou passos del nivell guiat són: amb la clau oberta, llegir la temperatura i la pressió de la sala; tancar la clau; pujar l’aigua amb gel fins a cobrir el matràs i llegir; escalfar, apagar prop de 20, 40, 60 i 80 °C i llegir; provar P / t amb la temperatura en °C; passar a kelvin i calcular P / T; allargar la recta de P davant t fins a P = 0; mirar la gràfica P davant T en kelvin, i explicar-ho amb partícules.
+Els nou passos del nivell guiat són: amb la clau oberta, llegir la temperatura i la pressió de la sala; tancar la clau; omplir el bany amb aigua i gel fins a cobrir el matràs i llegir; escalfar, apagar prop de 20, 40, 60 i 80 °C i llegir; provar P / t amb la temperatura en °C; passar a kelvin i calcular P / T; allargar la recta de P davant t fins a P = 0; mirar la gràfica P davant T en kelvin, i explicar-ho amb partícules.
 
 ### El que cal saber de la mesura
 
-- **La temperatura mai no aparix escrita.** El termòmetre va de −10 a 110 °C amb divisions d’1 °C. Es llegix amb la lupa, la línia groga de la qual marca l’altura dels ulls i es posa al final de la columna vermella.
+- **La temperatura mai no aparix escrita.** El termòmetre va de −10 a 110 °C amb divisions d’1 °C. Es llegix a la vista ampliada, després d’arrossegar l’ull fins a l’altura del final de la columna roja. Si l’ull queda més amunt o més avall, la columna es veu desplaçada i es llegix de menys o de més: és l’error de paral·laxi.
 - **El manòmetre és digital,** de 0,1 kPa, i marca la pressió absoluta. Amb un d’agulla, el zero absolut sortiria desviat diverses desenes de graus.
 - **Cal esperar que tot s’ature.** L’aire del matràs triga uns segons a arribar a la temperatura de l’aigua, i el termòmetre també. Per això s’apaga la placa uns graus abans de la temperatura buscada i es llegix quan ni el termòmetre ni el manòmetre canvien.
 - **Mentre queda gel, l’aigua no passa de 0 °C.** Els glaçons minven i un avís explica que la calor es gasta a fondre’ls.
-- **Cada número de muntatge és sempre el mateix dia de laboratori:** la pressió atmosfèrica (l’habitual a Madrid, de 93 a 96 kPa), la temperatura de la sala i la quantitat de gel. En obrir la pràctica surt un muntatge a l’atzar; se’n pot triar un altre al desplegable o amb «Un altre a l’atzar».
-- **Al nivell guiat** es dona per bona la temperatura a menys de mig grau del que marca el termòmetre, i la pressió que mostra la pantalla. Les files calentes s’accepten en un marge (la de 20 °C, entre 15 i 30 °C), i si l’aigua es passa d’una fila, aquella fila se salta. T val amb t + 273 o amb t + 273,15. P / T es dona per constant amb menys d’un 2 % de diferència, i el tall del regle amb P = 0, a menys de 15 °C del de la recta de les dades de l’alumne.
+- **Cada número de muntatge és sempre el mateix dia de laboratori:** la pressió atmosfèrica (l’habitual a Madrid, de 93 a 96 kPa), la temperatura de la sala i la quantitat de gel. En obrir la pràctica surt un muntatge a l’atzar; se’n pot triar un altre al desplegable o amb «Un altre muntatge a l’atzar», a l’engranatge.
+- **Al nivell guiat** es dona per bona la temperatura a menys de mig grau del que marca el termòmetre, i la pressió que mostra la pantalla. Les files calentes s’accepten en un marge (la de 20 °C, entre 15 i 30 °C), i si l’aigua es passa d’una fila, aquella fila se salta. T val amb t + 273 o amb t + 273,15. P / T es dona per constant amb menys d’un 2 % de diferència, i el regle es dona per ben col·locat quan passa, de mitjana, a menys d’1,3 kPa dels punts de l’alumne. El valor acceptat, −273,15 °C, només apareix després de fixar el regle.
 
 ### Errors amb conseqüències
 
@@ -51,19 +51,21 @@ La llei es complix exactament a la simulació: el que allunya el resultat són e
 | --- | --- |
 | Obrir la clau després de tancar-la, amb l’aire més calent o més fred que en tancar | Surt o entra aire i ja no és el mateix gas. Al nivell guiat aparix un avís vermell i cal començar de nou amb el mateix muntatge. Al lliure, la pressió torna a la de la sala sense avisar |
 | Llegir amb la placa encesa o sense esperar | L’aire va per darrere de l’aigua i el termòmetre també: temperatura i pressió no corresponen al mateix instant, i P / T no es repetix |
-| Deixar l’elevador a mitja altura | L’aigua només cobrix el fons del matràs i l’aire no arriba a la temperatura de l’aigua. La pressió surt baixa |
-| Llegir el termòmetre sense posar els ulls a l’altura del líquid | Es llegix un grau de més o de menys. Al nivell guiat, la pista ho explica |
-| Escalfar sense remenar (nivell lliure) | L’aigua de baix s’escalfa abans que la de dalt, on és el termòmetre, i la temperatura llegida no és la de l’aigua que envolta el matràs |
+| Abocar només una part de l’aigua de la gerra | L’aigua no cobrix tot el matràs i l’aire de dalt no arriba a la temperatura del bany. La pressió ix baixa. Al nivell guiat, la mesura no s’accepta |
+| Llegir el termòmetre amb l’ull per damunt o per davall del final de la columna | Per paral·laxi es llegix de menys o de més, tant més com més lluny estiga l’ull. Al nivell guiat, la pista ho explica |
+| Escalfar sense agitar | L’aigua de baix s’escalfa abans que la de dalt, on és el termòmetre, i la temperatura llegida no és la de l’aigua que envolta el matràs. Al nivell guiat, la mesura no s’accepta |
 | Apagar la placa just a la temperatura buscada | La placa guarda calor i l’aigua continua pujant 2 o 3 °C |
 
 ### Repartir la pràctica ja preparada
 
-L’adreça de la pràctica admet dos paràmetres, que es poden combinar i enganxar a Classroom, Moodle o Teams:
+El botó «Copiar l’enllaç per a classe» (a l’engranatge) dona una adreça que obri la pràctica amb este nivell, este curs i este muntatge, sense deixar canviar-los. Es pot apegar a Classroom, Moodle o Teams. També es pot escriure a mà amb estos paràmetres:
 
 | Paràmetre | Efecte | Exemple |
 | --- | --- | --- |
 | `nivel=libre` | Obre el nivell lliure | simulaciencia.es/va/simulacions/practica-gay-lussac/?nivel=libre |
 | `montaje=N` | Comença amb el muntatge N (d’1 a 12) | …/practica-gay-lussac/?nivel=libre&montaje=7 |
+| `curso=bach` | Al quadern guiat hi afig les incerteses: ± 0,2 kPa del manòmetre i el marge de P / T | …/practica-gay-lussac/?curso=bach |
+| `fijo=1` | Fixa nivell, curs i muntatge: l’alumnat no els pot canviar | …/practica-gay-lussac/?nivel=libre&montaje=7&fijo=1 |
 
 ## Clau dels muntatges
 
@@ -126,7 +128,7 @@ Si s’ha fet abans la [pràctica de Boyle-Mariotte](https://simulaciencia.es/va
 **Proposta de sessió (50 min).**
 
 1. **Planificació (10 min).** Abans de mesurar, respondre les preguntes del guió: per què es tanca la clau a temperatura ambient, per què cal cobrir el matràs i remenar, i quan cal apagar la placa.
-2. **Nivell lliure amb errors provocats (20 min).** La meitat de les parelles mesura bé; l’altra meitat, sense agitador o amb l’elevador a mitja altura. Cada grup calcula el seu zero absolut.
+2. **Nivell lliure amb errors provocats (20 min).** La meitat de les parelles mesura bé; l’altra meitat, sense agitador o abocant només mitja gerra d’aigua. Cada grup calcula el seu zero absolut.
 3. **Anàlisi (20 min).** Comparar els talls. Calcular el pendent de P davant t i el tall amb P = 0 com −P(0 °C) / pendent. Discutir per què un error d’un grau a les lectures mou el tall desenes de graus: la recta s’allarga unes tres vegades l’interval mesurat. Amb la constant P / T i el volum del matràs (250 mL), calcular quants mols d’aire hi ha tancats amb P · V = n · R · T.
 
 ## Avaluació
