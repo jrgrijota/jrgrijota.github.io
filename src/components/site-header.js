@@ -9,7 +9,7 @@
 // trae las familias y «Para el aula». En el móvil las familias están además en la
 // barra fija de abajo (bottom-bar.js) en la portada y en las páginas de familia,
 // tema y curso. El laboratorio tiene su propia barra de herramientas.
-import { pagePath, homePath, PAGE_PATHS, familyPath } from '../paths.js';
+import { pagePath, homePath, familyPath } from '../paths.js';
 import { getLang, L } from '../i18n.js';
 import { langSwitchMarkup } from './lang-switch.js';
 import { FAMILIES, FAMILY_IDS } from '../data/families.js';
@@ -25,8 +25,8 @@ const ICON_BTN =
 function classroomLinks(lang) {
   return [
     ['newspaper', pagePath('news', lang), L('Novedades', 'What’s new', 'Novetats', 'Berriak', 'Novidades', 'Novetats', 'Novidades'), 'news'],
-    ['library', PAGE_PATHS.recursos, L('Recursos recomendados', 'Recommended resources', 'Recursos recomanats', 'Gomendatutako baliabideak', 'Recursos recomendados', 'Recursos recomanats', 'Recursos recomendados'), 'recursos'],
-    ['code-xml', PAGE_PATHS.insertar, L('Insertar en tu aula virtual', 'Embed in your virtual classroom', 'Insereix-les a l’aula virtual', 'Txertatu ikasgela birtualean', 'Inserir na aula virtual', 'Inserix-les a l’aula virtual', 'Incorporar no ambiente virtual'), 'insertar'],
+    ['library', pagePath('recursos', lang), L('Recursos recomendados', 'Recommended resources', 'Recursos recomanats', 'Gomendatutako baliabideak', 'Recursos recomendados', 'Recursos recomanats', 'Recursos recomendados'), 'recursos'],
+    ['code-xml', pagePath('insertar', lang), L('Insertar en tu aula virtual', 'Embed in your virtual classroom', 'Insereix-les a l’aula virtual', 'Txertatu ikasgela birtualean', 'Inserir na aula virtual', 'Inserix-les a l’aula virtual', 'Incorporar no ambiente virtual'), 'insertar'],
     ['info', pagePath('about', lang), L('Sobre el proyecto', 'About the project', 'Sobre el projecte', 'Proiektuari buruz', 'Sobre o proxecto', 'Sobre el projecte', 'Sobre o projeto'), 'about'],
   ];
 }

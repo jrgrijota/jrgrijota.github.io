@@ -8,8 +8,8 @@
 //   /fichas/<nombre>/          => Ficha de actividades del alumnado de una simulación
 //   /sobre-el-proyecto/        => Página "Sobre el proyecto"
 //   /aviso-legal/              => Aviso legal y privacidad
-//   /insertar-en-tu-aula/      => Cómo insertar las simulaciones en Moodle, Google Sites, una web… (por ahora, solo en español)
-//   /recursos/                 => Recursos recomendados: enlaces externos útiles para el profesorado (por ahora, solo en español)
+//   /insertar-en-tu-aula/      => Cómo insertar las simulaciones en Moodle, Google Sites, una web…
+//   /recursos/                 => Recursos recomendados: enlaces externos útiles para el profesorado
 //   /novedades/                => Novedades (selección de lo nuevo; canal RSS en /novedades.xml)
 //   /cursos/<curso>/           => Simulaciones y prácticas de un curso (2-eso, 1-bachillerato…)
 //   /temas/<tema>/             => Simulaciones y prácticas de un bloque temático
@@ -29,6 +29,9 @@
 //   /en/worksheets/<nombre>/   /ca/fitxes/<nombre>/       /eu/fitxak/<nombre>/        /gl/fichas/<nombre>/      => Ficha de actividades
 //   /en/lab-sheets/<nombre>/   /ca/guions/<nombre>/       /eu/gidoiak/<nombre>/       /gl/guions/<nombre>/      => Guion de una práctica
 //   /en/about/                 /ca/sobre-el-projecte/     /eu/proiektuari-buruz/      /gl/sobre-o-proxecto/     => Sobre el proyecto
+//   (en valenciano, /va/recursos/ y /va/inserir/; en portugués, /pt/recursos/ y /pt/incorporar/)
+//   /en/resources/             /ca/recursos/              /eu/baliabideak/            /gl/recursos/             => Recursos recomendados
+//   /en/embed/                 /ca/inserir/               /eu/txertatu/               /gl/inserir/              => Insertar en tu aula
 //   /en/year-groups/<curso>/   /ca/cursos/<curso>/        /eu/mailak/<curso>/         /gl/cursos/<curso>/       => Por curso
 //   /en/topics/<tema>/         /ca/temes/<tema>/          /eu/gaiak/<tema>/           /gl/temas/<tema>/         => Por tema
 // (el nombre del curso y del tema va traducido: COURSE_SLUGS y TOPIC_SLUGS)
@@ -122,12 +125,12 @@ export const FAMILY_PAGES = ['simulaciones', 'practicas', 'formulacion'];
 export const familyPath = (page, lang = 'es') => pagePath(page, lang) || PAGE_PATHS[page];
 const PAGES = {
   es: PAGE_PATHS,
-  en: { about: '/en/about/', news: '/en/news/', simulaciones: '/en/simulations/', practicas: '/en/practicals/', formulacion: '/en/formulation/' },
-  ca: { about: '/ca/sobre-el-projecte/', news: '/ca/novetats/', simulaciones: '/ca/simulacions/', practicas: '/ca/practiques/', formulacion: '/ca/formulacio/' },
-  va: { about: '/va/sobre-el-projecte/', news: '/va/novetats/', simulaciones: '/va/simulacions/', practicas: '/va/practiques/', formulacion: '/va/formulacio/' },
-  pt: { about: '/pt/sobre-o-projeto/', news: '/pt/novidades/', simulaciones: '/pt/simuladores/', practicas: '/pt/praticas/', formulacion: '/pt/nomenclatura/' },
-  eu: { about: '/eu/proiektuari-buruz/', news: '/eu/berriak/', simulaciones: '/eu/simulazioak/', practicas: '/eu/praktikak/', formulacion: '/eu/formulazioa/' },
-  gl: { about: '/gl/sobre-o-proxecto/', news: '/gl/novidades/', simulaciones: '/gl/simulacions/', practicas: '/gl/practicas/', formulacion: '/gl/formulacion/' },
+  en: { about: '/en/about/', news: '/en/news/', simulaciones: '/en/simulations/', practicas: '/en/practicals/', formulacion: '/en/formulation/', recursos: '/en/resources/', insertar: '/en/embed/' },
+  ca: { about: '/ca/sobre-el-projecte/', news: '/ca/novetats/', simulaciones: '/ca/simulacions/', practicas: '/ca/practiques/', formulacion: '/ca/formulacio/', recursos: '/ca/recursos/', insertar: '/ca/inserir/' },
+  va: { about: '/va/sobre-el-projecte/', news: '/va/novetats/', simulaciones: '/va/simulacions/', practicas: '/va/practiques/', formulacion: '/va/formulacio/', recursos: '/va/recursos/', insertar: '/va/inserir/' },
+  pt: { about: '/pt/sobre-o-projeto/', news: '/pt/novidades/', simulaciones: '/pt/simuladores/', practicas: '/pt/praticas/', formulacion: '/pt/nomenclatura/', recursos: '/pt/recursos/', insertar: '/pt/incorporar/' },
+  eu: { about: '/eu/proiektuari-buruz/', news: '/eu/berriak/', simulaciones: '/eu/simulazioak/', practicas: '/eu/praktikak/', formulacion: '/eu/formulazioa/', recursos: '/eu/baliabideak/', insertar: '/eu/txertatu/' },
+  gl: { about: '/gl/sobre-o-proxecto/', news: '/gl/novidades/', simulaciones: '/gl/simulacions/', practicas: '/gl/practicas/', formulacion: '/gl/formulacion/', recursos: '/gl/recursos/', insertar: '/gl/inserir/' },
 };
 
 // Entrenadores de formulación: cada uno tiene su página bajo la de su familia
