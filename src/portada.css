@@ -71,8 +71,8 @@
 .pv .door .stage { position: absolute; inset: 0; z-index: 0; touch-action: pan-y; outline: none; -webkit-user-select: none; user-select: none; }
 .pv .d-sim .stage { left: 38%; }
 .pv .door .stage:focus-visible { box-shadow: inset 0 0 0 3px #38bdf8; }
-.pv .grip { position: absolute; z-index: 1; touch-action: none; cursor: grab; border-radius: 14px; }
-.pv .grip:active { cursor: grabbing; }
+.pv .grip { position: absolute; z-index: 1; touch-action: none; cursor: pointer; border-radius: 14px; }
+.pv .grip:active { cursor: pointer; }
 .pv .door canvas, .pv .door svg.scene { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .pv .shade { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: var(--grid), var(--sim); clip-path: polygon(0 0, 50% 0, 47.5% 100%, 0 100%); }
 .pv .d-sim .shade { clip-path: polygon(0 0, 42% 0, 39.5% 100%, 0 100%); }
