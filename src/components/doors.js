@@ -469,7 +469,7 @@ function labScene(LAB) {
     el('rect', { x: -3000, y: 552, width: 8000, height: 16, fill: 'url(#repisa)' }, svg); }
   const layer = el('g', {}, svg), front = el('g', {}, svg);
   let stable = true, weighed = false, gB, gP, state = 'mesa', reading = 0, vol = 50, pos = { ...REST }, turn = 0, anim = null, dirty = true;
-  const sample = el('g', { style: 'cursor:grab;touch-action:none' }, front); noScroll(sample);
+  const sample = el('g', { style: 'cursor:pointer;touch-action:none' }, front); noScroll(sample);
   el('rect', { x: -48, y: -100, width: 96, height: 112, fill: 'transparent' }, sample);
   LAB.muestraDensidad(sample, { x: 0, y: 0, ancho: 34, alto: 64, forma: 1 });
   function frame() {
@@ -508,10 +508,10 @@ function labScene(LAB) {
   function touch() {}
   const toSvg = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; return p.matrixTransform(svg.getScreenCTM().inverse()); };
   let drag = null;
-  sample.addEventListener('pointerdown', e => { if (state === 'dentro' || state === 'cayendo') return; const p = toSvg(e); drag = { dx: pos.x - p.x, dy: pos.y - p.y }; anim = null; if (state === 'balanza') { reading = 0; stable = true; dirty = true; } state = 'mano'; sample.setPointerCapture(e.pointerId); sample.style.cursor = 'grabbing'; touch(); kick(); e.stopPropagation(); });
+  sample.addEventListener('pointerdown', e => { if (state === 'dentro' || state === 'cayendo') return; const p = toSvg(e); drag = { dx: pos.x - p.x, dy: pos.y - p.y }; anim = null; if (state === 'balanza') { reading = 0; stable = true; dirty = true; } state = 'mano'; sample.setPointerCapture(e.pointerId); sample.style.cursor = 'pointer'; touch(); kick(); e.stopPropagation(); });
   sample.addEventListener('pointermove', e => { if (!drag) return; const p = toSvg(e); pos.x = p.x + drag.dx; pos.y = Math.min(BENCH, p.y + drag.dy); turn = clamp((p.x + drag.dx - pos.x) * .2, -8, 8); touch(); kick(); });
   const release = () => {
-    if (!drag) return; drag = null; sample.style.cursor = 'grab';
+    if (!drag) return; drag = null; sample.style.cursor = 'pointer';
     // primero se pesa: hasta entonces la probeta no admite la muestra (vuelve a la mesa)
     if (weighed && Math.abs(pos.x - XP) < 70 && pos.y < BENCH - 300) { pos.x = XP; drop(); }
     else if (Math.abs(pos.x - XB) < 130 && pos.y < PLATE + 90 && pos.y > PLATE - 170) go({ x: XB, y: PLATE }, 260, onPlate);
@@ -580,7 +580,7 @@ function forScene() {
   // huecos libres en rojo mientras falta el catión
   const holes = el('g', {}, s);
   for (let i = 0; i < 4; i++) el('circle', { cx: x0 + (i + .5) * u, cy: yJ + 4, r: u * .2 - 2, fill: 'none', stroke: '#dc2626', 'stroke-width': 3, 'stroke-dasharray': '5 4' }, holes);
-  const cat = el('g', { style: 'cursor:grab;touch-action:none' }, s); noScroll(cat);
+  const cat = el('g', { style: 'cursor:pointer;touch-action:none' }, s); noScroll(cat);
   el('rect', { x: x0 - 20, y: yJ - h - 30, width: 4 * u + 40, height: h + 50, fill: 'transparent' }, cat);
   piece(cat, x0, yJ - h, 4, u, h, 'cat', 'C', '+4');
   const card = el('g', { opacity: 0 }, s);
@@ -602,9 +602,9 @@ function forScene() {
   const lift = () => { fitted = false; go({ x: 0, y: -92 }, 500); };
   const toSvg = e => { const p = s.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; return p.matrixTransform(s.getScreenCTM().inverse()); };
   let drag = null;
-  cat.addEventListener('pointerdown', e => { const p = toSvg(e); drag = { dx: off.x - p.x, dy: off.y - p.y }; anim = null; fitted = false; cat.setPointerCapture(e.pointerId); cat.style.cursor = 'grabbing'; touch(); kick(); });
+  cat.addEventListener('pointerdown', e => { const p = toSvg(e); drag = { dx: off.x - p.x, dy: off.y - p.y }; anim = null; fitted = false; cat.setPointerCapture(e.pointerId); cat.style.cursor = 'pointer'; touch(); kick(); });
   cat.addEventListener('pointermove', e => { if (!drag) return; const p = toSvg(e); off.x = clamp(p.x + drag.dx, -240, 200); off.y = clamp(p.y + drag.dy, -200, 0); touch(); kick(); });
-  const release = () => { if (!drag) return; drag = null; cat.style.cursor = 'grab'; if (Math.hypot(off.x, off.y) < 70) go({ x: 0, y: 0 }, 380, snap); else go({ x: 0, y: -92 }, 450); kick(); };
+  const release = () => { if (!drag) return; drag = null; cat.style.cursor = 'pointer'; if (Math.hypot(off.x, off.y) < 70) go({ x: 0, y: 0 }, 380, snap); else go({ x: 0, y: -92 }, 450); kick(); };
   cat.addEventListener('pointerup', release); cat.addEventListener('pointercancel', release);
   stage.tabIndex = 0; stage.setAttribute('role', 'button'); stage.setAttribute('aria-label', TX.forAria);
   let kb = false; stage.addEventListener('focus', () => { kb = stage.matches(':focus-visible'); kick(); }); stage.addEventListener('blur', () => { kb = false; kick(); });
