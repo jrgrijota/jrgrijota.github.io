@@ -19,7 +19,7 @@ import { SOCIAL } from './social.js';
 
 export const POSTIT = {
   activo: true, // interruptor general
-  idiomas: ['es'], // por ahora solo en español (se traducirá más adelante)
+  idiomas: ['es', 'en', 'ca', 'va', 'eu', 'gl', 'pt'], // idiomas en los que sale
   volverTrasCerrarDias: 30,
   visitasMax: 3,
 };
@@ -39,6 +39,72 @@ const TEXT = {
     shareText: 'Te paso esta web de simulaciones de Física y Química. A mí me está sirviendo mucho.',
     close: 'Cerrar',
     on: (name) => `SimulaCiencia en ${name}`,
+  },
+  en: {
+    label: 'A message from Juanra',
+    hello: 'Hi, I’m Juanra, a Physics and Chemistry teacher.',
+    body: 'I make SimulaCiencia in my spare time, with the sole aim of helping those who teach and learn Physics and Chemistry. As it is a personal project with no advertising behind it, it is not easy for it to reach the people who could make use of it. If you have liked it, tell others: a short post on social media is a great help for SimulaCiencia.',
+    thanks: 'Thank you!',
+    share: 'Share',
+    copied: 'Copied! Paste it in a post',
+    shareText: 'Here is a website of Physics and Chemistry simulations. I am finding it really useful.',
+    close: 'Close',
+    on: (name) => `SimulaCiencia on ${name}`,
+  },
+  ca: {
+    label: 'Un missatge d’en Juanra',
+    hello: 'Hola, soc en Juanra, professor de Física i Química.',
+    body: 'Faig SimulaCiencia en el meu temps lliure, amb l’única idea d’ajudar els qui ensenyen i aprenen Física i Química. Com que és un projecte personal i sense publicitat, no és fàcil que arribi a qui el podria aprofitar. Si t’ha agradat, explica-ho: una petita publicació a les xarxes és una gran ajuda per a SimulaCiencia.',
+    thanks: 'Gràcies!',
+    share: 'Comparteix',
+    copied: 'Copiat! Enganxa’l a la teva xarxa',
+    shareText: 'Et passo aquest web de simulacions de Física i Química. A mi m’està servint molt.',
+    close: 'Tanca',
+    on: (name) => `SimulaCiencia a ${name}`,
+  },
+  va: {
+    label: 'Un missatge d’en Juanra',
+    hello: 'Hola, soc en Juanra, professor de Física i Química.',
+    body: 'Faig SimulaCiencia en el meu temps lliure, amb l’única idea d’ajudar els qui ensenyen i aprenen Física i Química. Com que és un projecte personal i sense publicitat, no és fàcil que arribe a qui el podria aprofitar. Si t’ha agradat, conta-ho: una xicoteta publicació a les xarxes és una gran ajuda per a SimulaCiencia.',
+    thanks: 'Gràcies!',
+    share: 'Compartix',
+    copied: 'Copiat! Apega’l a la teua xarxa',
+    shareText: 'Et passe este web de simulacions de Física i Química. A mi m’està servint molt.',
+    close: 'Tanca',
+    on: (name) => `SimulaCiencia a ${name}`,
+  },
+  eu: {
+    label: 'Juanraren mezu bat',
+    hello: 'Kaixo, Juanra naiz, Fisika eta Kimikako irakaslea.',
+    body: 'SimulaCiencia nire denbora librean egiten dut, Fisika eta Kimika irakasten eta ikasten dutenei laguntzeko asmo bakarrarekin. Proiektu pertsonala eta publizitaterik gabea denez, ez da erraza aprobetxa dezaketenengana iristea. Gustatu bazaizu, kontatu: sare sozialetan argitalpen txiki bat egitea laguntza handia da SimulaCienciarentzat.',
+    thanks: 'Eskerrik asko!',
+    share: 'Partekatu',
+    copied: 'Kopiatuta! Itsatsi zure sarean',
+    shareText: 'Fisika eta Kimikako simulazioen webgune hau pasatzen dizut. Niri asko laguntzen dit.',
+    close: 'Itxi',
+    on: (name) => `SimulaCiencia: ${name}`,
+  },
+  gl: {
+    label: 'Unha mensaxe de Juanra',
+    hello: 'Ola, son Juanra, profesor de Física e Química.',
+    body: 'Fago SimulaCiencia no meu tempo libre, coa única idea de axudar a quen ensina e aprende Física e Química. Ao ser un proxecto persoal e sen publicidade, non é doado que chegue a quen podería aproveitalo. Se che gustou, cóntao: unha pequena publicación nas redes é unha grande axuda para SimulaCiencia.',
+    thanks: 'Grazas!',
+    share: 'Compartir',
+    copied: 'Copiado! Pégao na túa rede',
+    shareText: 'Pásoche esta web de simulacións de Física e Química. A min estame servindo moito.',
+    close: 'Pechar',
+    on: (name) => `SimulaCiencia en ${name}`,
+  },
+  pt: {
+    label: 'Uma mensagem do Juanra',
+    hello: 'Olá, sou o Juanra, professor de Física e Química.',
+    body: 'Faço o SimulaCiencia no meu tempo livre, com a única intenção de ajudar quem ensina e aprende Física e Química. Por ser um projeto pessoal e sem publicidade, não é fácil que ele chegue a quem poderia aproveitá-lo. Se você gostou, conte para outras pessoas: uma pequena publicação nas redes sociais é uma grande ajuda para o SimulaCiencia.',
+    thanks: 'Obrigado!',
+    share: 'Compartilhar',
+    copied: 'Copiado! Cole na sua rede',
+    shareText: 'Estou te passando este site de simulações de Física e Química. Para mim, está sendo muito útil.',
+    close: 'Fechar',
+    on: (name) => `SimulaCiencia no ${name}`,
   },
 };
 
