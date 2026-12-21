@@ -7,9 +7,15 @@
 // Campos: date (AAAA-MM-DD), link(lang) => ruta interna, langs (opcional: idiomas en
 // los que tiene sentido; sin él, en todos) y el texto en cada idioma { title, text }.
 // La más reciente, primero. También salen en el canal RSS (/novedades.xml).
-import { coursePath, simPath, guionPath, guidePath, homePath } from '../paths.js';
+import { coursePath, simPath, guionPath, guidePath, homePath, trainerPath } from '../paths.js';
 
 export const NEWS = [
+  {
+    date: '2026-12-21',
+    link: (lang) => trainerPath('ent-tabla', lang),
+    langs: ['es'],
+    es: { title: 'Entrenador de la tabla periódica', text: 'Para aprender los símbolos, los nombres y dónde está cada elemento, su familia y si es metal o no metal. La tabla se va coloreando con lo que dominas y explica por qué cada elemento está en su sitio. Tiene reto, modo clase y hoja imprimible con tabla muda.' },
+  },
   {
     date: '2026-12-15',
     link: (lang) => homePath(lang),

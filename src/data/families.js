@@ -150,6 +150,21 @@ export const TRAINERS = [
   },
 ];
 
+// Entrenador de la tabla periódica: de momento solo en español.
+TRAINERS.unshift({
+  id: 'ent-tabla',
+  langs: ['es'],
+  kind: 'Entrenador',
+  title: 'Tabla periódica',
+  short: 'Tabla periódica',
+  description:
+    'Aprende los símbolos, los nombres, dónde está cada elemento, su familia y si es metal o no metal. Tu tabla se va coloreando con lo que dominas y, cuando fallas, te explica por qué cada elemento está en su sitio.',
+  url: 'https://simulaciencia.es/entrenador-tabla-periodica/',
+  courses: ['2ESO', '3ESO', '4ESO', '1BACH'],
+  topics: ['atomo'],
+  includes: ['Siete tipos de ejercicio, de escribir el símbolo a tocar su casilla en la tabla', 'El profe elige los elementos: los básicos, los de formular o todos', 'Reto de 10, modo Clase por equipos y hoja imprimible con tabla muda'],
+});
+
 // Los entrenadores de un idioma, con sus textos en él y la dirección con ?lang= (fuera
 // del español), para que se abran ya en ese idioma.
 export const trainersIn = (lang = 'es') =>

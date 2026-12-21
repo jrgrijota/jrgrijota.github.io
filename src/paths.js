@@ -13,7 +13,7 @@
 //   /novedades/                => Novedades (selección de lo nuevo; canal RSS en /novedades.xml)
 //   /cursos/<curso>/           => Simulaciones y prácticas de un curso (2-eso, 1-bachillerato…)
 //   /temas/<tema>/             => Simulaciones y prácticas de un bloque temático
-//   /formulacion/inorganica/  /formulacion/organica/  => Entrenadores de formulación, dentro de la web
+//   /formulacion/inorganica/  /formulacion/organica/  /formulacion/tabla-periodica/  => Entrenadores, dentro de la web
 //     (en cada idioma, bajo la página de su familia: TRAINER_SLUGS)
 //   /simulaciones/  /practicas/  /formulacion/  => Página de cada familia
 //     (en: /en/simulations/ /en/practicals/ /en/formulation/; ca y va: /simulacions/ /practiques/ /formulacio/;
@@ -138,9 +138,11 @@ const PAGES = {
 export const TRAINER_SLUGS = {
   'ent-inorganica': { es: 'inorganica', en: 'inorganic', ca: 'inorganica', va: 'inorganica', pt: 'inorganica', eu: 'ez-organikoa', gl: 'inorganica' },
   'ent-organica': { es: 'organica', en: 'organic', ca: 'organica', va: 'organica', pt: 'organica', eu: 'organikoa', gl: 'organica' },
+  // De momento solo en español: sin página en los demás idiomas
+  'ent-tabla': { es: 'tabla-periodica' },
 };
-export const trainerPath = (id, lang = 'es') => (TRAINER_SLUGS[id] ? `${PAGES[lang].formulacion}${TRAINER_SLUGS[id][lang]}/` : null);
-export const trainerPaths = (lang = 'es') => Object.keys(TRAINER_SLUGS).map((id) => trainerPath(id, lang));
+export const trainerPath = (id, lang = 'es') => (TRAINER_SLUGS[id]?.[lang] ? `${PAGES[lang].formulacion}${TRAINER_SLUGS[id][lang]}/` : null);
+export const trainerPaths = (lang = 'es') => Object.keys(TRAINER_SLUGS).map((id) => trainerPath(id, lang)).filter(Boolean);
 
 // Páginas fijas de un idioma (para el sitemap y las páginas pregeneradas).
 export const pagePaths = (lang) => Object.values(PAGES[lang]);
