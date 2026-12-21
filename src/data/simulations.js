@@ -1201,6 +1201,19 @@ export const simulations = [
     langs: ['es'],
   },
   {
+    id: 'sim-practica-dilucion',
+    kind: 'practica',
+    title: 'Diluir una disolución',
+    description:
+      'Práctica de laboratorio: calcula cuánta madre necesitas, elige la pipeta aforada, llénala con el aspirador y enrásala, pásala al matraz y enrasa gota a gota. «Ver el soluto» muestra que el soluto se conserva. Nivel guiado y nivel libre.',
+    tags: ['Química', 'ESO', 'Bachillerato'],
+    url: 'https://simulaciencia.es/simulacion-practica-disolucion/dilucion/',
+    responsive: true,
+    params: ['nivel', 'curso', 'encargo'],
+    courses: ['3ESO', '4ESO', '1BACH'],
+    langs: ['es'],
+  },
+  {
     id: 'sim-practica-arquimedes',
     kind: 'practica',
     title: 'Principio de Arquímedes',
@@ -1268,7 +1281,7 @@ export const TOPICS = [
   {
     id: 'materia',
     label: { es: 'La materia y sus estados', en: 'Matter and its states', ca: 'La matèria i els seus estats', va: 'La matèria i els seus estats', pt: 'A matéria e seus estados', eu: 'Materia eta haren egoerak', gl: 'A materia e os seus estados' },
-    sims: ['sim-densidad', 'sim-practica-densidad', 'sim-cambios-estado', 'sim-gases', 'sim-practica-boyle', 'sim-practica-gay-lussac', 'sim-practica-mezclas', 'sim-practica-disolucion', 'sim-mol'],
+    sims: ['sim-densidad', 'sim-practica-densidad', 'sim-cambios-estado', 'sim-gases', 'sim-practica-boyle', 'sim-practica-gay-lussac', 'sim-practica-mezclas', 'sim-practica-disolucion', 'sim-practica-dilucion', 'sim-mol'],
   },
   {
     id: 'atomo',
