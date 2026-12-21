@@ -48,10 +48,11 @@ export function collectionNav(lang, { courseId = null, topicId = null } = {}) {
 // Recursos de la página en un bloque por familia, cada uno con su ambientación, y
 // botones para saltar de uno a otro cuando hay más de una familia.
 // «Y un entrenador de formulación…» bajo la entrada de un tema o de un curso.
-function trainersLine(n) {
-  const one = n === 1;
+function trainersLine(list) {
+  const n = list.length, one = n === 1;
+  const tabla = list.some((t) => t.id === 'ent-tabla'), form = list.filter((t) => t.id !== 'ent-tabla').length;
   return L(
-    `Y ${one ? 'un entrenador' : `${n} entrenadores`} de formulación para practicar la nomenclatura química hasta dominarla.`,
+    tabla ? `Y ${form ? `${n} entrenadores: uno para aprender la tabla periódica y ${form === 1 ? 'otro' : `${form} más`} para practicar la formulación química` : 'un entrenador para aprender la tabla periódica'} hasta dominarla.` : `Y ${one ? 'un entrenador' : `${n} entrenadores`} de formulación para practicar la nomenclatura química hasta dominarla.`,
     `And ${one ? 'a formulation trainer' : `${n} formulation trainers`} to practise chemical nomenclature until you master it.`,
     `I ${one ? 'un entrenador' : `${n} entrenadors`} de formulació per practicar la nomenclatura química fins a dominar-la.`,
     `Eta ${one ? 'formulazio-entrenatzaile bat' : `${n} formulazio-entrenatzaile`}, nomenklatura kimikoa menderatu arte praktikatzeko.`,
@@ -124,7 +125,7 @@ export function renderCollection(root, { courseId = null, topicId = null }) {
           <h1 class="mt-3 text-3xl font-extrabold leading-[1.1] text-balance text-[#0f172a] sm:text-4xl md:text-5xl lg:text-wrap">${info.h1}</h1>
           ${info.text ? `<p class="mt-5 text-lg leading-relaxed text-[#334155] lg:text-xl">${info.text}</p>` : ''}
           <p class="${info.text ? 'mt-3 leading-relaxed text-[#475569] lg:text-lg' : 'mt-5 text-lg leading-relaxed text-[#334155] lg:text-xl'}">${info.intro}</p>
-          ${groups.for.length ? `<p class="mt-3 leading-relaxed text-[#475569] lg:text-lg">${trainersLine(groups.for.length)}</p>` : ''}
+          ${groups.for.length ? `<p class="mt-3 leading-relaxed text-[#475569] lg:text-lg">${trainersLine(groups.for)}</p>` : ''}
           ${info.note ? `<p class="mt-3 text-sm text-[#64748b]">${info.note}</p>` : ''}
         </div>
       </section>

@@ -101,7 +101,7 @@ const FAMILY_DESCRIPTION = {
     pt: 'Práticas de laboratório virtual de Física e Química para os Ensinos Fundamental e Médio: medições com seu instrumento e incerteza, roteiro do aluno e guia do professor.',
   },
   formulacion: {
-    es: 'Entrenadores gratuitos para practicar formulación y nomenclatura química inorgánica y orgánica: corrigen al momento y explican el fallo. Sin registro.',
+    es: 'Entrenadores para aprender la tabla periódica y practicar formulación química inorgánica y orgánica: corrigen al momento y explican el fallo. Sin registro.',
     en: 'Free trainers to practise inorganic and organic chemical nomenclature: they mark your answer straight away and explain the mistake. No sign-up.',
     ca: 'Entrenadors gratuïts per practicar formulació i nomenclatura química inorgànica i orgànica: corregeixen al moment i expliquen l’error. Sense registre.',
     va: 'Entrenadors gratuïts per a practicar formulació i nomenclatura química inorgànica i orgànica: corregixen al moment i expliquen l’error. Sense registre.',
@@ -306,7 +306,7 @@ const PAGES = {
     pt: `Práticas de laboratório virtual de Física e Química · ${SITE}`,
   },
   formulacion: {
-    es: `Formulación química: entrenadores de inorgánica y orgánica · ${SITE}`,
+    es: `Entrenadores de la tabla periódica y de formulación química · ${SITE}`,
     en: `Chemical nomenclature: inorganic and organic trainers · ${SITE}`,
     ca: `Formulació química: entrenadors d’inorgànica i orgànica · ${SITE}`,
     va: `Formulació química: entrenadors d’inorgànica i orgànica · ${SITE}`,
@@ -356,7 +356,7 @@ export function updateHead({ trainer, sim, guideSim, guionSim, courseId = null, 
     const image = { url: absoluteUrl(`/miniaturas/${trainer.id}.webp`), alt: `${trainer.title} · ${SITE}` };
     return set(
       lang,
-      `${trainer.title} · ${TRAINER_KIND[lang]} · ${SITE}`,
+      `${trainer.title} · ${trainer.kind || TRAINER_KIND[lang]} · ${SITE}`,
       shortDescription(trainer.description),
       url,
       withBreadcrumb({

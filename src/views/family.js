@@ -179,7 +179,7 @@ function formulationPage(lang) {
         <p class="font-fredoka mt-4 text-[1.05rem] font-medium tracking-wide text-[#ffc23d]">${FAMILIES.for.name()}</p>
         <h1 id="for-titulo" class="font-fredoka mt-1 text-[2.6rem] font-semibold leading-[1.05] tracking-normal text-balance md:text-[3.5rem]">${L('Practica todo lo que quieras', 'Practise as much as you like', 'Practica tant com vulguis', 'Praktikatu nahi beste', 'Practica todo o que queiras', 'Practica tant com vulgues', 'Pratique quanto quiser')}</h1>
         <p class="mt-4 max-w-3xl text-lg leading-relaxed text-[#dbeafe] lg:text-xl">${L(
-          'Dos entrenadores para practicar formulación y nomenclatura química, uno de inorgánica y otro de orgánica. Corrigen al momento, explican por qué la fórmula es así y no piden cuenta ni registro. En el móvil, en el ordenador o en el proyector de clase.',
+          'Tres entrenadores: uno para aprender la tabla periódica y dos para practicar formulación y nomenclatura química, de inorgánica y de orgánica. Corrigen al momento, explican el porqué y no piden cuenta ni registro. En el móvil, en el ordenador o en el proyector de clase.',
           'Two trainers to practise chemical nomenclature, one for inorganic and one for organic chemistry. They mark answers straight away, explain why the formula is what it is and need no account or sign-up. On a phone, a computer or the classroom projector.',
           'Dos entrenadors per practicar formulació i nomenclatura química, un d’inorgànica i un altre d’orgànica. Corregeixen al moment, expliquen per què la fórmula és així i no demanen compte ni registre. Al mòbil, a l’ordinador o al projector de classe.',
           'Bi entrenatzaile formulazio eta nomenklatura kimikoa praktikatzeko, bata ez-organikorako eta bestea organikorako. Berehala zuzentzen dute, formula zergatik den horrela azaltzen dute eta ez dute konturik ez erregistrorik eskatzen. Mugikorrean, ordenagailuan edo ikasgelako proiektorean.',
@@ -187,7 +187,7 @@ function formulationPage(lang) {
           'Dos entrenadors per a practicar formulació i nomenclatura química, un d’inorgànica i un altre d’orgànica. Corregixen al moment, expliquen per què la fórmula és així i no demanen compte ni registre. En el mòbil, en l’ordinador o en el projector de classe.',
           'Dois treinadores para praticar nomenclatura química, um de inorgânica e outro de orgânica. Corrigem na hora, explicam por que a fórmula é assim e não pedem conta nem cadastro. No celular, no computador ou no projetor da sala.',
         )}</p>
-        <div class="mt-8 grid gap-6 md:grid-cols-2 md:gap-8">${trainers.map((t) => trainerFicha(t, lang)).join('')}</div>
+        <div class="mt-8 grid gap-6 md:grid-cols-2 md:gap-8${trainers.length > 2 ? ' lg:grid-cols-3' : ''}">${trainers.map((t) => trainerFicha(t, lang)).join('')}</div>
       </div>
     </section>
     <section class="border-b border-[#e2e8f0] bg-white" aria-labelledby="for-modelo">
