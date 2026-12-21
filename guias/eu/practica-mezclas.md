@@ -2,7 +2,7 @@
 
 ## Laburpena
 
-Laborategiko praktika simulatua. Bertan, ikasleek **harea, gatza eta burdin limadurak** dituen nahaste zenbakidun bat jasotzen dute, eta bereizi eta masak bat etorrarazi behar dituzte: imana poltsa baten barruan, gatza behar adina uretan disolbatu, iragazi, iragazkina laser batekin egiaztatu (Tyndall efektua), kapsula batean lurrundu eta harea lehortu. Material guztia hartu eta arrastatu egiten da, laborategian bezala. Akatsak ez dira eragozten: arrastoa uzten dute (disolbatu gabeko kristalak, iragazki uherra, jauzi egiten duen gatza, gehiegi pisatzen duen harea hezea), eta azken txostenak azaltzen ditu. Erabilera nagusia DBHko 2. eta 3. mailetan du.
+Laborategiko praktika simulatua. Bertan, ikasleek **harea, gatza eta burdin limadurak** dituen nahaste zenbakidun bat jasotzen dute, eta bereizi eta masak bat etorrarazi behar dituzte: imana poltsa baten barruan, gatza behar adina uretan disolbatu, iragazi, iragazkina laser batekin egiaztatu (Tyndall efektua), kapsula batean lurrundu eta harea lehortu. Material guztia hartu eta arrastatu egiten da, laborategian bezala. Akatsak ez dira eragozten: arrastoa uzten dute (disolbatu gabeko kristalak, iragazkin uherra, jauzi egiten duen gatza, gehiegi pisatzen duen harea hezea), eta azken txostenak azaltzen ditu. Erabilera nagusia DBHko 2. eta 3. mailetan du.
 
 | Datua | Xehetasuna |
 | --- | --- |
