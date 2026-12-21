@@ -106,7 +106,7 @@ Prem **«Veure per què és α»** i mira els dos triangles.
 
 Prova ara la **superfície misteriosa** i calcula’n el μe: [enllaç](https://simulaciencia.es/va/simulacions/plano-inclinado/?modo=desliza&sup=misteriosa&a=5).
 
-**Explica.** Per què l’angle límit complix tg α = μe? Per què no importa la massa?
+**Explica.** Per què l’angle límit complix tan α = μe? Per què no importa la massa?
 
 | La meua explicació |
 | --- |

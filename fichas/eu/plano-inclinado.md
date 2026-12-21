@@ -106,7 +106,7 @@ Sakatu **«Ikusi zergatik den α»** eta begiratu bi triangeluei.
 
 Probatu orain **gainazal misteriotsua** eta kalkulatu haren μe: [esteka](https://simulaciencia.es/eu/simulazioak/plano-inclinado/?modo=desliza&sup=misteriosa&a=5).
 
-**Azaldu.** Zergatik betetzen du muga-angeluak tg α = μe? Zergatik ez du axola masak?
+**Azaldu.** Zergatik betetzen du muga-angeluak tan α = μe? Zergatik ez du axola masak?
 
 | Nire azalpena |
 | --- |
