@@ -48,7 +48,7 @@ function tocMarkup(toc, student = null) {
 function headerLinks(sim, lang, doc) {
   const practical = isPractical(sim);
   const open = `<a href="${simPath(sim.id, lang)}" data-route class="${BTN_HEADER} bg-[#0369a1] text-white hover:bg-[#075985]">
-          <i data-lucide="play" class="h-4 w-4"></i>
+          <i data-lucide="play" class="h-4 w-4 max-[340px]:hidden"></i>
           ${
             practical
               ? `<span class="hidden sm:inline">${L('Abrir la práctica', 'Open the practical', 'Obre la pràctica', 'Ireki praktika', 'Abrir a práctica', 'Obre la pràctica', 'Abrir a prática')}</span><span class="sm:hidden">${L('Práctica', 'Practical', 'Pràctica', 'Praktika', 'Práctica', 'Pràctica', 'Prática')}</span>`

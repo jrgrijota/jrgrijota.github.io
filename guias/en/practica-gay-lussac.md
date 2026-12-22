@@ -2,13 +2,13 @@
 
 ## Quick reference
 
-A simulated lab practical in which students trap air in a flask with a stopcock, cool it in ice water and heat it with a hot plate to about 80 °C. They read the temperature on a thermometer and the pressure on a digital pressure gauge, check that, at constant volume, P / T does not change if the temperature is in kelvin and, by extending the line of P against t to P = 0, reach absolute zero. It is not an explanation projected for the class but a practical that each student or pair carries out: the temperature never appears in writing and has to be read off the thermometer, and procedural mistakes have the same consequences as in the lab. Its main use is in ESO 3 (Year 10 in the UK, 9th grade in the US), with applications in ESO 4.
+A simulated lab practical in which students trap air in a flask with a stopcock, cool it in ice water and heat it with a hot plate to about 80 °C. They read the temperature on a thermometer and the pressure on a digital pressure gauge, check that, at constant volume, P / T does not change if the temperature is in kelvin and, by extending the line of P against t to P = 0, reach absolute zero. It is not an explanation projected for the class but a practical that each student or pair carries out: the temperature never appears in writing and has to be read off the thermometer, and procedural mistakes have the same consequences as in the lab. Its main use is at ages 14–15 (Year 10 in the UK, 9th grade in the US), with applications at ages 15–16.
 
 | Item | Details |
 | --- | --- |
 | Link | [simulaciencia.es/en/simulations/practica-gay-lussac](https://simulaciencia.es/en/simulations/practica-gay-lussac/) |
 | Student lab sheet | [simulaciencia.es/en/lab-sheets/practica-gay-lussac](https://simulaciencia.es/en/lab-sheets/practica-gay-lussac/), in Word and LibreOffice to adapt it, and in PDF |
-| Year groups | ESO 3 (main use), ESO 4 |
+| Year groups | Ages 14–15 (main use), 15–16 |
 | Subject | Physics and Chemistry |
 | Suggested time | One 50-minute lesson: 20 minutes at the guided level and 20 at the open level with the lab sheet |
 | Grouping | Individually or in pairs, with a computer, tablet or phone per group |
@@ -90,11 +90,11 @@ With good readings, P / T is constant to within 1 % and the line of P against t 
 
 ## Use in each year group
 
-In ESO 3 the practical is used to discover Gay-Lussac’s law and the need for the Kelvin scale from students’ own measurements; in ESO 4, to work on extrapolation, error and the combined gas law. The curriculum content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 14–15 the practical is used to discover Gay-Lussac’s law and the need for the Kelvin scale from students’ own measurements; at ages 15–16, to work on extrapolation, error and the combined gas law. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 3: discovering Gay-Lussac’s law and absolute zero
+### Ages 14–15: discovering Gay-Lussac’s law and absolute zero
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block A: “Use of a range of scientific learning environments and resources, such as the laboratory or virtual environments” and “Recording data and results using tables, graphs and mathematical expressions”. Block B: “Deeper study of the kinetic-molecular model of matter […]. Gas laws. Kinetic-molecular model of matter” and “Carrying out guided experiments related to material systems”.
 
@@ -107,9 +107,9 @@ In ESO 3 the practical is used to discover Gay-Lussac’s law and the need for t
 3. **Open level with the lab sheet (15 min).** Hand out different set-ups with the `montaje=N` parameter. Each pair chooses its temperatures and draws the P–t graph on graph paper, with the temperature axis starting at −300 °C.
 4. **Whole-class discussion (10 min).** Each pair says where its line crosses the axis. With different set-ups the pressures do not match, but all the crossing points fall near −273 °C. That is where the Kelvin scale comes from: start counting from that point.
 
-### ESO 4: extrapolation, error and the combined gas law
+### Ages 15–16: extrapolation, error and the combined gas law
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block A: “Measurement and its error”, “Analysis of experimental data” and “Appropriate use of laboratory equipment and measuring instruments”. Block B: “Gases. Combined gas law”.
 

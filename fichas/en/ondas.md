@@ -223,7 +223,7 @@ Go back to the “Before you start” table. Would you change any of your answer
 
 ## Going further (Year 13)
 
-Press “Sixth form (Bachillerato)” (the link already selects it). [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ondas/?modo=transversal&onda=continua&amplitud=0.2&f=1&v=1.5&bach=si)
+Press “Ages 16–18” (the link already selects it). [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ondas/?modo=transversal&onda=continua&amplitud=0.2&f=1&v=1.5&bach=si)
 
 1. With A = 0.20 m, f = 1.00 Hz and v = 1.50 m/s, calculate ω, k and λ and write the equation y(x, t). Compare it with the one under “Equation (SI)”.
 2. Calculate the maximum vibration speed, A · ω, and compare it with “max. A · ω” on the “Displacement – time” graph. Is it the same as the wave speed? Raise the amplitude to 0.30 m: which of the two changes?

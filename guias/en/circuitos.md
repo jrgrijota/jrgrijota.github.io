@@ -2,16 +2,16 @@
 
 ## Quick reference
 
-The electric circuits simulation is a scene with a wooden board: a power supply, bulbs (or resistors), ammeters, a voltmeter and a knife switch, joined by wires in which the electrons can be seen moving. It shows the voltage, current and power of each component and, beside the board, the wire “from the inside”, a graph or a table, stamps and challenges. It has three modes: Ohm's law with one component and measuring instruments, components in series and components in parallel. Its main use is in ESO 2 and ESO 3 (Years 9 and 10 in the UK, 8th and 9th grade in the US), with occasional use in ESO 4.
+The electric circuits simulation is a scene with a wooden board: a power supply, bulbs (or resistors), ammeters, a voltmeter and a knife switch, joined by wires in which the electrons can be seen moving. It shows the voltage, current and power of each component and, beside the board, the wire “from the inside”, a graph or a table, stamps and challenges. It has three modes: Ohm's law with one component and measuring instruments, components in series and components in parallel. Its main use is at ages 13–14 and 14–15 (Years 9 and 10 in the UK, 8th and 9th grade in the US), with occasional use at ages 15–16.
 
 | Item | Details |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-circuitos](https://jrgrijota.github.io/simulacion-circuitos/) |
-| Year groups | ESO 2 and ESO 3 (main use); occasional use in ESO 4 |
+| Year groups | Ages 13–14 and 14–15 (main use); occasional use at ages 15–16 |
 | Subject | Physics and Chemistry |
 | Suggested time | 15–20 minutes of explanation with the simulation projected |
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install. On narrow screens the scene becomes a single column (board, controls, panel, inside of the wire and graph, from top to bottom); a large screen is better for explaining |
-| Prior knowledge | Matter is made of atoms with electrons. For ESO 3, rearranging a formula with three quantities and reading a graph |
+| Prior knowledge | Matter is made of atoms with electrons. For ages 14–15, rearranging a formula with three quantities and reading a graph |
 | Accessibility | Four themes under the “Settings” gear (SimulaCiencia, Dark, Light and High contrast), full screen, an “Electrons” switch to hide the animation, keyboard (space bar, Enter, 1, 2, 3, R and Esc) and messages read aloud by screen readers. The bulbs and the switch on the board can also be operated from the keyboard |
 
 ## How the simulation works
@@ -54,11 +54,11 @@ With 6.0 V and “Bulbs”. The scene shows the equivalent R with one decimal pl
 
 ## Use in each year group
 
-In ESO 2 the simulation is used to present the electric circuit, its elements and the fundamental electrical quantities with their units and measuring instruments. In ESO 3 it works on Ohm's law, basic circuits and combining resistors in series and in parallel. In ESO 4 its use is occasional, for power and energy consumed. The curriculum content and assessment criteria quoted are from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 13–14 the simulation is used to present the electric circuit, its elements and the fundamental electrical quantities with their units and measuring instruments. At ages 14–15 it works on Ohm's law, basic circuits and combining resistors in series and in parallel. At ages 15–16 its use is occasional, for power and energy consumed. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 2: the circuit and electrical quantities
+### Ages 13–14: the circuit and electrical quantities
 
-*Ages 13–14 · Year 9 in the UK · 8th grade in the US*
+*Year 9 in the UK · 8th grade in the US · 2.º ESO in Spain*
 
 **Curriculum content.** Block E: “Considering the electrical nature of matter and how electrical energy is obtained from different energy sources. Fundamental electrical quantities. Units of measurement. Direct current”. Block A: “the laboratory and virtual environments”, “Measuring instruments” and “units of the International System and their symbols. Measuring quantities”.
 
@@ -75,9 +75,9 @@ In ESO 2 the simulation is used to present the electric circuit, its elements an
 5. Explain direct current: the electrons always move in the same direction, from − to +. By convention, the direction of the current is the opposite, from + to −, as the orange arrows show. Look at the model of the inside of the wire: the free electrons really do move at about 0.02 mm/s, very slowly, and yet the bulb lights instantly because they all start at once.
 6. Switch to “Series” and then to “Parallel” and remove bulb R₂ in each (R₂ button under “Connected” or by tapping the bulb). In series “ALL SWITCH OFF!” appears and they all go out; in parallel, “THE OTHERS CARRY ON!”. Ask how the lights at home are connected.
 
-### ESO 3: Ohm's law and combining resistors
+### Ages 14–15: Ohm's law and combining resistors
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block E: “The electrical nature of matter: charging objects and electric circuits”, “Electricity as the movement of electric charges. Ohm's law. Basic electric circuits. Combining resistors. Applications of electricity in everyday life”. Block A: “Recording data and results using tables, graphs and mathematical expressions” and “Applying the scientific method to simple experiments”.
 
@@ -95,9 +95,9 @@ In ESO 2 the simulation is used to present the electric circuit, its elements an
 6. “Parallel” mode with the same values. They all have 6.0 V and the currents, 0.600, 0.300 and 0.200 A, add up to 1.100 A. 1 / equivalent R = 1/10 + 1/20 + 1/30, so equivalent R = 5.45 Ω (the scene shows 5.5 Ω), less than the smallest one. Remove R₂: the other branches do not change and the total current drops to 0.800 A (equivalent R = 7.5 Ω).
 7. Optional, with “★ Challenges”: “An equivalent R of 10 Ω” in “Parallel” with two components (two of 20 Ω, or one of 15 Ω and one of 30 Ω) and “Exactly 0.5 A” in “Ohm's law”.
 
-### ESO 4: occasional use
+### Ages 15–16: occasional use
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 Block E includes “Work and mechanical energy. Power” and “Energy in our world: estimating the energy consumed in everyday life by searching for reliable information, experimenting and scientific reasoning”. The simulation gives the power of each component (P = V · I) and can be used to estimate the energy consumed with E = P · t. For example, the bulb in “Ohm's law” mode with 6 V and 20 Ω uses 1.80 W; in one hour that is 1.80 W · 3600 s = 6480 J. With three identical 20 Ω bulbs at 6 V, in parallel each one uses 1.80 W and in series only 0.20 W: nine times less, which is why they glow much more dimly in series. It does not deal with energy in kWh or the cost on the bill.
 
@@ -136,9 +136,9 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/circuitos/) foll
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 2 (Year 9) | Before you start, activities 1, 2 (without the last column) and 6, Review your ideas and Self-assessment | One 50–55 minute lesson |
-| ESO 3 (Year 10) | The whole worksheet except Going further | Two lessons, or one if the problems are set as homework |
-| ESO 4 (Year 11) | Activities 4 to 6 and Going further, as revision with power and energy | One lesson |
+| Ages 13–14 (Year 9) | Before you start, activities 1, 2 (without the last column) and 6, Review your ideas and Self-assessment | One 50–55 minute lesson |
+| Ages 14–15 (Year 10) | The whole worksheet except Going further | Two lessons, or one if the problems are set as homework |
+| Ages 15–16 (Year 11) | Activities 4 to 6 and Going further, as revision with power and energy | One lesson |
 
 The “Before you start” table collects six prior ideas about electric current. It is best not to correct it at the beginning: students come back to it in “Review your ideas”. The values in the simulation are exact, so the answers are too; the scene rounds the equivalent R to one decimal place.
 

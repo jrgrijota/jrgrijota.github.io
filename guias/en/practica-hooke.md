@@ -2,13 +2,13 @@
 
 ## Quick facts
 
-A simulated lab practical in which students hang weights from a spring, read its extension on a millimetre ruler, plot force against extension and find the spring constant k of their own spring. At the end they use the calibrated spring as a force meter to find the mass of a mystery object. It is not a projected explanation but a practical that each student or pair carries out: the simulation never gives the length or the constant, and procedural mistakes have the same consequences as in a real lab. Its main use is ESO 3, with applications in ESO 2 and 4 and in Bachillerato 1.
+A simulated lab practical in which students hang weights from a spring, read its extension on a millimetre ruler, plot force against extension and find the spring constant k of their own spring. At the end they use the calibrated spring as a force meter to find the mass of a mystery object. It is not a projected explanation but a practical that each student or pair carries out: the simulation never gives the length or the constant, and procedural mistakes have the same consequences as in a real lab. Its main use is at ages 14–15, with applications at ages 13–14, 15–16 and 16–17.
 
 | Item | Detail |
 | --- | --- |
 | Link | [simulaciencia.es/en/simulations/practica-hooke](https://simulaciencia.es/en/simulations/practica-hooke/) |
 | Student lab sheet | [simulaciencia.es/en/lab-sheets/practica-hooke](https://simulaciencia.es/en/lab-sheets/practica-hooke/), in Word and LibreOffice to adapt it, and in PDF |
-| Year groups | ESO 3 (main use), ESO 2 and 4; Bachillerato 1 with uncertainty and least-squares fitting |
+| Year groups | Ages 14–15 (main use), 13–14 and 15–16; ages 16–17 with uncertainty and least-squares fitting |
 | Subject | Physics and Chemistry |
 | Suggested length | One 50-minute lesson: 20 minutes with the guided level and 25 with the open level and the lab sheet |
 | Grouping | Individually or in pairs, with one computer, tablet or phone per group |
@@ -50,7 +50,7 @@ The notebook table has seven rows: no load, 20, 40, 60, 80 and 100 g, and no loa
 ### What to know about the measurement
 
 - **The length is never written anywhere.** The position of the pointer has to be read on the ruler, with the eye at its level. The pointer is 3 mm in front of the ruler, so with the eye higher or lower a different mark is read (parallax). The magnifier shows it and the notebook warns about it.
-- **Half a millimetre can be read.** Readings end in .0 or .5. In ESO, Δl is taken as ± 1 mm (two readings of ± 0.5) and in Bachillerato as ± 0.7 mm (the two uncertainties combined in quadrature).
+- **Half a millimetre can be read.** Readings end in .0 or .5. At ages 12–16, Δl is taken as ± 1 mm (two readings of ± 0.5) and at ages 16–18 as ± 0.7 mm (the two uncertainties combined in quadrature).
 - **The hanger counts.** It weighs 10 g, so with it and one disc the load is 20 g. Forgetting it shifts all the points and the line no longer passes through the origin.
 - **Letting go suddenly has consequences.** If the load is released before the spring holds it, it falls, drops up to twice as far as it should and oscillates. With a heavy load it passes the elastic limit: the spring stays deformed, no longer returns to l₀ and a new one has to be requested. This does not come from a button but from the gesture.
 - **The guided level uses practice springs A, B and C,** different from the 30 numbered ones, which only appear in the open level. So practising in the guided level does not reveal the constant of any spring you are going to mark.
@@ -123,11 +123,11 @@ The guided-level practice springs are A (k = 24.0 N/m, l₀ = 46.0 mm, object of
 
 ## Use in each year group
 
-In ESO 2 the practical links force and deformation; in ESO 3, it states and applies Hooke's law with a graph; in Bachillerato 1, it deals with uncertainty and fitting. The curriculum content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 13–14 the practical links force and deformation; at ages 14–15, it states and applies Hooke's law with a graph; at ages 16–17, it deals with uncertainty and fitting. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 2: forces and deformations
+### Ages 13–14: forces and deformations
 
-*Ages 13–14 · Year 9 in the UK · 8th grade in the US*
+*Year 9 in the UK · 8th grade in the US · 2.º ESO in Spain*
 
 **Content.** Block D, «Interaction»: «Concept of force. Measuring forces. Forces and deformations».
 
@@ -135,9 +135,9 @@ In ESO 2 the practical links force and deformation; in ESO 3, it states and appl
 
 **Suggestion.** Only the guided level with spring A, without going into the slope: it is enough to complete the table and see on the graph that the points line up with the origin. The mystery-object challenge closes the idea that a spring can be used to measure forces.
 
-### ESO 3: Hooke's law
+### Ages 14–15: Hooke's law
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Content.** Block D, «Interaction»: «Forces as agents of change […] producing deformations» and «Hooke's law». Block A: «Recording data and results using tables, graphs and mathematical expressions».
 
@@ -150,13 +150,13 @@ In ESO 2 the practical links force and deformation; in ESO 3, it states and appl
 3. **Open level with the lab sheet (20 min).** Give each student a different spring with `muelle=N`. They make the table, the graph on graph paper, k and the mystery-object challenge.
 4. **Plenary (5 min).** Which spring is stiffer? Which has the larger k? In the open level a spring from the rack can be hung with the same load to check.
 
-### ESO 4: revision before Newton's laws
+### Ages 15–16: revision before Newton's laws
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 As a short activity (20 minutes) in the open level: calibrate the spring and use it as a force meter with the mystery object. It revises that weight is a force and that the spring balances it, before studying Newton's laws.
 
-### Bachillerato 1: uncertainty and least squares
+### Ages 16–17: uncertainty and least squares
 
 **Content.** Block E, «Statics and dynamics»: «Elastic force. Hooke's law» and «Experimental determination of forces in relation to their effects».
 

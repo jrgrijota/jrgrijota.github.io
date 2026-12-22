@@ -2,16 +2,16 @@
 
 ## Quick reference
 
-The Motion graphs simulation puts a car or a person on a straight street, with a tape measure on the pavement that works as the x axis, and draws at the same time their position–time (x‑t), velocity–time (v‑t) and acceleration–time (a‑t) graphs, always in view. It is for learning to read and build graphs of uniform motion (constant velocity) and uniformly accelerated motion (constant acceleration): what the slope means, what the area means and what the sign tells you. It has three modes: “Explore”, with everyday examples; “Copy the graph”, with 10 graphs to recreate by building the motion in stages; and “Move it yourself”, to move the object by hand and see the graph of your own motion. Its main use is in ESO 2 (uniform motion) and ESO 4 (uniform and uniformly accelerated motion); in ESO 3 it covers position, path, distance travelled, velocity and acceleration.
+The Motion graphs simulation puts a car or a person on a straight street, with a tape measure on the pavement that works as the x axis, and draws at the same time their position–time (x‑t), velocity–time (v‑t) and acceleration–time (a‑t) graphs, always in view. It is for learning to read and build graphs of uniform motion (constant velocity) and uniformly accelerated motion (constant acceleration): what the slope means, what the area means and what the sign tells you. It has three modes: “Explore”, with everyday examples; “Copy the graph”, with 10 graphs to recreate by building the motion in stages; and “Move it yourself”, to move the object by hand and see the graph of your own motion. Its main use is at ages 13–14 (uniform motion) and 15–16 (uniform and uniformly accelerated motion); at ages 14–15 it covers position, path, distance travelled, velocity and acceleration.
 
 | Item | Details |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-cinematica](https://jrgrijota.github.io/simulacion-cinematica/?lang=en) |
-| Year groups | ESO 2, 3 and 4 (Years 9 to 11 in the UK) |
+| Year groups | Ages 13–14, 14–15 and 15–16 (Years 9 to 11 in the UK) |
 | Subject | Physics and Chemistry |
 | Suggested time | 15–20 minutes of explanation with the simulation projected; “Copy the graph”, a whole lesson |
 | Equipment | Projector or interactive whiteboard; it runs in the browser, also on phones and tablets, with nothing to install. A big screen is better for explaining: the street and the three graphs are in view at once. On narrow screens everything moves into one column (scene, controls, status panel and graphs). “Move it yourself” works best with a finger on a tablet or on the interactive whiteboard |
-| Prior knowledge | Reading a point on Cartesian axes. For ESO 4, velocity as displacement divided by time |
+| Prior knowledge | Reading a point on Cartesian axes. For ages 15–16, velocity as displacement divided by time |
 | Accessibility | Four visual themes (SimulaCiencia, Dark, Light and High contrast) under the “Settings” button (the gear) and full screen. “Pace” ¼, ½, 1 and 2, and ⏮ and ⏭ buttons to go step by step, 0.1 s at a time. Keyboard control: space bar to start or pause, “,” and “.” for step by step, R to reset, Esc to close an enlarged graph or a panel and ← → to move the object in “Move it yourself”. Important changes (it stops, it turns back, the result of a challenge) are read aloud by screen readers |
 
 ## How the simulation works
@@ -55,11 +55,11 @@ To go slowly, “Pace” ¼ or ½ is a slow-motion mode; with the animation paus
 
 ## Use in each year group
 
-In ESO 2 the simulation works on x‑t and v‑t graphs of constant-velocity motion, including being at rest and coming back. In ESO 3 it works on position, path, distance travelled, displacement, average and instantaneous velocity and acceleration. In ESO 4 it works on the quantities, equations and graphs of constant-velocity and constant-acceleration motion. The curriculum content and assessment criteria quoted are from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 13–14 the simulation works on x‑t and v‑t graphs of constant-velocity motion, including being at rest and coming back. At ages 14–15 it works on position, path, distance travelled, displacement, average and instantaneous velocity and acceleration. At ages 15–16 it works on the quantities, equations and graphs of constant-velocity and constant-acceleration motion. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 2: constant-velocity graphs
+### Ages 13–14: constant-velocity graphs
 
-*Ages 13–14 · Year 9 in the UK · 8th grade in the US*
+*Year 9 in the UK · 8th grade in the US · 2.º ESO in Spain*
 
 **Curriculum content.** Block D: “Predicting simple motions from the concepts of kinematics, formulating testable hypotheses about future values of these quantities through the interpretation of graphs or experimental work. Introduction to kinematics. Motion. Frames of reference. Distance–time and velocity–time graphs for uniform straight-line motion”.
 
@@ -76,9 +76,9 @@ In ESO 2 the simulation works on x‑t and v‑t graphs of constant-velocity mot
 5. “Copy the graph” mode, challenge 3 “Stop at the newsstand”. Read the graph stage by stage: from 0 to 30 m in 6 s (5 m/s), 6 s at rest, from 30 to 50 m in 8 s (2.5 m/s). Build the stages and press “▶ Check”. If the resting stage is left out, the message points it out (“Around t = 6.5 s, the challenge object is at rest and yours is moving”); if seconds are missing at the end, it asks: “Did you count the stages where it is at rest?”.
 6. Challenge 2 “There and back” or challenge 4 “Heading home” as an exercise for students: negative velocities and crossing the origin.
 
-### ESO 3: position, displacement and velocity
+### Ages 14–15: position, displacement and velocity
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block D: “Predicting simple motions from the concepts of kinematics, formulating testable hypotheses about future values of these quantities and validating them through numerical calculation, the interpretation of graphs or experimental work. Scalar and vector quantities. Position, path and distance travelled. Average velocity, instantaneous velocity and acceleration”.
 
@@ -94,9 +94,9 @@ In ESO 2 the simulation works on x‑t and v‑t graphs of constant-velocity mot
 4. Acceleration: “Uniformly accelerated motion”, example “Car pulling away slowly” (it starts from rest at x = −20 m with a = 0.5 m/s²). The v‑t graph rises 0.5 m/s each second and the ▼ marks get further and further apart. Use “Equations and table” to check: v = 0, 1, 2 and 3 m/s at t = 0, 2, 4 and 6 s.
 5. Velocity in km/h: with “Car on a street (8.5 m/s ≈ 30 km/h)” do the unit conversion (8.5 · 3.6 = 30.6 km/h; the panel gives 31 km/h) and check it with the speedometer. The car reaches the end of the tape at t = 14.1 s: “END OF THE TAPE”.
 
-### ESO 4: constant velocity and constant acceleration
+### Ages 15–16: constant velocity and constant acceleration
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block D: “Predicting and testing, using experimentation and mathematical reasoning, the main quantities, equations and graphs that describe the motion of a body, relating it to everyday situations and to the improvement of quality of life. Uniform straight-line motion. Uniformly accelerated straight-line motion”.
 
@@ -148,9 +148,9 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/cinematica/) fol
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 2 (Year 9) | Activities 1 to 4, challenges 1 to 5 and problems 1 and 2 of Apply what you have learnt | One 50–55 minute lesson |
-| ESO 3 (Year 10) | Activities 1 to 5 and problems 1 to 3 | One lesson, or two if the challenges are done |
-| ESO 4 (Year 11) | The whole worksheet, with challenges 6 to 10, the ★ challenges and Going further | Two lessons |
+| Ages 13–14 (Year 9) | Activities 1 to 4, challenges 1 to 5 and problems 1 and 2 of Apply what you have learnt | One 50–55 minute lesson |
+| Ages 14–15 (Year 10) | Activities 1 to 5 and problems 1 to 3 | One lesson, or two if the challenges are done |
+| Ages 15–16 (Year 11) | The whole worksheet, with challenges 6 to 10, the ★ challenges and Going further | Two lessons |
 
 The “Before you start” table collects five prior ideas about motion graphs. It is best not to correct it at the beginning: students come back to it in “Review your ideas”. The challenges of “Copy the graph” save in the browser which ones have been completed (they appear with ✓ in the challenge drop-down) and the “★ Challenges” panel saves those of the scene, so the teacher can check each student's progress on their computer.
 
