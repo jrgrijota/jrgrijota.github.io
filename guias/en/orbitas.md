@@ -2,16 +2,16 @@
 
 ## Quick reference
 
-The simulation brings together four orbital mechanics scenarios: Newton's cannonball, the Solar System, Kepler's laws and binary stars. Its main use is in Bachillerato 2 Physics (Year 13 in the UK, 12th grade in the US), with applications in Bachillerato 1 and in ESO 3 and ESO 4.
+The simulation brings together four orbital mechanics scenarios: Newton's cannonball, the Solar System, Kepler's laws and binary stars. Its main use is in Physics at ages 17–18 (Year 13 in the UK, 12th grade in the US), with applications at ages 16–17, 14–15 and 15–16.
 
 | Item | Details |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-orbitas](https://jrgrijota.github.io/simulacion-orbitas/) |
-| Year groups | Bachillerato 2 Physics (main use), Bachillerato 1, ESO 4, ESO 3 |
-| Subject | Physics and Chemistry; Physics in Bachillerato 2 |
+| Year groups | Physics at ages 17–18 (main use), 16–17, 15–16, 14–15 |
+| Subject | Physics and Chemistry; Physics at ages 17–18 |
 | Suggested time | 15–20 minutes of explanation with the simulation projected |
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install. On narrow screens the canvas moves to the top and the controls below; a large screen is better for explaining |
-| Prior knowledge | Velocity and force; weight as the Earth's attraction. In Bachillerato, vectors and mechanical energy |
+| Prior knowledge | Velocity and force; weight as the Earth's attraction. At ages 16–18, vectors and mechanical energy |
 | Accessibility | Four themes in “Settings” (SimulaCiencia, Dark, Light and High contrast), full screen, keyboard (Space resumes or pauses, “,” and “.” step back and forward, Enter fires, R resets and Esc closes) and messages that screen readers read out |
 
 ## How the simulation works
@@ -73,11 +73,11 @@ In binary stars (separation in AU, masses in M☉):
 
 ## Use in each year group
 
-In ESO 3 the simulation introduces universal gravitation. In ESO 4 it works on weight, circular motion and mechanical energy. In Bachillerato 1 it is used for centripetal force and gravitational potential energy. In Bachillerato 2 Physics it covers the gravitational field and Kepler's laws. The curriculum content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 14–15 the simulation introduces universal gravitation. At ages 15–16 it works on weight, circular motion and mechanical energy. At ages 16–17 it is used for centripetal force and gravitational potential energy. In Physics at ages 17–18 it covers the gravitational field and Kepler's laws. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 3: introduction to gravitation
+### Ages 14–15: introduction to gravitation
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block D: “Introduction to the Law of Universal Gravitation” and “Gravitational, electric and magnetic phenomena: simple experiments that show their relationship with the forces of nature”.
 
@@ -93,9 +93,9 @@ In ESO 3 the simulation introduces universal gravitation. In ESO 4 it works on w
 6. Finish with “Binary stars”: both stars move and the pink force arrows are equal. Gravitational attraction is mutual, not just “the big one pulling the small one”.
 
 
-### ESO 4: weight, circular motion and mechanical energy
+### Ages 15–16: weight, circular motion and mechanical energy
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block D: “Uniform circular motion” and “The law of universal gravitation: attraction between the bodies that make up the universe. The concept of weight”. Block E: “Kinetic energy and potential energy. Mechanical energy. Conservation of mechanical energy”.
 
@@ -110,9 +110,9 @@ In ESO 3 the simulation introduces universal gravitation. In ESO 4 it works on w
 5. Press “Escapes” (10.20 km/s). The energy/kg is positive (+4.5 MJ/kg), the panel changes to “ESCAPES” and the stamp “ESCAPES!” appears. The cannonball never comes back.
 
 
-### Bachillerato 1: centripetal force and gravitational potential energy
+### Ages 16–17: centripetal force and gravitational potential energy
 
-*Ages 16–17 · Year 12 in the UK · 11th grade in the US*
+*Year 12 in the UK · 11th grade in the US · 1.º Bachillerato in Spain*
 
 **Curriculum content.** Block D: “Combining motions: horizontal and oblique projectiles”. Block E: “Centripetal force. Dynamics of circular motion” and “Newton's laws of dynamics”. Block F: “Conservative forces. Potential energy: gravitational and elastic”.
 
@@ -127,9 +127,9 @@ In ESO 3 the simulation introduces universal gravitation. In ESO 4 it works on w
 5. Move the slider to the “escape” mark (9.75 km/s). Show that the escape speed is √2 times the circular speed and that with positive energy/kg (for example, with “Escapes”, 10.20 km/s) the cannonball escapes.
 
 
-### Bachillerato 2 Physics: the gravitational field and Kepler's laws
+### Ages 17–18, Physics: the gravitational field and Kepler's laws
 
-*Ages 17–18 · Year 13 in the UK · 12th grade in the US*
+*Year 13 in the UK · 12th grade in the US · 2.º Bachillerato in Spain*
 
 **Curriculum content.** Block A: “Orbital motion of satellites, planets and galaxies”, “Mechanical energy of an object in a gravitational field: deducing the type of motion it has, calculating the work done or the energy balances for movements between different positions, velocities and types of trajectory”, “Applying conservation of angular momentum to the study of the motion of a body in a gravitational field” and “Kepler's laws”.
 
@@ -179,10 +179,10 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/orbitas/) follow
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 3 (Year 10) | Before you start, activities 1, 2, 4 and 6, problems 1 and 4 of Apply what you have learnt, and Self-assessment | One 50–55 minute lesson |
-| ESO 4 (Year 11) | The whole worksheet except Going further | One lesson, or two if the problems are done in class |
-| Bachillerato 1 (Year 12) | Activities 2 and 3, problem 3 and items 1 and 2 of Going further | One lesson |
-| Bachillerato 2 Physics (Year 13) | Activities 3, 5 and 6 and all of Going further | One lesson |
+| Ages 14–15 (Year 10) | Before you start, activities 1, 2, 4 and 6, problems 1 and 4 of Apply what you have learnt, and Self-assessment | One 50–55 minute lesson |
+| Ages 15–16 (Year 11) | The whole worksheet except Going further | One lesson, or two if the problems are done in class |
+| Ages 16–17 (Year 12) | Activities 2 and 3, problem 3 and items 1 and 2 of Going further | One lesson |
+| Ages 17–18, Physics (Year 13) | Activities 3, 5 and 6 and all of Going further | One lesson |
 
 The “Before you start” table collects six prior ideas about gravitation. It is best not to correct it at the beginning: students come back to it in “Review your ideas”. The data each student reads depend on the moment they press “Pause” (for example, the height of the circular orbit is between 2000 and 2017 km), so the answers give the values or ranges that appear in the simulation.
 

@@ -2,16 +2,16 @@
 
 ## Quick reference
 
-The simulation represents chemical reactions with atoms and molecules: it lets you balance equations while watching the atoms rearrange, check Lavoisier's and Proust's laws with a balance and a sealed flask, and find the limiting reactant and the yield. Its main use is in ESO 3 (Year 10 in the UK, 9th grade in the US), with applications in ESO 4 and Bachillerato 1.
+The simulation represents chemical reactions with atoms and molecules: it lets you balance equations while watching the atoms rearrange, check Lavoisier's and Proust's laws with a balance and a sealed flask, and find the limiting reactant and the yield. Its main use is at ages 14–15 (Year 10 in the UK, 9th grade in the US), with applications at ages 15–16 and 16–17.
 
 | Item | Details |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-ajuste-reaccion](https://jrgrijota.github.io/simulacion-ajuste-reaccion/) |
-| Year groups | ESO 3 (main use), ESO 4, Bachillerato 1; occasional use in ESO 2 and Bachillerato 2 Chemistry |
+| Year groups | Ages 14–15 (main use), 15–16, 16–17; occasional use at ages 13–14 and in Chemistry at ages 17–18 |
 | Subject | Physics and Chemistry |
 | Suggested time | 15–20 minutes of explanation with the simulation projected |
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install |
-| Prior knowledge | Atoms and molecules, simple chemical formulas, reactants and products; in ESO 4 and Bachillerato 1, relative molecular mass and the mole |
+| Prior knowledge | Atoms and molecules, simple chemical formulas, reactants and products; at ages 15–16 and 16–17, relative molecular mass and the mole |
 | Accessibility | Four visual themes, one of them high contrast (gear button); it can be used entirely from the keyboard and important changes are announced to screen readers |
 
 ## How the simulation works
@@ -38,19 +38,19 @@ Five features support the explanation:
 
 ## Use in each year group
 
-In ESO 3 the simulation supports balancing simple equations and Lavoisier's and Proust's laws as evidence for the atomic-molecular model. In ESO 4 it is used to balance combustion reactions and for the first stoichiometric calculations with moles, including yield. In Bachillerato 1 it supports the laws of chemical combination (Dalton's law too), percentage composition, the limiting reactant and yield. The curriculum content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 14–15 the simulation supports balancing simple equations and Lavoisier's and Proust's laws as evidence for the atomic-molecular model. At ages 15–16 it is used to balance combustion reactions and for the first stoichiometric calculations with moles, including yield. At ages 16–17 it supports the laws of chemical combination (Dalton's law too), percentage composition, the limiting reactant and yield. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
 
 The masses quoted are those the simulation shows, using IUPAC atomic masses rounded to two decimal places.
 
-### ESO 2: occasional use
+### Ages 13–14: occasional use
 
-*Ages 13–14 · Year 9 in the UK · 8th grade in the US*
+*Year 9 in the UK · 8th grade in the US · 2.º ESO in Spain*
 
 There is no content on balancing. “Balance” mode can illustrate “Physical and chemical changes in material systems” and “Introduction to chemical reactions” (block C), and “Atoms and molecules: common, well-known elements and compounds” (block B). With “Formation of water” already balanced (2, 1 and 2), “Watch the reaction” with “Step by step” shows that the bonds break, the hydrogen and oxygen atoms are set free and join up again to form a new substance, without appearing or disappearing.
 
-### ESO 3: balancing and Lavoisier's and Proust's laws
+### Ages 14–15: balancing and Lavoisier's and Proust's laws
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block C: “Microscopic interpretation of chemical reactions” with “Balancing simple chemical equations”, and “Applying the law of conservation of mass (Lavoisier's law) and the law of definite proportions (Proust's law): applying these laws as experimental evidence that validates the atomic-molecular model of matter. Simple stoichiometric calculations”. Block B: “Atomic mass and molecular mass”.
 
@@ -65,9 +65,9 @@ There is no content on balancing. “Balance” mode can illustrate “Physical 
 5. Switch off “Count on show” and ask students to balance “Synthesis of ammonia” (1, 3, 2) and “Oxidation of magnesium” (2, 1, 2) before pressing “✓ Check”.
 6. “Proportions (Proust)” mode, “Water (H₂O)”, with the starting values (4 H₂ and 4 O₂). “React”: 4 H₂O form and 2 O₂ are left over. The table records O/H = 7.94. Raise H₂ to 24 and repeat: 8 H₂O form, 16 H₂ are left over and the ratio is still 7.94. The points on the graph fall on the same straight line and, with the second different experiment, the “ALWAYS 7.94!” stamp appears: this is Proust's law.
 
-### ESO 4: balancing combustion reactions and stoichiometry
+### Ages 15–16: balancing combustion reactions and stoichiometry
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block C: “Chemical equations: balancing chemical equations and making qualitative and quantitative predictions based on stoichiometry”, with “Balancing chemical equations. Stoichiometric calculations. Yield of a reaction”, and “Qualitative description of chemical reactions of interest: combustion reactions”. Block B: “Atomic and molecular mass. The concept of the mole. The Avogadro constant”.
 
@@ -82,9 +82,9 @@ There is no content on balancing. “Balance” mode can illustrate “Physical 
 5. “Limiting reactant” mode, “Combustion of methane”, with 4 mol of CH₄ and 10 mol of O₂. Ask how much CO₂ will form: 4 mol, that is, 176.04 g. Press “React” and check it in the table.
 6. Lower “Yield” to 75 % in “Formation of water” (8 mol H₂ and 5 mol O₂). 6 mol H₂O (108.09 g) form out of a theoretical 8 (144.12 g): the panel shows “Theoretical: 8 H₂O · actual: 6 H₂O” and the yield is actual / theoretical · 100 = 75 %.
 
-### Bachillerato 1: laws of chemical combination, limiting reactant and yield
+### Ages 16–17: laws of chemical combination, limiting reactant and yield
 
-*Ages 16–17 · Year 12 in the UK · 11th grade in the US*
+*Year 12 in the UK · 11th grade in the US · 1.º Bachillerato in Spain*
 
 **Curriculum content.** Block B: “Applying the fundamental laws of chemistry to understand the stoichiometric relationships in chemical reactions and in the composition of compounds”, with “Lavoisier's law of conservation of mass, Proust's law of definite proportions and Dalton's law of multiple proportions. Percentage composition of a compound” and “Stoichiometric calculations in chemical reactions. Purity of a reactant. Yield of a reaction. Limiting reactant and reactant in excess”. Also “Synthesis, substitution, double substitution, decomposition and combustion reactions” and “Observing different types of reaction and checking their stoichiometry”.
 
@@ -99,9 +99,9 @@ There is no content on balancing. “Balance” mode can illustrate “Physical 
 5. Set 8 H₂ and 4 O₂: the “NOTHING LEFT OVER!” stamp; they are in exactly the right proportion and both are used up at the same time.
 6. Go back to 8 H₂ and 5 O₂ and lower “Yield” to 75 %: 6 H₂O form and 2 H₂ and 2 O₂ are left unreacted. Mention that in industry the yield is lowered by incomplete reactions, side reactions and losses when separating the product.
 
-### Bachillerato 2 Chemistry: occasional review
+### Ages 17–18, Chemistry: occasional review
 
-*Ages 17–18 · Year 13 in the UK · 12th grade in the US*
+*Year 13 in the UK · 12th grade in the US · 2.º Bachillerato in Spain*
 
 There is no specific content. It can be used for review before “Stoichiometric calculations and redox titrations” (block B, 5). The simulation only balances by inspection and does not cover the “ion-electron method”; it is worth reminding students that this method is also based on conserving atoms, and charge as well.
 
@@ -141,9 +141,9 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/ajuste-reaccion/
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 3 (Year 10) | Before you start, activities 1 to 4, problems 1 to 3 of Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson |
-| ESO 4 (Year 11) | Activities 2, 5 and 6 and all of Apply what you have learnt | One lesson |
-| Bachillerato 1 (Year 12) | Activities 4 to 6 and Going further | One lesson |
+| Ages 14–15 (Year 10) | Before you start, activities 1 to 4, problems 1 to 3 of Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson |
+| Ages 15–16 (Year 11) | Activities 2, 5 and 6 and all of Apply what you have learnt | One lesson |
+| Ages 16–17 (Year 12) | Activities 4 to 6 and Going further | One lesson |
 
 The “Before you start” table collects five prior ideas about reactions. It is best not to correct it at the beginning: students come back to it in “Review your ideas”.
 

@@ -51,8 +51,29 @@ export function collectionNav(lang, { courseId = null, topicId = null } = {}) {
 function trainersLine(list) {
   const n = list.length, one = n === 1;
   const tabla = list.some((t) => t.id === 'ent-tabla'), form = list.filter((t) => t.id !== 'ent-tabla').length;
+  // «…para aprender la tabla periódica» (y «otro / dos más para practicar la formulación»)
+  if (tabla)
+    return form
+      ? L(
+          `Y ${n} entrenadores: uno para aprender la tabla periódica y ${form === 1 ? 'otro' : `${form} más`} para practicar la formulación química hasta dominarla.`,
+          `And ${n} trainers: one to learn the periodic table and ${form === 1 ? 'another' : `${form} more`} to practise chemical nomenclature until you master it.`,
+          `I ${n} entrenadors: un per aprendre la taula periòdica i ${form === 1 ? 'un altre' : `${form} més`} per practicar la formulació química fins a dominar-la.`,
+          `Eta ${n} entrenatzaile: bat taula periodikoa ikasteko eta ${form === 1 ? 'beste bat' : `beste ${form}`} formulazio kimikoa menderatu arte praktikatzeko.`,
+          `E ${n} adestradores: un para aprender a táboa periódica e ${form === 1 ? 'outro' : `${form} máis`} para practicar a formulación química ata dominala.`,
+          `I ${n} entrenadors: un per a aprendre la taula periòdica i ${form === 1 ? 'un altre' : `${form} més`} per a practicar la formulació química fins a dominar-la.`,
+          `E ${n} treinadores: um para aprender a tabela periódica e ${form === 1 ? 'outro' : `mais ${form}`} para praticar a nomenclatura química até dominá-la.`,
+        )
+      : L(
+          'Y un entrenador para aprender la tabla periódica hasta dominarla.',
+          'And a trainer to learn the periodic table until you master it.',
+          'I un entrenador per aprendre la taula periòdica fins a dominar-la.',
+          'Eta entrenatzaile bat, taula periodikoa menderatu arte ikasteko.',
+          'E un adestrador para aprender a táboa periódica ata dominala.',
+          'I un entrenador per a aprendre la taula periòdica fins a dominar-la.',
+          'E um treinador para aprender a tabela periódica até dominá-la.',
+        );
   return L(
-    tabla ? `Y ${form ? `${n} entrenadores: uno para aprender la tabla periódica y ${form === 1 ? 'otro' : `${form} más`} para practicar la formulación química` : 'un entrenador para aprender la tabla periódica'} hasta dominarla.` : `Y ${one ? 'un entrenador' : `${n} entrenadores`} de formulación para practicar la nomenclatura química hasta dominarla.`,
+    `Y ${one ? 'un entrenador' : `${n} entrenadores`} de formulación para practicar la nomenclatura química hasta dominarla.`,
     `And ${one ? 'a formulation trainer' : `${n} formulation trainers`} to practise chemical nomenclature until you master it.`,
     `I ${one ? 'un entrenador' : `${n} entrenadors`} de formulació per practicar la nomenclatura química fins a dominar-la.`,
     `Eta ${one ? 'formulazio-entrenatzaile bat' : `${n} formulazio-entrenatzaile`}, nomenklatura kimikoa menderatu arte praktikatzeko.`,

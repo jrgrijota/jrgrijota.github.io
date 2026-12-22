@@ -2,13 +2,13 @@
 
 ## Quick reference
 
-A simulated lab practical in which students are given an unknown sample, weigh it on an electronic balance, measure its volume by displacement in a measuring cylinder, calculate its density and identify the material from a table. It is not an explanation projected for the class but a practical that each student or pair carries out: the simulation never gives the volume, which has to be read off the scale, and procedural mistakes have the same consequences as in the lab. Its main use is in ESO 2 (Year 9 in the UK, 8th grade in the US), with applications in ESO 3.
+A simulated lab practical in which students are given an unknown sample, weigh it on an electronic balance, measure its volume by displacement in a measuring cylinder, calculate its density and identify the material from a table. It is not an explanation projected for the class but a practical that each student or pair carries out: the simulation never gives the volume, which has to be read off the scale, and procedural mistakes have the same consequences as in the lab. Its main use is at ages 13–14 (Year 9 in the UK, 8th grade in the US), with applications at ages 14–15.
 
 | Item | Details |
 | --- | --- |
 | Link | [simulaciencia.es/en/simulations/practica-densidad](https://simulaciencia.es/en/simulations/practica-densidad/) |
 | Student lab sheet | [simulaciencia.es/en/lab-sheets/practica-densidad](https://simulaciencia.es/en/lab-sheets/practica-densidad/), in Word and LibreOffice to adapt it, and in PDF |
-| Year groups | ESO 2 (main use), ESO 3; review in ESO 4 before Archimedes’ principle |
+| Year groups | Ages 13–14 (main use), 14–15; review at ages 15–16 before Archimedes’ principle |
 | Subject | Physics and Chemistry |
 | Suggested time | One 50-minute lesson: 15 minutes at the guided level and 20 at the open level with the lab sheet |
 | Grouping | Individually or in pairs, with a computer, tablet or phone per group |
@@ -90,11 +90,11 @@ The practice samples of the guided level are, in order, P1 titanium, P2 PVC, P3 
 
 ## Use in each year group
 
-In ESO 2 the practical is used to learn the procedure and density as a characteristic property; in ESO 3, to work on the precision of instruments and on error. The curriculum content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 13–14 the practical is used to learn the procedure and density as a characteristic property; at ages 14–15, to work on the precision of instruments and on error. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 2: measuring a density and identifying a substance
+### Ages 13–14: measuring a density and identifying a substance
 
-*Ages 13–14 · Year 9 in the UK · 8th grade in the US*
+*Year 9 in the UK · 8th grade in the US · 2.º ESO in Spain*
 
 **Curriculum content.** Block A: “Measuring quantities. Indirect measurements. International System of Units. Simple unit conversions” and “the laboratory and virtual environments”. Block B: “Matter and its properties”.
 
@@ -107,9 +107,9 @@ In ESO 2 the practical is used to learn the procedure and density as a character
 3. **Open level with the lab sheet (20 min).** Give each student (or each pair) a different sample number with the `muestra=N` parameter. There are 30, one per student, and each material appears in three or four of them, so several will have the same material (for example, samples 1, 7 and 15 are aluminium).
 4. **Whole-class discussion (10 min).** On the board, a table with sample, mass, volume, density and material. Pairs with the same material compare: different masses and volumes, the same density. This settles the central idea that density belongs to the material and not to its size.
 
-### ESO 3: precision of measurement and error
+### Ages 14–15: precision of measurement and error
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block A: “Derived quantities. International System of Units. Unit conversion. Conversion factors. Scientific notation. Significant figures” and “Recording data and results using tables, graphs and mathematical expressions”.
 
@@ -122,13 +122,13 @@ In ESO 2 the practical is used to learn the procedure and density as a character
 3. **The same sample with three cylinders (20 min).** Measure the volume with the 50, 100 and 250 mL cylinders (with a narrow sample: 5, 6, 12, 15, 22, 29 or 30). Repeat each reading with different amounts of water and take the mean. With the 250 mL cylinder each mark is 2 mL: for a volume of about 15 cm³ that is already more than 10 %.
 4. **Error and units (15 min).** Calculate the percentage error with the density from the table and check that it comes mainly from the measuring cylinder, not the balance (0.1 g in a mass of tens of grams is less than 1 %). Convert the density to kg/m³.
 
-### ESO 4: review before flotation
+### Ages 15–16: review before flotation
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 As an activity before Archimedes’ principle, at the open level and in about 20 minutes. With data from the whole class for one material, students can plot a mass–volume graph: it is a straight line through the origin whose gradient is the density. The random size of the samples fits this activity exactly. Afterwards, the question “what if the sample floated?” leads on to the [Archimedes simulation](https://jrgrijota.github.io/simulacion-arquimedes/).
 
-### Bachillerato Year 1 (Year 12): the uncertainty of the density
+### Ages 16–17: the uncertainty of the density
 
 With `curso=bach` the guided notebook adds a row of uncertainties (± 0.1 g on the mass, ± half a mark on each volume reading, and ΔV as the sum of the two readings) and asks for the uncertainty of the density, Δρ = ρ · (Δm / m + ΔV / V). With the three pieces, the m–V graph (enlargeable, with CSV export) shows that the slope is the density, and the “How far can you trust it?” question shows how much of the error comes from the cylinder and how much from the balance.
 

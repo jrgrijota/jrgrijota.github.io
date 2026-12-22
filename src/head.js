@@ -7,6 +7,7 @@ import { trainerPath, simPath, guidePath, guionPath, homePath, pagePath, absolut
 import { collectionInfo } from './data/collections.js';
 import { htmlLang } from './i18n.js';
 import { thumbSvgMarkup as thumbMarkup } from './components/thumbs.js';
+import { trainerThumb } from './data/families.js';
 import { simSeo } from './data/seo.js';
 import { simulationsIn, courseLabel, simTitle, simDescription, tagLabel, isPractical, studentDoc, TOPICS } from './data/simulations.js';
 
@@ -102,12 +103,12 @@ const FAMILY_DESCRIPTION = {
   },
   formulacion: {
     es: 'Entrenadores para aprender la tabla periódica y practicar formulación química inorgánica y orgánica: corrigen al momento y explican el fallo. Sin registro.',
-    en: 'Free trainers to practise inorganic and organic chemical nomenclature: they mark your answer straight away and explain the mistake. No sign-up.',
-    ca: 'Entrenadors gratuïts per practicar formulació i nomenclatura química inorgànica i orgànica: corregeixen al moment i expliquen l’error. Sense registre.',
-    va: 'Entrenadors gratuïts per a practicar formulació i nomenclatura química inorgànica i orgànica: corregixen al moment i expliquen l’error. Sense registre.',
-    eu: 'Doako entrenatzaileak formulazio eta nomenklatura kimiko ez-organikoa eta organikoa praktikatzeko: berehala zuzentzen dute eta akatsa azaltzen dute. Erregistrorik gabe.',
-    gl: 'Adestradores gratuítos para practicar formulación e nomenclatura química inorgánica e orgánica: corrixen ao momento e explican o erro. Sen rexistro.',
-    pt: 'Treinadores gratuitos para praticar nomenclatura química inorgânica e orgânica: corrigem na hora e explicam o erro. Sem cadastro.',
+    en: 'Free trainers to learn the periodic table and practise inorganic and organic nomenclature: they mark your answer straight away and explain the mistake. No sign-up.',
+    ca: 'Entrenadors gratuïts per aprendre la taula periòdica i practicar formulació química inorgànica i orgànica: corregeixen al moment i expliquen l’error. Sense registre.',
+    va: 'Entrenadors gratuïts per a aprendre la taula periòdica i practicar formulació química inorgànica i orgànica: corregixen al moment i expliquen l’error. Sense registre.',
+    eu: 'Doako entrenatzaileak taula periodikoa ikasteko eta formulazio kimiko ez-organikoa eta organikoa praktikatzeko: berehala zuzentzen dute eta akatsa azaltzen dute. Erregistrorik gabe.',
+    gl: 'Adestradores gratuítos para aprender a táboa periódica e practicar formulación química inorgánica e orgánica: corrixen ao momento e explican o erro. Sen rexistro.',
+    pt: 'Treinadores gratuitos para aprender a tabela periódica e praticar nomenclatura química inorgânica e orgânica: corrigem na hora e explicam o erro. Sem cadastro.',
   },
 };
 const NEWS_DESCRIPTION = {
@@ -307,12 +308,12 @@ const PAGES = {
   },
   formulacion: {
     es: `Entrenadores de la tabla periódica y de formulación química · ${SITE}`,
-    en: `Chemical nomenclature: inorganic and organic trainers · ${SITE}`,
-    ca: `Formulació química: entrenadors d’inorgànica i orgànica · ${SITE}`,
-    va: `Formulació química: entrenadors d’inorgànica i orgànica · ${SITE}`,
-    eu: `Formulazio kimikoa: ez-organikoaren eta organikoaren entrenatzaileak · ${SITE}`,
-    gl: `Formulación química: adestradores de inorgánica e orgánica · ${SITE}`,
-    pt: `Nomenclatura química: treinadores de inorgânica e orgânica · ${SITE}`,
+    en: `Periodic table and chemical nomenclature trainers · ${SITE}`,
+    ca: `Entrenadors de la taula periòdica i de formulació química · ${SITE}`,
+    va: `Entrenadors de la taula periòdica i de formulació química · ${SITE}`,
+    eu: `Taula periodikoaren eta formulazio kimikoaren entrenatzaileak · ${SITE}`,
+    gl: `Adestradores da táboa periódica e de formulación química · ${SITE}`,
+    pt: `Treinadores da tabela periódica e de nomenclatura química · ${SITE}`,
   },
   news: { es: `Novedades · ${SITE}`, en: `What’s new · ${SITE}`, ca: `Novetats · ${SITE}`, va: `Novetats · ${SITE}`, pt: `Novidades · ${SITE}`, eu: `Berriak · ${SITE}`, gl: `Novidades · ${SITE}` },
 };
@@ -353,7 +354,7 @@ export function updateHead({ trainer, sim, guideSim, guionSim, courseId = null, 
   if (trainer) {
     const url = absoluteUrl(trainerPath(trainer.id, lang));
     const family = PAGES.formulacion[lang].split(':')[0];
-    const image = { url: absoluteUrl(`/miniaturas/${trainer.id}.webp`), alt: `${trainer.title} · ${SITE}` };
+    const image = { url: absoluteUrl(trainerThumb(trainer.id, lang)), alt: `${trainer.title} · ${SITE}` };
     return set(
       lang,
       `${trainer.title} · ${trainer.kind || TRAINER_KIND[lang]} · ${SITE}`,
@@ -364,7 +365,7 @@ export function updateHead({ trainer, sim, guideSim, guionSim, courseId = null, 
         name: trainer.title,
         description: trainer.description,
         url,
-        learningResourceType: TRAINER_KIND[lang],
+        learningResourceType: trainer.kind || TRAINER_KIND[lang],
         educationalLevel: levels(trainer, lang),
         typicalAgeRange: ageRange(trainer),
         interactivityType: 'active',

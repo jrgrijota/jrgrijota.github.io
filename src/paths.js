@@ -138,8 +138,7 @@ const PAGES = {
 export const TRAINER_SLUGS = {
   'ent-inorganica': { es: 'inorganica', en: 'inorganic', ca: 'inorganica', va: 'inorganica', pt: 'inorganica', eu: 'ez-organikoa', gl: 'inorganica' },
   'ent-organica': { es: 'organica', en: 'organic', ca: 'organica', va: 'organica', pt: 'organica', eu: 'organikoa', gl: 'organica' },
-  // De momento solo en español: sin página en los demás idiomas
-  'ent-tabla': { es: 'tabla-periodica' },
+  'ent-tabla': { es: 'tabla-periodica', en: 'periodic-table', ca: 'taula-periodica', va: 'taula-periodica', pt: 'tabela-periodica', eu: 'taula-periodikoa', gl: 'taboa-periodica' },
 };
 export const trainerPath = (id, lang = 'es') => (TRAINER_SLUGS[id]?.[lang] ? `${PAGES[lang].formulacion}${TRAINER_SLUGS[id][lang]}/` : null);
 export const trainerPaths = (lang = 'es') => Object.keys(TRAINER_SLUGS).map((id) => trainerPath(id, lang)).filter(Boolean);

@@ -2,13 +2,13 @@
 
 ## Quick reference
 
-The mechanical energy simulation releases a cart on a roller coaster or a pendulum and shows the kinetic, potential and mechanical energy and the heat dissipated at every instant, with optional friction. Its main use is in ESO 4 and Bachillerato 1 (Years 11 and 12 in the UK, 10th and 11th grade in the US), with an application in ESO 3 and occasional use in Bachillerato 2 Physics.
+The mechanical energy simulation releases a cart on a roller coaster or a pendulum and shows the kinetic, potential and mechanical energy and the heat dissipated at every instant, with optional friction. Its main use is at ages 15–16 and 16–17 (Years 11 and 12 in the UK, 10th and 11th grade in the US), with an application at ages 14–15 and occasional use in Physics at ages 17–18.
 
 | Item | Details |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-energia-mecanica](https://jrgrijota.github.io/simulacion-energia-mecanica/) |
-| Year groups | ESO 4 and Bachillerato 1 (main use), ESO 3; occasional use in Bachillerato 2 Physics |
-| Subject | Physics and Chemistry; Physics in Bachillerato 2 |
+| Year groups | Ages 15–16 and 16–17 (main use), ages 14–15; occasional use in Physics at ages 17–18 |
+| Subject | Physics and Chemistry; Physics at ages 17–18 |
 | Suggested time | 15–20 minutes of explanation with the simulation projected |
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install. On narrow screens the controls move to the top and the canvas below; a large screen is better for explaining |
 | Prior knowledge | Speed, mass and weight (P = m · g). For friction, the friction force and the work done by a force |
@@ -36,11 +36,11 @@ Seven “Challenges” (★) set open questions (a race between two masses, a �
 
 ## Use in each year group
 
-In ESO 4 the simulation is used to present kinetic energy, potential energy and conservation of mechanical energy, and to introduce the work done by friction. In Bachillerato 1 it works on conservative and non-conservative systems, the work–energy theorem and the degradation of energy. In ESO 3 it is used to describe energy transformations qualitatively. In Bachillerato 2 Physics its use is occasional, for the energy of the pendulum as an oscillator. The curriculum content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 15–16 the simulation is used to present kinetic energy, potential energy and conservation of mechanical energy, and to introduce the work done by friction. At ages 16–17 it works on conservative and non-conservative systems, the work–energy theorem and the degradation of energy. At ages 14–15 it is used to describe energy transformations qualitatively. In Physics at ages 17–18 its use is occasional, for the energy of the pendulum as an oscillator. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 4: kinetic energy, potential energy and their conservation
+### Ages 15–16: kinetic energy, potential energy and their conservation
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block E: “Energy: formulating and testing hypotheses about the different forms and applications of energy, based on its properties and the principle of conservation, as a basis for experimentation and for solving problems about mechanical energy in everyday situations”, “Kinetic energy and potential energy”, “Mechanical energy. Conservation of mechanical energy” and “Work and mechanical energy. Power”. Block D: “Main forces in everyday surroundings: recognising weight, the normal force, friction, tension and upthrust”. Block A: “the laboratory or virtual environments”.
 
@@ -55,9 +55,9 @@ In ESO 4 the simulation is used to present kinetic energy, potential energy and 
 5. Switch on “Race”: the other cart, of 1000 kg, has twice the energy (245.0 kJ), but both reach the valley together (TIE!, 22.1 m/s): the mass cancels in ½ · m · v² = m · g · h.
 6. Switch “Race” off and switch on “Friction” with μ = 0.05. On each run the cart ends up lower (22.4 m, 20.0 m, 17.5 m…), the “height it can reach” line drops and the orange (thermal) bar grows. Finish with the balance: Em,initial = Em,final + |Wfr|, while the “Total” does not change. The energy does not disappear: it is transformed into heat.
 
-### Bachillerato 1: conservative and non-conservative systems
+### Ages 16–17: conservative and non-conservative systems
 
-*Ages 16–17 · Year 12 in the UK · 11th grade in the US*
+*Year 12 in the UK · 11th grade in the US · 1.º Bachillerato in Spain*
 
 **Curriculum content.** Block F: “Potential energy and kinetic energy of a simple system: application to the conservation of mechanical energy in conservative and non-conservative systems and to the study of the causes of the motion of objects in the real world”, “Kinetic energy. The work–energy theorem”, “Conservative forces. Potential energy: gravitational and elastic”, “Friction: a non-conservative force”, “Principle of conservation of mechanical energy in conservative and non-conservative systems” and “Conservation and degradation of energy. Second law of thermodynamics”. Block D: “Studying and drawing graphs of motion from experimental observations and/or interactive simulations”.
 
@@ -73,9 +73,9 @@ In ESO 4 the simulation is used to present kinetic energy, potential energy and 
 6. Switch to the pendulum with friction, b = 0.10 kg/s. The amplitude and Em decrease less and less with each oscillation: after 5 s 62 % is left and after 10 s 37 %. Increase the mass to 2.0 kg: now 79 % and 61 % are left. With air resistance the relative loss depends on b/m; with friction on the track, on the other hand, it does not depend on the mass.
 7. Pendulum without friction and with the “Peg” (the string catches halfway along its length). Ask how high the bob will rise on the other side: a mark shows where it would have reached without the peg. It rises to the same height even though the arc is smaller: the height is set by the energy, not by the path.
 
-### ESO 3: energy transformations
+### Ages 14–15: energy transformations
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block E: “Designing and experimentally testing hypotheses related to the domestic and industrial use of energy in its different forms and the transformations between them” and “Awareness of the need to save energy and protect the environment. Rational use of energy”. Block A: “Recording data and results using tables, graphs and mathematical expressions”.
 
@@ -90,9 +90,9 @@ In ESO 4 the simulation is used to present kinetic energy, potential energy and 
 5. Choose “Moon” with a start at 25.0 m. The total falls to 20.3 kJ and the cart goes much more slowly (9.0 m/s in the valley). Link it to weight.
 6. Ask students to copy a table with height, speed, Ek and Ep at four points on the track (pausing at each one) and to check that Ek + Ep always gives the same result.
 
-### Bachillerato 2 Physics: occasional use
+### Ages 17–18, Physics: occasional use
 
-*Ages 17–18 · Year 13 in the UK · 12th grade in the US*
+*Year 13 in the UK · 12th grade in the US · 2.º Bachillerato in Spain*
 
 Block C includes “Oscillatory motion: kinematic variables of an oscillating body. Kinetic and potential energy in simple harmonic motion and conservation of energy in these systems. Graphical representation as a function of time.”. The pendulum at small angles (5–10°) is an almost harmonic oscillator. On the graph, Ek and Ep oscillate with half the period of the pendulum and always add up to the same value. With air resistance you see a damped oscillator: the energy decays exponentially, Em ∝ e^(−b·t/m). The simulation uses g · h and not −GMm/r, so it cannot be used for energy in the gravitational field on a large scale; the orbits simulation is better for that.
 
@@ -130,9 +130,9 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/energia-mecanica
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 3 (Year 10) | Before you start, activities 1 (without the energy columns), 4, 5 and 6, Review your ideas and Self-assessment | One 50–55 minute lesson |
-| ESO 4 (Year 11) | The whole worksheet except Going further | Two lessons, or one if the problems are set as homework |
-| Bachillerato 1 (Year 12) | Activities 3 and 5, Going further and problem 4 of Apply what you have learnt | One lesson |
+| Ages 14–15 (Year 10) | Before you start, activities 1 (without the energy columns), 4, 5 and 6, Review your ideas and Self-assessment | One 50–55 minute lesson |
+| Ages 15–16 (Year 11) | The whole worksheet except Going further | Two lessons, or one if the problems are set as homework |
+| Ages 16–17 (Year 12) | Activities 3 and 5, Going further and problem 4 of Apply what you have learnt | One lesson |
 
 The “Before you start” table collects five prior ideas about energy. It is best not to correct it at the beginning: students come back to it in “Review your ideas”. Pausing exactly at a point is tricky: it is easier at ×¼, and the answers allow a few tenths of difference.
 

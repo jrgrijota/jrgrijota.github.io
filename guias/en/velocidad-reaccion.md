@@ -2,13 +2,13 @@
 
 ## Quick reference
 
-The simulation is a scene showing the reaction A + B → C: a flask with a thermometer and a stopwatch and, beside it, an enlarged model with the molecules colliding. It lets you vary the temperature, the concentration, the catalysts and the shape of the molecules, and it has a mode of its own for watching a single collision. Its main use is in ESO 4 (Year 11 in the UK, 10th grade in the US), with applications in ESO 3 and Bachillerato 2 Chemistry.
+The simulation is a scene showing the reaction A + B → C: a flask with a thermometer and a stopwatch and, beside it, an enlarged model with the molecules colliding. It lets you vary the temperature, the concentration, the catalysts and the shape of the molecules, and it has a mode of its own for watching a single collision. Its main use is at ages 15–16 (Year 11 in the UK, 10th grade in the US), with applications at ages 14–15 and in Chemistry at ages 17–18.
 
 | Item | Details |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-velocidad-reaccion](https://jrgrijota.github.io/simulacion-velocidad-reaccion/) |
-| Year groups | ESO 4 (main use), ESO 3, Bachillerato 2 Chemistry; occasional use in ESO 2 and Bachillerato 1 |
-| Subject | Physics and Chemistry; Chemistry in Bachillerato 2 |
+| Year groups | Ages 15–16 (main use), 14–15, Chemistry at ages 17–18; occasional use at ages 13–14 and 16–17 |
+| Subject | Physics and Chemistry; Chemistry at ages 17–18 |
 | Suggested time | 15–20 minutes of explanation with the simulation projected |
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install |
 | Prior knowledge | The particle model, reactants and products, temperature as a measure of how agitated the particles are |
@@ -52,19 +52,19 @@ The stamps are “Successful collision”, “Low energy”, “Misaligned” (t
 
 ## Use in each year group
 
-In ESO 3 the simulation is used to see the effect of temperature and concentration qualitatively. In ESO 4 it supports collision theory and the factors that affect the rate. In Bachillerato 2 Chemistry it links collision theory with activation energy, the Arrhenius equation, average and instantaneous rate, and catalysts. The curriculum content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 14–15 the simulation is used to see the effect of temperature and concentration qualitatively. At ages 15–16 it supports collision theory and the factors that affect the rate. In Chemistry at ages 17–18 it links collision theory with activation energy, the Arrhenius equation, average and instantaneous rate, and catalysts. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
 
 The figures are approximate: the simulation is random and every run gives different values. They were measured over many repeats and the typical values are given. With few molecules a single race can come out the wrong way round, so it is worth repeating it two or three times.
 
-### ESO 2: occasional use
+### Ages 13–14: occasional use
 
-*Ages 13–14 · Year 9 in the UK · 8th grade in the US*
+*Year 9 in the UK · 8th grade in the US · 2.º ESO in Spain*
 
 There is no content on rate of reaction. “Collision” mode can illustrate “Physical and chemical changes in material systems” and “Introduction to chemical reactions” (block C). Turn each molecule by dragging it until the light ends face each other and press “▶ Launch” with the starting energy (5): “SUCCESSFUL COLLISION!” appears and C forms, made of the atoms of A and B. That is enough to show that a reaction rearranges atoms and forms a new substance.
 
-### ESO 3: temperature and concentration
+### Ages 14–15: temperature and concentration
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block C: “Microscopic interpretation of chemical reactions”, “Analysis of the factors that affect chemical reactions: qualitative prediction of how reactions will proceed” and “Qualitative analysis of the influence of temperature and concentration on a chemical reaction”. Block B: “Kinetic-molecular model of matter”. Block A: “Using a range of scientific learning environments and resources, such as the laboratory or virtual environments”.
 
@@ -79,9 +79,9 @@ There is no content on rate of reaction. “Collision” mode can illustrate “
 5. Choose “Concentration”: 8 A + 8 B against 24 A + 24 B in identical flasks. After 10 s there are usually about 5 reactions against about 19, and half is reached in about 5 s against about 2 s. More particles in the same space collide more often.
 6. Finish with two rules: the higher the temperature and the higher the concentration, the faster the reaction. An everyday example: the fridge keeps food fresh because it slows down its reactions.
 
-### ESO 4: collision theory and factors
+### Ages 15–16: collision theory and factors
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block C: “Factors that affect the rate of chemical reactions: understanding how atoms are rearranged by applying models such as collision theory, and making predictions about the most important everyday chemical processes”. Also “An approach to the concept of rate of chemical reaction”, “Mechanism of chemical reactions” and “Factors that affect the rate of a chemical reaction”.
 
@@ -97,15 +97,15 @@ There is no content on rate of reaction. “Collision” mode can illustrate “
 6. “Comparison” mode with “Catalyst” (the starting variable: 0 against 4). The flask with 4 catalysts usually completes the reaction in about 9 s (between 5 and 25 s); at that moment the other one is usually at about 70 % (between 45 % and 95 %). Go back to “Reaction” with 4 catalysts: the “catalyst” count stays at 4 and the panel says “The catalyst comes out unchanged.”.
 7. Read the “Reactant converted (%)” graph: the slope is the rate, large at the start and almost zero at the end, when the reactants run short.
 
-### Bachillerato 1: occasional review
+### Ages 16–17: occasional review
 
-*Ages 16–17 · Year 12 in the UK · 11th grade in the US*
+*Year 12 in the UK · 11th grade in the US · 1.º Bachillerato in Spain*
 
 There is no content on kinetics. The simulation can support the content “Limiting reactant and reactant in excess” (block B). In “Reaction” mode with 16 A, 10 B and 4 catalysts, the reaction stops after about 5 s (between 3 and 9 s) with 10 molecules of C. There are 6 A left unreacted, the panel says “A is left over: the limiting reactant was B.” and the percentage reads 100 %, because it is calculated with respect to the limiting reactant.
 
-### Bachillerato 2 Chemistry: chemical kinetics
+### Ages 17–18, Chemistry: chemical kinetics
 
-*Ages 17–18 · Year 13 in the UK · 12th grade in the US*
+*Year 13 in the UK · 12th grade in the US · 2.º Bachillerato in Spain*
 
 **Curriculum content.** Block B, 2. Chemical kinetics: “Concepts of rate of reaction”, “Collision theory as a microscopic-scale model of chemical reactions. Transition state theory. Activation energy”, “Influence of the reaction conditions on the rate of reaction. The Arrhenius equation” and “Use of catalysts in industrial processes”.
 
@@ -140,7 +140,7 @@ The simulation mainly tackles the idea that it is enough for particles to collid
 
 The simulation puts the two conditions for a successful collision first, and to do so it simplifies the energy, the catalyst and the scale. It is worth knowing about these liberties so as not to reinforce wrong ideas by accident.
 
-1. **The activation energy is a speed threshold.** An A and a B react if their relative speed exceeds a fixed value and, in addition, their reactive sites end up close enough. Kinetic energy is not calculated, and it is not only the component along the line of collision that counts. In Bachillerato 2 it is worth saying so.
+1. **The activation energy is a speed threshold.** An A and a B react if their relative speed exceeds a fixed value and, in addition, their reactive sites end up close enough. Kinetic energy is not calculated, and it is not only the component along the line of collision that counts. At ages 17–18 it is worth saying so.
 2. **The molecules move in a plane.** The model is two-dimensional: the speeds follow a two-dimensional Maxwell–Boltzmann distribution, slightly trimmed at the ends, and not the three-dimensional one. Its qualitative shape is correct. The scene does not draw it.
 3. **Temperature is a scale from 1 to 10.** They are not kelvin or degrees Celsius. The speed grows with the square root of the level, consistent with a mean kinetic energy proportional to T. It is best not to convert the levels into real temperatures.
 4. **The catalyst halves the activation energy.** It holds A and B already oriented and makes them react with an Eₐ of 2.9 instead of 5.8, without asking for the orientation. Each catalyst serves one pair at a time, so adding many has a limit. The catalysed pathway depends little on temperature. A real catalyst rarely halves the Eₐ.
@@ -157,9 +157,9 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/velocidad-reacci
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 3 (Year 10) | Before you start, activities 1, 3 and 4, questions 1 to 3 of Apply what you have learnt and Review your ideas | One lesson |
-| ESO 4 (Year 11) | Before you start, activities 1 to 7, Apply what you have learnt, Review your ideas and Self-assessment; activity 8 is optional | One 50–55 minute lesson |
-| Bachillerato 2 Chemistry (Year 13) | Activities 3, 5 and 7 and Going further (average and instantaneous rate with tangents) | One lesson |
+| Ages 14–15 (Year 10) | Before you start, activities 1, 3 and 4, questions 1 to 3 of Apply what you have learnt and Review your ideas | One lesson |
+| Ages 15–16 (Year 11) | Before you start, activities 1 to 7, Apply what you have learnt, Review your ideas and Self-assessment; activity 8 is optional | One 50–55 minute lesson |
+| Ages 17–18, Chemistry (Year 13) | Activities 3, 5 and 7 and Going further (average and instantaneous rate with tangents) | One lesson |
 
 The “Before you start” table collects five prior ideas about reactions. It is best not to correct it at the beginning: students come back to it in “Review your ideas”. The simulation is random: the figures in the answers are a guide and are given with their margin.
 

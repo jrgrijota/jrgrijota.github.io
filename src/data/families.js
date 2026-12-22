@@ -153,7 +153,6 @@ export const TRAINERS = [
 // Entrenador de la tabla periódica: de momento solo en español.
 TRAINERS.unshift({
   id: 'ent-tabla',
-  langs: ['es'],
   kind: 'Entrenador',
   title: 'Tabla periódica',
   short: 'Tabla periódica',
@@ -163,6 +162,48 @@ TRAINERS.unshift({
   courses: ['2ESO', '3ESO', '4ESO', '1BACH'],
   topics: ['atomo'],
   includes: ['Siete tipos de ejercicio, de escribir el símbolo a tocar su casilla en la tabla', 'El profe elige los elementos: los básicos, los de formular o todos', 'Reto de 10, modo Clase por equipos y hoja imprimible con tabla muda'],
+  en: {
+    kind: 'Trainer',
+    title: 'Periodic table',
+    short: 'Periodic table',
+    description: 'Learn the symbols, the names, where each element is, its family and whether it is a metal or a non-metal. Your table fills with colour as you master it and, when you get one wrong, it explains why each element is where it is.',
+    includes: ['Seven types of exercise, from writing the symbol to tapping its box in the table', 'The teacher chooses the elements: the basics, the ones for writing formulae or all of them', 'A 10-question Challenge, Class mode for teams and a printable sheet with a blank table'],
+  },
+  ca: {
+    kind: 'Entrenador',
+    title: 'Taula periòdica',
+    short: 'Taula periòdica',
+    description: 'Aprèn els símbols, els noms, on és cada element, la seva família i si és metall o no metall. La teva taula s’acoloreix amb el que domines i, quan falles, t’explica per què cada element és al seu lloc.',
+    includes: ['Set tipus d’exercici, d’escriure el símbol a tocar la seva casella a la taula', 'El docent tria els elements: els bàsics, els de formular o tots', 'Repte de 10, mode Classe per equips i full imprimible amb taula muda'],
+  },
+  va: {
+    kind: 'Entrenador',
+    title: 'Taula periòdica',
+    short: 'Taula periòdica',
+    description: 'Aprén els símbols, els noms, on està cada element, la seua família i si és metall o no metall. La teua taula s’acolorix amb el que domines i, quan falles, t’explica per què cada element està en el seu lloc.',
+    includes: ['Set tipus d’exercici, d’escriure el símbol a tocar la seua casella en la taula', 'El docent tria els elements: els bàsics, els de formular o tots', 'Repte de 10, mode Classe per equips i full imprimible amb taula muda'],
+  },
+  eu: {
+    kind: 'Entrenatzailea',
+    title: 'Taula periodikoa',
+    short: 'Taula periodikoa',
+    description: 'Ikasi sinboloak, izenak, elementu bakoitza non dagoen, bere familia eta metala ala ez-metala den. Zure taula koloreztatu egiten da menderatzen duzunarekin eta, huts egitean, elementu bakoitza bere lekuan zergatik dagoen azaltzen dizu.',
+    includes: ['Zazpi ariketa mota, sinboloa idaztetik taulan bere laukia ukitzera', 'Irakasleak elementuak aukeratzen ditu: oinarrizkoak, formulatzekoak edo denak', '10eko Erronka, Klasea modua taldeka eta orri inprimagarria taula mutuarekin'],
+  },
+  gl: {
+    kind: 'Adestrador',
+    title: 'Táboa periódica',
+    short: 'Táboa periódica',
+    description: 'Aprende os símbolos, os nomes, onde está cada elemento, a súa familia e se é metal ou non metal. A túa táboa vaise coloreando co que dominas e, cando fallas, explícache por que cada elemento está no seu sitio.',
+    includes: ['Sete tipos de exercicio, de escribir o símbolo a tocar a súa casa na táboa', 'O docente elixe os elementos: os básicos, os de formular ou todos', 'Reto de 10, modo Clase por equipos e folla imprimible con táboa muda'],
+  },
+  pt: {
+    kind: 'Treinador',
+    title: 'Tabela periódica',
+    short: 'Tabela periódica',
+    description: 'Aprenda os símbolos, os nomes, onde está cada elemento, sua família e se é metal ou não metal. Sua tabela vai ganhando cor com o que você domina e, quando você erra, explica por que cada elemento está no lugar dele.',
+    includes: ['Sete tipos de exercício, de escrever o símbolo a tocar na casa dele na tabela', 'O professor escolhe os elementos: os básicos, os de fórmulas ou todos', 'Desafio de 10, modo Aula por equipes e folha para imprimir com tabela muda'],
+  },
 });
 
 // Los entrenadores de un idioma, con sus textos en él y la dirección con ?lang= (fuera
@@ -171,6 +212,10 @@ export const trainersIn = (lang = 'es') =>
   TRAINERS.filter((t) => !t.langs || t.langs.includes(lang)).map((t) =>
     lang === 'es' || !t[lang] ? t : { ...t, ...t[lang], url: `${t.url}?lang=${lang}` },
   );
+
+// Captura del entrenador con la interfaz en el idioma de la página
+// (public/miniaturas/<id>.webp en español y <id>-<idioma>.webp en los demás).
+export const trainerThumb = (id, lang = 'es') => `/miniaturas/${id}${lang === 'es' ? '' : `-${lang}`}.webp`;
 
 // Familia de cualquier recurso: simulación, práctica o entrenador.
 export const familyOf = (r) => (r.id.startsWith('ent-') ? 'for' : isPractical(r) ? 'lab' : 'sim');

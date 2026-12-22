@@ -2,16 +2,16 @@
 
 ## Quick reference
 
-The simulation reproduces Geiger and Marsden's experiment (1909) seen from above: a source fires alpha particles at a metal foil and the predictions of Thomson and Rutherford are compared with what is seen on a screen that flashes. Its main use is in ESO 2 (Year 9 in the UK, 8th grade in the US), with applications in ESO 3 and ESO 4 and in Bachillerato 2 Physics.
+The simulation reproduces Geiger and Marsden's experiment (1909) seen from above: a source fires alpha particles at a metal foil and the predictions of Thomson and Rutherford are compared with what is seen on a screen that flashes. Its main use is at ages 13–14 (Year 9 in the UK, 8th grade in the US), with applications at ages 14–15 and 15–16 and in Physics at ages 17–18.
 
 | Item | Details |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-modelos](https://jrgrijota.github.io/simulacion-modelos/) |
-| Year groups | ESO 2 (main use), ESO 3, ESO 4, Bachillerato 2 Physics; occasional review in Bachillerato 2 Chemistry |
+| Year groups | Ages 13–14 (main use), 14–15, 15–16, Physics at ages 17–18; occasional review in Chemistry at ages 17–18 |
 | Subject | Physics and Chemistry |
 | Suggested time | 15–20 minutes of explanation with the simulation projected |
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install |
-| Prior knowledge | The atom is made of protons, neutrons and electrons; like charges repel; in Bachillerato, Coulomb's law and electric potential energy |
+| Prior knowledge | The atom is made of protons, neutrons and electrons; like charges repel; at ages 16–18, Coulomb's law and electric potential energy |
 | Accessibility | Four themes in the cogwheel (“SimulaCiencia”, “Dark”, “Light” and “High contrast”), full screen, keyboard (↑ and ↓ move the crosshair and Enter fires) and messages that screen readers read out |
 
 ## How the simulation works
@@ -63,11 +63,11 @@ In the “Rutherford” foil the deflected α particles are not spread over all 
 
 ## Use in each year group
 
-In ESO 2 the simulation is used to present the Thomson and Rutherford models and the experiment that tells them apart. In ESO 3 it supports atomic structure and the electric force between charges. In ESO 4 it fits the historical development of the models and the analysis of data. In Bachillerato 2 Physics it is used to apply Coulomb's law, Gauss's law and conservation of energy. In Bachillerato 1 there is no content where it fits. The curriculum content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 13–14 the simulation is used to present the Thomson and Rutherford models and the experiment that tells them apart. At ages 14–15 it supports atomic structure and the electric force between charges. At ages 15–16 it fits the historical development of the models and the analysis of data. In Physics at ages 17–18 it is used to apply Coulomb's law, Gauss's law and conservation of energy. At ages 16–17 there is no content where it fits. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 2: from Thomson to Rutherford
+### Ages 13–14: from Thomson to Rutherford
 
-*Ages 13–14 · Year 9 in the UK · 8th grade in the US*
+*Year 9 in the UK · 8th grade in the US · 2.º ESO in Spain*
 
 **Curriculum content.** Block B: “Atomic structure: presentation of the historical development of atomic models”, “The first atomic models: the Thomson model and the Rutherford model” and “Atomic numbers”. Block A: “formulating hypotheses and testing them experimentally” and “the laboratory and virtual environments”.
 
@@ -82,9 +82,9 @@ In ESO 2 the simulation is used to present the Thomson and Rutherford models and
 5. Press “Rutherford” without touching anything else and wait for another 500 α particles. Almost 9 out of 10 are still in the first bar, but red bars appear and the “IT COMES BACK!” stamp: a few α particles bounce back towards the source. The grey dashed outline reminds you of what Thomson gave.
 6. Go back to “See an atom” and “One by one”, with Rutherford and gold. Fire at height 0.00: the α comes back. Fire at height 0.80: it goes almost straight through. Conclude that there is a tiny, positive nucleus and a lot of empty space.
 
-### ESO 3: atomic structure and the electric force
+### Ages 14–15: atomic structure and the electric force
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block B: “Atomic structure of matter”. Block E: “The electrical nature of matter” and “The electric force: similarities and differences with the gravitational force”. Block A: “Recording data and results using tables, graphs and mathematical expressions”.
 
@@ -98,9 +98,9 @@ In ESO 2 the simulation is used to present the Thomson and Rutherford models and
 4. With gold, fire from the same height, 0.05, with “Speed of the α” 4, 10 and 16. The deflection falls from about 148° to about 76° and about 36°.
 5. Switch to “See the foil” with “Stream” and compare Z = 1, Z = 14 and Z = 79 (each change of element resets the count). With Z = 1 everything falls in the first bar. With Z = 14 the deflected ones group around 20°–40°; with Z = 79, around 70°–80°, and the red bars appear. Write on the board the percentage of the first bar and the main bar of the deflected ones.
 
-### ESO 4: the development of atomic models
+### Ages 15–16: the development of atomic models
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block B: “Atomic models: historical development of the main classical and quantum atomic models and description of the subatomic particles” and “Development of atomic models up to the Bohr–Sommerfeld model”. Block A: “Scientific research. Measurement and its error. Analysis of experimental data” and “Appreciating scientific culture and the role of scientists in the main historical and current milestones of physics and chemistry”. Block E: “Kinetic energy and potential energy”.
 
@@ -115,9 +115,9 @@ In ESO 2 the simulation is used to present the Thomson and Rutherford models and
 5. With height 0.05, move “Speed of the α” from 4 to 16: the deflection goes from about 148° to about 36°. The control sets the speed; kinetic energy grows with v², so at 16 it is 16 times greater than at 4 and the α is deflected far less.
 6. Point out that the simulation draws the electrons in shells (2, 8, 18, 32, 18 and 1 in gold). That was not part of Rutherford's model: it is the later contribution of Bohr and Sommerfeld.
 
-### Bachillerato 2 Physics: electric field and potential
+### Ages 17–18, Physics: electric field and potential
 
-*Ages 17–18 · Year 13 in the UK · 12th grade in the US*
+*Year 13 in the UK · 12th grade in the US · 2.º Bachillerato in Spain*
 
 **Curriculum content.** Block B: “Electric field strength for discrete and continuous charge distributions. Coulomb's law”, “Gauss's theorem. Applications to a charged sphere and sheet” and “Electric potential created by one or more charges”. Block D: “The atomic nucleus: nuclear forces and binding energy” and “Types of radiation and radioactive decay”.
 
@@ -131,9 +131,9 @@ In ESO 2 the simulation is used to present the Thomson and Rutherford models and
 4. With energy 10, fire α particles closer and closer to the nucleus, halving the height each time: 0.20, 0.10 and 0.05. The deflections are about 19°, 41° and 76°. The cotangent of θ/2 (5.9, 2.7 and 1.3) roughly halves each time the impact parameter is halved, as Rutherford predicts.
 5. Mention that the α source is a radioactive emitter (the help says “a radium source”) and that the α is a helium nucleus. If the α were to touch the nucleus, the nuclear force would act, which the simulation does not include.
 
-### Bachillerato 2 Chemistry: occasional review
+### Ages 17–18, Chemistry: occasional review
 
-*Ages 17–18 · Year 13 in the UK · 12th grade in the US*
+*Year 13 in the UK · 12th grade in the US · 2.º Bachillerato in Spain*
 
 There is no specific content on Thomson and Rutherford. The simulation can open block A when dealing with “Atomic spectra as the reason the atomic model needed revising. Relevance of this phenomenon in the context of the historical development of the atomic model”. “See the foil” with “Rutherford” is enough to recall the nuclear model. Then ask what it does not explain: the stability of the atom and spectra.
 
@@ -158,11 +158,11 @@ The simulation prioritises the qualitative contrast between the two models, and 
 1. **The nucleus is hugely enlarged.** In the drawing the nucleus is about 15 times smaller than the gold atom; in reality it is about 100 000 times smaller. The model circle itself warns: “Nucleus drawn huge: to scale it would be invisible”. Say so whenever sizes come up.
 2. **The bounces are exaggerated.** In the Rutherford foil with gold and energy 10, about 3 or 4 in every 100 α particles are deflected by more than 90°. Geiger and Marsden counted one in 8000; at that rate no bounce would be seen in class. The graph warns: “Here more α particles come back than in reality (1 in 8000) so that you can see them”.
 3. **The foil is only 3 atoms thick.** The label talks about “over a thousand atoms thick”, but the calculation uses 3 columns of atoms, and each α only feels the nearest atom. Also, in the Rutherford foil the force only acts if the α passes within about one unit of the nucleus, so the deflected particles do not follow the real Rutherford curve (1/sin⁴(θ/2)): they pile up in one bar (70°–80° with gold) and in the red ones.
-4. **Each model uses a different force constant.** Rutherford uses a constant 5 times larger than Thomson (40 000 against 8000). Thomson also has a cap on the total force, which depends on the speed of the α and ensures deflections under 5°. In Bachillerato it is worth saying that the comparison is qualitative.
+4. **Each model uses a different force constant.** Rutherford uses a constant 5 times larger than Thomson (40 000 against 8000). Thomson also has a cap on the total force, which depends on the speed of the α and ensures deflections under 5°. At ages 16–18 it is worth saying that the comparison is qualitative.
 5. **Thomson's cap is artificial.** Deflections are “always under 5°” for any Z and energy (at most 4.3°, with Z = 118 and energy 4) because the force is deliberately limited. In the real Thomson model the deflections per atom were even smaller, a fraction of a degree.
 6. **The screen has a gap.** Next to the source the green screen is left open, about 16° above and below. An α deflected by more than about 164° leaves no flash or mark, although it is still counted in the panel and on the graph. In the real experiment, measurements were not made in all directions at once: the microscope used to count the flashes was moved.
 7. **The nucleus is “soft” and there is no nuclear force.** The force is smoothed near the centre and vanishes beyond 1.2 atomic radii, and the energy is measured in simulation units, not in MeV. An α fired exactly at the centre of an atom with low Z and plenty of energy goes straight through without being deflected (with Z = 1 and exactly 0.00 height, 0°).
-8. **The nucleus and the shells are not exact.** The nucleus is drawn with at most 34 nucleons, mixed at random between red and grey, so you cannot count Z protons and Z neutrons (real gold has 118 neutrons). The electrons are shared out in shells following the real filling order (2, 8, 18, 32, 18 and 1 in gold), which is an idea from Bohr and quantum mechanics, not from Rutherford. From ESO 4 it is worth pointing out the anachronism.
+8. **The nucleus and the shells are not exact.** The nucleus is drawn with at most 34 nucleons, mixed at random between red and grey, so you cannot count Z protons and Z neutrons (real gold has 118 neutrons). The electrons are shared out in shells following the real filling order (2, 8, 18, 32, 18 and 1 in gold), which is an idea from Bohr and quantum mechanics, not from Rutherford. From age 15 it is worth pointing out the anachronism.
 9. **The electrons almost never collide.** The mass of the α is 7350 times that of the electron, close to the real value of about 7300. But its collision radius is tiny and collisions practically never happen. In the Rutherford model the electrons exert no force on the α.
 10. **The speed of the α has no units.** The control runs from 4 to 16 and sets the launch speed; kinetic energy is proportional to its square. A real 5 MeV α is about 15 000 km/s, but that is not shown.
 
@@ -172,10 +172,10 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/modelos/) follow
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 2 (Year 9) | Before you start, activities 1 to 3, questions 1 to 3 of Apply what you have learnt, Review your ideas and Self-assessment | One lesson |
-| ESO 3 (Year 10) | Activities 3 to 6 and Apply what you have learnt | One lesson |
-| ESO 4 (Year 11) | Before you start, activities 1 to 6, Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson |
-| Bachillerato 2 Physics (Year 13) | Activities 3 and 5 and Going further | 30 minutes |
+| Ages 13–14 (Year 9) | Before you start, activities 1 to 3, questions 1 to 3 of Apply what you have learnt, Review your ideas and Self-assessment | One lesson |
+| Ages 14–15 (Year 10) | Activities 3 to 6 and Apply what you have learnt | One lesson |
+| Ages 15–16 (Year 11) | Before you start, activities 1 to 6, Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson |
+| Ages 17–18, Physics (Year 13) | Activities 3 and 5 and Going further | 30 minutes |
 
 The “Before you start” table collects five of the prior ideas from the misconceptions table. It is best not to correct it at the beginning: students come back to it in “Review your ideas”.
 

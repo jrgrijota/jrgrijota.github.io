@@ -5,7 +5,7 @@
 //   Entrenador de formulación: azul oscuro y la letra Fredoka de los entrenadores.
 import { TOPICS, isPractical, simulationsIn, courseLabel } from '../data/simulations.js';
 import { topicPath, homePath, simPath, guidePath, guionPath, trainerPath } from '../paths.js';
-import { trainersIn, topicResources, FAMILIES } from '../data/families.js';
+import { trainersIn, trainerThumb, topicResources, FAMILIES } from '../data/families.js';
 import { cardMarkup } from '../components/card.js';
 import { footerMarkup } from '../components/footer.js';
 import { siteHeaderMarkup } from '../components/site-header.js';
@@ -153,7 +153,7 @@ function trainerFicha(t, lang) {
   return `
     <article class="flex flex-col overflow-hidden rounded-2xl bg-[#ffffff] text-[#0f172a] shadow-[0_6px_0_#08365f,0_24px_40px_-24px_rgba(0,0,0,.6)]">
       <a href="${trainerPath(t.id, lang)}" data-route tabindex="-1" aria-hidden="true" class="block aspect-[16/9] overflow-hidden border-b-4 border-[#08365f] bg-[#0c4a6e]">
-        <img src="/miniaturas/${t.id}.webp" alt="" width="800" height="450" loading="lazy" decoding="async" class="h-full w-full object-cover" />
+        <img src="${trainerThumb(t.id, lang)}" alt="" width="800" height="450" loading="lazy" decoding="async" class="h-full w-full object-cover" />
       </a>
       <div class="flex flex-1 flex-col p-5 sm:p-6">
         <p class="font-fredoka text-[0.95rem] font-medium text-[#0369a1]">${t.courses.map((c) => courseLabel(c, lang)).join(' · ')}</p>
@@ -180,12 +180,12 @@ function formulationPage(lang) {
         <h1 id="for-titulo" class="font-fredoka mt-1 text-[2.6rem] font-semibold leading-[1.05] tracking-normal text-balance md:text-[3.5rem]">${L('Practica todo lo que quieras', 'Practise as much as you like', 'Practica tant com vulguis', 'Praktikatu nahi beste', 'Practica todo o que queiras', 'Practica tant com vulgues', 'Pratique quanto quiser')}</h1>
         <p class="mt-4 max-w-3xl text-lg leading-relaxed text-[#dbeafe] lg:text-xl">${L(
           'Tres entrenadores: uno para aprender la tabla periódica y dos para practicar formulación y nomenclatura química, de inorgánica y de orgánica. Corrigen al momento, explican el porqué y no piden cuenta ni registro. En el móvil, en el ordenador o en el proyector de clase.',
-          'Two trainers to practise chemical nomenclature, one for inorganic and one for organic chemistry. They mark answers straight away, explain why the formula is what it is and need no account or sign-up. On a phone, a computer or the classroom projector.',
-          'Dos entrenadors per practicar formulació i nomenclatura química, un d’inorgànica i un altre d’orgànica. Corregeixen al moment, expliquen per què la fórmula és així i no demanen compte ni registre. Al mòbil, a l’ordinador o al projector de classe.',
-          'Bi entrenatzaile formulazio eta nomenklatura kimikoa praktikatzeko, bata ez-organikorako eta bestea organikorako. Berehala zuzentzen dute, formula zergatik den horrela azaltzen dute eta ez dute konturik ez erregistrorik eskatzen. Mugikorrean, ordenagailuan edo ikasgelako proiektorean.',
-          'Dous adestradores para practicar formulación e nomenclatura química, un de inorgánica e outro de orgánica. Corrixen ao momento, explican por que a fórmula é así e non piden conta nin rexistro. No móbil, no ordenador ou no proxector da clase.',
-          'Dos entrenadors per a practicar formulació i nomenclatura química, un d’inorgànica i un altre d’orgànica. Corregixen al moment, expliquen per què la fórmula és així i no demanen compte ni registre. En el mòbil, en l’ordinador o en el projector de classe.',
-          'Dois treinadores para praticar nomenclatura química, um de inorgânica e outro de orgânica. Corrigem na hora, explicam por que a fórmula é assim e não pedem conta nem cadastro. No celular, no computador ou no projetor da sala.',
+          'Three trainers: one to learn the periodic table and two to practise chemical nomenclature, inorganic and organic. They mark answers straight away, explain why and need no account or sign-up. On a phone, a computer or the classroom projector.',
+          'Tres entrenadors: un per aprendre la taula periòdica i dos per practicar formulació i nomenclatura química, d’inorgànica i d’orgànica. Corregeixen al moment, expliquen el perquè i no demanen compte ni registre. Al mòbil, a l’ordinador o al projector de classe.',
+          'Hiru entrenatzaile: bat taula periodikoa ikasteko eta bi formulazio eta nomenklatura kimikoa praktikatzeko, ez-organikoa eta organikoa. Berehala zuzentzen dute, zergatia azaltzen dute eta ez dute konturik ez erregistrorik eskatzen. Mugikorrean, ordenagailuan edo ikasgelako proiektorean.',
+          'Tres adestradores: un para aprender a táboa periódica e dous para practicar formulación e nomenclatura química, de inorgánica e de orgánica. Corrixen ao momento, explican o porqué e non piden conta nin rexistro. No móbil, no ordenador ou no proxector da clase.',
+          'Tres entrenadors: un per a aprendre la taula periòdica i dos per a practicar formulació i nomenclatura química, d’inorgànica i d’orgànica. Corregixen al moment, expliquen el perquè i no demanen compte ni registre. En el mòbil, en l’ordinador o en el projector de classe.',
+          'Três treinadores: um para aprender a tabela periódica e dois para praticar nomenclatura química, inorgânica e orgânica. Corrigem na hora, explicam o porquê e não pedem conta nem cadastro. No celular, no computador ou no projetor da sala.',
         )}</p>
         <div class="mt-8 grid gap-6 md:grid-cols-2 md:gap-8${trainers.length > 2 ? ' lg:grid-cols-3' : ''}">${trainers.map((t) => trainerFicha(t, lang)).join('')}</div>
       </div>

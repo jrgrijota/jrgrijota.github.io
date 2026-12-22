@@ -246,7 +246,7 @@ Go back to the “Before you start” table. Would you change any answer? Write 
 |  |
 |  |
 
-## Going further (Bachillerato 1)
+## Going further (ages 16–17)
 
 Manganese (Z = 25). [Open the simulation already set up](https://simulaciencia.es/en/simulations/configuracion-electronica/?modo=llenar&z=25)
 
