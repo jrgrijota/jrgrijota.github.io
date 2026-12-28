@@ -420,8 +420,23 @@ export function renderLab(root, sim) {
     const availH = stage.clientHeight;
     if (!availW || !availH) return;
 
+    // Móvil girado estrecho (muchos Android en horizontal dejan 700-760 px): la simulación
+    // se compone a 762 px y se encoge lo justo, para que salga su composición apaisada
+    // con pestañas y no la vertical con desplazamiento.
+    if (sim.responsive !== false && availW >= 700 && availW <= 760 &&
+        window.matchMedia('(orientation: landscape) and (max-height: 560px)').matches) {
+      const k = availW / 762;
+      iframe.style.width = '762px';
+      iframe.style.flexShrink = '0';
+      iframe.style.height = `${availH / k}px`;
+      iframe.style.transform = `scale(${k})`;
+      iframe.style.transformOrigin = 'top center';
+      return;
+    }
+
     if (sim.responsive !== false) {
       iframe.style.width = '100%';
+      iframe.style.flexShrink = '';
       iframe.style.height = '100%';
       iframe.style.transform = 'none';
       return;
