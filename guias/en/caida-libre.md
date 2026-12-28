@@ -2,16 +2,16 @@
 
 ## Quick reference
 
-The free fall and projectile motion simulation launches an object near the ground, on Earth, the Moon, Mars or Jupiter, and leaves a trail of dots at equal time intervals. It shows the velocity and acceleration vectors, two measuring tapes with marks for height and distance and, always in view, the position–time and velocity–time graphs. It shows that free fall, vertical throws, horizontal launches and angled launches are the same motion, with the acceleration due to gravity always pointing down, and that only the starting height and velocity change. A switch turns the air on and off to show why a feather and a steel ball fall differently in the classroom but together on the Moon. Its main use is in ESO 4 and Bachillerato 1 (Years 11 and 12 in the UK, 10th and 11th grade in the US).
+The free fall and projectile motion simulation launches an object near the ground, on Earth, the Moon, Mars or Jupiter, and leaves a trail of dots at equal time intervals. It shows the velocity and acceleration vectors, two measuring tapes with marks for height and distance and, always in view, the position–time and velocity–time graphs. It shows that free fall, vertical throws, horizontal launches and angled launches are the same motion, with the acceleration due to gravity always pointing down, and that only the starting height and velocity change. A switch turns the air on and off to show why a feather and a steel ball fall differently in the classroom but together on the Moon. Its main use is at ages 15–16 and 16–17 (Years 11 and 12 in the UK, 10th and 11th grade in the US).
 
 | Item | Details |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-caida-libre](https://jrgrijota.github.io/simulacion-caida-libre/?lang=en) |
-| Year groups | ESO 4 and Bachillerato 1 |
+| Year groups | Ages 15–16 and 16–17 |
 | Subject | Physics and Chemistry |
 | Suggested time | 15–20 minutes of explanation with the simulation projected; the “Calculate and check” mode is enough for another problem-solving lesson |
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install. On narrow screens everything stacks in one column (scene, controls, status panel and graphs); a large screen is better for explaining |
-| Prior knowledge | For ESO 4, uniform motion and the idea of acceleration. For Bachillerato 1, uniformly accelerated motion, resolving a vector into components and trigonometric ratios |
+| Prior knowledge | For ages 15–16, uniform motion and the idea of acceleration. For ages 16–17, uniformly accelerated motion, resolving a vector into components and trigonometric ratios |
 | Accessibility | Four visual themes under the “Settings” cogwheel (SimulaCiencia, Dark, Light and High contrast), full screen and “Pace” ×1, ×0.5 and ×0.25 for slow motion. “Instant” with − and + buttons to step through the launch. Launches, landings and the highest point are announced to screen readers. Keys: space to launch or pause and R to restart |
 
 ## How the simulation works
@@ -24,7 +24,7 @@ The simulation distinguishes velocity from speed. Velocity v (and vₓ, vᵧ in 
 | --- | --- | --- |
 | Vertical | “Initial height h₀” from 0 to 100 m (initially 45 m). “Initial velocity v₀” from 30 m/s downwards to 30 m/s upwards, in steps of 0.5 m/s; in the middle, 0 m/s (“drop”; initial). Examples: “Free fall” (45 m, 0 m/s), “Throw upwards” (0 m, 20 m/s) and “Throw downwards” (30 m, 10 m/s). “Compare with another object” switch, with the “Second object” selector (initially the feather) | Free fall and vertical throws. The trail stays on one vertical line. The panel gives t, y, v and a. With “Compare”, the second object falls on the right, from the same height, and the panel says how long each one takes to land |
 | Projectile | “Initial height h₀” from 0 to 50 m (initially 20 m), “Initial speed v₀” from 0 to 30 m/s (initially 15 m/s) and “Angle α” from −30° (downwards) to 90° (vertical) (initially 30°). Examples: “Horizontal launch” (20 m, 10 m/s, 0°), “From the ground” (0 m, 20 m/s, 45°) and “From a rooftop” (20 m, 15 m/s, 30°). “Drop another ball at the same time” switch | Horizontal and angled launches. As well as the vertical tape there is a horizontal tape on the ground. The panel gives t, x, y, vₓ, vᵧ and the speed (the magnitude of v). With “Drop another ball at the same time” (only if the height is greater than 0), a ball falls from the launch point at the same instant, and dotted lines join the two at the same height |
-| Calculate and check | Four problems with random data: “Up to the balcony” and “How long does it take?” (ESO 4) and “Hit the target” and “Two angles” (Bachillerato). Always on Earth and without air. Students type the answer, press “Check” and the simulation launches with that value. “Another problem” gives new data | The status panel shows the problem. Until the answer is checked, the graphs say “It will appear when you check your answer.” |
+| Calculate and check | Four problems with random data: “Up to the balcony” and “How long does it take?” (ages 15–16) and “Hit the target” and “Two angles” (ages 16–18). Always on Earth and without air. Students type the answer, press “Check” and the simulation launches with that value. “Another problem” gives new data | The status panel shows the problem. Until the answer is checked, the graphs say “It will appear when you check your answer.” |
 
 Context row:
 
@@ -53,11 +53,11 @@ Without air, the simulation uses the exact equations, so its numbers match those
 
 ## Use in each year group
 
-In ESO 4 the simulation covers free fall and vertical throws as uniformly accelerated motion, predicting motion from its equations and the idea that all bodies fall the same way when there is no air. In Bachillerato 1 it covers the composition of motions: horizontal and angled launches as the sum of independent uniform and uniformly accelerated motions. The curriculum content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 15–16 the simulation covers free fall and vertical throws as uniformly accelerated motion, predicting motion from its equations and the idea that all bodies fall the same way when there is no air. At ages 16–17 it covers the composition of motions: horizontal and angled launches as the sum of independent uniform and uniformly accelerated motions. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 4: free fall and vertical throws
+### Ages 15–16: free fall and vertical throws
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block D: “Predicting simple motions from the concepts of kinematics, formulating testable hypotheses about future values of these quantities and validating them through numerical calculation, interpreting graphs or experimental work” and “Law of universal gravitation: attraction between the bodies that make up the universe. The concept of weight”. Block A: “Using suitable mathematical tools in different scientific and learning scenarios” and “the laboratory or virtual environments”.
 
@@ -75,9 +75,9 @@ In ESO 4 the simulation covers free fall and vertical throws as uniformly accele
 6. Look at the graphs, always in view. “Height against time” is a parabola with its maximum at 2.04 s; “Velocity against time” is a straight line with a slope of −9.8 m/s² that goes from +20 to −20 m/s and crosses the axis at the same instant. ⤢ enlarges one of them, and dragging the instant line gives the value of v at any moment. The slope is the same going up and coming down: the acceleration does not change.
 7. “Calculate and check” mode, “Up to the balcony” and “How long does it take?”. Students work it out in their exercise book, type the result and press “Check”. An answer is accepted if it is within 3 % or rounded to two significant figures.
 
-### Bachillerato 1: composition of motions
+### Ages 16–17: composition of motions
 
-*Ages 16–17 · Year 12 in the UK · 11th grade in the US*
+*Year 12 in the UK · 11th grade in the US · 1.º Bachillerato in Spain*
 
 **Curriculum content.** Block D: “Kinematic variables as a function of time in the different motions an object can have, with or without external forces: solving real situations related to physics and everyday surroundings”, “Relationship between the path of a compound motion and the quantities that describe it” and “Composition of motions: horizontal and angled launches”.
 
@@ -128,8 +128,8 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/caida-libre/) fo
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 4 (Year 11) | Activities 1 to 4, Apply what you have learnt (1 to 3) and the “Up to the balcony” and “How long does it take?” challenges | One 50–55 minute lesson, or two if the problems are done in class |
-| Bachillerato 1 (Year 12) | Activity 1 as revision, activities 5 to 7, Apply what you have learnt (4 and 5) and Going further | One or two lessons |
+| Ages 15–16 (Year 11) | Activities 1 to 4, Apply what you have learnt (1 to 3) and the “Up to the balcony” and “How long does it take?” challenges | One 50–55 minute lesson, or two if the problems are done in class |
+| Ages 16–17 (Year 12) | Activity 1 as revision, activities 5 to 7, Apply what you have learnt (4 and 5) and Going further | One or two lessons |
 
 The “Before you start” table collects five prior ideas about falling bodies. It is best not to correct it at the beginning: students come back to it in “Review your ideas”. With air, the feather takes almost a minute to fall from 45 m: once it is clear that the ball lands much earlier, you can click on the graph, at the end of the time axis, to jump to the end, or press “Restart”.
 

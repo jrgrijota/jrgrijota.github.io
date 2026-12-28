@@ -155,7 +155,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-## Activity 6. Braking at the lights (ESO 4)
+## Activity 6. Braking at the lights (ages 15–16)
 
 **Set up the simulation:** **Explore** mode, example **Braking at the lights** (v₀ = 10 m/s, a = −2 m/s², it stops when it reaches v = 0; the stop line is at x = 32 m), with the area under v‑t. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cinematica/?ejemplo=semaforo&area=1)
 
@@ -187,7 +187,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- | --- | --- |
 |  |  |  |
 
-## Activity 7. Forward, stop and back (ESO 4)
+## Activity 7. Forward, stop and back (ages 15–16)
 
 **Set up the simulation:** **Explore** mode, example **Brakes and comes back** (a person with v₀ = 3 m/s and a = −0.5 m/s²), with a pause at key moments. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cinematica/?ejemplo=gira&pausar=1)
 
@@ -215,7 +215,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## The challenges
 
-Open **Copy the graph** mode. [Open the challenges](https://simulaciencia.es/en/simulations/cinematica/?modo=copia&reto=1) Each challenge shows a graph that you have to recreate by building the motion in stages. Read the story, write x₀ (and v₀ if needed), build the stages and press “▶ Check”. If it doesn't work, read the message: it tells you where and why the graphs move apart. After three failed attempts, “Hint” becomes “Solution”, but a challenge solved with the solution does not count. Challenges 1 to 5 are uniform motion; 6 to 10 are uniformly accelerated motion (ESO 4).
+Open **Copy the graph** mode. [Open the challenges](https://simulaciencia.es/en/simulations/cinematica/?modo=copia&reto=1) Each challenge shows a graph that you have to recreate by building the motion in stages. Read the story, write x₀ (and v₀ if needed), build the stages and press “▶ Check”. If it doesn't work, read the message: it tells you where and why the graphs move apart. After three failed attempts, “Hint” becomes “Solution”, but a challenge solved with the solution does not count. Challenges 1 to 5 are uniform motion; 6 to 10 are uniformly accelerated motion (ages 15–16).
 
 | Challenge | Stages you used (duration and value) | Attempts | Completed? |
 | --- | --- | --- | --- |
@@ -246,8 +246,8 @@ Solve without the simulation. Write the formula, the calculation with its units 
 1. A cyclist passes x = 5 m at t = 0 and x = 35 m at t = 10 s, at constant velocity. Calculate their velocity, write their position equation and say where they will be at t = 20 s.
 2. A car travels at 72 km/h along a straight road. How long does it take to cover 500 m?
 3. An object goes from x = 0 to x = 20 m between t = 0 and t = 10 s (stage A), stays at x = 20 m until t = 15 s (stage B) and comes back to x = 0 between t = 15 and t = 20 s (stage C). Calculate the velocity in each stage and draw its v‑t graph.
-4. (ESO 4) A car at 20 m/s brakes with constant acceleration and stops in 4 s. Calculate the acceleration and the distance it travels before stopping.
-5. (ESO 4) A motorbike starts from rest with a = 3 m/s². Calculate its velocity and the distance travelled after 6 s.
+4. (ages 15–16) A car at 20 m/s brakes with constant acceleration and stops in 4 s. Calculate the acceleration and the distance it travels before stopping.
+5. (ages 15–16) A motorbike starts from rest with a = 3 m/s². Calculate its velocity and the distance travelled after 6 s.
 
 | Problem | Calculation and result |
 | --- | --- |
@@ -266,7 +266,7 @@ Go back to the “Before you start” table. Would you change any answer? Write 
 |  |
 |  |
 
-## Going further (ESO 4)
+## Going further (ages 15–16)
 
 1. Open the motion of challenge 8 “The mountain” in “Explore” (uniformly accelerated motion, x₀ = 0, v₀ = 4 m/s, a = −0.5 m/s², without “Stops at v = 0”). With “Slope of x‑t (the velocity)” on, move the time line and read the slope at t = 0, t = 8 s and t = 12 s. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cinematica/?ejemplo=gira&v=4&pendiente=1)
 2. Open challenge 9 “Speed up and slow down” with its solution already built and turn on “Area under v‑t (the displacement)” under “Settings”. Work out the area of each stage of the v‑t graph and add them up. Does it match the car's final position? [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cinematica/?modo=copia&reto=9&area=1&tramos=4:2,6:0,4:-2,6:0)

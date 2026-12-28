@@ -2,12 +2,12 @@
 
 ## Quick reference
 
-The density simulation relates mass, volume and density (ρ = m / V) using nine real materials and a custom one. A balance measures the mass of a cubic sample, the sample is dropped into a tank of water to see whether it floats or sinks, and a density ruler places each material. Everything happens on the macroscopic scale: volumes are given in litres and masses in kilograms, density is read as the mass of a 1 L cube and masses are compared on a two-pan balance. Its main use is in ESO 2 (Year 9 in the UK, 8th grade in the US), with applications in ESO 3 and ESO 4.
+The density simulation relates mass, volume and density (ρ = m / V) using nine real materials and a custom one. A balance measures the mass of a cubic sample, the sample is dropped into a tank of water to see whether it floats or sinks, and a density ruler places each material. Everything happens on the macroscopic scale: volumes are given in litres and masses in kilograms, density is read as the mass of a 1 L cube and masses are compared on a two-pan balance. Its main use is at ages 13–14 (Year 9 in the UK, 8th grade in the US), with applications at ages 14–15 and 15–16.
 
 | Item | Details |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-densidad](https://jrgrijota.github.io/simulacion-densidad/) |
-| Year groups | ESO 2 (main use), ESO 3, ESO 4; occasional review in Bachillerato 1 |
+| Year groups | Ages 13–14 (main use), 14–15, 15–16; occasional review at ages 16–17 |
 | Subject | Physics and Chemistry |
 | Suggested time | 15–20 minutes of explanation with the simulation projected |
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install |
@@ -43,11 +43,11 @@ The “?” button opens “What is density?”, which summarises the formula, t
 
 ## Use in each year group
 
-In ESO 2 the simulation is used to introduce density; in ESO 3, to work with it as a derived quantity and with unit conversions; in ESO 4, as the basis for Archimedes' principle. The curriculum content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 13–14 the simulation is used to introduce density; at ages 14–15, to work with it as a derived quantity and with unit conversions; at ages 15–16, as the basis for Archimedes' principle. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 2: introducing density
+### Ages 13–14: introducing density
 
-*Ages 13–14 · Year 9 in the UK · 8th grade in the US*
+*Year 9 in the UK · 8th grade in the US · 2.º ESO in Spain*
 
 **Curriculum content.** Block A: “Measuring quantities. Indirect measurements. International System of Units. Simple unit conversions” and “the laboratory and virtual environments”. Block B: “Matter and its properties. Introduction to the kinetic-molecular theory. States of matter”.
 
@@ -62,9 +62,9 @@ In ESO 2 the simulation is used to introduce density; in ESO 3, to work with it 
 5. Go through cork, wood, ice and PET plastic: read the label in the panel, press “Drop into the water” and compare with the ruler below and the water line. Finish with ice (0.92 kg/L), which floats on liquid water with almost the whole block submerged.
 6. “Compare”, “Same mass”, cork versus lead (this is what appears when you open “Compare”): the balance stays level even though one block is much bigger. Ask why they take up such different amounts of space and drop both into the tank.
 
-### ESO 3: density as a derived quantity
+### Ages 14–15: density as a derived quantity
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block A: “Derived quantities. International System of Units. Unit conversion. Conversion factors. Scientific notation. Significant figures” and “Recording data and results using tables, graphs and mathematical expressions”. Block B: “Kinetic-molecular model of matter” and “Atomic mass and molecular mass”.
 
@@ -78,9 +78,9 @@ In ESO 2 the simulation is used to introduce density; in ESO 3, to work with it 
 4. “Custom”: set “Mass” to 5 kg and “Volume” to 2 L and obtain 2.50 kg/L. Discuss how many significant figures it makes sense to give.
 5. “Compare”, “Same mass”, cork versus lead: the balance is level. Explain why the cork block is so much larger: V = m / ρ. The panel says it: 63 times more.
 
-### ESO 4: density and flotation
+### Ages 15–16: density and flotation
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block D: “Main forces in everyday surroundings: recognising weight, the normal force, friction, tension and upthrust” and “Forces and pressure in fluids [...] Archimedes' principle”. Block B: “Atomic and molecular mass. The concept of the mole”.
 
@@ -94,9 +94,9 @@ In ESO 2 the simulation is used to introduce density; in ESO 3, to work with it 
 4. Point out that the tank only holds water. Ask out loud what would happen to iron in mercury (13.6 kg/L) or ice in alcohol (0.79 kg/L), where it sinks, and link to the [Archimedes simulation](https://jrgrijota.github.io/simulacion-arquimedes/), which does let you change the liquid.
 5. Away from the simulation, use lead versus aluminium to discuss that density depends on the mass of each atom and not only on how many there are: lead has about 3.3 · 10²² atoms/cm³, fewer than aluminium (6.0 · 10²²), and it is denser because each atom is much heavier.
 
-### Bachillerato 1: occasional review
+### Ages 16–17: occasional review
 
-*Ages 16–17 · Year 12 in the UK · 11th grade in the US*
+*Year 12 in the UK · 11th grade in the US · 1.º Bachillerato in Spain*
 
 There is no specific content on density. The simulation can be used for review when dealing with “The concept of the mole. Atomic mass [...] Molar mass” or “The metallic bond. Structure and properties”: from the molar mass and density of iron, copper and lead, students calculate how many atoms there are in the 1 L cube shown by the simulation.
 
@@ -134,9 +134,9 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/densidad/) follo
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 2 (Year 9) | Before you start, activities 1 to 6, Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson, or two if the problems are done in class |
-| ESO 3 (Year 10) | Before you start, activities 2, 4 and 6, Apply what you have learnt and Going further | One lesson |
-| ESO 4 (Year 11) | Activities 3, 5 and 6 as revision before Archimedes' principle | 20–25 minutes |
+| Ages 13–14 (Year 9) | Before you start, activities 1 to 6, Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson, or two if the problems are done in class |
+| Ages 14–15 (Year 10) | Before you start, activities 2, 4 and 6, Apply what you have learnt and Going further | One lesson |
+| Ages 15–16 (Year 11) | Activities 3, 5 and 6 as revision before Archimedes' principle | 20–25 minutes |
 
 The “Before you start” table collects five of the prior ideas from the misconceptions table. It is best not to correct it at the beginning: students come back to it in “Review your ideas”, and the contrast between prediction and observation is what makes the idea change.
 

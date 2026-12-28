@@ -2,13 +2,13 @@
 
 ## Quick reference
 
-A simulated lab practical in which students trap air in a syringe with a three-way valve, change its volume with the plunger, read the pressure on a dial pressure gauge and check that, at constant temperature, the product P · V does not change. It is not an explanation projected for the class but a practical that each student or pair carries out: the simulation never gives the pressure or the volume, which have to be read off the scales, and procedural mistakes have the same consequences as in the lab. Its main use is in ESO 3 (Year 10 in the UK, 9th grade in the US), with applications in ESO 4.
+A simulated lab practical in which students trap air in a syringe with a three-way valve, change its volume with the plunger, read the pressure on a dial pressure gauge and check that, at constant temperature, the product P · V does not change. It is not an explanation projected for the class but a practical that each student or pair carries out: the simulation never gives the pressure or the volume, which have to be read off the scales, and procedural mistakes have the same consequences as in the lab. Its main use is at ages 14–15 (Year 10 in the UK, 9th grade in the US), with applications at ages 15–16.
 
 | Item | Details |
 | --- | --- |
 | Link | [simulaciencia.es/en/simulations/practica-boyle](https://simulaciencia.es/en/simulations/practica-boyle/) |
 | Student lab sheet | [simulaciencia.es/en/lab-sheets/practica-boyle](https://simulaciencia.es/en/lab-sheets/practica-boyle/), in Word and LibreOffice to adapt it, and in PDF |
-| Year groups | ESO 3 (main use), ESO 4 |
+| Year groups | Ages 14–15 (main use), 15–16 |
 | Subject | Physics and Chemistry |
 | Suggested time | One 50-minute lesson: 20 minutes at the guided level and 20 at the open level with the lab sheet |
 | Grouping | Individually or in pairs, with a computer, tablet or phone per group |
@@ -103,11 +103,11 @@ With a dial gauge, pressure can be read to 1 kPa at best, so it is reasonable to
 
 ## Use in each year group
 
-In ESO 3 the practical is used to discover Boyle’s law from students’ own measurements; in ESO 4, to work on absolute and relative pressure, measurement error and data analysis. The curriculum content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 14–15 the practical is used to discover Boyle’s law from students’ own measurements; at ages 15–16, to work on absolute and relative pressure, measurement error and data analysis. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 3: discovering Boyle’s law
+### Ages 14–15: discovering Boyle’s law
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block A: “Use of a range of scientific learning environments and resources, such as the laboratory or virtual environments” and “Recording data and results using tables, graphs and mathematical expressions”. Block B: “Deeper study of the kinetic-molecular model of matter […]. Gas laws. Kinetic-molecular model of matter” and “Carrying out guided experiments related to material systems”.
 
@@ -120,9 +120,9 @@ In ESO 3 the practical is used to discover Boyle’s law from students’ own me
 3. **Open level with the lab sheet (15 min).** Hand out different set-ups with the `montaje=N` parameter. Pairs close the valve at 40 mL, measure at volumes of their choice and calculate P · V.
 4. **Whole-class discussion (10 min).** Each pair gives its P · V. The whole class does not get the same number, because each set-up is a day with a different atmospheric pressure, but within each pair it is repeated. Finish with the particle question: half the volume, twice as many collisions with the walls, twice the pressure.
 
-### ESO 4: absolute and relative pressure, and measurement error
+### Ages 15–16: absolute and relative pressure, and measurement error
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block A: “Measurement and its error”, “Analysis of experimental data” and “Appropriate use of laboratory equipment and measuring instruments”. Block B: “Gases. Combined gas law”. Block D: “The concept of pressure. […] Atmospheric pressure”.
 

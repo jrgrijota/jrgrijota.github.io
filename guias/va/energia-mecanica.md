@@ -48,7 +48,7 @@ Els sabers i els criteris d’avaluació citats són els del currículum de la C
 
 **Criteris d’avaluació.** Competèncias específicas CE8 (distingir les manifestacions de l’energia i identificar-ne la transmissió, la conservació i la dissipació), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
-**Objectius.** Calcular l’energia cinètica i la potencial gravitatòria. Explicar que, sense fregament, l’energia mecànica es conserva encara que Ec i Ep canvien. Calcular velocitats a partir de diferències d’altura. Reconèixer que el fregament transforma energia mecànica en calor.
+**Objectius.** Calcular l’energia cinètica i la potencial gravitatòria. Explicar que, sense fregament, l’energia mecànica es conserva encara que Ec i Ep canvien. Calcular velocitats a partir de diferències d’altura. Reconéixer que el fregament transforma energia mecànica en calor.
 
 **Seqüència d’explicació (15–20 min).**
 
@@ -78,7 +78,7 @@ El currículum no anomena el teorema del treball i l’energia, la força de fre
 3. Tornar a «Clàssica», sortida a 25,0 m, i activar el fregament amb μ = 0,05. Fer pausa en arribar a la primera vall: la barra tèrmica marca ≈ 2,37 kJ. Amb N = m · g · cos θ, el treball de fregament és μ · m · g · cos θ · Δs = μ · m · g · Δx, amb Δx el recorregut en horitzontal. Des de la sortida (x ≈ 4,3 m) fins a la vall (x = 14 m): 0,05 × 500 × 9,8 × 9,7 ≈ 2370 J.
 4. Fer servir la gràfica: Em baixa més de pressa on la vagoneta va més ràpid, perquè recorre més via cada segon, i la corba tèrmica puja exactament el que baixa Em. Llegir al compte «Em … + tèrmica … = total» com es repartix l’energia a cada moment. Relacionar-ho amb el teorema del treball i l’energia: Wfreg = ΔEm.
 5. Deixar que la vagoneta s’ature (una mica més de 2 min a ×1, la meitat a ×2). Acaba a la vall d’1 m amb Ep = 4,9 kJ: només el 4 % de l’energia continua sent mecànica i el 96 % s’ha convertit en calor. Tot i que l’energia total es conserva, la calor no es pot tornar a convertir del tot en energia mecànica: és la degradació de l’energia.
-6. Passar al pèndol amb fregament, b = 0,10 kg/s. L’amplitud i Em baixen cada vegada menys a cada oscil·lació: després de 5 s en queda el 62 % i després de 10 s, el 37 %. Pujar la massa a 2,0 kg: ara en queda el 79 % i el 61 %. Amb resistència de l’aire la pèrdua relativa depèn de b/m; amb el fregament de la via, en canvi, no depèn de la massa.
+6. Passar al pèndol amb fregament, b = 0,10 kg/s. L’amplitud i Em baixen cada vegada menys a cada oscil·lació: després de 5 s en queda el 62 % i després de 10 s, el 37 %. Pujar la massa a 2,0 kg: ara en queda el 79 % i el 61 %. Amb resistència de l’aire la pèrdua relativa depén de b/m; amb el fregament de la via, en canvi, no depén de la massa.
 7. Pèndol sense fregament i amb «Clau» (el fil s’enganxa a la meitat de la seua longitud). Preguntar fins on pujarà la bola per l’altre costat: una marca assenyala on arribaria sense clau. Puja fins a la mateixa altura tot i que l’arc siga menor: l’altura la fixa l’energia, no el camí.
 
 ### 2n i 3r d’ESO: transformacions de l’energia
@@ -89,7 +89,7 @@ El currículum no anomena el teorema del treball i l’energia, la força de fre
 
 **Criteris d’avaluació.** Competèncias específicas CE8 (distingir les manifestacions de l’energia i identificar-ne la transmissió, la conservació i la dissipació), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
-**Objectius.** Reconèixer l’energia de moviment i l’energia deguda a l’altura. Descriure com es transforma l’una en l’altra. Entendre que l’energia no es perd, sinó que es transforma en altres formes menys útils.
+**Objectius.** Reconéixer l’energia de moviment i l’energia deguda a l’altura. Descriure com es transforma l’una en l’altra. Entendre que l’energia no es perd, sinó que es transforma en altres formes menys útils.
 
 **Seqüència d’explicació (15–20 min).**
 
@@ -98,7 +98,7 @@ El currículum no anomena el teorema del treball i l’energia, la força de fre
 3. Muntanya russa amb els valors inicials. Preguntar on va més ràpida la vagoneta: a les valls, on l’altura és menor. Comprovar-ho amb «Vector velocitat».
 4. Activar el fregament. La vagoneta no torna a l’altura de sortida i creix la barra taronja (tèrmica): part de l’energia s’ha convertit en calor a les rodes i a la via. L’energia es transforma, no es destruïx.
 5. Triar «Lluna» amb 25,0 m de sortida. El total baixa a 20,3 kJ i la vagoneta va molt més a poc a poc (9,0 m/s a la vall). Relacionar-ho amb el pes.
-6. Demanar a l’alumnat que copiï una taula amb altura, velocitat, Ec i Ep en quatre punts de la via (fent pausa a cadascun) i que comprove que Ec + Ep dona sempre el mateix.
+6. Demanar a l’alumnat que copie una taula amb altura, velocitat, Ec i Ep en quatre punts de la via (fent pausa a cadascun) i que comprove que Ec + Ep dona sempre el mateix.
 
 ### Física de 2n de Batxillerat: ús puntual
 
@@ -113,21 +113,21 @@ La simulació ataca sobretot la idea que l’energia «es gasta» o desaparix i 
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
 | «L’energia es gasta i desaparix» | L’energia es transforma: amb fregament la mecànica passa a calor, i Em + tèrmica és sempre l’energia inicial | Muntanya russa amb fregament: la barra taronja creix tant com baixa Em i la barra «Total» no canvia |
-| «Una vagoneta més pesada baixa més de pressa» | Sense fregament, la velocitat només depèn del desnivell: v = √(2 · g · Δh) | «Cursa» amb 500 kg i 1000 kg: arriben alhora, amb 22,1 m/s a la vall (EMPAT!) |
+| «Una vagoneta més pesada baixa més de pressa» | Sense fregament, la velocitat només depén del desnivell: v = √(2 · g · Δh) | «Cursa» amb 500 kg i 1000 kg: arriben alhora, amb 22,1 m/s a la vall (EMPAT!) |
 | «Amb més velocitat a la vall, pot pujar més amunt que d’on ha sortit» | Sense fregament ni velocitat inicial, mai no supera l’altura de sortida | Via «Turó alt» amb sortida a 25,0 m: fa mitja volta a 25,0 m |
 | «Al punt més alt no hi ha energia» | A dalt l’energia és potencial; només és nul·la la cinètica | Pèndol en pausa en un extrem: Ec = 0 i Ep = Em = 5,74 J |
-| «L’energia potencial és una propietat absoluta del cos» | Depèn del nivell de referència que es triï; el que importa són les diferències | Arrossegar la línia h = 0: canvien Ep i Em (Ep pot sortir negativa), però no quant canvien ni la velocitat |
+| «L’energia potencial és una propietat absoluta del cos» | Depén del nivell de referència que es trie; el que importa són les diferències | Arrossegar la línia h = 0: canvien Ep i Em (Ep pot sortir negativa), però no quant canvien ni la velocitat |
 | «Si no hi ha fregament, el pèndol acabarà aturant-se igual» | Sense forces no conservatives oscil·la per sempre amb la mateixa amplitud | Pèndol sense fregament a ×2 durant un minut: la línia «altura que pot assolir» i l’amplitud no canvien |
-| «El fregament només actua quan el cos va a poc a poc» | El treball de fregament depèn del recorregut; actua durant tot el moviment | Muntanya russa amb μ = 0,05: la corba tèrmica de la gràfica puja durant tot el trajecte |
+| «El fregament només actua quan el cos va a poc a poc» | El treball de fregament depén del recorregut; actua durant tot el moviment | Muntanya russa amb μ = 0,05: la corba tèrmica de la gràfica puja durant tot el trajecte |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
-La simulació prioritza que es veja el balanç d’energia i, per això, simplifica la via, el fregament i el pèndol. Convé conèixer estes llicències per no reforçar idees incorrectes sense voler.
+La simulació prioritza que es veja el balanç d’energia i, per això, simplifica la via, el fregament i el pèndol. Convé conéixer estes llicències per no reforçar idees incorrectes sense voler.
 
-1. **La vagoneta és un punt sobre el rail.** Es dibuixa més gran que a escala, sense rodes que girin a la física, i va subjecta a la via, com a les muntanyes russes reals: mai no se separa, per ràpid que vaja per un cim. No hi ha bucles.
+1. **La vagoneta és un punt sobre el raïl.** Es dibuixa més gran que a escala, sense rodes que giren a la física, i va subjecta a la via, com a les muntanyes russes reals: mai no se separa, per ràpid que vaja per un cim. No hi ha bucles.
 2. **Normal sense part centrípeta.** El fregament fa servir N = m · g · cos θ, com als problemes de classe. A les corbes reals la normal és més gran a les valls i més petita als cims; ací s’ignora. Per això el treball de fregament és exactament μ · m · g pel recorregut horitzontal.
 3. **Un únic coeficient μ.** El mateix coeficient val per al fregament estàtic i el dinàmic. La vagoneta s’atura quan la seua velocitat arriba a zero en un punt on el pendent complix tan θ ≤ μ, encara que no siga al fons d’una vall.
-4. **Fregaments diferents a cada mode.** A la muntanya russa la força és constant, μ · N. Al pèndol és una resistència de l’aire proporcional a la velocitat, b · v, sense fregament al punt de suspensió. Per això al pèndol la pèrdua relativa depèn de b/m i a la muntanya russa no depèn de la massa.
+4. **Fregaments diferents a cada mode.** A la muntanya russa la força és constant, μ · N. Al pèndol és una resistència de l’aire proporcional a la velocitat, b · v, sense fregament al punt de suspensió. Per això al pèndol la pèrdua relativa depén de b/m i a la muntanya russa no depén de la massa.
 5. **La calor no escalfa res.** La barra tèrmica només compta l’energia dissipada. No es calcula a quina temperatura arriben la via, les rodes o l’aire, ni es perd energia per so o vibracions.
 6. **Pèndol ideal.** El fil és inextensible i sense massa, i la bola és puntual. L’angle inicial va de 5 a 90° (60° amb el clau): un fil no aguanta angles més grans. El període de les oscil·lacions petites és T ≈ 2π√(L/g); a 45° el període real és d’uns 2,95 s en lloc de 2,84 s.
 7. **L’escala del pèndol canvia amb L.** El fil dibuixat creix amb la longitud, però menys que ella perquè càpiga a la pantalla. Les altures d’un mateix pèndol són a escala; les de dues longituds diferents no es poden comparar a la pantalla.
@@ -142,7 +142,7 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/energia-mecanica/) 
 | --- | --- | --- |
 | 2n i 3r d’ESO | Abans de començar, activitats 1 (sense les columnes d’energia), 4, 5 i 6, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts |
 | 4t d’ESO | Fitxa completa excepte Per ampliar | Dues sessions, o una si els problemes es fan com a tasca |
-| Física i Química de 1r de Batxillerat | Activitats 3 i 5, Per ampliar i problema 4 d’Aplica el que has après | Una sessió |
+| Física i Química de 1r de Batxillerat | Activitats 3 i 5, Per ampliar i problema 4 d’Aplica el que has aprés | Una sessió |
 
 La taula d’«Abans de començar» recull cinc idees prèvies sobre l’energia. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». Fer pausa just en un punt costa: amb ×¼ és més fàcil, i les solucions admeten unes dècimes de diferència.
 
@@ -150,12 +150,12 @@ La taula d’«Abans de començar» recull cinc idees prèvies sobre l’energia
 
 | Apartat | Solució |
 | --- | --- |
-| Abans de començar | Totes falses. a) Sense fregament la velocitat només depèn del desnivell (activitat 2). b) Sense fregament ni velocitat inicial mai no supera l’altura de sortida (activitat 3). c) A dalt l’energia és potencial; només és nul·la la cinètica (activitat 4). d) Sense fregament oscil·la sempre amb la mateixa amplitud (activitat 4). e) Es transforma en calor; Ec + Ep + Q és sempre l’energia inicial (activitat 5) |
+| Abans de començar | Totes falses. a) Sense fregament la velocitat només depén del desnivell (activitat 2). b) Sense fregament ni velocitat inicial mai no supera l’altura de sortida (activitat 3). c) A dalt l’energia és potencial; només és nul·la la cinètica (activitat 4). d) Sense fregament oscil·la sempre amb la mateixa amplitud (activitat 4). e) Es transforma en calor; Ec + Ep + Q és sempre l’energia inicial (activitat 5) |
 | Activitat 1 | Sortida: 25 m, 0 m/s, Ec = 0, Ep = 122,5 kJ. Primera vall: 0 m, 22,1 m/s, Ec = 122,5 kJ, Ep = 0. Turó de 18 m: 11,7 m/s, Ec = 34,3 kJ, Ep = 88,2 kJ. Vall de 4 m: 20,3 m/s, Ec = 102,9 kJ, Ep = 19,6 kJ. Em = 122,5 kJ sempre. En baixar, l’Ep es transforma en Ec, i en pujar al revés. Sense fregament l’energia mecànica es conserva |
 | Activitat 2 | 100 kg: 24,5 kJ i 22,1 m/s. 1000 kg: 245,0 kJ i 22,1 m/s. La massa aparix a totes dues energies: m · g · h = ½ · m · v², així que se simplifica i v = √(2 · g · h) |
 | Activitat 3 | 0 m/s: no passa, fa mitja volta a 25,0 m. 6,0 m/s: no passa, arriba a 26,8 m. 6,5 m/s: passa, arriba a 27,2 m (per sobre del cim). Sense velocitat inicial, la seua energia només dona per pujar a 25 m. La velocitat inicial afegix energia cinètica: Em = m · g · h + ½ · m · v₀² |
 | Activitat 4 | Extrem: h ≈ 0,59 m, v = 0, Ec = 0, Ep = Em ≈ 5,74 J. Punt més baix: h = 0, v ≈ 3,39 m/s, Ec = Em ≈ 5,74 J, Ep = 0. Després d’un minut l’amplitud i la línia «altura que pot assolir» no han canviat. Al punt més alt hi ha energia potencial; només és nul·la la cinètica. A la gràfica, Ec i Ep pugen i baixen en mirall i Em és una recta horitzontal Amb el clau, la bola puja per l’altre costat fins a la mateixa altura (≈ 0,59 m): l’altura la marca l’energia, no el camí. |
 | Activitat 5 | Torna cada cop més baixa: uns 22,4 m, 20,0 m i 17,5 m. Em baixa a prop de 110 kJ, 98 kJ i 86 kJ, i l’energia tèrmica puja a uns 13 kJ, 25 kJ i 37 kJ. L’energia mecànica no desaparix: el fregament la transforma en calor a les rodes i a la via. Em + tèrmica sumen sempre 122,5 kJ, el valor de «Total»: conservació de l’energia. La calor es repartix per l’entorn i no es pot tornar a convertir del tot en energia mecànica: l’energia es degrada |
-| Activitat 6 | Terra: 122,5 kJ i 22,1 m/s. Lluna: 20,3 kJ i 9,0 m/s. Mart: 46,4 kJ i 13,6 m/s. Júpiter: 309,9 kJ i 35,2 m/s. Ep = m · g · h depèn de g: amb menys gravetat el pes és menor i hi ha menys energia per convertir en moviment |
-| Aplica el que has après | 1) Ep = 400 · 9,8 · 20 = 78 400 J. 2) v = √(2 · 9,8 · 20) ≈ 19,8 m/s a la vall; al turó de 15 m, v = √(2 · 9,8 · 5) ≈ 9,9 m/s. 3) v = √(2 · 9,8 · 0,30) ≈ 2,4 m/s. 4) Wfreg = −15 kJ; estos 15 kJ s’han convertit en calor |
-| Per ampliar | 1) ½ · v₀² ≥ g · (27 − 25), v₀ ≥ √(2 · 9,8 · 2) ≈ 6,26 m/s, entre 6,0 i 6,5. 2) Wfreg = 0,05 · 500 · 9,8 · 9,7 ≈ 2,4 kJ, igual que l’energia tèrmica ≈ 2,37 kJ a la vall. 3) Després de 10 s en queda un 37 % amb 1 kg i un 61 % amb 2 kg. La resistència de l’aire, b · v, no depèn de la massa, però l’energia sí: la pèrdua relativa depèn de b/m 4) Amb h = 0 a 5 m: a la sortida Ep = 98 kJ = Em; a la primera vall Ep = −24,5 kJ i Ec = 122,5 kJ, i Em continua en 98 kJ. La velocitat (22,1 m/s) no canvia: només importen les diferències d’energia |
+| Activitat 6 | Terra: 122,5 kJ i 22,1 m/s. Lluna: 20,3 kJ i 9,0 m/s. Mart: 46,4 kJ i 13,6 m/s. Júpiter: 309,9 kJ i 35,2 m/s. Ep = m · g · h depén de g: amb menys gravetat el pes és menor i hi ha menys energia per convertir en moviment |
+| Aplica el que has aprés | 1) Ep = 400 · 9,8 · 20 = 78 400 J. 2) v = √(2 · 9,8 · 20) ≈ 19,8 m/s a la vall; al turó de 15 m, v = √(2 · 9,8 · 5) ≈ 9,9 m/s. 3) v = √(2 · 9,8 · 0,30) ≈ 2,4 m/s. 4) Wfreg = −15 kJ; estos 15 kJ s’han convertit en calor |
+| Per ampliar | 1) ½ · v₀² ≥ g · (27 − 25), v₀ ≥ √(2 · 9,8 · 2) ≈ 6,26 m/s, entre 6,0 i 6,5. 2) Wfreg = 0,05 · 500 · 9,8 · 9,7 ≈ 2,4 kJ, igual que l’energia tèrmica ≈ 2,37 kJ a la vall. 3) Després de 10 s en queda un 37 % amb 1 kg i un 61 % amb 2 kg. La resistència de l’aire, b · v, no depén de la massa, però l’energia sí: la pèrdua relativa depén de b/m 4) Amb h = 0 a 5 m: a la sortida Ep = 98 kJ = Em; a la primera vall Ep = −24,5 kJ i Ec = 122,5 kJ, i Em continua en 98 kJ. La velocitat (22,1 m/s) no canvia: només importen les diferències d’energia |

@@ -2,13 +2,13 @@
 
 ## Quick reference
 
-The simulation shows how atoms join and how the resulting substance behaves. In the central circle, ionic and covalent bonds are built atom by atom with the shell model; on the left you see the real substance and put it through tests, and on the right a panel explains what is happening. It also shows metallic bonding and four covalent solids. Its main use is in ESO 4 (Year 11 in the UK, 10th grade in the US), with applications in ESO 3 and Bachillerato 1.
+The simulation shows how atoms join and how the resulting substance behaves. In the central circle, ionic and covalent bonds are built atom by atom with the shell model; on the left you see the real substance and put it through tests, and on the right a panel explains what is happening. It also shows metallic bonding and four covalent solids. Its main use is at ages 15–16 (Year 11 in the UK, 10th grade in the US), with applications at ages 14–15 and 16–17.
 
 | Item | Details |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-enlaces-quimicos](https://jrgrijota.github.io/simulacion-enlaces-quimicos/) |
-| Year groups | ESO 4 (main use), ESO 3, Bachillerato 1; occasional review in Bachillerato 2 Chemistry |
-| Subject | Physics and Chemistry; Chemistry in Bachillerato 2 |
+| Year groups | Ages 15–16 (main use), 14–15, 16–17; occasional review in Chemistry at ages 17–18 |
+| Subject | Physics and Chemistry; Chemistry at ages 17–18 |
 | Suggested time | 15–20 minutes per type of bond with the simulation projected |
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install. On narrow screens the scene switches to a single column and you have to scroll; a large screen is better for explaining in class |
 | Prior knowledge | Atomic number, arrangement of electrons in shells, metals and non-metals, electric charge |
@@ -71,11 +71,11 @@ Any set-up can be opened ready-made by adding settings to the simulation address
 
 ## Use in each year group
 
-In ESO 3 the simulation is used to introduce the formation of ions and bonding; in ESO 4, to compare the three types of bond and their properties; in Bachillerato 1, for crystals, coordination and dative bonding. It does not fit ESO 2: its curriculum goes as far as the Thomson and Rutherford models. The curriculum content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 14–15 the simulation is used to introduce the formation of ions and bonding; at ages 15–16, to compare the three types of bond and their properties; at ages 16–17, for crystals, coordination and dative bonding. It does not fit ages 13–14: its curriculum goes as far as the Thomson and Rutherford models. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 3: ions and a first look at bonding
+### Ages 14–15: ions and a first look at bonding
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block A: “the laboratory or virtual environments”. Block B: “Applying knowledge of the atomic structure of matter to understand the formation of ions”, “Atoms and ions” and “Introduction to chemical bonding”. Also “writing formulas for and naming elements, monatomic ions and binary compounds”.
 
@@ -89,9 +89,9 @@ In ESO 3 the simulation is used to introduce the formation of ions and bonding; 
 4. Switch to “Covalent”: the initial set-up is H and H, each with “1 e⁻ in the outer shell”, and the panel invites you to press “Share”. Press it: both reach “2 e⁻ · duet ✓” and the panel gives H₂ with “COVALENT BOND”.
 5. Press the example “H₂O” (A = H, B = O, C = H). O starts with 6 e⁻. Press “Share” at each join: O reaches “8 e⁻ · octet ✓” and H₂O (water) appears. Stress that no atom is left with a charge. The panel warns that the real molecule is bent.
 
-### ESO 4: the three types of bond and their properties
+### Ages 15–16: the three types of bond and their properties
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block A: “the laboratory or virtual environments”. Block B: “Electron configuration of the elements and position in the periodic table”, “Chemical bonding: ionic, covalent and metallic” and “Chemical compounds of particular interest”.
 
@@ -106,9 +106,9 @@ In ESO 3 the simulation is used to introduce the formation of ions and bonding; 
 5. “Covalent” mode, “Solids” row, “Diamond”. Raise “Heat” to about 2000 °C: “VIBRATE”, and it stays solid because it melts at ≈ 3550 °C (the panel warns that at normal pressure it does not melt). In “Dry ice”, raise from −100 °C to −75 °C: “SUBLIMES” and the “SUBLIMES!” stamp; the bonds in each molecule do not break.
 6. Press “⚡ Conduct” on “Diamond” (“DOES NOT CONDUCT”) and on “Graphite” (“CONDUCTS” and the “CONDUCTS!” stamp): the fourth electron of each C moves along the sheet.
 
-### Bachillerato 1: crystals, coordination and dative bonding
+### Ages 16–17: crystals, coordination and dative bonding
 
-*Ages 16–17 · Year 12 in the UK · 11th grade in the US*
+*Year 12 in the UK · 11th grade in the US · 1.º Bachillerato in Spain*
 
 **Curriculum content.** Block A: “The covalent bond: Lewis structures for covalent bonding”, “Intermolecular forces” and “Structure and properties of substances with covalent bonding: molecular substances and covalent networks”. Also “The ionic bond. Ionic crystals. Properties of ionic compounds” and “The metallic bond. Structure and properties”.
 
@@ -123,9 +123,9 @@ In ESO 3 the simulation is used to introduce the formation of ions and bonding; 
 5. Press the example “SO₂” (A = O, B = S, C = O): “Share” twice on the O–S join and “Dative” once on the S–O join. The panel says “3 shared pairs · 1 dative”, draws “O=S→O” and explains: “Only sulfur puts in one pair: it is a dative bond”.
 6. In the “Solids” row, choose “Silica”: “Each Si is bonded to 4 O (tetrahedron) and each O to 2 Si”. Raise “Heat” above 1713 °C: “MELTS” and “covalent bonds break”. Contrast with dry ice, where only intermolecular forces are lost.
 
-### Bachillerato 2 Chemistry: occasional review
+### Ages 17–18, Chemistry: occasional review
 
-*Ages 17–18 · Year 13 in the UK · 12th grade in the US*
+*Year 13 in the UK · 12th grade in the US · 2.º Bachillerato in Spain*
 
 The simulation does not calculate energies, so it cannot be used for the “Born-Haber cycle”. It can serve as a visual review of the “characteristics of covalent and molecular solids” with the four covalent crystals. It also illustrates the “electron cloud model” of a metal, though not band theory. It is best used alongside VSEPR theory, because it draws every molecule in a line.
 
@@ -149,8 +149,8 @@ The simulation mainly attacks two ideas: that the bond is the transferred electr
 
 The simulation prioritises counting electrons and relating structure to properties. To do so it simplifies the atoms, the geometries and the energies. It is worth knowing these liberties so as not to reinforce incorrect ideas by accident.
 
-1. **Bohr atoms with fixed shells.** All elements are drawn with the same size of shells and nucleus, so the size does not reflect the atomic radius. K is drawn as 2, 8, 8, 1 and Ca as 2, 8, 8, 2, without subshells. In Bachillerato 1 it is worth recalling that orbitals replace these orbits.
-2. **The octet decides everything.** An ion is only considered stable with the configuration of a noble gas (full shells of 2, 8 and 8 electrons) and with the right sign: a metal, cation; a non-metal, anion. There are no ionisation energies, electron affinities or lattice energy. An electron can be passed in either direction, up to three too many or too few: the panel warns with “GONE TOO FAR” and asks you to give it back with the other arrow. The electron that reaches a full shell opens the next one (a Cl²⁻ is drawn with 1 e⁻ in a new shell). In Bachillerato 2 you must explain that the crystal is stable because of the lattice energy.
+1. **Bohr atoms with fixed shells.** All elements are drawn with the same size of shells and nucleus, so the size does not reflect the atomic radius. K is drawn as 2, 8, 8, 1 and Ca as 2, 8, 8, 2, without subshells. At ages 16–17 it is worth recalling that orbitals replace these orbits.
+2. **The octet decides everything.** An ion is only considered stable with the configuration of a noble gas (full shells of 2, 8 and 8 electrons) and with the right sign: a metal, cation; a non-metal, anion. There are no ionisation energies, electron affinities or lattice energy. An electron can be passed in either direction, up to three too many or too few: the panel warns with “GONE TOO FAR” and asks you to give it back with the other arrow. The electron that reaches a full shell opens the next one (a Cl²⁻ is drawn with 1 e⁻ in a new shell). At ages 17–18 you must explain that the crystal is stable because of the lattice energy.
 3. **At most three atoms in a line.** Slots A, B and C only give or share with their neighbour, and B must be occupied, so only MX, M₂X or MX₂ compounds and small molecules form. If the order does not work, the panel says “CHANGE THE ORDER”; if they do not fit in three atoms (CH₄, NH₃…), “NEEDS MORE ATOMS” and names the real molecule; if one is left over, “ONE ATOM TOO MANY”. In “The atoms” the Na–Cl pair is drawn as if it were a molecule: the panel makes this clear (“Here we look at just one pair of atoms”) and in the crystal there are no molecules. Al is only in metallic mode.
 4. **All molecules are linear.** H₂O and SO₂ appear with the three atoms aligned, when they are bent; the panel warns of it (“the atoms are drawn in a line; the real molecule is bent”). The panel counts shared pairs: a double bond adds 2. SO₂ with a dative bond is the classic Lewis model; today it is described with resonance. Between two atoms only one dative bond fits.
 5. **Ball-and-stick ionic lattices.** The distances come from Shannon ionic radii: for NaCl, the edge is 2·(1.02 + 1.81) = 5.66 Å, against the real 5.64 Å. CaH₂ is shown as fluorite as an approximation and the CaCl₂ layer as undistorted rutile.
@@ -166,9 +166,9 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/enlaces-quimicos
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 3 (Year 10) | Before you start (a, b and c), activities 1, 2 and 4, problems 1, 2 and 4 of Apply what you have learnt and Self-assessment | One 50–55 minute lesson |
-| ESO 4 (Year 11) | The whole worksheet except Going further | Two lessons, or one if activities 1 and 2 are set as homework |
-| Bachillerato 1 (Year 12) | Activities 3, 5 and 6, Going further and problem 3 of Apply what you have learnt | One lesson |
+| Ages 14–15 (Year 10) | Before you start (a, b and c), activities 1, 2 and 4, problems 1, 2 and 4 of Apply what you have learnt and Self-assessment | One 50–55 minute lesson |
+| Ages 15–16 (Year 11) | The whole worksheet except Going further | Two lessons, or one if activities 1 and 2 are set as homework |
+| Ages 16–17 (Year 12) | Activities 3, 5 and 6, Going further and problem 3 of Apply what you have learnt | One lesson |
 
 The “Before you start” table collects six prior ideas about bonding. It is best not to correct it at the beginning: students come back to it in “Review your ideas”. In activity 4 the simulation draws all the molecules in a line; if geometry is being taught, point out that H₂O is bent.
 

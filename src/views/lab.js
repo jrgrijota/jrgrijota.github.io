@@ -351,8 +351,8 @@ export function renderLab(root, sim) {
       </a>`
     : '';
   root.innerHTML = `
-  <div class="flex h-screen flex-col overflow-hidden">
-    <header data-print-hide class="flex h-14 shrink-0 items-center gap-2 sm:gap-3 border-b border-[#e2e8f0] bg-white px-4">
+  <div class="lab-root flex h-screen flex-col overflow-hidden">
+    <header data-print-hide class="lab-header flex h-14 shrink-0 items-center gap-2 sm:gap-3 border-b border-[#e2e8f0] bg-white px-4">
       <button id="lab-back" aria-label="${L('Volver al catálogo', 'Back to catalogue', 'Torna al catàleg', 'Itzuli katalogora', 'Volver ao catálogo', 'Torna al catàleg', 'Voltar ao catálogo')}" class="inline-flex shrink-0 items-center gap-1.5 rounded-md px-2 py-1.5 text-sm font-medium text-[#1e293b] transition-colors hover:bg-[#f1f5f9] hover:text-[#0369a1]">
         <i data-lucide="arrow-left" class="h-4 w-4"></i>
         <span class="hidden lg:inline">${L('Volver al catálogo', 'Back to catalogue', 'Torna al catàleg', 'Itzuli katalogora', 'Volver ao catálogo', 'Torna al catàleg', 'Voltar ao catálogo')}</span>
@@ -435,10 +435,22 @@ export function renderLab(root, sim) {
     iframe.style.transformOrigin = 'top center';
   }
 
+  // Móvil girado (pantalla apaisada y baja): la simulación ocupa toda la pantalla y la
+  // cabecera de la web queda encima, fuera de la vista; se vuelve a ella deslizando
+  // hacia abajo. Al deslizar, el navegador también esconde su barra de direcciones.
+  const apaisadoBajo = window.matchMedia('(orientation: landscape) and (max-height: 560px)');
+  function apartarCabecera() {
+    if (!apaisadoBajo.matches || window.scrollY > 0) return;
+    window.scrollTo({ top: stage.offsetTop, behavior: 'instant' });
+  }
+  const onGiro = () => requestAnimationFrame(apartarCabecera);
+  apaisadoBajo.addEventListener('change', onGiro);
+
   iframe.addEventListener('load', () => {
     loader.style.display = 'none';
     iframe.style.opacity = '1';
     fit();
+    apartarCabecera();
   });
 
   root.querySelector('#lab-back').addEventListener('click', navigateToCatalog);
@@ -596,6 +608,7 @@ export function renderLab(root, sim) {
   // Cleanup: al volver al catálogo, retira los listeners globales y el modal.
   return () => {
     window.removeEventListener('resize', onResize);
+    apaisadoBajo.removeEventListener('change', onGiro);
     document.removeEventListener('fullscreenchange', onFullscreenChange);
     document.removeEventListener('webkitfullscreenchange', onFullscreenChange);
     if (isFullscreen()) exitFullscreen();

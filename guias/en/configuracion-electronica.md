@@ -2,12 +2,12 @@
 
 ## Quick reference
 
-The electron configuration simulation is a single scene. Electrons climb an energy ladder one at a time and always take the lowest-energy free slot, while the periodic table of all 118 elements is coloured by blocks (s, p, d and f) at the same time. It has two modes. In “Fill the atom”, students add or remove electrons, pick an element in the table or form an ion, and the scene explains each step with a sentence, the Moeller diagram and the 3D orbital. In “Place them yourself”, an element is chosen (up to krypton) and the students place the ↑ and ↓ arrows in the orbital boxes themselves; the scene corrects them by saying which rule fails, without giving the answer. Its main use is ESO 4; in Bachillerato 1 it helps to fix the filling order and the exceptions, and in Bachillerato 2 Chemistry it works as a review.
+The electron configuration simulation is a single scene. Electrons climb an energy ladder one at a time and always take the lowest-energy free slot, while the periodic table of all 118 elements is coloured by blocks (s, p, d and f) at the same time. It has two modes. In “Fill the atom”, students add or remove electrons, pick an element in the table or form an ion, and the scene explains each step with a sentence, the Moeller diagram and the 3D orbital. In “Place them yourself”, an element is chosen (up to krypton) and the students place the ↑ and ↓ arrows in the orbital boxes themselves; the scene corrects them by saying which rule fails, without giving the answer. Its main use is at ages 15–16; at ages 16–17 it helps to fix the filling order and the exceptions, and in Chemistry at ages 17–18 it works as a review.
 
 | Item | Detail |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-configuracion-electronica](https://jrgrijota.github.io/simulacion-configuracion-electronica/?lang=en) |
-| Year groups | ESO 4 (ages 15–16) and Bachillerato 1 (ages 16–17); review in Bachillerato 2 Chemistry |
+| Year groups | Ages 15–16 and 16–17; review in Chemistry at ages 17–18 |
 | Subject | Physics and Chemistry; Chemistry |
 | Suggested time | 15–20 minutes of explanation with the simulation on the projector; the activity worksheet fills one or two lessons |
 | Materials | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install. On a phone the table is shown compact and can be enlarged by halves (groups 1–9 and 10–18); a large screen is better for explaining |
@@ -42,11 +42,11 @@ Elements that support the explanation:
 
 ## Use in each year group
 
-In ESO 4 the simulation works on electron configuration and its relation to the periodic table; in Bachillerato 1 it fixes the filling order, the exceptions and ions, and in Bachillerato 2 Chemistry it is a review before periodic properties. In ESO 3 there are no learning outcomes where electron configuration fits. The curriculum content cited is that of the LOMLOE curriculum of the Community of Madrid.
+At ages 15–16 the simulation works on electron configuration and its relation to the periodic table; at ages 16–17 it fixes the filling order, the exceptions and ions, and in Chemistry at ages 17–18 it is a review before periodic properties. At ages 14–15 there are no learning outcomes where electron configuration fits. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 4: electron configuration and the periodic table
+### Ages 15–16: electron configuration and the periodic table
 
-*Ages 15–16 · 10th grade in the US · Year 11 in the UK*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Core content.** Block A: “the laboratory or virtual environments”. Block B: “Electron configuration of the elements and position in the periodic table” and “Atomic models: historical development of the main classical and quantum atomic models and description of subatomic particles, relating it to advances in physics and chemistry”.
 
@@ -62,9 +62,9 @@ In ESO 4 the simulation works on electron configuration and its relation to the 
 6. Look at the Moeller diagram: it is a shortcut to remember the order of the ladder, and it appears by itself as you fill. Press “?” and read the idea that a box is not a place but an energy state.
 7. Close with “Challenges”: noble gas, 3p⁴ and nitrogen on the first try.
 
-### Bachillerato 1: filling order, exceptions and ions
+### Ages 16–17: filling order, exceptions and ions
 
-*Ages 16–17 · 11th grade in the US · Year 12 in the UK*
+*Year 12 in the UK · 11th grade in the US · 1.º Bachillerato in Spain*
 
 **Core content.** Block A: “Electronic structure of atoms after analysing their interaction with electromagnetic radiation”.
 
@@ -79,9 +79,9 @@ In ESO 4 the simulation works on electron configuration and its relation to the 
 5. With an anion (for example oxygen and “+ e⁻” twice), check that O²⁻ ends up like neon: 1s² 2s² 2p⁶.
 6. Ask for a prediction: using the table, work out the configuration of an element from its position, and check it in “Place them yourself” or on the ladder.
 
-### Bachillerato 2 Chemistry: review
+### Ages 17–18, Chemistry: review
 
-*Ages 17–18 · 12th grade in the US · Year 13 in the UK*
+*Year 13 in the UK · 12th grade in the US · 2.º Bachillerato in Spain*
 
 The simulation helps to review the Pauli exclusion principle, Hund’s rule and electronic structure before periodic properties and bonding. A useful activity is to ask for the most stable ion of an element (for example Al³⁺, S²⁻ or Fe²⁺) and check that the ions of groups 1, 2, 16 and 17 have a noble-gas configuration, while the transition-metal ones do not. The 3D orbital circle, with “Realistic” and “Model”, helps to remember that an orbital is a region of probability and not a trajectory.
 
@@ -105,7 +105,7 @@ The simulation mainly challenges the idea that electrons orbit the nucleus and t
 
 1. **The ladder is in filling order, not to scale.** Subshells are ordered by Madelung’s (n + l) rule, the one in the Moeller diagram, and real energies are not calculated. A higher shelf means more energy, but the gaps mean nothing.
 2. **Hydrogen orbitals.** The cloud and the shapes of the 3D orbital are those of the hydrogen atom for each n and l; atoms with several electrons have slightly different orbitals. Only the shape is drawn: inner nodes are not painted and no real densities are claimed.
-3. **The Moeller configuration is the one taught.** For the exceptions the scene shows it large, because it is the one that places each element in the table and the one asked for in ESO, and the real one small, with data from the NIST tables (ground state of neutral atoms).
+3. **The Moeller configuration is the one taught.** For the exceptions the scene shows it large, because it is the one that places each element in the table and the one asked for at ages 12–16, and the real one small, with data from the NIST tables (ground state of neutral atoms).
 4. **Ions.** When electrons are removed, those with the highest n leave first and, if tied, those with the highest l; when added, they go into the lowest-energy free slot.
 5. **Elements with Z ≥ 104.** Their configurations are predicted: these atoms last fractions of a second and could not be measured.
 6. **“Place them yourself” goes up to krypton.** With more electrons the boxes do not fit on the screen; the lower subshells arrive already placed when there is no room.
@@ -118,8 +118,8 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/configuracion-el
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 4 | Activities 1 to 4 and 7, Apply what you have learnt (1 to 3) and the challenges | One or two 50–55 minute lessons |
-| Bachillerato 1 | Activities 3 to 7, Apply what you have learnt and Going further | One lesson |
+| Ages 15–16 | Activities 1 to 4 and 7, Apply what you have learnt (1 to 3) and the challenges | One or two 50–55 minute lessons |
+| Ages 16–17 | Activities 3 to 7, Apply what you have learnt and Going further | One lesson |
 
 The “Before you start” table holds five prior ideas. It is best not to correct it at the start: students come back to it in “Review your ideas”.
 

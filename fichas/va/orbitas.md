@@ -14,7 +14,7 @@ Amb la simulació d’òrbites repetiràs l’experiment mental de Newton: llan�
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/orbitas** i posa-hi el que diu «Prepara la simulació». La simulació també es pot inserir a l’aula virtual de classe (Moodle, Google Sites…).
 
@@ -27,7 +27,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | Afirmació | V o F |
 | --- | --- |
 | a) Els astronautes de l’Estació Espacial suren perquè allà dalt no hi ha gravetat. |  |
-| b) Un satèl·lit necessita un motor que l’empenyi cap endavant perquè no caiga. |  |
+| b) Un satèl·lit necessita un motor que l’empenya cap endavant perquè no caiga. |  |
 | c) Si llances una cosa més ràpid, cau més lluny, però sempre acaba caient. |  |
 | d) El Sol és al centre de l’òrbita de la Terra. |  |
 | e) Un planeta es mou sempre amb la mateixa rapidesa. |  |
@@ -44,7 +44,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 |  |
 |  |
 
-**Observa.** Prem «Dispara». Quan acabi, mou el control lliscant «Rapidesa de llançament» al valor següent i torna a disparar. Si vols repetir un tret, prem «Reinicia».
+**Observa.** Prem «Dispara». Quan acabe, mou el control lliscant «Rapidesa de llançament» al valor següent i torna a disparar. Si vols repetir un tret, prem «Reinicia».
 
 | Rapidesa de llançament (km/s) | Arriba a terra? A quina distància del canó? | Rètol del quadre |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 **Explica.**
 
 1. Quin tipus de moviment té la bala? Què canvia i què es manté igual?
-2. Quina força actua sobre la bala? Cap on apunta? Hi ha alguna força que l’empenyi cap endavant?
+2. Quina força actua sobre la bala? Cap on apunta? Hi ha alguna força que l’empenya cap endavant?
 
 | Les meues respostes |
 | --- |
@@ -158,7 +158,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Observa.** A la 1a llei, mou l’«Excentricitat e» i fixa’t en la forma de l’òrbita, en la posició del Sol i en els rètols «centre» i «focus buit». Després obre la 2a llei: les zones de color són l’àrea que escombra la línia Sol-planeta en un mes. Llegix la rapidesa del quadre quan el planeta passa a prop del Sol («PERIHELI») i lluny («AFELI»).
 
-| Situació | El que observo |
+| Situació | El que observe |
 | --- | --- |
 | e = 0,00 |  |
 | e = 0,50: on és el Sol? |  |
@@ -200,14 +200,14 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 |  |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació. Escriu la llei, l’operació amb les unitats i el resultat. Dades: g a la superfície = 9,8 m/s², radi de la Terra = 6371 km.
 
 1. Calcula el pes d’un astronauta de 70 kg a la superfície de la Terra i a l’Estació Espacial, a 400 km d’altura, on g ≈ 8,7 m/s². És veritat que allà «no pesa»?
 2. Un planeta triga 8 anys a fer una volta al Sol. Amb la tercera llei de Kepler (T² = a³, amb T en anys i a en UA), calcula’n la distància mitjana al Sol.
 3. La bala de l’activitat 2 recorre una circumferència de 8388 km de radi en uns 127 minuts. Calcula’n la rapidesa en km/s i compara-la amb la del quadre.
-4. Explica per què la Lluna no cau sobre la Terra encara que la Terra l’atregui.
+4. Explica per què la Lluna no cau sobre la Terra encara que la Terra l’atraga.
 
 | Problema | Operació i resultat |
 | --- | --- |
@@ -218,7 +218,7 @@ Resol sense la simulació. Escriu la llei, l’operació amb les unitats i el re
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |

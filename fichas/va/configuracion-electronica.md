@@ -6,7 +6,7 @@
 
 ## Què aprendràs
 
-Amb la simulació de configuració electrònica ompliràs àtoms electró a electró en una escala d’energia i veuràs com s’acolorix la taula periòdica. Descobriràs en quin ordre s’omplen els subnivells, per què el 4s va abans que el 3d, com es repartixen els electrons a les caixes dels orbitals i què passa amb els ions i les excepcions.
+Amb la simulació de configuració electrònica ompliràs àtoms electró a electró en una escala d’energia i veuràs com s’acolorix la taula periòdica. Descobriràs en quin ordre s’omplin els subnivells, per què el 4s va abans que el 3d, com es repartixen els electrons a les caixes dels orbitals i què passa amb els ions i les excepcions.
 
 **Com es treballa.** Cada activitat té tres passos:
 
@@ -14,11 +14,11 @@ Amb la simulació de configuració electrònica ompliràs àtoms electró a elec
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/configuracion-electronica** i posa-hi el que diu «Prepara la simulació».
 
-**Com llegir l’escena.** A l’esquerra, l’**escala d’energia**: cada subnivell (1s, 2s, 2p…) és un prestatge, més alt com més energia té. «Afegix-n’hi un» i «Treu-ne un» omplen o buiden l’àtom, i els electrons entren sempre al lloc lliure de menor energia. «Veure» canvia entre **Subnivells** i **Orbitals** (una caixa per orbital, amb fletxes ↑ i ↓). A la dreta, la **taula periòdica**: rosa és el bloc s, taronja el p, blau el d i verd el f. A sota, el tauler dona la configuració, el cercle mostra l’orbital en 3D i el diagrama de Moeller es va marcant. «− e⁻» i «+ e⁻» formen ions, «Pas a pas» atura cada electró i «Col·loca’ls tu» et deixa posar les fletxes a tu.
+**Com llegir l’escena.** A l’esquerra, l’**escala d’energia**: cada subnivell (1s, 2s, 2p…) és un prestatge, més alt com més energia té. «Afegix-n’hi un» i «Treu-ne un» omplin o buiden l’àtom, i els electrons entren sempre al lloc lliure de menor energia. «Veure» canvia entre **Subnivells** i **Orbitals** (una caixa per orbital, amb fletxes ↑ i ↓). A la dreta, la **taula periòdica**: rosa és el bloc s, taronja el p, blau el d i verd el f. A sota, el tauler dona la configuració, el cercle mostra l’orbital en 3D i el diagrama de Moeller es va marcant. «− e⁻» i «+ e⁻» formen ions, «Pas a pas» atura cada electró i «Col·loca’ls tu» et deixa posar les fletxes a tu.
 
 La simulació també es pot inserir a l’aula virtual de classe (Moodle, Google Sites…).
 
@@ -28,7 +28,7 @@ Què penses ara? Escriu V (veritable) o F (fals). Al final tornaràs a esta taul
 
 | Afirmació | V o F |
 | --- | --- |
-| a) Totes les capes d’electrons s’omplen amb 8 electrons. |  |
+| a) Totes les capes d’electrons s’omplin amb 8 electrons. |  |
 | b) Al potassi, l’electró 19 entra al 3d, perquè 3 és menor que 4. |  |
 | c) Quan hi ha orbitals de la mateixa energia, els electrons s’aparellen tan aviat com poden. |  |
 | d) L’heli és del bloc p perquè és al grup 18. |  |
@@ -36,15 +36,15 @@ Què penses ara? Escriu V (veritable) o F (fals). Al final tornaràs a esta taul
 
 ## Activitat 1. Gasos nobles
 
-**Prepara la simulació:** mode **Omple l’àtom**, vista **Subnivells**, àtom buit. [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/configuracion-electronica/?modo=llenar)
+**Prepara la simulació:** mode **Ompli l’àtom**, vista **Subnivells**, àtom buit. [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/configuracion-electronica/?modo=llenar)
 
-**Prediu.** Si omples un àtom fins a completar la capa externa d’un gas noble, com acaba la seua configuració? Tots els gasos nobles acaben igual?
+**Prediu.** Si omplis un àtom fins a completar la capa externa d’un gas noble, com acaba la seua configuració? Tots els gasos nobles acaben igual?
 
 | La meua predicció |
 | --- |
 |  |
 
-**Observa.** Prem «Afegix-n’hi un» fins a arribar a l’heli, al neó i a l’argó (o toca’ls a la taula). Omple la taula.
+**Observa.** Prem «Afegix-n’hi un» fins a arribar a l’heli, al neó i a l’argó (o toca’ls a la taula). Ompli la taula.
 
 | Element | Electrons | Configuració | Acaba en… | Bloc, període i grup |
 | --- | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ Què penses ara? Escriu V (veritable) o F (fals). Al final tornaràs a esta taul
 
 ## Activitat 2. El 4s abans que el 3d
 
-**Prepara la simulació:** mode **Omple l’àtom**, àtom fins a l’argó (Z = 18) i **Pas a pas** encès. [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/configuracion-electronica/?modo=llenar&z=18&lento=1)
+**Prepara la simulació:** mode **Ompli l’àtom**, àtom fins a l’argó (Z = 18) i **Pas a pas** encés. [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/configuracion-electronica/?modo=llenar&z=18&lento=1)
 
 **Prediu.** Després de l’argó, en quin subnivell entra l’electró 19: al 3d o al 4s? I el 20? I el 21?
 
@@ -84,7 +84,7 @@ Què penses ara? Escriu V (veritable) o F (fals). Al final tornaràs a esta taul
 
 ## Activitat 3. Hund als orbitals 2p
 
-**Prepara la simulació:** mode **Omple l’àtom**, vista **Orbitals**, nitrogen (Z = 7). [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/configuracion-electronica/?modo=llenar&z=7&vista=orbitales)
+**Prepara la simulació:** mode **Ompli l’àtom**, vista **Orbitals**, nitrogen (Z = 7). [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/configuracion-electronica/?modo=llenar&z=7&vista=orbitales)
 
 **Prediu.** Al carboni, al nitrogen i a l’oxigen, com es repartixen els electrons dels tres orbitals 2p? A quin element s’aparella el primer?
 
@@ -137,7 +137,7 @@ Anota també la configuració del sofre i el seu període i grup.
 
 ## Activitat 5. Ions del ferro
 
-**Prepara la simulació:** mode **Omple l’àtom**, vista **Subnivells**, ferro (Z = 26). [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/configuracion-electronica/?modo=llenar&z=26)
+**Prepara la simulació:** mode **Ompli l’àtom**, vista **Subnivells**, ferro (Z = 26). [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/configuracion-electronica/?modo=llenar&z=26)
 
 **Prediu.** En formar Fe²⁺, quins electrons perd el ferro: els dos del 4s o dos del 3d? I per al Fe³⁺?
 
@@ -161,7 +161,7 @@ Anota també la configuració del sofre i el seu període i grup.
 
 ## Activitat 6. Excepcions: el crom i el coure
 
-**Prepara la simulació:** mode **Omple l’àtom**, crom (Z = 24). [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/configuracion-electronica/?modo=llenar&z=24)
+**Prepara la simulació:** mode **Ompli l’àtom**, crom (Z = 24). [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/configuracion-electronica/?modo=llenar&z=24)
 
 **Prediu.** Seguix el crom l’ordre del diagrama de Moeller? I el coure?
 
@@ -184,7 +184,7 @@ Anota també la configuració del sofre i el seu període i grup.
 
 ## Activitat 7. La mida de l’àtom
 
-**Prepara la simulació:** mode **Omple l’àtom**, selector **Àtom**, vista **Òrbites**, neó (Z = 10). [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/configuracion-electronica/?modo=llenar&z=10&ver=atomo)
+**Prepara la simulació:** mode **Ompli l’àtom**, selector **Àtom**, vista **Òrbites**, neó (Z = 10). [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/configuracion-electronica/?modo=llenar&z=10&ver=atomo)
 
 **Prediu.** En passar del neó al sodi, l’àtom creix o s’encongix? I en anar afegint electrons del sodi a l’argó?
 
@@ -221,7 +221,7 @@ Obre el panell de [«Reptes»](https://simulaciencia.es/va/simulacions/configura
 |  |  |
 |  |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació. Escriu la configuració completa i raona. Després ho pots comprovar a la simulació.
 
@@ -239,7 +239,7 @@ Resol sense la simulació. Escriu la configuració completa i raona. Després ho
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». En canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». En canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |
@@ -248,7 +248,7 @@ Torna a la taula d’«Abans de començar». En canviaries alguna resposta? Escr
 
 ## Per ampliar (Química de 2n de Batxillerat)
 
-Manganès (Z = 25). [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/configuracion-electronica/?modo=llenar&z=25)
+Manganés (Z = 25). [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/configuracion-electronica/?modo=llenar&z=25)
 
 1. Escriu la configuració del Mn i la dels ions Mn²⁺ i Mn⁷⁺. Comprova-ho amb «− e⁻».
 2. La plata (Z = 47) és una altra excepció: compara la configuració de Moeller i la real, i relaciona-la amb la del coure.
@@ -268,6 +268,6 @@ Marca amb una X com et veus en acabar.
 | --- | --- | --- | --- |
 | Escriure una configuració electrònica seguint l’ordre d’emplenament |  |  |  |
 | Aplicar les regles de menor energia, Hund i Pauli |  |  |  |
-| Explicar per què el 4s s’omple abans que el 3d |  |  |  |
+| Explicar per què el 4s s’ompli abans que el 3d |  |  |  |
 | Escriure la configuració d’un ió |  |  |  |
-| Reconèixer el bloc, el període i el grup a partir de la configuració |  |  |  |
+| Reconéixer el bloc, el període i el grup a partir de la configuració |  |  |  |

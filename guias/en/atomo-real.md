@@ -2,12 +2,12 @@
 
 ## Quick reference
 
-“Inside the atom” lets you build atoms with protons, neutrons and electrons and see what each particle decides: the element, the isotope or the ion. It also shows how a radioactive nucleus transforms and how tiny the nucleus is at real scale. Its main use is in ESO 3 (Year 10 in the UK, 9th grade in the US), with applications in ESO 2 and ESO 4, Bachillerato 1 and Bachillerato 2 Physics.
+“Inside the atom” lets you build atoms with protons, neutrons and electrons and see what each particle decides: the element, the isotope or the ion. It also shows how a radioactive nucleus transforms and how tiny the nucleus is at real scale. Its main use is at ages 14–15 (Year 10 in the UK, 9th grade in the US), with applications at ages 13–14, 15–16 and 16–17 and in Physics at ages 17–18.
 
 | Item | Details |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-atomo-real](https://jrgrijota.github.io/simulacion-atomo-real/) |
-| Year groups | ESO 3 (main use), ESO 2, ESO 4; Bachillerato 1 (review of periodic properties) and Bachillerato 2 Physics (radioactivity) |
+| Year groups | Ages 14–15 (main use), 13–14, 15–16; ages 16–17 (review of periodic properties) and Physics at ages 17–18 (radioactivity) |
 | Subject | Physics and Chemistry |
 | Suggested time | 15–20 minutes of explanation with the simulation projected |
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install |
@@ -98,11 +98,11 @@ Example: `?p=11&n=12&e=10` opens sodium-23 with 10 electrons, that is, the Na⁺
 
 ## Use in each year group
 
-In ESO 2 the simulation introduces Rutherford's model and the link between the atomic number and the element. In ESO 3 it works on atomic structure, isotopes, ions and sizes in scientific notation. In ESO 4 it supports the comparison of models and electron shells. In Bachillerato 1 it reviews atomic radius and in Bachillerato 2 Physics it illustrates radioactivity and nuclear stability. The curriculum content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 13–14 the simulation introduces Rutherford's model and the link between the atomic number and the element. At ages 14–15 it works on atomic structure, isotopes, ions and sizes in scientific notation. At ages 15–16 it supports the comparison of models and electron shells. At ages 16–17 it reviews atomic radius and in Physics at ages 17–18 it illustrates radioactivity and nuclear stability. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 2: Rutherford's atom and the atomic number
+### Ages 13–14: Rutherford's atom and the atomic number
 
-*Ages 13–14 · Year 9 in the UK · 8th grade in the US*
+*Year 9 in the UK · 8th grade in the US · 2.º ESO in Spain*
 
 **Curriculum content.** Block A: “the laboratory and virtual environments”. Block B: “The first atomic models: the Thomson model and the Rutherford model”, “Introduction to the periodic table of the chemical elements” and “Atomic numbers”.
 
@@ -116,9 +116,9 @@ In ESO 2 the simulation introduces Rutherford's model and the link between the a
 4. Go back to “Orbits” and press “+” on “Protons” twice: carbon, nitrogen, oxygen. The name and Z change in “Periodic table square”. Conclude that Z, the number of protons, identifies the element.
 5. Press squares in the table (H, He, Li...) and see how Z grows and how the K, L and M shells appear. Remember that the nucleus drawn is huge: the caption says so.
 
-### ESO 3: isotopes, ions and scale in scientific notation
+### Ages 14–15: isotopes, ions and scale in scientific notation
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block A: “Unit conversion” and “Scientific notation. Significant figures”. Block B: “Atomic structure of matter. Isotopes.”, “Atoms and ions” and “The periodic table and the properties of the elements”.
 
@@ -133,9 +133,9 @@ In ESO 2 the simulation introduces Rutherford's model and the link between the a
 5. Switch to “Real scale” with carbon-12. In the panel, “Atom: 130 pm = 1.3 · 10⁻¹⁰ m” and “Nucleus: 5.5 fm = 5.5 · 10⁻¹⁵ m”. Divide on the board: 1.3 · 10⁻¹⁰ / 5.5 · 10⁻¹⁵ ≈ 2.4 · 10⁴ and check it with the panel: “about 24 000 times”. Introduce the femtometre, 10⁻¹⁵ m.
 6. Finish with the rule of the measuring bar: each step of 10 in the zoom divides the length that the bar represents by 10 (50 pm, 5 pm, 500 fm...).
 
-### ESO 4: atomic models and electron shells
+### Ages 15–16: atomic models and electron shells
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block B: “Atomic models: historical development of the main classical and quantum atomic models and description of the subatomic particles, establishing their relationship with advances in physics and chemistry”, “Elementary particles” and “Electron configuration of the elements and position in the periodic table”.
 
@@ -149,15 +149,15 @@ In ESO 2 the simulation introduces Rutherford's model and the link between the a
 4. With carbon-12 and “Real scale”, recall Rutherford's gold foil experiment (square “Au”): the atom is about 25 000 times wider than its nucleus, so almost all the alpha particles go through the foil.
 5. Point out the limits of the drawing: “Nucleus drawn far too big; shells not to scale” and the electrons as dots “so you can see which shell they are in, not to show their real size”.
 
-### Bachillerato 1: review of periodic properties
+### Ages 16–17: review of periodic properties
 
-*Ages 16–17 · Year 12 in the UK · 11th grade in the US*
+*Year 12 in the UK · 11th grade in the US · 1.º Bachillerato in Spain*
 
 There is no specific content on nuclear size. The simulation can be used for review when dealing with “Periodic properties of the chemical elements: atomic radius, ionisation energy and electron affinity” (Block A). In the “Real scale” view, the panel gives the diameter of the neutral atom: from lithium to neon it falls from 330 to 76 pm (330, 220, 170, 130, 110, 96, 84 and 76 pm) and from lithium to sodium and potassium it rises from 330 to 380 and 490 pm. Size decreases across a period and increases down a group. All the radii come from the same table, so they can be compared with each other (see simplifications). The panel shows the size of the neutral atom: it does not change when an ion forms, so it cannot be used to compare ionic and atomic radius.
 
-### Bachillerato 2 Physics: radioactivity and nuclear stability
+### Ages 17–18, Physics: radioactivity and nuclear stability
 
-*Ages 17–18 · Year 13 in the UK · 12th grade in the US*
+*Year 13 in the UK · 12th grade in the US · 2.º Bachillerato in Spain*
 
 In Block D, the simulation illustrates “Natural radioactivity and other nuclear processes. Types of radiation and radioactive decay. Soddy and Fajans laws”, “Atomic nuclei and the stability of isotopes” and the “Dating of fossils and nuclear medicine”. A sequence of 30–40 minutes:
 
@@ -214,11 +214,11 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/atomo-real/) fol
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 2 (Year 9) | Before you start, activities 1, 4 and 5, questions 3 and 4 of Apply what you have learnt, Review your ideas and Self-assessment | One lesson |
-| ESO 3 (Year 10) | Before you start, activities 1 to 5 (6 and 7 as extension), Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson, or two |
-| ESO 4 (Year 11) | Activities 3, 4 and 5 and Going further 1 and 4 | 30 minutes |
-| Bachillerato 1 (Year 12) | Activity 3 and Going further 4, as a review | 20 minutes |
-| Bachillerato 2 Physics (Year 13) | Activities 6 and 7 and Going further 3 | 30–40 minutes |
+| Ages 13–14 (Year 9) | Before you start, activities 1, 4 and 5, questions 3 and 4 of Apply what you have learnt, Review your ideas and Self-assessment | One lesson |
+| Ages 14–15 (Year 10) | Before you start, activities 1 to 5 (6 and 7 as extension), Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson, or two |
+| Ages 15–16 (Year 11) | Activities 3, 4 and 5 and Going further 1 and 4 | 30 minutes |
+| Ages 16–17 (Year 12) | Activity 3 and Going further 4, as a review | 20 minutes |
+| Ages 17–18, Physics (Year 13) | Activities 6 and 7 and Going further 3 | 30–40 minutes |
 
 The “Before you start” table collects six prior ideas. It is best not to correct it at the beginning: students come back to it in “Review your ideas”. Decay times are random, so each student will note a different value. The links only set up the starting point: the activity is done with the buttons.
 

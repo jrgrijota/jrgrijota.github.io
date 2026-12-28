@@ -47,7 +47,7 @@ Elementos que sosteñen a explicación:
 - **«Instante».** Está sobre as gráficas: o tempo actual cos botóns − e +, que retroceden ou avanzan un punto da estela.
 - **«Ecuacións».** Abre un panel coas ecuacións do lanzamento e os valores substituídos, por exemplo, en «Desde unha azotea»: x = 12,99·t; y = 20 + 7,5·t − 4,9·t²; vᵧ = 7,5 − 9,8·t, e a ecuación da traxectoria y = 20 + 0,58·x − 0,029·x².
 - **«Que teñen en común?» («?»).** Resume o movemento (MRU en horizontal e MRUA en vertical) e cinco ideas: sen aire todos os obxectos caen igual, a aceleración é sempre g cara abaixo, no punto máis alto só se anula a velocidade vertical, os dous movementos son independentes e o aire rompe a parábola.
-- **«Retos».** Un panel con cinco retos que se gardan só nese navegador: soltar a pluma e a bóla de aceiro á vez na Lúa como no Apolo 15, atopar o ángulo de maior alcance, lograr o mesmo alcance con dous ángulos distintos, lanzar en horizontal e soltar outra bóla á vez, e acertar os catro problemas de «Calcula e comproba». O botón «↺ Borrar o conseguido» baleirao.
+- **«Retos».** Un panel con cinco retos que se gardan só nese navegador: soltar a pluma e a bóla de aceiro á vez na Lúa como no Apolo 15, atopar o ángulo de maior alcance, lograr o mesmo alcance con dous ángulos distintos, lanzar en horizontal e soltar outra bóla á vez, e acertar os catro problemas de «Calcula e comproba». O botón «↺ Borrar o conseguido» baléirao.
 
 Sen aire, a simulación usa as ecuacións exactas, así que os seus números coinciden cos dun problema resolto no caderno con g = 9,8 m/s².
 
@@ -115,7 +115,7 @@ A simulación ataca sobre todo a idea de que os corpos pesados caen antes e a co
 A simulación prioriza que os números coincidan cos dun problema de clase e que se vexa con claridade a composición de movementos. Convén coñecer estas licenzas para non reforzar ideas incorrectas sen querer.
 
 1. **g constante e Terra plana.** Tómase g = 9,8 m/s² en toda a traxectoria e o chan é plano. Para alturas duns centos de metros a diferenza coa realidade é inapreciable.
-2. **O obxecto é un punto e débuxase grande.** Non xira nin rebota: detense ao tocar o chan. Non hai efecto Magnus (o que curva unha pelota con efecto). Os obxectos débuxanse máis grandes ca á escala, como avisa a franxa da escena, para que se vexan.
+2. **O obxecto é un punto e debúxase grande.** Non xira nin rebota: detense ao tocar o chan. Non hai efecto Magnus (o que curva unha pelota con efecto). Os obxectos debúxanse máis grandes ca á escala, como avisa a franxa da escena, para que se vexan.
 3. **Un modelo de aire sinxelo.** Con aire, o rozamento é proporcional ao cadrado da velocidade e cada obxecto queda definido pola súa velocidade límite: aceiro 105 m/s, balón 20 m/s, tenis 22 m/s, pingpong 9 m/s, papel 5 m/s e pluma 0,8 m/s. Son valores orientativos; unha pluma real ademais plana e balancéase, e o panel avísao. Con aire, a simulación calcula o movemento paso a paso e as ecuacións do panel «Ecuacións» son as do mesmo lanzamento sen aire.
 4. **Só hai aire na Terra.** A Lúa non ten atmosfera, pero Marte si ten unha moi tenue, que a simulación non ten en conta. Xúpiter non ten superficie sólida: a escena imaxina unha plataforma e quita o aire para comparar só o valor de g.
 5. **Frechas a escalas distintas.** A velocidade e a aceleración non se miden nas mesmas unidades, así que a súa lonxitude relativa non significa nada. O importante é a dirección e como cambia cada unha.

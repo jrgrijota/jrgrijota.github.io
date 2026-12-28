@@ -322,3 +322,13 @@ main[tabindex='-1']:focus,
     radial-gradient(120% 90% at 30% 0%, #0369a1, #0a3d5c);
   background-size: 220px 160px, 260px 190px, 180px 150px, 100% 100%;
 }
+
+/* ===== Simulación en el móvil girado =====
+   En una pantalla apaisada y baja la cabecera de la web (56 px) y la barra del
+   navegador se comían casi la mitad del alto. La página deja de estar bloqueada:
+   la simulación mide todo el alto de la pantalla y la cabecera queda encima,
+   fuera de la vista (lab.js la aparta al cargar); se vuelve a ella deslizando. */
+@media (orientation: landscape) and (max-height: 560px) {
+  .lab-root { height: auto; overflow: visible; }
+  .lab-root #lab-stage { flex: none; height: 100vh; height: 100dvh; }
+}

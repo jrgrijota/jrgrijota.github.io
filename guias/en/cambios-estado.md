@@ -2,16 +2,16 @@
 
 ## Quick reference
 
-The simulation heats or cools a substance and shows the container, a model of its particles and the temperature–time graph at the same time, with a second mode for the phase diagram of water, CO₂ and iodine. Its main use is in ESO 2 and ESO 3 (Years 9 and 10 in the UK, 8th and 9th grade in the US), with the phase diagram as a resource for ESO 4.
+The simulation heats or cools a substance and shows the container, a model of its particles and the temperature–time graph at the same time, with a second mode for the phase diagram of water, CO₂ and iodine. Its main use is at ages 13–14 and 14–15 (Years 9 and 10 in the UK, 8th and 9th grade in the US), with the phase diagram as a resource for ages 15–16.
 
 | Item | Details |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-cambios-estado](https://jrgrijota.github.io/simulacion-cambios-estado/) |
-| Year groups | ESO 2 and ESO 3 (main use), ESO 4; occasional review in Bachillerato 1 and Bachillerato 2 Chemistry |
+| Year groups | Ages 13–14 and 14–15 (main use), ages 15–16; occasional review at ages 16–17 and in Chemistry at ages 17–18 |
 | Subject | Physics and Chemistry |
 | Suggested time | 15–20 minutes of explanation with the simulation projected |
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets (on a phone the scene is laid out vertically), with nothing to install. The point on the diagram can be dragged with a finger |
-| Prior knowledge | States of matter at an intuitive level, temperature in °C, reading a graph. In ESO 4, pressure in atm |
+| Prior knowledge | States of matter at an intuitive level, temperature in °C, reading a graph. At ages 15–16, pressure in atm |
 | Accessibility | Four themes in the gear ⚙ (“SimulaCiencia”, “Dark”, “Light” and “High contrast”), R key to restart, keyboard arrows to move between the options of a group, and state-panel messages that screen readers read out |
 | Previous version | The classic version is still available from the “Redesigned version · open the previous one” notice until 1 March 2027; the activity worksheets use the new scene |
 
@@ -44,11 +44,11 @@ The “?” button opens “What is a change of state?”, with “Key concepts�
 
 ## Use in each year group
 
-In ESO 2 the simulation is used to introduce the states of matter and changes of state with the kinetic theory; in ESO 3, to go deeper into the kinetic-molecular model and the energy involved in the changes; in ESO 4, to relate changes of state to pressure. The curriculum content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 13–14 the simulation is used to introduce the states of matter and changes of state with the kinetic theory; at ages 14–15, to go deeper into the kinetic-molecular model and the energy involved in the changes; at ages 15–16, to relate changes of state to pressure. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 2: states and changes of state
+### Ages 13–14: states and changes of state
 
-*Ages 13–14 · Year 9 in the UK · 8th grade in the US*
+*Year 9 in the UK · 8th grade in the US · 2.º ESO in Spain*
 
 **Curriculum content.** Block A: “Graphical representation of results” and “the laboratory and virtual environments”. Block B: “Introduction to the kinetic-molecular theory. States of matter”. Block E: “Temperature. Temperature scales. The concept of heat” and “Effects of heat on matter: changes of state and expansion”.
 
@@ -63,9 +63,9 @@ In ESO 2 the simulation is used to introduce the states of matter and changes of
 5. Let the steam keep heating above 100 °C: the temperature rises again. On reaching 250 °C, the top of the thermometer, the hotplate switches itself off and “LIMIT” appears. Press “Cool” (from the hotplate being off it sets −50 %): droplets on the lid (CONDENSATION) and then FREEZING. Open “?” and, in “Key concepts”, name the six changes.
 6. Switch to Alcohol (melts at −114 °C, boils at 78 °C) and to Nitrogen (−210 °C and −196 °C). The curve has the same stages and its plateaus last the same time; what changes is the temperatures. Conclude that these are characteristic properties.
 
-### ESO 3: kinetic-molecular model and the energy of the changes
+### Ages 14–15: kinetic-molecular model and the energy of the changes
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block A: “Recording data and results using tables, graphs and mathematical expressions”. Block B: “Further study of the kinetic-molecular model of matter and its relationship with changes of state” and “Kinetic-molecular model of matter. Changes of state of matter”.
 
@@ -81,9 +81,9 @@ In ESO 2 the simulation is used to introduce the states of matter and changes of
 6. Go to Pressure and temperature, CO₂, “Dry ice” example (1 atm, −100 °C). Raise the temperature: at around −78 °C the solid turns straight into gas. The point sits on the sublimation line (SOLID + GAS) and, once it crosses it, the panel says SUBLIMATION. It can also be seen on the curve: Heat and cool with “Dry ice (CO₂)” has a single plateau, at −78 °C, labelled “SUBLIMATION PLATEAU”, with no liquid stage.
 7. If there is time: in Heat and cool, press “Cool” with water or alcohol. The temperature drops to −273.15 °C and “ABSOLUTE ZERO” appears: the particles stop moving and the hotplate switches itself off. It is the lowest temperature possible and it is the same for every substance.
 
-### ESO 4: changes of state and pressure
+### Ages 15–16: changes of state and pressure
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block D: “The concept of pressure. Hydrostatic pressure. Atmospheric pressure” and “Physics of the atmosphere”. Block E: “Energy transfers: work and heat as ways of transferring energy between systems, related to forces or temperature differences” and “Effect of heat on objects”.
 
@@ -99,15 +99,15 @@ In ESO 2 the simulation is used to introduce the states of matter and changes of
 6. Switch to CO₂. “Open air” (1 atm, 20 °C) is a gas. “Extinguisher” (65 atm) is a liquid and will boil at 26 °C. At 1 atm CO₂ is never a liquid.
 7. Switch to Iodine. “Lab” (1 atm, 80 °C) is a solid and at 1 atm would melt at 114 °C. “Low pressure” (0.01 atm, 80 °C) is a gas: below 0.12 atm iodine sublimes. Ask why heating iodine in an open tube gives violet vapour with no liquid: the vapour spreads into the air and the iodine pressure stays very low.
 
-### Bachillerato 1: occasional review
+### Ages 16–17: occasional review
 
-*Ages 16–17 · Year 12 in the UK · 11th grade in the US*
+*Year 12 in the UK · 11th grade in the US · 1.º Bachillerato in Spain*
 
 The simulation fits as review when dealing with “Heat as a mechanism for transferring energy between two bodies” and “Internal energy of a system. First law of thermodynamics” (block F). During a plateau heat goes in and the temperature does not change: the state panel says that the energy is used to separate the particles, which lets you discuss that the internal energy increases. The attractions checkbox (in “Particle view”) serves as a bridge to “Intermolecular forces” (block A), comparing the 100 °C of water with the −196 °C of nitrogen.
 
-### Bachillerato 2 Chemistry: occasional review
+### Ages 17–18, Chemistry: occasional review
 
-*Ages 17–18 · Year 13 in the UK · 12th grade in the US*
+*Year 13 in the UK · 12th grade in the US · 2.º Bachillerato in Spain*
 
 On the diagram, on any line or at the triple point, the particles swap state every 0.65 s and are marked with a dashed ring. It illustrates “Chemical equilibrium as a dynamic process” (block B) without needing a reaction. The boiling points of water, ethanol and nitrogen serve as an introduction to “Macroscopic properties of elements and molecular compounds” (block A).
 
@@ -148,9 +148,9 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/cambios-estado/)
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 2 (Year 9) | Before you start, activities 1, 2, 4 and 5, Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson |
-| ESO 3 (Year 10) | Activities 1 to 6 (activity 3 with the state panel) and Apply what you have learnt | One or two lessons |
-| ESO 4 (Year 11) | Activities 1 and 3 as revision and Going further, with the phase diagram | One lesson |
+| Ages 13–14 (Year 9) | Before you start, activities 1, 2, 4 and 5, Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson |
+| Ages 14–15 (Year 10) | Activities 1 to 6 (activity 3 with the state panel) and Apply what you have learnt | One or two lessons |
+| Ages 15–16 (Year 11) | Activities 1 and 3 as revision and Going further, with the phase diagram | One lesson |
 
 The “Before you start” table collects six of the prior ideas from the misconceptions table. It is best not to correct it at the beginning: students come back to it in “Review your ideas”. Times are read off the graph’s axis and depend on the power and on when “Restart” is pressed; those in the answers are with the hotplate at +100 % (and at +50 % in activity 3). The links open the simulation already running, so it is best to press “Restart” to start from the beginning.
 

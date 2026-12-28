@@ -58,7 +58,7 @@ export function siteHeaderMarkup({ current = null, extra = '', brand = true, wid
       <div class="mx-auto flex min-h-[3.75rem] ${wide ? 'max-w-[1240px] px-[14px] min-[861px]:px-6' : 'max-w-6xl px-3 sm:px-4'} items-center gap-1 sm:gap-1.5">
         ${brand ? `<a href="${homePath(lang)}" data-route class="mr-2 flex min-h-11 shrink-0 items-center gap-2 rounded-md text-[#0f172a]">
           <img src="/logo.svg" alt="SimulaCiencia" width="32" height="32" class="h-8 w-8" />
-          <span aria-hidden="true" translate="no" class="${extra ? 'max-[420px]:hidden' : 'max-[360px]:hidden'} font-display text-xl font-bold tracking-tight">Simula<span class="text-[#0369a1]">Ciencia</span></span>
+          <span aria-hidden="true" translate="no" class="${extra ? 'max-[700px]:hidden' : 'max-[370px]:hidden'} font-display text-xl font-bold tracking-tight">Simula<span class="text-[#0369a1]">Ciencia</span></span>
         </a>` : ''}
         <nav aria-label="${L('Principal', 'Main', 'Principal', 'Nagusia', 'Principal', 'Principal', 'Principal')}" class="mr-auto flex items-center gap-1${brand ? '' : ' xl:-ml-2.5'}">
           <div class="hidden items-center gap-0.5 xl:flex">${fams}</div>
@@ -69,10 +69,10 @@ export function siteHeaderMarkup({ current = null, extra = '', brand = true, wid
             <ul id="menu-aula" hidden class="absolute right-0 top-full z-50 mt-1 w-72 rounded-xl border border-[#e2e8f0] bg-white p-1.5 shadow-lg">${aulaItems()}</ul>
           </div>
         </nav>
-        <button type="button" data-contact="general" class="${ICON_BTN} text-[#0369a1] hover:border-[#0369a1] hover:bg-[#f0f9ff] max-[380px]:hidden">
+        <button type="button" data-contact="general" class="${ICON_BTN} text-[#0369a1] hover:border-[#0369a1] hover:bg-[#f0f9ff] ${extra ? 'max-[900px]:hidden' : 'max-[420px]:hidden'}">
           <i data-lucide="mail" class="h-4 w-4"></i><span class="${labelCls}">${L('Escríbeme', 'Write to me', 'Escriu-me', 'Idatzi iezadazu', 'Escríbeme', 'Escriu-me', 'Escreva para mim')}</span>
         </button>
-        <button type="button" data-share-page class="${ICON_BTN} text-[#334155] hover:border-[#0369a1] hover:text-[#0369a1]${extra ? ' max-sm:hidden' : ''}">
+        <button type="button" data-share-page class="${ICON_BTN} text-[#334155] hover:border-[#0369a1] hover:text-[#0369a1]${extra ? ' max-md:hidden' : ''}">
           <i data-lucide="share-2" class="h-4 w-4"></i><span data-share-text class="${labelCls}">${shareLabel()}</span>
         </button>
         ${extra}
@@ -87,7 +87,7 @@ export function siteHeaderMarkup({ current = null, extra = '', brand = true, wid
               return `<li><a href="${familyPath(page, lang)}" data-route${current === page ? ' aria-current="page"' : ''} class="${MENU_ITEM}">${famSquare(f, 'h-3 w-3')}${FAMILIES[f].name()}</a></li>`;
             }).join('')}</ul>
             <p class="mt-1 border-t border-[#e2e8f0] px-3 pb-1 pt-2.5 text-xs font-bold uppercase tracking-wide text-[#64748b]">${aulaLabel}</p>
-            <ul>${aulaItems()}<li class="min-[381px]:hidden"><button type="button" data-contact="general" class="${MENU_ITEM} w-full"><i data-lucide="mail" class="h-5 w-5 shrink-0 text-[#64748b]"></i>${L('Escríbeme', 'Write to me', 'Escriu-me', 'Idatzi iezadazu', 'Escríbeme', 'Escriu-me', 'Escreva para mim')}</button></li></ul>
+            <ul>${aulaItems()}<li class="${extra ? 'min-[900px]:hidden' : 'min-[420px]:hidden'}"><button type="button" data-contact="general" class="${MENU_ITEM} w-full"><i data-lucide="mail" class="h-5 w-5 shrink-0 text-[#64748b]"></i>${L('Escríbeme', 'Write to me', 'Escriu-me', 'Idatzi iezadazu', 'Escríbeme', 'Escriu-me', 'Escreva para mim')}</button></li></ul>
           </div>
         </div>
       </div>

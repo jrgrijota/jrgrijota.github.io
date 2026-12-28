@@ -14,7 +14,7 @@ Amb la simulació de models atòmics repetiràs l’experiment amb què Rutherfo
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/modelos** i posa-hi el que diu «Prepara la simulació».
 
@@ -173,14 +173,14 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 Si et sobra temps, obre «★ Reptes» (a dalt a la dreta) i intenta aconseguir-los els cinc.
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Contesta sense la simulació.
 
 1. Dibuixa un àtom segons el model de Thomson i un altre segons el de Rutherford. Assenyala on és la càrrega positiva i on són els electrons.
 2. El radi d’un àtom és unes 100 000 vegades més gran que el del seu nucli. Si el nucli fos una bala de vidre d’1 cm de radi, quin radi tindria l’àtom? Compara-ho amb alguna cosa coneguda.
 3. Un company diu: «Rutherford va demostrar que Thomson era ximple». Explica què té d’incorrecte esta frase.
-4. Què hauria passat en l’experiment si les partícules α tinguessin càrrega negativa?
+4. Què hauria passat en l’experiment si les partícules α tingueren càrrega negativa?
 
 | Pregunta | Resposta |
 | --- | --- |
@@ -191,7 +191,7 @@ Contesta sense la simulació.
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |

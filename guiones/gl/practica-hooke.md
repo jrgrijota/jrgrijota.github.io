@@ -39,7 +39,7 @@ Contesta antes de medir.
 
 1. Se colgas o dobre de carga, cres que o resorte medirá o dobre de longo? Que é o que debería ser o dobre?
 2. Por que hai que agardar a que a carga deixe de oscilar antes de ler?
-3. Que cres que pasará se sultas a carga de golpe en lugar de baixala coa man?
+3. Que cres que pasará se soltas a carga de golpe en lugar de baixala coa man?
 
 | Respostas |
 | --- |
@@ -53,9 +53,9 @@ No banco todo se fai arrastrando, como no laboratorio: non hai botóns.
 
 1. Escolle o número do teu resorte no despregable de arriba.
 2. Leva o ollo á altura do índice e le a súa posición sen carga na lupa: é **l<sub>0</sub>**. Apúntaa. As lecturas rematan en ,0 ou en ,5 mm.
-3. Arrastra o portapesas ata o gancho. Queda na túa man: **baixao amodo** ata que o resorte o sosteña e o indicador «A túa man nota» se baleire. Se o sultas antes, cae e baixa o dobre.
+3. Arrastra o portapesas ata o gancho. Queda na túa man: **baixao amodo** ata que o resorte o sosteña e o indicador «A túa man nota» se baleire. Se o soltas antes, cae e baixa o dobre.
 4. Pon un disco no portapesas (arrástrao desde a caixa e acompáñao). Co portapesas, a carga é de 20 g.
-5. Agarda a que deixe de oscilar (podes tocar a carga para frenala), leva o ollo á altura do índice e apunta a súa posición l.
+5. Agarda a que deixe de oscilar (podes tocar a carga para freala), leva o ollo á altura do índice e apunta a súa posición l.
 6. Repite con 40, 60, 80 e 100 g, engadindo os discos de dous en dous.
 7. Quita os discos un a un, sube o portapesas e apárteo do gancho. Le outra vez a posición: se non volve a l<sub>0</sub>, o resorte deformouse e as túas medidas non valen. Comeza de novo co mesmo número de resorte.
 8. Colga o obxecto misterioso con suavidade, agarda a que pare e apunta a súa posición.

@@ -23,7 +23,7 @@ En obrir-la mostra el carboni-12 neutre (6 protons, 6 neutrons i 6 electrons) a 
 | Control | Què controla el docent | Què mostra |
 | --- | --- | --- |
 | «Protons» («−» i «+») | De 1 a 92 (inicial 6) | Canvien l’element. Rètol «UN ALTRE ELEMENT» i, la primera vegada que s’arriba a un element, el segell «UN ALTRE ELEMENT!» amb «6 → 7 protons: nitrogen» |
-| «Neutrons» («−» i «+») | De 0 a un màxim que depèn de Z (fins a 18 amb Z = 6; fins a 160 amb l’urani); inicial 6 | Canvien l’isòtop. Rètol «ISÒTOP» (estable o radioactiu) o «NO Existix» si el nucli no es manté unit |
+| «Neutrons» («−» i «+») | De 0 a un màxim que depén de Z (fins a 18 amb Z = 6; fins a 160 amb l’urani); inicial 6 | Canvien l’isòtop. Rètol «ISÒTOP» (estable o radioactiu) o «NO Existix» si el nucli no es manté unit |
 | «Electrons» («−» i «+») | De 0 a Z + 4 (inicial 6) | Canvien la càrrega. Rètols «IÓ POSITIU», «IÓ NEGATIU» i, sense electrons, «NOMÉS EL NUCLI». Les capes es redistribuïxen |
 | Taula periòdica | Prémer una casella (Z = 1 a 36, Au i U) | Construïx l’àtom neutre del seu isòtop més abundant. No deixa estrella a l’àlbum |
 | «Vista del model»: «Òrbites» (inicial) | Un botó del carril | Model de Bohr: cada electró gira en la seua òrbita. Llegenda «Model de Bohr · nucli i òrbites no a escala» |
@@ -40,7 +40,7 @@ Sis elements sostenen l’explicació:
 - **La línia de l’isòtop.** Sota el mapa: el nom («Carboni-12»), «A = 6 + 6 = 12» i si és estable («estable · carboni natural: 98,9 %») o radioactiu («radioactiu · semivida 5730 anys · natural»). Si l’isòtop té una aplicació coneguda, la diu («El carboni-14 servix per datar restes d'éssers vius»).
 - **El mapa de nuclis.** Cada casella és un nucli amb este nombre de protons (horitzontal) i de neutrons (vertical): verd estable, taronja radioactiu, blanc que no existix, i un anell al «teu nucli». Ampliat amb «⤢» afegix quatre notes: els estables formen una franja; per sobre sobren neutrons (β⁻); per sota en falten (β⁺ o captura); els molt pesants expulsen partícules α. La diagonal és N = Z.
 - **La vista «A escala real».** El cercle és la regió central de l’àtom. La barra de mesura dona una longitud rodona en pm o fm i en metres amb notació científica (per exemple, «50 pm = 5 · 10⁻¹¹ m»). Una banda verda compara l’àtom amb un camp de futbol («nucli: bala de vidre d'1 cm»).
-- **El rellotge d’«Espera».** Un únic nucli es desintegra en un moment a l’atzar. Perquè no calgui esperar anys, el temps va accelerat i el rellotge marca el temps simulat («temps accelerat»; «càmera lenta» si la semivida és de menys de 2,5 s). El tauler avisa: «Ningú no sap quan es desintegrarà este nucli. En 5730 anys s'haurà desintegrat la meitat d'una mostra gran de carboni-14.»
+- **El rellotge d’«Espera».** Un únic nucli es desintegra en un moment a l’atzar. Perquè no calga esperar anys, el temps va accelerat i el rellotge marca el temps simulat («temps accelerat»; «càmera lenta» si la semivida és de menys de 2,5 s). El tauler avisa: «Ningú no sap quan es desintegrarà este nucli. En 5730 anys s'haurà desintegrat la meitat d'una mostra gran de carboni-14.»
 
 A més, el tauler «?» recull les fórmules de Z, A i la càrrega i vuit idees que solen confondre, i «★ Reptes» obre sis reptes amb un àlbum, «La teua taula periòdica», de 38 caselles (una estrella per cada element de la taula que es construïx com a àtom neutre canviant protons amb «+» i «−» o per una desintegració). El que s’aconseguix es desa només en este navegador. Ni els reptes ni les estrelles s’aconseguixen obrint un enllaç amb paràmetres: cal fer l’acció a mà.
 
@@ -86,7 +86,7 @@ Un enllaç amb paràmetres obre la simulació en l’estat que es vullga. Cada p
 | `e` | 0 a Z + 4 | Electrons (sense `e`, l’àtom és neutre) |
 | `a` | Nombre màssic | Alternativa a `n`: neutrons = A − Z |
 | `escala` | `1` | Vista «A escala real» |
-| `aumento` | 1, 10, 100, 1000 o 10000 | Augment (i vista «A escala real») |
+| `(aumento)` | 1, 10, 100, 1000 o 10000 | Augment (i vista «A escala real») |
 | `electrones` o `vista` | `nube`, `orbitas` (`vista` també `escala`) | Model dels electrons |
 | `tema` | `simulaciencia`, `claro`, `oscuro`, `contraste` | Tema visual |
 | `retos` | `1` | Obre el tauler de reptes |
@@ -114,7 +114,7 @@ A la Comunitat Valenciana el model de Rutherford i els isòtops són a 4t d’ES
 
 El currículum valencià situa el model de Rutherford, els isòtops, els cations i els anions a 4t d’ESO («Models atòmics, sistema periòdic i enllaç químic»); a 2n i 3r només nomena el model atòmic de Dalton. Esta seqüència és, doncs, una aproximació anticipada per al centre que vulga fer-la en 2n i 3r.
 
-**Objectius.** Reconèixer que l’àtom té un nucli central amb protons i neutrons i electrons al voltant. Comprendre que el nucli és molt petit comparat amb l’àtom. Relacionar el nombre atòmic amb el nombre de protons i amb l’element. Interpretar Z, A i la càrrega amb la notació ᴬ_Z X. Distingir element, isòtop i ió i calcular protons, neutrons i electrons. Expressar mides atòmiques i nuclears en notació científica i calcular quantes vegades és més gran l’àtom que el nucli.
+**Objectius.** Reconéixer que l’àtom té un nucli central amb protons i neutrons i electrons al voltant. Comprendre que el nucli és molt petit comparat amb l’àtom. Relacionar el nombre atòmic amb el nombre de protons i amb l’element. Interpretar Z, A i la càrrega amb la notació ᴬ_Z X. Distingir element, isòtop i ió i calcular protons, neutrons i electrons. Expressar mides atòmiques i nuclears en notació científica i calcular quantes vegades és més gran l’àtom que el nucli.
 
 **Seqüència d’explicació, primera part: l’àtom de Rutherford i el nombre atòmic (15–20 min).**
 
@@ -131,7 +131,7 @@ El currículum valencià situa el model de Rutherford, els isòtops, els cations
 3. Prémer «Na» a la taula: 11 protons, 12 neutrons, 11 electrons i capes K · 2, L · 8, M · 1. Prémer «−» d’«Electrons»: «IÓ POSITIU», «Té 11 protons i només 10 electrons: li falta 1 electró, així que és l'ió Na⁺.» Preguntar si el sodi ha perdut protons. Desaparix la capa M.
 4. Prémer «Cl» i «+» d’«Electrons»: l’ió Cl⁻, amb capes 2 · 8 · 8. Escriure ²³₁₁Na⁺ i ³⁵₁₇Cl⁻.
 5. Passar a «A escala real» amb carboni-12. Al tauler, «Àtom: 130 pm = 1,3 · 10⁻¹⁰ m» i «Nucli: 5,5 fm = 5,5 · 10⁻¹⁵ m». Dividir a la pissarra: 1,3 · 10⁻¹⁰ / 5,5 · 10⁻¹⁵ ≈ 2,4 · 10⁴ i comprovar-ho amb el tauler: «unes 24 000 vegades». Introduir el femtòmetre, 10⁻¹⁵ m.
-6. Tancar amb la regla de la barra de mesura: cada augment multiplicat per 10 divideixix entre 10 la longitud que representa la barra (50 pm, 5 pm, 500 fm…).
+6. Tancar amb la regla de la barra de mesura: cada augment multiplicat per 10 dividix entre 10 la longitud que representa la barra (50 pm, 5 pm, 500 fm…).
 
 ### 4t d’ESO: models atòmics i capes electròniques
 
@@ -141,7 +141,7 @@ El currículum valencià situa el model de Rutherford, els isòtops, els cations
 
 **Criteris d’avaluació.** Competèncias específicas CE4 (justificar la validesa del model científic com a producte dinàmic que es revisa i es reconstrueix), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
-**Objectius.** Situar el model de Rutherford i el de Bohr en el desenvolupament històric i contrastar-los amb el model actual. Descriure protons, neutrons i electrons per la seua localització. Relacionar el nombre de capes amb el període i reconèixer la capa de valència. Reconèixer els límits del dibuix d’òrbites.
+**Objectius.** Situar el model de Rutherford i el de Bohr en el desenvolupament històric i contrastar-los amb el model actual. Descriure protons, neutrons i electrons per la seua localització. Relacionar el nombre de capes amb el període i reconéixer la capa de valència. Reconéixer els límits del dibuix d’òrbites.
 
 **Seqüència d’explicació (15–20 min).**
 
@@ -149,7 +149,7 @@ El currículum valencià situa el model de Rutherford, els isòtops, els cations
 2. Prémer «Núvol». Els electrons ja no giren: aparixen en un lloc de la seua capa i canvien de lloc cada un o dos segons. Llegir a l’ajuda («?»): «Les òrbites són el model de Bohr (1913): ajuden a comptar electrons per capes, però els electrons no giren com els planetes». Contrastar el model de Bohr i el model quàntic: què es conserva (les capes i el seu nombre d’electrons) i què no (les trajectòries).
 3. Comparar el neó i l’ió Na⁺ (prémer «Ne», després «Na» i «−» d’«Electrons»): tots dos tenen 10 electrons i capes K 2 · L 8, però diferent nucli. Introduir la capa de valència: la M del Na desaparix en formar l’ió.
 4. Amb carboni-12 i «A escala real», recordar l’experiment de Rutherford amb làmina d’or (casella «Au»): l’àtom és unes 25 000 vegades més ample que el nucli, així que gairebé totes les partícules alfa travessen la làmina.
-5. Assenyalar els límits del dibuix: «Nucli dibuixat enorme i capes no a escala» i els electrons com a punts «perquè puguis veure en quina capa són, no per indicar-ne la mida real».
+5. Assenyalar els límits del dibuix: «Nucli dibuixat enorme i capes no a escala» i els electrons com a punts «perquè pugues veure en quina capa són, no per indicar-ne la mida real».
 
 ### Física i Química de 1r de Batxillerat: repàs de propietats periòdiques
 
@@ -167,7 +167,7 @@ A Física relativista, quàntica, nuclear i de partícules, la simulació il·lu
 2. Posar carboni-11 i carboni-15 i prémer «▶ Espera» a cadascun. El primer és per sota de la franja (falten neutrons) i emet β⁺; el segon, per sobre (sobren), i emet β⁻. Escriure les reaccions: ¹¹₆C → ¹¹₅B + e⁺ + ν (la simulació no dibuixa el neutrí) i ¹⁵₆C → ¹⁵₇N + e⁻ + ν̄.
 3. Comprovar les lleis de Soddy i Fajans: α, Z − 2 i A − 4; β⁻, Z + 1 i A igual; β⁺ i captura, Z − 1 i A igual.
 4. Recórrer la sèrie de l’urani-238 fins al plom-206: 8 desintegracions α i 6 β⁻. Comprovar el balanç: 238 − 206 = 32 = 8 · 4 i 92 − 82 = 10 = 8 · 2 − 6.
-5. Parlar de la naturalesa estadística. Demanar a cada alumne que premi «▶ Espera» al carboni-15 (semivida 2,5 s, que el rellotge marca gairebé en temps real) i anoti el temps. El conjunt de temps es repartix amb una mediana d’uns 2,5 s i una mitjana d’uns 3,5 s (τ = T½ / ln 2), tot i que cap alumne no pot predir el seu.
+5. Parlar de la naturalesa estadística. Demanar a cada alumne que prema «▶ Espera» al carboni-15 (semivida 2,5 s, que el rellotge marca gairebé en temps real) i anote el temps. El conjunt de temps es repartix amb una mediana d’uns 2,5 s i una mitjana d’uns 3,5 s (τ = T½ / ln 2), tot i que cap alumne no pot predir el seu.
 6. Datació: carboni-14 amb semivida de 5730 anys («El carboni-14 servix per datar restes d'éssers vius»). La simulació no mesura la quantitat de mostra: la llei N = N₀ · e^(−λt) es treballa a part.
 
 ## Concepcions alternatives que ajuda a corregir
@@ -176,13 +176,13 @@ La simulació ataca sobretot la confusió entre element, isòtop i ió, la idea 
 
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
-| «L’element depèn dels electrons» o «dels neutrons» | Només el nombre de protons decidix l’element | Carboni-12 amb «+» de «Protons»: carboni, nitrogen, oxigen. Amb «+» de «Neutrons» continua sent carboni («ISÒTOP») |
+| «L’element depén dels electrons» o «dels neutrons» | Només el nombre de protons decidix l’element | Carboni-12 amb «+» de «Protons»: carboni, nitrogen, oxigen. Amb «+» de «Neutrons» continua sent carboni («ISÒTOP») |
 | «Un isòtop és un altre element» | És el mateix element amb una altra massa | Hidrogen-1, 2 i 3: mateix símbol H i mateix Z = 1, diferent A |
 | «Un ió positiu ha guanyat protons» | Li falten electrons; els protons no canvien | Sodi amb «−» d’«Electrons»: «Té 11 protons i només 10 electrons» |
 | «L’àtom de sodi perd la capa externa i es convertix en un altre element» | Continua sent sodi: només en canvia la càrrega | Na⁺: la capa M desaparix, però Z continua sent 11 |
 | «Els electrons giren al voltant del nucli com els planetes» | El model de Bohr és una ajuda; avui es parla d’un núvol sense trajectòries | Prémer «Òrbites» i «Núvol» amb el mateix àtom |
 | «El nucli ocupa bona part de l’àtom, com als dibuixos» | És unes 12 000 a 73 000 vegades més estret que l’àtom | «A escala real»: amb augment 1, «NI ES VEU!»; el tauler dona «unes 24 000 vegades» |
-| «Amb una lupa que augmenti una mica ja es veuria el nucli» | Calen uns quatre ordres de magnitud d’augment | Pujar l’«Augment» d’1 a 10 000: només es veu a l’últim |
+| «Amb una lupa que augmente una mica ja es veuria el nucli» | Calen uns quatre ordres de magnitud d’augment | Pujar l’«Augment» d’1 a 10 000: només es veu a l’últim |
 | «A és la massa de l’àtom en grams» | A és un nombre enter que compta protons i neutrons | La línia de l’isòtop dona «A = 6 + 6 = 12» |
 | «Els àtoms amb més protons són molt més grans» | La mida de l’àtom no creix amb Z en general | «A escala real»: de Li (330 pm) a Ne (76 pm) baixa; l’or (Z = 79) mesura 350 pm i el sodi (Z = 11), 380 pm |
 | «Qualsevol barreja de protons i neutrons és un nucli» | Només certs nuclis es mantenen units | Carboni amb 2 neutrons: «NO Existix» |
@@ -191,20 +191,20 @@ La simulació ataca sobretot la confusió entre element, isòtop i ió, la idea 
 | «La radiació beta són electrons de l’escorça» | Surt del nucli: un neutró passa a protó | Rètol «DESINTEGRACIÓ BETA» i llegenda «β⁻: un electró que surt del nucli» |
 | «El que s’irradia es torna radioactiu» | Rebre radiació no fa radioactiu l’objecte | Idea de l’ajuda («?»): la fruita esterilitzada amb raigs gamma no emet res després |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
-La simulació prioritza la relació entre les partícules, l’element, l’isòtop i l’ió, i la idea que el nucli és diminut. Per això simplifica el dibuix i les dades. Convé conèixer estes llicències per no reforçar idees incorrectes sense voler.
+La simulació prioritza la relació entre les partícules, l’element, l’isòtop i l’ió, i la idea que el nucli és diminut. Per això simplifica el dibuix i les dades. Convé conéixer estes llicències per no reforçar idees incorrectes sense voler.
 
 1. **Elements i límits.** Amb els botons es construïxen àtoms de Z = 1 a 92; el neptuni i el plutoni (Z = 93 i 94) només aparixen quan es desintegra un urani. Els neutrons arriben fins a 1,7 · Z + 8 (màxim 160) i els electrons fins a Z + 4. Un ió amb càrrega +5 o més (amb algun electró) o amb càrrega −4 o menys rep l’avís «Un ió amb tanta càrrega no es forma a la natura.».
 2. **Nuclis amb dades.** Els nuclis coneguts de Z = 1 a 10 són un a un; de Z = 11 a 94 només es donen els límits del més lleuger i del més pesant (segons NUBASE2020). Tots els elements de l’hidrogen a l’urani tenen els isòtops estables amb la seua abundància (IUPAC) i diversos radioactius. El neptuni (Z = 93) i el plutoni (Z = 94) no són a la taula ni s’hi arriba amb «+», però aparixen quan s’espera la desintegració d’un urani. De Z = 84 en endavant cap isòtop és estable.
 3. **Radioactius amb dades.** Uns 400 nuclis tenen semivida, mode i, de vegades, aplicació (semivides de NUBASE2020, arrodonides). Els altres radioactius només diuen «li sobren neutrons» o «li falten neutrons» i no es poden esperar. Les semivides de més de 10¹⁸ anys es mostren com a «estable a la pràctica» (calci-48, bismut-209…).
 4. **Quines desintegracions.** «Espera» és disponible en tots els radioactius amb semivida: cada camí porta a un altre nucli amb dades i, al final, a un d’estable. Per exemple, l’urani-239 passa a neptuni-239 i després a plutoni-239, com en un reactor nuclear. No hi ha desintegracions gamma, fissió, ni emissió de protons o neutrons, ni es dibuixa el neutrí o l’antineutrí. Els isòmers nuclears (com el tecneci-99m) no hi són: el tecneci-99 els esmenta.
-5. **Els electrons no es recol·loquen en desintegrar-se.** Després d’una β⁻ l’àtom conserva els seus electrons i queda com a ió positiu (6 electrons amb 7 protons després del carboni-14); després d’una α o d’una β⁺, com a ió negatiu. Només la captura electrònica retira un electró. El tauler manté este valor a «Càrrega elèctrica». És el que passa just després de la desintegració, abans que l’àtom capti o perdi electrons.
+5. **Els electrons no es recol·loquen en desintegrar-se.** Després d’una β⁻ l’àtom conserva els seus electrons i queda com a ió positiu (6 electrons amb 7 protons després del carboni-14); després d’una α o d’una β⁺, com a ió negatiu. Només la captura electrònica retira un electró. El tauler manté este valor a «Càrrega elèctrica». És el que passa just després de la desintegració, abans que l’àtom capte o perda electrons.
 6. **Temps accelerat.** El rellotge no és la semivida real: la semivida equival a 2,5 s de simulació. Una desintegració triga de mitjana uns 3,5 s, amb molts casos d’1 s o de 10 s. El rellotge mostra el temps simulat (anys, dies…) i es pausa si es canvia de pestanya.
 7. **Capes, no orbitals.** Les capes (K, L, M…) corresponen al nombre quàntic principal, amb la distribució de l’estat fonamental de l’àtom neutre (ordre de Madelung i les seues excepcions: Cr, Cu, Nb, Mo, Ru, Rh, Pd, Ag, La, Ce, Gd, Pt, Au, Ac, Th, Pa i U). No es distingixen subcapes s, p, d o f. Als ions es treuen els electrons de la capa més externa, i s’afegixen a esta (8 com a màxim, 2 a la K) o a la següent.
 8. **Dos models per al mateix àtom.** «Òrbites» és el model de Bohr: circumferències amb els electrons repartits per igual i girant amb una velocitat que no té sentit físic. «Núvol» col·loca cada electró en un punt a l’atzar de la seua capa i el canvia cada 1–3 s: representa que no hi ha trajectòria, però no dibuixa densitats de probabilitat ni orbitals.
 9. **Nucli dibuixat enorme.** A «Òrbites» i «Núvol» el nucli es dibuixa milers de vegades més gran que a la realitat, perquè se’n vegen les partícules. Protons (vermells) i neutrons (grisos) s’agiten a l’atzar en un cercle pla. A la realitat el nucli és tridimensional, té la vora difusa i els nucleons no es distingixen per colors. Els electrons són punts de mida fixa.
-10. **Mides.** La mida de l’àtom surt d’una taula de radis atòmics calculats (Clementi, Raimondi i Reinhardt, 1967), igual per a tots els elements, també els gasos nobles; de Fr a U, dels radis covalents de Cordero et al. (2008). El diàmetre és el doble i s’arrodonix a dues xifres. És el de l’àtom neutre: no canvia amb els electrons. Altres taules donen valors diferents: la «mida» d’un àtom depèn de com es mesure. El diàmetre del nucli surt de 2 · 1,2 fm · A^(1/3), tret del protó sol (hidrogen-1: 0,84 fm de radi).
+10. **Mides.** La mida de l’àtom surt d’una taula de radis atòmics calculats (Clementi, Raimondi i Reinhardt, 1967), igual per a tots els elements, també els gasos nobles; de Fr a U, dels radis covalents de Cordero et al. (2008). El diàmetre és el doble i s’arrodonix a dues xifres. És el de l’àtom neutre: no canvia amb els electrons. Altres taules donen valors diferents: la «mida» d’un àtom depén de com es mesure. El diàmetre del nucli surt de 2 · 1,2 fm · A^(1/3), tret del protó sol (hidrogen-1: 0,84 fm de radi).
 11. **Massa al nucli.** Es calcula com A / (A + massa dels electrons), amb A en unitats de massa atòmica. No té en compte el defecte de massa.
 12. **Posició de les capes a escala real.** Les capes a escala real surten d’una aproximació senzilla (tipus Slater), només per donar la impressió de núvol. No cal fer-les servir per mesurar.
 13. **La taula.** Prémer una casella construïx l’isòtop més abundant (en tori, protactini, urani, radi i actini, un de vida llarga). No és una construcció i no dona estrella.
@@ -212,11 +212,11 @@ La simulació prioritza la relació entre les partícules, l’element, l’isò
 
 ## Fitxa d’activitats de l’alumnat
 
-La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/atomo-real/) seguix l’esquema prediu, observa i explica. Cada activitat porta un enllaç a la simulació ja preparada, de manera que funciona a l’aula d’informàtica, amb tauletes o com a tasca a casa. Es descarrega en Word i LibreOffice per adaptar-la. La fitxa no depèn dels reptes, però algunes activitats els aconseguixen quan es fan a mà (oxigen, ions, isòtops de l’hidrogen i datació).
+La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/atomo-real/) seguix l’esquema prediu, observa i explica. Cada activitat porta un enllaç a la simulació ja preparada, de manera que funciona a l’aula d’informàtica, amb tauletes o com a tasca a casa. Es descarrega en Word i LibreOffice per adaptar-la. La fitxa no depén dels reptes, però algunes activitats els aconseguixen quan es fan a mà (oxigen, ions, isòtops de l’hidrogen i datació).
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 2n i 3r d’ESO | Abans de començar, activitats 1 a 5 (la 6 i la 7 com a ampliació), Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts, o dues si abans es fa la primera part de l’explicació |
+| 2n i 3r d’ESO | Abans de començar, activitats 1 a 5 (la 6 i la 7 com a ampliació), Aplica el que has aprés, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts, o dues si abans es fa la primera part de l’explicació |
 | 4t d’ESO | Activitats 3, 4 i 5 i Per ampliar 1 i 4 | 30 minuts |
 | Física i Química de 1r de Batxillerat | Activitat 3 i Per ampliar 4, com a repàs | 20 minuts |
 | Física de 2n de Batxillerat | Activitats 6 i 7 i Per ampliar 3 | 30–40 minuts |
@@ -235,5 +235,5 @@ La taula d’«Abans de començar» recull sis idees prèvies. Convé no corregi
 | Activitat 5 | Barra: 50 pm = 5 · 10⁻¹¹ m (augment 1), 5 pm = 5 · 10⁻¹² m (augment 10), 500 fm = 5 · 10⁻¹³ m (augment 100), 50 fm = 5 · 10⁻¹⁴ m (augment 1000), 5 fm = 5 · 10⁻¹⁵ m (augment 10 000). El nucli es veu amb 10 000 augments i amb prou feines «s’entreveu» amb 1000. Tauler: àtom 130 pm = 1,3 · 10⁻¹⁰ m; nucli 5,5 fm = 5,5 · 10⁻¹⁵ m; massa al nucli 99,97 %. 1,3 · 10⁻¹⁰ / 5,5 · 10⁻¹⁵ ≈ 2,4 · 10⁴ (unes 24 000 vegades). Amb un nucli d’1 cm, l’àtom mesuraria uns 240 m. Gairebé tota la massa és en un volum ínfim: l’àtom és gairebé buit |
 | Activitat 6 | Abans: 6 protons, 8 neutrons, A = 14, carboni-14. Després: 7, 7, A = 14, nitrogen-14; «DESINTEGRACIÓ BETA»; segell «S'HA TRANSFORMAT!» amb «carboni-14 → nitrogen-14». Un neutró es convertix en protó i surt un electró. Z canvia (6 a 7) i A no. El temps del rellotge varia a cada intent. No hi ha contradicció amb la semivida de 5730 anys: és el temps en què es desintegraria la meitat d’una mostra gran, i el rellotge va accelerat. La càrrega passa a 7 − 6 = +1: hi ha 7 protons i encara 6 electrons (ió N⁺) |
 | Activitat 7 | Carboni-11: 5 neutrons, per sota de la franja (falten neutrons), «DESINTEGRACIÓ BETA +», bor-11. Carboni-15: 9 neutrons, per sobre de la franja (sobren), «DESINTEGRACIÓ BETA», nitrogen-15. Si sobren neutrons, un passa a protó (β⁻, Z + 1); si en falten, un protó passa a neutró (β⁺, Z − 1) |
-| Aplica el que has après | 1) 11 protons, 12 neutrons i 10 electrons. 2) Clor; ³⁷₁₇Cl⁻; A = 37; càrrega −1; és el clor-37. 3) No són isòtops: tenen el mateix A (14) i diferent Z (6 i 7). 4) 3,1 · 10⁻¹⁰ / 9,2 · 10⁻¹⁵ ≈ 3,4 · 10⁴, unes 34 000 vegades. 5) El sodi no perd protons: perd un electró i queda amb 11 protons i 10 electrons, així que és l’ió Na⁺ |
+| Aplica el que has aprés | 1) 11 protons, 12 neutrons i 10 electrons. 2) Clor; ³⁷₁₇Cl⁻; A = 37; càrrega −1; és el clor-37. 3) No són isòtops: tenen el mateix A (14) i diferent Z (6 i 7). 4) 3,1 · 10⁻¹⁰ / 9,2 · 10⁻¹⁵ ≈ 3,4 · 10⁴, unes 34 000 vegades. 5) El sodi no perd protons: perd un electró i queda amb 11 protons i 10 electrons, així que és l’ió Na⁺ |
 | Per ampliar | 1) Or: àtom 350 pm = 3,5 · 10⁻¹⁰ m; nucli 14 fm = 1,4 · 10⁻¹⁴ m; unes 25 000 vegades. 2) Per exemple, carboni-14 i nitrogen-14, tots dos neutres (repte «Construïx àtoms de dos elements diferents amb el mateix nombre màssic»). 3) Tori-234 (α), protactini-234 (β⁻), urani-234 (β⁻), tori-230 (α)…; acaba en plom-206 amb 8 α i 6 β⁻. 4) Li 330 pm, Na 380 pm i K 490 pm: creix en baixar en el grup; de Li a Ne baixa de 330 a 76 pm: decrix al llarg del període |

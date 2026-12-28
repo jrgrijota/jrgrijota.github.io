@@ -2,12 +2,12 @@
 
 ## Quick reference
 
-The Archimedes' principle simulation drops a block (or Archimedes himself) into a glass tank and calculates its weight, the upthrust and the net force at every instant. Next to the tank it draws the forces to scale and the liquid the block displaces. Its main use is in ESO 4 (Year 11 in the UK, 10th grade in the US), with an application in ESO 3 to the study of forces and resultants.
+The Archimedes' principle simulation drops a block (or Archimedes himself) into a glass tank and calculates its weight, the upthrust and the net force at every instant. Next to the tank it draws the forces to scale and the liquid the block displaces. Its main use is at ages 15–16 (Year 11 in the UK, 10th grade in the US), with an application at ages 14–15 to the study of forces and resultants.
 
 | Item | Details |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-arquimedes](https://jrgrijota.github.io/simulacion-arquimedes/) |
-| Year groups | ESO 4 (main use), ESO 3; occasional use in ESO 2 and Bachillerato 1 |
+| Year groups | Ages 15–16 (main use), 14–15; occasional use at ages 13–14 and 16–17 |
 | Subject | Physics and Chemistry |
 | Suggested time | 15–20 minutes of explanation with the simulation projected |
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install |
@@ -23,7 +23,7 @@ The screen is a scene with three parts: on the left, the glass tank with the blo
 | Free values | “Block mass” (10–200 kg, starting at 50 kg), “Block volume” (50–150 L, starting at 100 L) and “Liquid density” (0.50–13.60 kg/L, in steps of 0.01, starting at 1.00 kg/L) | A solid cube that falls into the liquid. Its density comes from m / V and goes from 0.07 to 4.00 kg/L. With the starting values the block floats |
 | Real materials | Row of blocks: “Cork” (0.24 kg/L), “Wood” (0.60), “Ice” (0.917), “Plastic” (0.95), “Aluminium” (2.70), “Iron” (7.87), “Lead” (11.34), “Gold” (19.30) and “Archimedes” (0.98). “Liquid in the tank”: “Petrol” (0.740), “Ethanol” (0.789), “Oil” (0.920), “Fresh water” (1.000), “Seawater” (1.025), “Glycerol” (1.261) and “Mercury” (13.534 kg/L) | The same, with the look of each material and each liquid. The blocks are always 100 L and the mass comes from m = ρ · V. It starts with wood in fresh water. When you change the material the block is dropped again; when you change the liquid, it moves on from where it is |
 | “Archimedes” (in Real materials) | “↑ Take him out” or “↓ Put him in”, and “↺ Fill to the brim” | A figure of 70 L and 0.98 kg/L (68.6 kg) that jumps into a tank filled to the brim. The water that spills over is the volume of his body that ends up under water. “Drop it again” is replaced by these buttons |
-| “Forces” switch (in both modes) | On when it opens; also with the F key | On: the paper, the arrows and the newtons. Off: the tank gets bigger, the paper and the newtons disappear and the panel talks about densities and litres displaced. It is meant for ESO 2 and for starting without calculations |
+| “Forces” switch (in both modes) | On when it opens; also with the F key | On: the paper, the arrows and the newtons. Off: the tank gets bigger, the paper and the newtons disappear and the panel talks about densities and litres displaced. It is meant for ages 13–14 and for starting without calculations |
 
 Five elements support the explanation:
 
@@ -45,11 +45,11 @@ With “Real materials” and “Archimedes”, the tank starts filled to the br
 
 ## Use in each year group
 
-In ESO 4 the simulation is used to present Archimedes' principle and calculate upthrust; in ESO 3, to treat upthrust as one more force and to work with the resultant of opposing forces. In ESO 2 and Bachillerato 1 its use is occasional. It does not fit Bachillerato 2. The curriculum content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 15–16 the simulation is used to present Archimedes' principle and calculate upthrust; at ages 14–15, to treat upthrust as one more force and to work with the resultant of opposing forces. At ages 13–14 and 16–17 its use is occasional. It does not fit ages 17–18. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 4: Archimedes' principle and flotation
+### Ages 15–16: Archimedes' principle and flotation
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block D: “Forces and pressure in fluids: effects of forces and pressure on liquids and gases, studying the fundamental principles that describe them”, “Archimedes' principle and Pascal's principle” and “Main forces in everyday surroundings: recognising weight, the normal force, friction, tension and upthrust, and using them to explain physical phenomena in different settings”. Block A: “the laboratory or virtual environments”.
 
@@ -65,9 +65,9 @@ In ESO 4 the simulation is used to present Archimedes' principle and calculate u
 6. Without touching the mass, take “Liquid density” to 2.00 kg/L. The block rises and floats with 75 L displaced: 75 · 2.00 · 9.8 = 1470 N. The upthrust depends on the liquid, not on the block.
 7. Switch to “Real materials”. Iron sinks in fresh water and floats in mercury with about 58 L displaced (7.87 / 13.534). Finish with ice: 92 L submerged in fresh water and 89 L in seawater (the panel rounds litres to whole numbers from 10 L). Relate this to icebergs and to the waterline of ships.
 
-### ESO 3: upthrust as a force and the resultant
+### Ages 14–15: upthrust as a force and the resultant
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block D: “Types of scalar and vector quantities”, “Force and motion”, “Calculating the resultant of several forces” and “Applying Newton's laws: observing everyday or laboratory situations that help understand how material systems behave under the action of forces”. Block A: “Derived quantities. International System of Units. Unit conversion. Conversion factors”.
 
@@ -83,15 +83,15 @@ In ESO 4 the simulation is used to present Archimedes' principle and calculate u
 6. The block ends up floating with 30 L displaced and E = P = 294 N. Zero resultant again: Newton's first law.
 7. With “Forces” switched off, the panel shows “Block density” (0.30 kg/L). Unit conversion: 30 kg / 100 L = 0.30 kg/L = 300 kg/m³. Remind students that 1 kg/L = 1 g/cm³ = 1000 kg/m³.
 
-### ESO 2: occasional use
+### Ages 13–14: occasional use
 
-*Ages 13–14 · Year 9 in the UK · 8th grade in the US*
+*Year 9 in the UK · 8th grade in the US · 2.º ESO in Spain*
 
 There is no specific content on flotation. The simulation serves as qualitative support for “Simple composition of forces” (block D) and for density as an “Indirect measurement” (block A). “Real materials” mode with “Forces” switched off and fresh water is enough: the panel compares “Block density” and “Liquid density”, and materials less dense than 1.000 kg/L float and denser ones sink. The “Archimedes” block lets students measure a volume indirectly: what spills over is the space his body takes up under water. To introduce density, the density simulation is better.
 
-### Bachillerato 1: occasional review
+### Ages 16–17: occasional review
 
-*Ages 16–17 · Year 12 in the UK · 11th grade in the US*
+*Year 12 in the UK · 11th grade in the US · 1.º Bachillerato in Spain*
 
 Block E includes “Vector composition of a system of forces. Resultant force.” and “Newton's laws of dynamics. Conditions for translational equilibrium.”. The simulation is useful for reviewing the translational equilibrium of a floating object. It also lets you work on “Weight and the normal force.”. With 150 kg and 100 L the block rests on the bottom and the panel gives “Normal (floor)”: N = P − E = 1470 − 980 = 490 N. Students can be asked to calculate it with “Forces” switched off and check it afterwards by switching it on.
 
@@ -118,7 +118,7 @@ The simulation prioritises the comparison between weight and upthrust and so it 
 2. **“NEITHER FLOATS NOR SINKS” requires equal densities.** It only appears if the density of the block and that of the liquid coincide (with a tolerance of 0.001 kg/L). It is a limiting case: the block stays at rest wherever it is. Any noticeable difference makes it rise or sink.
 3. **The level really does rise, in 3D.** The liquid level rises according to the displaced volume spread over the base of the tank (12 · 6.5 dm). The blocks are solid cubes and their side grows with the cube root of the volume: with 100 L they measure about 4.6 dm.
 4. **The pressures are an explanation, not a measurement.** In “Where does upthrust come from?” the forces on the top and bottom are calculated from the depth of each face and the upthrust comes from their difference. In the panel, the upthrust is calculated directly as E = ρliquid · g · Vsub. Both routes give the same value. The sides cancel out by symmetry and are not calculated.
-5. **Practical units, not SI.** Densities are in kg/L and volumes in L; that way L · kg/L · 9.8 gives newtons directly. g = 9.8 N/kg is used. Litres are rounded to whole numbers from 10 L (91.7 L reads 92 L) and five-digit figures have a space (11 113 N). From ESO 3 it is worth switching to kg/m³ and m³.
+5. **Practical units, not SI.** Densities are in kg/L and volumes in L; that way L · kg/L · 9.8 gives newtons directly. g = 9.8 N/kg is used. Litres are rounded to whole numbers from 10 L (91.7 L reads 92 L) and five-digit figures have a space (11 113 N). From age 14 it is worth switching to kg/m³ and m³.
 6. **Limited ranges.** With the sliders the density of the block only goes from 0.07 to 4.00 kg/L and that of the liquid moves in steps of 0.01: you cannot enter 1.025, only 1.02 or 1.03. For higher densities you have to use Real materials, where the volume is always 100 L and the mass reaches 1930 kg with gold.
 7. **Motion is only qualitative.** The fall is in slow motion and the liquid slows the block with an invented friction. The block oscillates a little and stops in a rough way. It is not suitable for measuring times or accelerations. Until it stops, the values of “Upthrust” and “Net force” change: it is best to wait for the stamp.
 8. **Ideal block.** The block is always a cube that does not turn or tip over. The stability of ships and the shape of the hull are not treated. The ripples and the bubbles that rise when the block sinks are only decorative.
@@ -131,9 +131,9 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/arquimedes/) fol
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 4 (Year 11) | Before you start, activities 1 to 6, Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson, or two if the problems are done in class |
-| ESO 3 (Year 10) | Activities 1, 2 and 3, focusing on weight, upthrust, the normal force, the hand and the resultant | One lesson |
-| Bachillerato 1 (Year 12) | Activity 2 and Going further, as revision of translational equilibrium | 20–25 minutes |
+| Ages 15–16 (Year 11) | Before you start, activities 1 to 6, Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson, or two if the problems are done in class |
+| Ages 14–15 (Year 10) | Activities 1, 2 and 3, focusing on weight, upthrust, the normal force, the hand and the resultant | One lesson |
+| Ages 16–17 (Year 12) | Activity 2 and Going further, as revision of translational equilibrium | 20–25 minutes |
 
 The “Before you start” table collects five of the prior ideas from the misconceptions table. It is best not to correct it at the beginning: students come back to it in “Review your ideas”. With the block at rest, the values match those in the answers; if it is still moving, they differ by a few newtons.
 

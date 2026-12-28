@@ -27,12 +27,12 @@ A pantalla é unha escena con tres partes: á esquerda, o recipiente cos seus ap
 Catro elementos sosteñen a explicación:
 
 - **O modelo de moléculas.** É un corte de todo o gas, ampliado. No globo vese tamén o aire de fóra, en gris: son moléculas de verdade a 273 K que chocan coa goma e a empurran cara a dentro. Cada choque contra a parede deixa unha marca curta.
-- **O panel da dereita.** Un rótulo di que está pasando («EQUILIBRIO», «ÍNCHASE», «DESÍNCHASE», «A GOMA TIRA», «NO LÍMITE», «BALEIRO», «CERO ABSOLUTO», «MOI FRÍO», «SUBE A PRESIÓN»…) e debaixo explícao nunha ou dúas frases. «O que miden os aparellos» dá presión, volume, temperatura e moléculas; ao lado de cada valor aparece «· 2», «/ 2» ou «igual» ao compararo coa situación anterior. Ao final, os choques contra a parede cada segundo e V / T (globo) ou P · V e P / T (ríxido).
+- **O panel da dereita.** Un rótulo di que está pasando («EQUILIBRIO», «ÍNCHASE», «DESÍNCHASE», «A GOMA TIRA», «NO LÍMITE», «BALEIRO», «CERO ABSOLUTO», «MOI FRÍO», «SUBE A PRESIÓN»…) e debaixo explícao nunha ou dúas frases. «O que miden os aparellos» dá presión, volume, temperatura e moléculas; ao lado de cada valor aparece «· 2», «/ 2» ou «igual» ao comparalo coa situación anterior. Ao final, os choques contra a parede cada segundo e V / T (globo) ou P · V e P / T (ríxido).
 - **A gráfica.** Un carril escolle P–V, V–T ou P–T. A pluma marca un punto cando o gas se estabilizou: agarda 5 s (ríxido) ou 7 s (globo) despois de cada cambio e anota a media dos 3 s seguintes. Garda os 35 últimos puntos.
 - **A gráfica ampliada.** O botón «⤢» da esquina da tira de papel (no lector de pantalla, «Ampliar a gráfica») agrándaa sobre o modelo e o panel, para proxectala grande; os mandos da esquerda seguen á man. A gráfica ampliada leva unha cuadrícula máis fina e, xunto ao último punto, dúas etiquetas co valor exacto de cada eixe (por exemplo «P = 0,98 atm» e «V = 1,20 L»). Volve á escena con «✕» ou coa tecla Esc, e tamén ao cambiar de recipiente. No móbil a gráfica gaña altura no seu sitio e o mesmo botón pasa a «✕».
 - **O momento clave.** Se, co demais igual, se leva un mando ao dobre ou á metade e o gas cumpre a lei, aparece un selo («LEI DE BOYLE», «LEI DE CHARLES», «LEI DE GAY-LUSSAC», «LEI DE AVOGADRO») e o panel explica a lei co modelo. A 0 K aparece «CERO ABSOLUTO».
 
-Ten ademais un panel de axuda («?») coas ideas clave e as catro leis, e uns retos opcionais («★ Retos») cun álbum de cinco selos. O que se consegue gárdase só nese navegador, e «↺ Borrar o conseguido» baleiráo.
+Ten ademais un panel de axuda («?») coas ideas clave e as catro leis, e uns retos opcionais («★ Retos») cun álbum de cinco selos. O que se consegue gárdase só nese navegador, e «↺ Borrar o conseguido» baléirao.
 
 | Reto | Selo | Como se consegue |
 | --- | --- | --- |

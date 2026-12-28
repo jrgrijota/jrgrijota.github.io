@@ -2,12 +2,12 @@
 
 ## Quick reference
 
-“Isomers” is a viewer for comparing two molecules with the same molecular formula. Two windows, A and B, show each isomer in four aligned rows: the **3D model**, with the calculated geometry of the molecule, and the **condensed**, **displayed** and **skeletal** formulas. A central column says, row by row, whether that representation is the same (=) or different (≠) in A and B, so students can see which formula is needed to tell each type of isomerism apart. It includes 20 molecular formulas and 62 compounds: chain, position and functional group isomers, cis-trans isomers and enantiomers. The **Polarity** layer marks δ+ and δ− and draws the dipole moment of each isomer, to relate geometry to polarity and properties. Its main use is Bachillerato 2 Chemistry; in Bachillerato 1 it helps to relate properties to the functional group.
+“Isomers” is a viewer for comparing two molecules with the same molecular formula. Two windows, A and B, show each isomer in four aligned rows: the **3D model**, with the calculated geometry of the molecule, and the **condensed**, **displayed** and **skeletal** formulas. A central column says, row by row, whether that representation is the same (=) or different (≠) in A and B, so students can see which formula is needed to tell each type of isomerism apart. It includes 20 molecular formulas and 62 compounds: chain, position and functional group isomers, cis-trans isomers and enantiomers. The **Polarity** layer marks δ+ and δ− and draws the dipole moment of each isomer, to relate geometry to polarity and properties. Its main use is in Chemistry at ages 17–18; at ages 16–17 it helps to relate properties to the functional group.
 
 | Item | Detail |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-isomeros](https://jrgrijota.github.io/simulacion-isomeros/?lang=en) |
-| Year groups | Bachillerato 2 Chemistry (ages 17–18), with an application in Bachillerato 1 Physics and Chemistry (ages 16–17) |
+| Year groups | Chemistry at ages 17–18, with an application in Physics and Chemistry at ages 16–17 |
 | Subject | Chemistry; Physics and Chemistry |
 | Suggested time | 15–20 minutes of explanation with the viewer on the projector; the activity worksheet fills one lesson |
 | Materials | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install. “Projection mode” hides the side panel and gives the full width to the two windows |
@@ -45,11 +45,11 @@ Hovering over an atom or a group highlights it in all four rows at once, and ⤢
 
 ## Use in each year group
 
-The curriculum content cited is that of the LOMLOE curriculum of the Community of Madrid.
+The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
 
-### Bachillerato 2 Chemistry: structural isomerism and stereoisomerism
+### Ages 17–18, Chemistry: structural isomerism and stereoisomerism
 
-*Ages 17–18 · 12th grade in the US · Year 13 in the UK*
+*Year 13 in the UK · 12th grade in the US · 2.º Bachillerato in Spain*
 
 **Core content.** Block C, “Organic chemistry”: “Isomerism. Position, chain and functional group isomerism. Cis-trans isomerism. Representation of organic molecules”, “Molecular and displayed formulas of organic compounds. Different types of structural isomerism” and “Molecular models or 3D representation techniques for molecules. Spatial isomers of a compound and their properties”. From block A, “Chemical bonding and the structure of matter”: “Polarity of the bond and of the molecule” and “Intermolecular forces based on the characteristics of the chemical bond and the geometry of molecules: hydrogen bonds, dispersion forces and permanent dipole forces”.
 
@@ -66,13 +66,13 @@ The curriculum content cited is that of the LOMLOE curriculum of the Community o
 7. C₃H₆O₃: (S)- and (R)-lactic acid. Turn on “Show the difference” to see the C* and its four different substituents. With ⇄ the models rotate as mirror images. “Superimpose B on A”: they do not match, like your two hands. The physical properties are the same except for the rotation of polarised light.
 8. Finish with “Are they isomers?”: project a few pairs and have a show of hands before checking.
 
-### Bachillerato 1 Physics and Chemistry: properties and functional group
+### Ages 16–17, Physics and Chemistry: properties and functional group
 
-*Ages 16–17 · 11th grade in the US · Year 12 in the UK*
+*Year 12 in the UK · 11th grade in the US · 1.º Bachillerato in Spain*
 
 **Core content.** Block C, “Organic chemistry”: “General physical and chemical properties of organic compounds based on the chemical structures of their functional groups” and the study of the IUPAC rules for writing formulas and naming organic compounds. From block A: “The polarity of molecules. Intermolecular forces”.
 
-In Bachillerato 1 the viewer is useful for practising nomenclature with the three formulas at once and for seeing that the same molecular formula can give very different substances. The most useful pairs are functional group isomers: ethanol and methoxymethane (C₂H₆O), propanal and propanone (C₃H₆O), propanoic acid and methyl ethanoate (C₃H₆O₂). In each one, students explain the difference in boiling point by hydrogen bonding.
+At ages 16–17 the viewer is useful for practising nomenclature with the three formulas at once and for seeing that the same molecular formula can give very different substances. The most useful pairs are functional group isomers: ethanol and methoxymethane (C₂H₆O), propanal and propanone (C₃H₆O), propanoic acid and methyl ethanoate (C₃H₆O₂). In each one, students explain the difference in boiling point by hydrogen bonding.
 
 With “Polarity” students see that a molecule with polar bonds can be non-polar: in (E)-1,2-dichloroethene the two C–Cl moments cancel out (μ = 0). They also see that polarity does not explain everything: in C₃H₆O, propanone is more polar (2.9 D) than prop-2-en-1-ol (1.6 D), but it boils at 56 °C against 97 °C, because only the alcohol forms hydrogen bonds.
 
@@ -108,8 +108,8 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/isomeros/) follo
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| Bachillerato 2 | Activities 1 to 7, “Are they isomers?” and Apply what you have learnt | One 50–55 minute lesson |
-| Bachillerato 1 | Activities 1 to 3, 7 and Apply what you have learnt (1 and 2) | Half a lesson |
+| Ages 17–18 | Activities 1 to 7, “Are they isomers?” and Apply what you have learnt | One 50–55 minute lesson |
+| Ages 16–17 | Activities 1 to 3, 7 and Apply what you have learnt (1 and 2) | Half a lesson |
 
 The “Before you start” table collects six prior ideas. It is best not to correct it at the beginning: students come back to it in “Review your ideas”.
 

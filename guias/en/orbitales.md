@@ -2,12 +2,12 @@
 
 ## Quick reference
 
-“Atomic Orbitals” is a laboratory-style viewer for seeing the shape, size and inner structure of orbitals. In the **Orbital** view it draws the exact solution of the Schrödinger equation for one electron and a nucleus of charge Z (H, He⁺, Li²⁺…), from 1s to 6f, with no meshes and no ready-made drawings: the function is calculated at every pixel. It can be shown as an **isosurface** with the sign of ψ in colour, as a **density** or as **points** that appear one by one at positions sampled with the real probability. A **cut** opens the orbital to show its nodes, and the radial probability plots can be read on the viewer itself. In the **Atom** view you choose an element from H to Kr and see its occupied orbitals with their effective nuclear charge, to understand why the 4s orbital sets the size of potassium. It has two levels: **Secondary** and **University**, which adds the formulas for R(r) and Y(θ, φ), the radial function and the mean radius. Its main use is Bachillerato 2 Chemistry.
+“Atomic Orbitals” is a laboratory-style viewer for seeing the shape, size and inner structure of orbitals. In the **Orbital** view it draws the exact solution of the Schrödinger equation for one electron and a nucleus of charge Z (H, He⁺, Li²⁺…), from 1s to 6f, with no meshes and no ready-made drawings: the function is calculated at every pixel. It can be shown as an **isosurface** with the sign of ψ in colour, as a **density** or as **points** that appear one by one at positions sampled with the real probability. A **cut** opens the orbital to show its nodes, and the radial probability plots can be read on the viewer itself. In the **Atom** view you choose an element from H to Kr and see its occupied orbitals with their effective nuclear charge, to understand why the 4s orbital sets the size of potassium. It has two levels: **Ages 16–18** and **University**, which adds the formulas for R(r) and Y(θ, φ), the radial function and the mean radius. Its main use is in Chemistry at ages 17–18.
 
 | Item | Detail |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-orbitales](https://jrgrijota.github.io/simulacion-orbitales/?lang=en) |
-| Year groups | Bachillerato 2 Chemistry (ages 17–18), with an application in Bachillerato 1 Physics and Chemistry (ages 16–17) and in first-year university courses |
+| Year groups | Chemistry at ages 17–18, with an application in Physics and Chemistry at ages 16–17 and in first-year university courses |
 | Subject | Chemistry; Physics and Chemistry |
 | Suggested time | 15–20 minutes of explanation with the viewer on the projector; the activity worksheet fills one lesson |
 | Materials | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install. “Projection mode” gives the viewer the full width and keeps the controls in a “Controls” drawer |
@@ -16,7 +16,7 @@
 
 ## How the simulation works
 
-At the top you choose the view (**Orbital** or **Atom**) and the level (**Secondary** or **University**). The controls are on the left, the viewer in the centre and the explanation, plots and data on the right.
+At the top you choose the view (**Orbital** or **Atom**) and the level (**Ages 16–18** or **University**). The controls are on the left, the viewer in the centre and the explanation, plots and data on the right.
 
 **Orbital view.** Four controls set the orbital: *n* (level, from 1 to 6), *l* (shape: s, p, d, f), *m* (orientation) and Z (nuclear charge, from 1 to 10). At University level the labels change to “principal”, “azimuthal” and “real”. The viewer uses the real orbitals found in textbooks (pₓ, d_xy, d_z²…). In the orientation, the value **“all”** shows the 2l+1 orientations of the subshell at once, as if it were full.
 
@@ -36,11 +36,11 @@ At the top you choose the view (**Orbital** or **Atom**) and the level (**Second
 
 ## Use in each year group
 
-The curriculum content cited is that of the LOMLOE curriculum of the Community of Madrid.
+The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE curriculum of the Community of Madrid (Spain), in our own translation.
 
-### Bachillerato 2 Chemistry: the quantum mechanical model of the atom
+### Ages 17–18, Chemistry: the quantum mechanical model of the atom
 
-*Ages 17–18 · 12th grade in the US · Year 13 in the UK*
+*Year 13 in the UK · 12th grade in the US · 2.º Bachillerato in Spain*
 
 **Core content.** Block A, “Chemical bonding and the structure of matter”, section “Quantum principles of atomic structure”: “Heisenberg’s uncertainty principle and the wave-particle duality of the electron. Quantum mechanical model of the atom. Probabilistic nature of the concept of orbital”, “From the Bohr model to quantum mechanical models: the need for an electronic structure in different levels” and “Quantum numbers. Electronic structure of the atom. Pauli exclusion principle”.
 
@@ -56,13 +56,13 @@ The curriculum content cited is that of the LOMLOE curriculum of the Community o
 6. Raise Z to 2 (He⁺): the 1s shrinks to half and the energy is multiplied by four (−54.4 eV). The nucleus pulls harder.
 7. Finish with the **Atom** view for potassium: the 4s, with a low Z_eff, extends much further than the inner orbitals and sets the size of the atom. With “Scale · H” it is compared with the 4s of hydrogen.
 
-### Bachillerato 1 Physics and Chemistry: from the Bohr model to the orbital
+### Ages 16–17, Physics and Chemistry: from the Bohr model to the orbital
 
-*Ages 16–17 · 11th grade in the US · Year 12 in the UK*
+*Year 12 in the UK · 11th grade in the US · 1.º Bachillerato in Spain*
 
 **Core content.** Block A, “Chemical bonding and the structure of matter”: “Electronic structure of atoms after analysing their interaction with electromagnetic radiation: explanation of the position of an element in the periodic table and of the similarity in the properties of the chemical elements in each group”.
 
-In Bachillerato 1 the Orbital view at Secondary level and the Points and Isosurface representations are enough. It helps to move from the Bohr orbit to the orbital: the Bohr radius of hydrogen appears as the most probable radius of the 1s orbital, but the electron is not on a circle. And it gives shape to the letters s, p and d of the electron configuration: how many orientations each subshell has and so how many electrons fit (2, 6 and 10).
+At ages 16–17 the Orbital view at the Ages 16–18 level and the Points and Isosurface representations are enough. It helps to move from the Bohr orbit to the orbital: the Bohr radius of hydrogen appears as the most probable radius of the 1s orbital, but the electron is not on a circle. And it gives shape to the letters s, p and d of the electron configuration: how many orientations each subshell has and so how many electrons fit (2, 6 and 10).
 
 ### University: general chemistry and physical chemistry
 
@@ -96,8 +96,8 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/orbitales/) foll
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| Bachillerato 2 | Activities 1 to 6 and Apply what you have learnt | One 50–55 minute lesson |
-| Bachillerato 1 | Activities 1, 2 and 4, and Apply what you have learnt (1 and 2) | Half a lesson |
+| Ages 17–18 | Activities 1 to 6 and Apply what you have learnt | One 50–55 minute lesson |
+| Ages 16–17 | Activities 1, 2 and 4, and Apply what you have learnt (1 and 2) | Half a lesson |
 
 The “Before you start” table collects six prior ideas. It is best not to correct it at the beginning: students come back to it in “Review your ideas”.
 

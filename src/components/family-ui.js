@@ -37,7 +37,7 @@ export function resourceRow(r, lang, { compact = false } = {}) {
       <span class="${familyOf(r) === 'for' ? 'bg-[#0c4a6e] ' : ''}block aspect-[16/9] ${compact ? 'w-[4.5rem]' : 'w-24'} shrink-0 overflow-hidden rounded-lg border border-[#e2e8f0]">${thumbMarkup(r.id)}</span>
       <span class="min-w-0">
         <span class="block font-bold leading-snug text-[#0f172a] underline-offset-4 group-hover:underline">${resourceTitle(r, lang)}</span>
-        <span class="mt-0.5 block text-[0.95rem] text-[#64748b]${compact ? ' whitespace-nowrap' : ''}">${courseSpan(r, lang)}</span>
+        <span class="mt-0.5 block text-[0.95rem] text-[#64748b]${compact ? ' sm:whitespace-nowrap' : ''}">${courseSpan(r, lang)}</span>
       </span>
     </a>`;
 }

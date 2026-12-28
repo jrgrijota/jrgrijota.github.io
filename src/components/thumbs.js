@@ -17,7 +17,28 @@ function arrow(x1, y1, x2, y2, color, width = 2.5) {
   return `<line x1="${x1}" y1="${y1}" x2="${f(x2 - 5 * Math.cos(a))}" y2="${f(y2 - 5 * Math.sin(a))}" stroke="${color}" stroke-width="${width}" stroke-linecap="round"/><path d="M${x2} ${y2}L${f(p1[0])} ${f(p1[1])}L${f(p2[0])} ${f(p2[1])}Z" fill="${color}"/>`;
 }
 
+// Mini tabla periódica del entrenador: casillas que se colorean por familia (lo
+// dominado), el resto en azul pizarra y la casilla dorada que se pregunta.
+function tablaThumb() {
+  const fam = { 1: '#ff6b6b', 2: '#ff9f43', 13: '#e0b084', 14: '#a9b8cc', 15: '#25d0b0', 16: '#ff7eb3', 17: '#86d94f', 18: '#55dcff' };
+  const hecho = new Set(['1-1', '2-1', '3-1', '4-1', '2-2', '3-2', '1-18', '2-18', '3-18', '2-17', '3-17', '4-17', '2-16', '2-15', '2-14', '4-8', '4-11', '3-13']);
+  const c = 13, g = 2, x0 = 160 - (18 * (c + g) - g) / 2, y0 = 26;
+  let r = '';
+  for (let f = 1; f <= 7; f++) for (let k = 1; k <= 18; k++) {
+    if ((f === 1 && k > 1 && k < 18) || (f <= 3 && k > 2 && k < 13)) continue;
+    const x = x0 + (k - 1) * (c + g), y = y0 + (f - 1) * (c + g), clave = `${f}-${k}`;
+    const col = clave === '5-6' ? '#ffd84a' : hecho.has(clave) ? (k > 2 && k < 13 ? '#5b8cff' : fam[k] || '#e8eef5') : '#1d4a72';
+    r += `<rect x="${x}" y="${y}" width="${c}" height="${c}" rx="3" fill="${col}"${clave === '5-6' ? ' stroke="#fff" stroke-width="2"' : ''}/>`;
+  }
+  for (let k = 3; k <= 17; k++) for (let f = 0; f < 2; f++) r += `<rect x="${x0 + (k - 1) * (c + g)}" y="${y0 + 7 * (c + g) + 6 + f * (c + g)}" width="${c}" height="${c}" rx="3" fill="#1d4a72" opacity=".7"/>`;
+  return `<rect width="320" height="180" fill="#0b2236"/>${r}
+    <text x="${x0 + 5 * (c + g) + c / 2}" y="${y0 + 4 * (c + g) + 10}" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="10" font-weight="600" fill="#3d2a00">?</text>
+    <g font-family="Fredoka, sans-serif" font-weight="600" text-anchor="middle" fill="#0b2236" font-size="8"><text x="${x0 + c / 2}" y="${y0 + 9.5}">H</text><text x="${x0 + 17 * (c + g) + c / 2}" y="${y0 + 9.5}">He</text><text x="${x0 + 7 * (c + g) + c / 2}" y="${y0 + 3 * (c + g) + 9.5}">Fe</text></g>`;
+}
+
 const THUMBS = {
+  'ent-tabla': tablaThumb(),
+
   // Entrenadores de formulación: fondo índigo como el entrenador, piezas de carga
   // (catión naranja con salientes abajo, aniones azules con huecos arriba).
   'ent-inorganica': `

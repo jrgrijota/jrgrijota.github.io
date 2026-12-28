@@ -83,7 +83,7 @@ El currículum d’ESO no anomena la llei de la gravitació universal en cap cur
 
 *17–18 anys · 12th grade als EUA · Year 13 al Regne Unit*
 
-**Sabers.** Camp gravitatori: «Moment angular d’un objecte en un camp gravitatori: càlcul, relació amb les forces centrals i aplicació de la conservació en l’estudi del moviment», «Energia mecànica d’un objecte sotmès a un camp gravitatori: deducció del tipus de moviment que posseix, càlcul del treball o balanços energètics existents en desplaçaments entre diferents posicions, velocitats i tipus de trajectòries» i «Lleis que es verifiquen en el moviment planetari i extrapolació al moviment de satèl·lits i cossos celestes».
+**Sabers.** Camp gravitatori: «Moment angular d’un objecte en un camp gravitatori: càlcul, relació amb les forces centrals i aplicació de la conservació en l’estudi del moviment», «Energia mecànica d’un objecte sotmés a un camp gravitatori: deducció del tipus de moviment que posseix, càlcul del treball o balanços energètics existents en desplaçaments entre diferents posicions, velocitats i tipus de trajectòries» i «Lleis que es verifiquen en el moviment planetari i extrapolació al moviment de satèl·lits i cossos celestes».
 
 **Criteris d’avaluació.** 1.2 (resoldre problemes plantejats a partir de situacions quotidianes de manera experimental i analítica), 2.1 (analitzar i comprendre l’evolució dels sistemes naturals amb models, lleis i teories de la física) i 5.2 (reproduir en laboratoris, reals o virtuals, processos físics modificant les variables que els condicionen).
 
@@ -147,7 +147,7 @@ El currículum de 1r no anomena la força centrípeta ni l’energia potencial g
 
 **Criteris d’avaluació.** Competèncias específicas CE11 (identificar les interaccions com a causa de les transformacions que tenen lloc en l’entorn físic), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
-**Objectius.** Entendre que la gravetat que fa caure els objectes és la mateixa que manté la Lluna i els planetes en òrbita. Relacionar la rapidesa de llançament amb la trajectòria. Reconèixer que l’atracció gravitatòria és mútua.
+**Objectius.** Entendre que la gravetat que fa caure els objectes és la mateixa que manté la Lluna i els planetes en òrbita. Relacionar la rapidesa de llançament amb la trajectòria. Reconéixer que l’atracció gravitatòria és mútua.
 
 **Seqüència d’explicació (15–20 min).**
 
@@ -174,9 +174,9 @@ La simulació ataca sobretot la idea que en òrbita no hi ha gravetat, la que fa
 | «En una parella d’estrelles la gran està quieta i la petita gira» | Totes dues giren al voltant del centre de masses | «Doble» (2,0 i 1,0 M☉): radis 0,53 i 1,07 UA. Amb «Molt diferents» (5,0 i 0,5 M☉) la gran gairebé no es mou, com el Sol |
 | «L’estrella gran atrau més la petita que no pas al revés» | Les dues forces són iguals i oposades; la petita accelera més perquè té menys massa | «Forces i velocitats»: les dues fletxes rosa fan el mateix, i la gràfica «Força sobre cada estrella» té dues barres iguals |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
-La simulació prioritza que es vegen les idees clau i per això simplifica escales i moviments. Convé conèixer estes llicències per no reforçar idees incorrectes sense voler.
+La simulació prioritza que es vegen les idees clau i per això simplifica escales i moviments. Convé conéixer estes llicències per no reforçar idees incorrectes sense voler.
 
 1. **Una muntanya de 2017 km.** El canó és en una muntanya imaginària que el puja a 8388 km del centre de la Terra. La Terra, la muntanya i l’òrbita van a escala, però la bala és molt més gran i la muntanya, molt més alta que qualsevol de real. No hi ha aire, fregament ni rotació de la Terra. Convé dir-ho: un canó real arran de terra necessitaria uns 7,9 km/s.
 2. **Càlcul exacte, sense passos.** La posició es calcula amb les equacions de l’òrbita, no pas a pas. Per això ⏮ i ⏭, l’instant i les gràfiques valen en qualsevol moment, i les dades són les mateixes a cada repetició (l’altura de l’òrbita de 6,89 km/s oscil·la entre 2000 i 2017 km perquè no és un cercle perfecte, no per un error de càlcul).
@@ -193,7 +193,7 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/orbitas/) seguix l�
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 2n i 3r d’ESO | Abans de començar, activitats 1, 2, 4 i 6, problemes 1 i 4 d’Aplica el que has après i Autoavaluació | Una sessió de 50–55 minuts |
+| 2n i 3r d’ESO | Abans de començar, activitats 1, 2, 4 i 6, problemes 1 i 4 d’Aplica el que has aprés i Autoavaluació | Una sessió de 50–55 minuts |
 | 4t d’ESO | Fitxa completa excepte Per ampliar | Una sessió, o dues si es fan a classe els problemes |
 | Física i Química de 1r de Batxillerat | Activitats 2 i 3, problema 3 i apartats 1 i 2 de Per ampliar | Una sessió |
 | Física de 2n de Batxillerat | Activitats 3, 5 i 6 i Per ampliar complet | Una sessió |
@@ -211,5 +211,5 @@ La taula d’«Abans de començar» recull sis idees prèvies sobre la gravitaci
 | Activitat 4 | Mercuri: 0,39 UA, 0,24 anys, 1,00, 47,8 km/s. Terra: 1,00 UA, 1,00 anys, 1,00, 29,8 km/s. Mart: 1,52 UA, 1,88 anys, 1,00, 24,1 km/s. Júpiter: 5,20 UA, 11,86 anys, 1,00, 13,1 km/s. Neptú: 30,07 UA, 164,80 anys, 1,00, 5,4 km/s. Com més lluny és el planeta, més triga a fer la volta: recorre més camí i a més va més a poc a poc. T²/a³ = 1,00 anys²/UA³ per a tots els planetes del Sistema Solar: tercera llei de Kepler |
 | Activitat 5 | e = 0,00: circumferència, amb el Sol al centre. e = 0,50: el·lipse; el Sol és en un focus, l’altre focus («focus buit») és buit i r₁ + r₂ = 2,00 UA. e = 0,90: el·lipse molt allargada (periheli 0,10 UA, afeli 1,90 UA). A la 2a llei el planeta va a 129,8 km/s al periheli i a 6,8 km/s a l’afeli; les zones de color tenen la mateixa àrea (0,11 UA² cada mes): estretes i llargues lluny del Sol, amples i curtes a prop. Amb e = 0,02 l’òrbita és gairebé una circumferència (r entre 0,98 i 1,02 UA): dibuixar-la molt estirada dona una idea falsa |
 | Activitat 6 | 2,0 i 1,0: la blava (menys massa) fa l’òrbita més gran, el doble que la taronja (r₁ = 0,53 UA, r₂ = 1,07 UA); el centre de masses és més a prop de la taronja. 3,0 i 3,0: òrbites iguals (0,80 UA cadascuna), centre de masses al punt mitjà. 5,0 i 0,5: la blava fa gairebé tota l’òrbita (r₂ = 1,45 UA); la taronja gairebé no es mou (r₁ = 0,15 UA) i el centre de masses és gairebé en ella. Les forces gravitatòries són una parella d’acció i reacció: les dues estrelles s’atreuen amb la mateixa força (les fletxes rosa fan el mateix). El Sol té tanta massa que el centre de masses del sistema Sol-Terra és dins del Sol |
-| Aplica el que has après | 1) P = m · g: 70 kg · 9,8 m/s² = 686 N a la superfície; 70 kg · 8,7 m/s² ≈ 609 N a l’Estació. Sí que pesa; sura perquè ell i l’Estació cauen junts. 2) a³ = T² = 64, a = 4 UA. 3) v = 2πr / T = 2π · 8388 km / (127 · 60 s) ≈ 6,92 km/s, molt a prop dels 6,89 km/s del tauler (la diferència ve d’arrodonir el període). 4) La Lluna cau contínuament cap a la Terra, però la seua velocitat tangent fa que mai hi arribe: està en òrbita |
-| Per ampliar | 1) v = √(GM/r) = √(3,986·10⁵ / 8388) ≈ 6,89 km/s, el valor de «Circular». 2) √2 · 6,89 ≈ 9,75 km/s, la marca «escapa». Amb 9,66 km/s, energia/kg ≈ −0,9 MJ/kg (òrbita el·líptica molt allargada); amb 9,78 km/s, ≈ +0,3 MJ/kg (s’escapa). 3) T passa de 0,25 anys (a = 0,40 UA) a 1,48 anys (a = 1,30 UA) i T²/a³ es manté en 1,00 anys²/UA³. El període no depèn de l’excentricitat, només del semieix major |
+| Aplica el que has aprés | 1) P = m · g: 70 kg · 9,8 m/s² = 686 N a la superfície; 70 kg · 8,7 m/s² ≈ 609 N a l’Estació. Sí que pesa; sura perquè ell i l’Estació cauen junts. 2) a³ = T² = 64, a = 4 UA. 3) v = 2πr / T = 2π · 8388 km / (127 · 60 s) ≈ 6,92 km/s, molt a prop dels 6,89 km/s del tauler (la diferència ve d’arrodonir el període). 4) La Lluna cau contínuament cap a la Terra, però la seua velocitat tangent fa que mai hi arribe: està en òrbita |
+| Per ampliar | 1) v = √(GM/r) = √(3,986·10⁵ / 8388) ≈ 6,89 km/s, el valor de «Circular». 2) √2 · 6,89 ≈ 9,75 km/s, la marca «escapa». Amb 9,66 km/s, energia/kg ≈ −0,9 MJ/kg (òrbita el·líptica molt allargada); amb 9,78 km/s, ≈ +0,3 MJ/kg (s’escapa). 3) T passa de 0,25 anys (a = 0,40 UA) a 1,48 anys (a = 1,30 UA) i T²/a³ es manté en 1,00 anys²/UA³. El període no depén de l’excentricitat, només del semieix major |

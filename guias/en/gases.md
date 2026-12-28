@@ -2,16 +2,16 @@
 
 ## Quick reference
 
-The gases simulation shows a rubber balloon and a cylinder with a piston and, next to them, a model with the molecules hitting the wall. Those collisions are the pressure. Its main use is in ESO 3 (Year 10 in the UK, 9th grade in the US), with applications in ESO 2 and ESO 4 and a qualitative review in Bachillerato 1.
+The gases simulation shows a rubber balloon and a cylinder with a piston and, next to them, a model with the molecules hitting the wall. Those collisions are the pressure. Its main use is at ages 14–15 (Year 10 in the UK, 9th grade in the US), with applications at ages 13–14 and 15–16 and a qualitative review at ages 16–17.
 
 | Item | Details |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-gases](https://jrgrijota.github.io/simulacion-gases/) |
-| Year groups | ESO 3 (main use), ESO 2, ESO 4; qualitative review in Bachillerato 1 |
+| Year groups | Ages 14–15 (main use), 13–14, 15–16; qualitative review at ages 16–17 |
 | Subject | Physics and Chemistry |
 | Suggested time | 15–20 minutes of explanation with the simulation projected |
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install |
-| Prior knowledge | The idea of a molecule, temperature in K and °C, volume in litres; in ESO 4, pressure as force per unit area |
+| Prior knowledge | The idea of a molecule, temperature in K and °C, volume in litres; at ages 15–16, pressure as force per unit area |
 | Accessibility | Four themes in “⚙” (SimulaCiencia, Dark, Light and High contrast), large lettering to read from the back of the classroom, enlargeable graph, full screen, keyboard (space bar to pause, R to restart, Esc to close the enlarged graph) and messages read out by screen readers |
 
 ## How the simulation works
@@ -78,11 +78,11 @@ In the balloon, V / T is around 0.0047 L/K. In the 1.20 L rigid container, P / T
 
 ## Use in each year group
 
-In ESO 2 the simulation is used to present the kinetic model and the temperature scales; in ESO 3, for the gas laws; in ESO 4, for the concept of pressure and the combined gas law. The curriculum content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 13–14 the simulation is used to present the kinetic model and the temperature scales; at ages 14–15, for the gas laws; at ages 15–16, for the concept of pressure and the combined gas law. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 2: kinetic theory and temperature
+### Ages 13–14: kinetic theory and temperature
 
-*Ages 13–14 · Year 9 in the UK · 8th grade in the US*
+*Year 9 in the UK · 8th grade in the US · 2.º ESO in Spain*
 
 **Curriculum content.** Block A: “the laboratory and virtual environments”. Block B: “Applying the kinetic-molecular theory to observations of matter, explaining its properties” and “Introduction to the kinetic-molecular theory. States of matter”. Block E: “Temperature. Temperature scales” and “Effects of heat on matter: changes of state and expansion”.
 
@@ -96,9 +96,9 @@ In ESO 2 the simulation is used to present the kinetic model and the temperature
 4. Go down to 100 K: “DEFLATING”, about 0.5 L. Link it to the expansion of gases.
 5. Go down to 0 K: the molecules stop, the pressure reads 0 atm and the air outside squashes the balloon against them. Present absolute zero as the lower limit of the Kelvin scale.
 
-### ESO 3: the gas laws
+### Ages 14–15: the gas laws
 
-*Ages 14–15 · Year 10 in the UK · 9th grade in the US*
+*Year 10 in the UK · 9th grade in the US · 3.º ESO in Spain*
 
 **Curriculum content.** Block A: “Using a range of scientific learning environments and resources, such as the laboratory or virtual environments” and “Recording data and results using tables, graphs and mathematical expressions”. Block B: “Further study of the kinetic-molecular model of matter and its relationship with changes of state. The gas laws. Kinetic-molecular model of matter”.
 
@@ -112,9 +112,9 @@ In ESO 2 the simulation is used to present the kinetic model and the temperature
 4. Switch to “Rigid container”. Gay-Lussac’s law: from 200 K to 400 K the pressure goes from about 0.75 to about 1.6 atm, with P / T almost constant. Boyle’s law: from 1.20 to 0.60 L the pressure goes from 1 to about 2.3 atm; the panel shows “· 2” and draws where the piston was.
 5. Finish with a table on the board: which variable is fixed, which is changed and what happens, and with the common idea: more collisions, or harder collisions, means more pressure.
 
-### ESO 4: pressure and the combined gas law
+### Ages 15–16: pressure and the combined gas law
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block B: “Material systems: solving problems and a variety of learning situations involving solutions and gases” and “Gases. The combined gas law”. Block D: “Forces and pressure in fluids: effects of forces and pressure on liquids and gases” and “The concept of pressure”.
 
@@ -128,9 +128,9 @@ In ESO 2 the simulation is used to present the kinetic model and the temperature
 4. Go back to the balloon and raise it to 500 molecules. From about 260, “THE RUBBER PULLS”: the stretched rubber exerts an inward force, and that is why the pressure inside rises above 1 atm (about 2.1 atm with 500).
 5. Heat that balloon: at 400 K “AT THE LIMIT” and at about 450 K it bursts. Link it to why closed containers must not be heated.
 
-### Bachillerato 1: qualitative review
+### Ages 16–17: qualitative review
 
-*Ages 16–17 · Year 12 in the UK · 11th grade in the US*
+*Year 12 in the UK · 11th grade in the US · 1.º Bachillerato in Spain*
 
 The simulation can be used for review when dealing with “Ideal gas laws. Molar volume. Normal or standard conditions for a gas” (block B) and “Internal energy of a system” (block F). It helps to link temperature with the mean kinetic energy of the molecules and pressure with collisions, and to discuss fluctuations: with N molecules, the volume of the balloon fluctuates by around 1/√N (about 15 % with 50). But it is not suitable for P · V = n · R · T with numbers: its units are scaled.
 
@@ -170,9 +170,9 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/gases/) follows 
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 3 (Year 10) | Before you start, activities 1 to 6, Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson, or two if the problems are done in class |
-| ESO 4 (Year 11) | Activities 2, 5, 7 and 8, Apply what you have learnt and Going further | One lesson |
-| Bachillerato 1 (Year 12) | Activities 5, 7 and 8 and Going further, as qualitative revision | 20–25 minutes |
+| Ages 14–15 (Year 10) | Before you start, activities 1 to 6, Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson, or two if the problems are done in class |
+| Ages 15–16 (Year 11) | Activities 2, 5, 7 and 8, Apply what you have learnt and Going further | One lesson |
+| Ages 16–17 (Year 12) | Activities 5, 7 and 8 and Going further, as qualitative revision | 20–25 minutes |
 
 The “Before you start” table collects six prior ideas about gases. It is best not to correct it at the beginning: students come back to it in “Review your ideas”. The values in the simulation vary by a few hundredths (in the balloon, by a tenth or so) from one run to another; the answers give approximate values.
 

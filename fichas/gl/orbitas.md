@@ -18,7 +18,7 @@ Se a túa predición non se cumpre, non a borres: equivocarse e entender por que
 
 Cada actividade ten unha ligazón que abre a simulación xa preparada. Se tes a ficha en papel, entra en **simulaciencia.es/gl/simulacions/orbitas** e pon o que di «Prepara a simulación». A simulación tamén se pode inserir na aula virtual da clase (Moodle, Google Sites…).
 
-**Como ler os datos.** Na «Bala de Newton», o control desprazable «Rapidez de disparo» fixa a rapidez do disparo en km/s. O panel da dereita dá a rapidez da bala, a súa altura sobre o chan, a gravidade nese punto, o período (o que tarda en dar unha volta), as voltas e a enerxía por quilogramo. A frecha verde é a velocidade (sempre tanxente ao camiño) e a rosa, a forza da gravidade. «Pausa» detén o movemento e os botóns de «Ritmo» acelérano ou frénano.
+**Como ler os datos.** Na «Bala de Newton», o control desprazable «Rapidez de disparo» fixa a rapidez do disparo en km/s. O panel da dereita dá a rapidez da bala, a súa altura sobre o chan, a gravidade nese punto, o período (o que tarda en dar unha volta), as voltas e a enerxía por quilogramo. A frecha verde é a velocidade (sempre tanxente ao camiño) e a rosa, a forza da gravidade. «Pausa» detén o movemento e os botóns de «Ritmo» acelérano ou fréano.
 
 ## Antes de comezar
 

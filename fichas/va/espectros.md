@@ -14,7 +14,7 @@ Amb la simulació d’espectres veuràs com un àtom absorbix i emet llum. Desco
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/espectros** i posa-hi el que diu «Prepara la simulació».
 
@@ -74,7 +74,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Observa.** Dispara un fotó i espera uns segons. Mira l’etiqueta del tauler, la fletxa de «Nivells d'energia» i la banda «emissió · de costat» de l’espectroscopi. Repetix-ho amb 486 nm.
 
-| Fotó absorbit (nm) | Què emet l’àtom després? | En quina direcció surt el fotó emès? | On aparix a l’espectroscopi? |
+| Fotó absorbit (nm) | Què emet l’àtom després? | En quina direcció surt el fotó emés? | On aparix a l’espectroscopi? |
 | --- | --- | --- | --- |
 | 656 |  |  |  |
 | 486 |  |  |  |
@@ -119,7 +119,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-**Observa.** Espera que s’encenguin les ratlles a la banda «emissió» de l’espectroscopi (de 10 a 40 s, segons l’element). Canvia d’element amb el carril «Element»: l’espectre s’esborra sol. Fixa’t en el segell que aparix quan han sortit totes les ratlles visibles.
+**Observa.** Espera que s’encenguen les ratlles a la banda «emissió» de l’espectroscopi (de 10 a 40 s, segons l’element). Canvia d’element amb el carril «Element»: l’espectre s’esborra sol. Fixa’t en el segell que aparix quan han sortit totes les ratlles visibles.
 
 | Element | Línies visibles (nm) | Color dominant |
 | --- | --- | --- |
@@ -194,7 +194,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-**Observa.** Mira les ratlles que aparixen i prem l’element que creguis. Per guanyar has d’encertar-ne tres de seguits («Ratxa: 3 de 3»); si falles, la ratxa torna a 0 i surt un altre gas. Anota cada intent. «✕ Sortir del repte» l’abandona.
+**Observa.** Mira les ratlles que aparixen i prem l’element que cregues. Per guanyar has d’encertar-ne tres de seguits («Ratxa: 3 de 3»); si falles, la ratxa torna a 0 i surt un altre gas. Anota cada intent. «✕ Sortir del repte» l’abandona.
 
 | Intent | Ratlles que veig (nm) | Element que trio | Encert? |
 | --- | --- | --- | --- |
@@ -208,7 +208,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació. Fes servir h = 6,63 · 10⁻³⁴ J·s, c = 3,00 · 10⁸ m/s i 1 eV = 1,60 · 10⁻¹⁹ J.
 
@@ -226,7 +226,7 @@ Resol sense la simulació. Fes servir h = 6,63 · 10⁻³⁴ J·s, c = 3,00 · 1
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |
@@ -253,5 +253,5 @@ Marca amb una X com et veus en acabar.
 | Relacionar absorbir amb pujar de nivell i emetre amb baixar-ne |  |  |  |
 | Relacionar el color de la llum amb l’energia del salt |  |  |  |
 | Explicar per què cada element té el seu propi espectre |  |  |  |
-| Reconèixer un element per les ratlles del seu espectre |  |  |  |
+| Reconéixer un element per les ratlles del seu espectre |  |  |  |
 | Fer servir una predicció i una observació per canviar una idea que tenia |  |  |  |

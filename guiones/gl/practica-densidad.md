@@ -55,8 +55,8 @@ Contesta antes de medir.
 3. Arrastra o anaco ao prato da balanza. Agarda a que se estabilice e apunta a masa na táboa de datos.
 4. Volve deixar o anaco na bandexa. Bota auga na probeta co frasco lavador: **Chorro** para encher axiña e **Pingas** para enrasar ata unha raia.
 5. Leva o ollo á altura da auga e le o volume inicial (V<sub>i</sub>) na vista ampliada: a **parte de abaixo do menisco**. Se miras desde riba ou desde abaixo, lees mal (paralaxe). Apúntao.
-6. Prediz ata onde subirá a auga. Despois preme **Inclinar** e mete o anaco para que esvare pola parede. Se o deixas caer coa probeta vertical, a auga salpica e haberá que repetir a medida do volume.
-7. Se hai burbullas pegadas ao anaco, preme **Dar golpiños** ata que se soltem. Le o volume final (V<sub>f</sub>) e apúntao.
+6. Predí ata onde subirá a auga. Despois preme **Inclinar** e mete o anaco para que esvare pola parede. Se o deixas caer coa probeta vertical, a auga salpica e haberá que repetir a medida do volume.
+7. Se hai burbullas pegadas ao anaco, preme **Dar golpiños** ata que se solten. Le o volume final (V<sub>f</sub>) e apúntao.
 8. Saca o anaco e déixao no papel de filtro. Baleira a probeta con **BALEIRAR**, volve enchela con **outra cantidade de auga** e repite as medidas de volume. Fai tres medidas en total. Non peses o anaco mollado: a auga que leva pegada tamén pesa.
 9. Con **Sacar outro anaco** aparece o B e despois o C. Mide a masa e o volume de cada un e calcula a súa densidade.
 

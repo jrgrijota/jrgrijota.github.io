@@ -14,11 +14,11 @@ Amb la simulació de canvis d’estat veuràs alhora el que passa en un recipien
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/cambios-estado** i posa-hi el que diu «Prepara la simulació».
 
-**Controls.** A sobre del recipient hi ha el carril «Substància» i «Reinicia» (torna al principi). A sota del recipient hi ha la placa (**Refreda**, **Apaga** o **Escalfa**) i la «Potència», de −100 % a +100 %. «Apaga» congela la temperatura perquè puguis mirar amb calma. El temps es llegix a l’eix de la gràfica de baix (en minuts) i el botó ⤢ l’amplia. A la roda dentada ⚙ hi ha les caselles de «Vista de partícules».
+**Controls.** A sobre del recipient hi ha el carril «Substància» i «Reinicia» (torna al principi). A sota del recipient hi ha la placa (**Refreda**, **Apaga** o **Escalfa**) i la «Potència», de −100 % a +100 %. «Apaga» congela la temperatura perquè pugues mirar amb calma. El temps es llegix a l’eix de la gràfica de baix (en minuts) i el botó ⤢ l’amplia. A la roda dentada ⚙ hi ha les caselles de «Vista de partícules».
 
 ## Abans de començar
 
@@ -26,7 +26,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 | Afirmació | V o F |
 | --- | --- |
-| a) Si continuo escalfant aigua que bull, la seua temperatura continua pujant. |  |
+| a) Si continue escalfant aigua que bull, la seua temperatura continua pujant. |  |
 | b) Amb més foc, l’aigua bull a més temperatura. |  |
 | c) Les bombolles de l’aigua bullint són aire. |  |
 | d) Quan el gel es fon, les seues partícules s’estoven o es fan més grans. |  |
@@ -186,7 +186,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Contesta sense la simulació.
 
@@ -204,7 +204,7 @@ Contesta sense la simulació.
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |

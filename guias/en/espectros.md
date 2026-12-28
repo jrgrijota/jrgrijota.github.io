@@ -2,16 +2,16 @@
 
 ## Quick reference
 
-The simulation shows that an atom only absorbs and emits photons of specific energies, when it receives light or is hit by electrons, and it builds up the atom's spectrum. Its main use is in Bachillerato 1 (Year 12 in the UK, 11th grade in the US), with applications in ESO 4 and Bachillerato 2 Chemistry.
+The simulation shows that an atom only absorbs and emits photons of specific energies, when it receives light or is hit by electrons, and it builds up the atom's spectrum. Its main use is at ages 16–17 (Year 12 in the UK, 11th grade in the US), with applications at ages 15–16 and in Chemistry at ages 17–18.
 
 | Item | Details |
 | --- | --- |
 | Link | [jrgrijota.github.io/simulacion-espectros](https://jrgrijota.github.io/simulacion-espectros/) |
-| Year groups | Bachillerato 1 (main use), ESO 4, Bachillerato 2 Chemistry; occasional review in Bachillerato 2 Physics |
+| Year groups | Ages 16–17 (main use), 15–16, Chemistry at ages 17–18; occasional review in Physics at ages 17–18 |
 | Subject | Physics and Chemistry |
 | Suggested time | 15–20 minutes of explanation with the simulation projected |
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install |
-| Prior knowledge | The idea of an atom with electrons in energy levels, the visible spectrum and colours; in Bachillerato, E = h·f and the electronvolt |
+| Prior knowledge | The idea of an atom with electrons in energy levels, the visible spectrum and colours; at ages 16–18, E = h·f and the electronvolt |
 | Accessibility | Four themes under “Settings” (SimulaCiencia, Dark, Light and High contrast), full screen, keyboard (space bar to pause, L to clear, D to fire) and messages that screen readers read aloud |
 | Previous version | The classic version is still available from the “Redesigned version · open the previous one” notice until 1 March 2027; the activity worksheets use the new scene |
 
@@ -59,11 +59,11 @@ The “Fingerprint album” (button “See the album”) has one strip per eleme
 
 ## Use in each year group
 
-In ESO 4 the simulation gives substance to the Bohr model and to light as a carrier of energy. In Bachillerato 1 it is the central tool for relating spectra and electronic structure. In Bachillerato 2 Chemistry it supports Bohr's postulates and the hydrogen spectrum. There is no content in ESO 2 or ESO 3 where it fits. The curriculum content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
+At ages 15–16 the simulation gives substance to the Bohr model and to light as a carrier of energy. At ages 16–17 it is the central tool for relating spectra and electronic structure. In Chemistry at ages 17–18 it supports Bohr's postulates and the hydrogen spectrum. There is no content at ages 13–14 or 14–15 where it fits. The ages are a guide to the matching year in your country; each section gives the equivalent in the UK, the US and Spain. The reference curriculum is the Spanish one: the content quoted is from the LOMLOE Physics and Chemistry curriculum of the Community of Madrid (Spain), in our own translation.
 
-### ESO 4: energy levels and the colour of light
+### Ages 15–16: energy levels and the colour of light
 
-*Ages 15–16 · Year 11 in the UK · 10th grade in the US*
+*Year 11 in the UK · 10th grade in the US · 4.º ESO in Spain*
 
 **Curriculum content.** Block A: “Using a range of scientific learning environments and resources, such as the laboratory or virtual environments”. Block B: “Atomic models: historical development of the main classical and quantum atomic models and description of the subatomic particles”. Block E: “Light and sound as waves that transfer energy”.
 
@@ -77,9 +77,9 @@ In ESO 4 the simulation gives substance to the Bohr model and to light as a carr
 4. Repeat with 486 nm (2.55 eV) and 434 nm (2.86 eV), waiting for the atom to drop back before each shot (or using “Clear”). Point out that bluer or more violet light corresponds to bigger jumps. Sometimes the way down takes several steps: “EMITS 1879 nm · IR” and then “EMITS 656 nm”; the infrared photon cannot be seen, but it is marked in the “IR” box.
 5. Switch to “Ionised gas” at 5.0 eV. The three visible lines of hydrogen appear and, within a few seconds, the stamp “HYDROGEN FINGERPRINT!”. Change the element to sodium (the yellow 589 nm line of old street lamps) and to neon (the reds and oranges of neon signs). Each element gives a different spectrum.
 
-### Bachillerato 1: spectra and electronic structure
+### Ages 16–17: spectra and electronic structure
 
-*Ages 16–17 · Year 12 in the UK · 11th grade in the US*
+*Year 12 in the UK · 11th grade in the US · 1.º Bachillerato in Spain*
 
 **Curriculum content.** Block A: “Electronic structure of atoms from the analysis of their interaction with electromagnetic radiation” and “Atomic spectra and the electronic structure of atoms”.
 
@@ -94,9 +94,9 @@ In ESO 4 the simulation gives substance to the Bohr model and to light as a carr
 5. “Ionised gas” with sodium at 3.0 eV: only the 589 nm line (2.10 eV) appears and, as it is the only visible one, the stamp “SODIUM FINGERPRINT!”. At 3.6 eV there is still nothing more: 3.62 eV is needed. At 3.8 eV the collisions reach the 3d level and 819 nm also appears in the “IR” box. Check that 2.10 + 1.52 = 3.62 eV. There is no direct 3d → 3s line: that jump is forbidden and the atom always goes down via 3p.
 6. Finish with the absorption spectrum. Go back to “Photons” with hydrogen, “White light”, “Continuous” and “Photon flow” at “Maximum”. The atom removes exactly the 434, 486 and 656 nm photons from the beam: within a few seconds dark lines appear at those positions in “absorption · head-on” and, right below, the bright lines of “emission · side-on”, with the stamp “THEY MATCH!”. Ask why, side-on, there is extra light of the colour that is missing head-on.
 
-### Bachillerato 2 Chemistry: the Bohr model and the hydrogen spectrum
+### Ages 17–18, Chemistry: the Bohr model and the hydrogen spectrum
 
-*Ages 17–18 · Year 13 in the UK · 12th grade in the US*
+*Year 13 in the UK · 12th grade in the US · 2.º Bachillerato in Spain*
 
 **Curriculum content.** Block A: “The emission spectrum of hydrogen”, “Relationship between the phenomenon of atomic spectra and the quantisation of energy”, “Bohr's atomic model. Postulates. Energy of the orbits of the hydrogen atom”, “Interpreting the emission and absorption spectra of the elements” and “Successes and limitations of Bohr's atomic model”.
 
@@ -111,9 +111,9 @@ In ESO 4 the simulation gives substance to the Bohr model and to light as a carr
 5. Go back to “Photons” with “White light”, “Continuous” and “Maximum”. The dark lines of “absorption · head-on” sit exactly above the lines of “emission · side-on” and “THEY MATCH!” appears: the wavelengths absorbed are the same as those emitted. Relate the two spectra of the same element.
 6. Switch to sodium. The labels 3s and 3p refer to subshells that Bohr does not explain. Use this to present the limitations of the model and the need for quantum numbers.
 
-### Bachillerato 2 Physics: occasional review
+### Ages 17–18, Physics: occasional review
 
-*Ages 17–18 · Year 13 in the UK · 12th grade in the US*
+*Year 13 in the UK · 12th grade in the US · 2.º Bachillerato in Spain*
 
 There is no specific content on spectra beyond a passing mention. The simulation can support the block D content “Other limitations of classical physics: black-body radiation, the photoelectric effect and atomic spectra”. With hydrogen, “A single colour” at 550 nm and “Continuous” at “Maximum” “Photon flow”, no photon is absorbed (and the challenge of the 100 photons is completed). The analogy with the photoelectric effect is direct: what matters is the energy of each photon, not how many arrive.
 
@@ -137,13 +137,13 @@ The simulation mainly tackles the idea that the energy of light is continuous an
 
 The simulation puts the idea “discrete levels, jumps with a specific energy” first, and to do so it simplifies the atoms and the timings. It is worth knowing about these liberties so as not to reinforce wrong ideas by accident.
 
-1. **Hydrogen starts at n = 2.** The levels are n = 2 to n = 5 and are worth 0, 1.89, 2.55 and 2.86 eV, measured from n = 2: the lines are the Balmer lines. The ground state, n = 1, is left out, and the note in “See jumps” says so. In ESO 4 it is enough to talk about the “lowest level”.
-2. **Positive energies and few levels.** All energies are measured from the lowest level, which is 0, and there are no negative energies and no ionisation. Each atom has between 3 and 5 levels. In Bachillerato 2 it is worth reminding students that E_n = −13.6 / n² eV.
-3. **The lowest level is not always the ground state.** In helium and neon, the E₁ level is already an excited state. From the real ground state it would take about 20 eV. In sodium the levels are 3s, 3p and 3d, with real energies; the 3s ↔ 3d jump is forbidden and does not appear. For Bachillerato, present them as level models, not as exact data.
+1. **Hydrogen starts at n = 2.** The levels are n = 2 to n = 5 and are worth 0, 1.89, 2.55 and 2.86 eV, measured from n = 2: the lines are the Balmer lines. The ground state, n = 1, is left out, and the note in “See jumps” says so. At ages 15–16 it is enough to talk about the “lowest level”.
+2. **Positive energies and few levels.** All energies are measured from the lowest level, which is 0, and there are no negative energies and no ionisation. Each atom has between 3 and 5 levels. At ages 17–18 it is worth reminding students that E_n = −13.6 / n² eV.
+3. **The lowest level is not always the ground state.** In helium and neon, the E₁ level is already an excited state. From the real ground state it would take about 20 eV. In sodium the levels are 3s, 3p and 3d, with real energies; the 3s ↔ 3d jump is forbidden and does not appear. For ages 16–18, present them as level models, not as exact data.
 4. **Absorption margin.** With “White light” any photon within 18 nm of a line is absorbed: with hydrogen, 640 nm is absorbed as if it were 656 nm. With “A single colour” the margin is only 2 nm, so the exact wavelength has to be set (the slider moves in steps of 2 nm). Real lines are much narrower. Also, only visible photons are absorbed and only from the lowest level: an atom that is already excited lets photons through until it drops back.
 5. **Random cascade and slow timings.** The atom spends 1.3–2.7 s excited and then 2 s in each level before emitting (in the tube, 0.7–1.7 s excited and 2 s per level; after emitting, each atom rests for 2 s). The electron's jump between orbits, on the other hand, lasts a tenth of a second. From each level it goes down to any lower level with an allowed transition, with equal probability (in sodium, from 3d only to 3p). In reality the lifetime is of the order of nanoseconds and some transitions are much more likely than others.
 6. **Simplified collisions.** In “Collision”, the electron excites the highest level it can reach, hands over exactly that energy and carries on more slowly with what is left; if it does not reach any jump, it bounces off with the same energy. It only collides with the atom if it is free, in its lowest level. In “Ionised gas” each possible collision excites with a probability of 40 % and the electron slows down but carries on towards the anode. “Electron energy” is the energy of each electron, not the real voltage of a lamp.
-7. **Orbits like planets.** The electron moves in circular orbits drawn not to scale (the hydrogen radii go from 68 to 168 drawing units). In Bohr's model the radii grow with n². In Bachillerato 2 it is worth contrasting this with the idea of an orbital.
+7. **Orbits like planets.** The electron moves in circular orbits drawn not to scale (the hydrogen radii go from 68 to 168 drawing units). In Bohr's model the radii grow with n². At ages 17–18 it is worth contrasting this with the idea of an orbital.
 8. **Spectra that fade by themselves.** The lines in the spectra and in the UV and IR boxes lose half their brightness in about 77 s; when paused they freeze. The absorption spectrum only appears in “Photons” and only collects visible lines. In “Ionised gas”, the photon counters above each line do not fade: they are only reset with “Clear” or by changing the “Amount of gas”.
 9. **IR box limited to 3000 nm.** The 4003 nm line of hydrogen and the 3444 and 6889 nm lines of neon are emitted but not drawn. They only appear in “See jumps”.
 10. **Stamps and challenges.** Stamps come out once per element and visit. What has been achieved in the challenges and the album is saved in the computer's browser, so on a shared computer the progress of several students gets mixed: “↺ Clear my progress” resets it.
@@ -154,9 +154,9 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/espectros/) foll
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 4 (Year 11) | Before you start, activities 1 to 4, questions 3 and 4 of Apply what you have learnt, Review your ideas and Self-assessment | One lesson |
-| Bachillerato 1 (Year 12) | Before you start, activities 1 to 6 (7 is optional), Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson, or two |
-| Bachillerato 2 Chemistry (Year 13) | Activities 3, 5 and 6 and Going further | One lesson |
+| Ages 15–16 (Year 11) | Before you start, activities 1 to 4, questions 3 and 4 of Apply what you have learnt, Review your ideas and Self-assessment | One lesson |
+| Ages 16–17 (Year 12) | Before you start, activities 1 to 6 (7 is optional), Apply what you have learnt, Review your ideas and Self-assessment | One 50–55 minute lesson, or two |
+| Ages 17–18, Chemistry (Year 13) | Activities 3, 5 and 6 and Going further | One lesson |
 
 The “Before you start” table collects five prior ideas about light and atoms. It is best not to correct it at the beginning: students come back to it in “Review your ideas”. Activity 7 (the mystery gas) works as a closing task or as homework after activity 4. Some activities involve waiting (the atom takes about 5 s to drop back down and the gas lines take 10 to 40 s to appear): it is worth warning students.
 

@@ -57,13 +57,13 @@ La seqüència de 2n i 3r té dues parts: la primera introduïx la densitat i la
 
 **Criteris d’avaluació.** Competèncias específicas CE9 (identificar i caracteritzar substàncies a partir de les seues propietats físiques), CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química).
 
-**Objectius.** Primera part: distingir massa, volum i densitat, calcular la densitat com a mesura indirecta, reconèixer que la densitat és pròpia del material i no de la mida de l’objecte i predir si un material sura en l’aigua. Segona part: tractar la densitat com a quocient de dues magnituds fonamentals, convertir kg/L a g/cm³ i a kg/m³ amb factors de conversió i interpretar la relació lineal entre la massa i el volum d’un mateix material.
+**Objectius.** Primera part: distingir massa, volum i densitat, calcular la densitat com a mesura indirecta, reconéixer que la densitat és pròpia del material i no de la mida de l’objecte i predir si un material sura en l’aigua. Segona part: tractar la densitat com a quocient de dues magnituds fonamentals, convertir kg/L a g/cm³ i a kg/m³ amb factors de conversió i interpretar la relació lineal entre la massa i el volum d’un mateix material.
 
 **Seqüència d’explicació, primera part: introduir la densitat (15–20 min).**
 
 1. Prémer «Comparar» i «Mateix volum», amb A «Fusta» i B «Ferro». Abans de mirar, preguntar cap a quin costat s’inclinarà la balança si els dos blocs són iguals. Mostrar les masses amb 1 L de cadascun: 0,60 kg davant de 7,87 kg.
 2. Tornar a «Un objecte» amb ferro i després amb fusta i assenyalar els cubs d’1 L del tauler: 7,87 kg davant de 0,60 kg, tots dos davant de l’1,00 kg de l’aigua. Definir la densitat com «quanta massa hi ha a cada litre».
-3. Amb alumini a «Un objecte», moure «Volum» de 0,1 a 10 L: la massa puja (1 L, 2,70 kg; 2 L, 5,40 kg…) i la densitat continua a 2,70 kg/L. Repetir-ho movent «Massa». Concloure que la densitat no depèn de la mida de la mostra.
+3. Amb alumini a «Un objecte», moure «Volum» de 0,1 a 10 L: la massa puja (1 L, 2,70 kg; 2 L, 5,40 kg…) i la densitat continua a 2,70 kg/L. Repetir-ho movent «Massa». Concloure que la densitat no depén de la mida de la mostra.
 4. Llegir la fórmula amb nombres del tauler i escriure-la a la pissarra: ρ = m / V, en kg/L.
 5. Recórrer suro, fusta, gel i plàstic PET: llegir el rètol del tauler, prémer «Deixa-la caure a l'aigua» i comparar amb el regle de sota i la línia de l’aigua. Tancar amb el gel (0,92 kg/L), que sura en l’aigua líquida amb gairebé tot el bloc submergit.
 6. «Comparar», «Mateixa massa», suro davant de plom (és el que aparix en entrar a «Comparar»): la balança queda equilibrada encara que un bloc és molt més gran. Preguntar per què ocupen tan diferent i deixar caure tots dos a la cubeta.
@@ -92,7 +92,7 @@ La seqüència de 2n i 3r té dues parts: la primera introduïx la densitat i la
 2. Amb «Personalitzat», ajustar «Massa» i «Volum» fins a ρ = 1,00 kg/L (15 kg i 15 L, per exemple), mostrar «NI SURA NI S'ENFONSA» i deixar caure la mostra: es queda quieta dins l’aigua. Plantejar l’empenta: un objecte submergit desplaça el seu volum d’aigua, i sura o s’enfonsa segons si pesa més o menys que esta aigua.
 3. «Comparar», «Mateix volum», A «Gel» i B «Aigua»: la balança s’inclina només una mica cap a l’aigua (0,92 kg davant d’1,00 kg amb 1 L de cadascun). Explicar per què el gel sura i per què només en sobresurt una petita part de l’iceberg (0,92 / 1,00).
 4. Fer notar que la cubeta només té aigua. Proposar en veu alta què passaria amb el ferro en mercuri (13,6 kg/L) o amb el gel en alcohol (0,79 kg/L), on s’enfonsa, i enllaçar amb la [simulació d’Arquimedes](https://jrgrijota.github.io/simulacion-arquimedes/), que sí que permet canviar el líquid.
-5. Sense la simulació, discutir amb plom davant d’alumini que la densitat depèn de la massa de cada àtom i no només de quants n’hi ha: el plom té uns 3,3 · 10²² àtoms/cm³, menys que l’alumini (6,0 · 10²²), i és més dens perquè cada àtom té molta més massa.
+5. Sense la simulació, discutir amb plom davant d’alumini que la densitat depén de la massa de cada àtom i no només de quants n’hi ha: el plom té uns 3,3 · 10²² àtoms/cm³, menys que l’alumini (6,0 · 10²²), i és més dens perquè cada àtom té molta més massa.
 
 ### Física i Química de 1r de Batxillerat: repàs puntual
 
@@ -106,18 +106,18 @@ La simulació ataca sobretot la confusió entre densitat, massa i mida. Cada fil
 
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
-| «El que pesa molt s’enfonsa i el que és lleuger sura» | Surar depèn de la densitat, no de la massa | «Personalitzat» amb 15 kg i 20 L: ρ = 0,75 kg/L i sura. Després 1 kg i 0,5 L: ρ = 2,00 kg/L i s’enfonsa. Deixar caure cadascun a la cubeta |
+| «El que pesa molt s’enfonsa i el que és lleuger sura» | Surar depén de la densitat, no de la massa | «Personalitzat» amb 15 kg i 20 L: ρ = 0,75 kg/L i sura. Després 1 kg i 0,5 L: ρ = 2,00 kg/L i s’enfonsa. Deixar caure cadascun a la cubeta |
 | «Un tros més gran és més dens» | La densitat és intensiva: no canvia en partir l’objecte | «Un objecte» amb ferro: moure «Volum» de 0,1 a 10 L i veure que ρ continua a 7,87 kg/L. És el que demana el repte «Prova el ferro amb tres mides: canvia la seua densitat?» |
 | «Un tros petit de metall sura perquè pesa poc» | La mida no decidix: el ferro s’enfonsa amb 0,1 L i amb 10 L | «Un objecte» amb ferro i 0,1 L (0,79 kg): deixar-lo caure a la cubeta, s’enfonsa |
 | «Densitat i massa són el mateix», «dens vol dir pesant» | La massa és la quantitat total de matèria; la densitat, matèria per unitat de volum | «Comparar», «Mateixa massa», suro davant de plom: la mateixa massa i volums molt diferents |
-| «Els objectes grans pesen més» | Amb el mateix volum, la massa depèn del material | «Comparar», «Mateix volum», fusta davant de ferro |
+| «Els objectes grans pesen més» | Amb el mateix volum, la massa depén del material | «Comparar», «Mateix volum», fusta davant de ferro |
 | «El gel sura perquè té aire a dins» | El gel és menys dens que l’aigua líquida | «Comparar», «Mateix volum», gel davant d’aigua: la balança s’inclina cap a l’aigua, perquè el gel té menys massa |
 | «Si la balança està equilibrada, els dos objectes són iguals» | La balança compara masses, no volums ni materials | «Comparar», «Mateixa massa», suro davant de plom: equilibrada amb blocs de mida molt diferent |
 | «Els materials que suren no tenen massa» o «el suro no pesa» | Tot objecte amb matèria té massa | «Un objecte» amb suro a 10 L: 1,80 kg |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
-La simulació prioritza la idea «més densitat, més massa a cada litre» i per això simplifica el dibuix i la mesura. Convé conèixer estes llicències per no reforçar idees incorrectes sense voler.
+La simulació prioritza la idea «més densitat, més massa a cada litre» i per això simplifica el dibuix i la mesura. Convé conéixer estes llicències per no reforçar idees incorrectes sense voler.
 
 1. **Només escala macroscòpica.** No hi ha partícules. Barrejar en una mateixa imatge l’estructura del suro, les molècules i els àtoms, o pintar les partícules del color del material, afavorix idees errònies. Per explicar la densitat amb el model de partícules convé fer-ho a part, per exemple amb la [simulació de canvis d’estat](https://jrgrijota.github.io/simulacion-cambios-estado/).
 2. **Cubs massissos i una cubeta petita.** El costat del cub creix amb l’arrel cúbica del volum (1 L és un cub de 10 cm de costat), de manera que el volum es veu proporcional. Les mostres molt grans es reduïxen en dibuixar-les a la cubeta i a la balança de braços, totes alhora, de manera que la proporció entre A i B es respecta però la mida no és la real. La cubeta és més petita que en la realitat: el nivell de l’aigua puja més del que pujaria.
@@ -133,8 +133,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/densidad/) seguix l
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 2n i 3r d’ESO, primera part | Abans de començar, activitats 1 a 6, Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts, o dues si es fan a classe els problemes |
-| 2n i 3r d’ESO, segona part | Abans de començar, activitats 2, 4 i 6, Aplica el que has après i Per ampliar | Una sessió |
+| 2n i 3r d’ESO, primera part | Abans de començar, activitats 1 a 6, Aplica el que has aprés, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts, o dues si es fan a classe els problemes |
+| 2n i 3r d’ESO, segona part | Abans de començar, activitats 2, 4 i 6, Aplica el que has aprés i Per ampliar | Una sessió |
 | 4t d’ESO | Activitats 3, 5 i 6 com a repàs abans de les forces en fluids | 20–25 minuts |
 
 La taula d’«Abans de començar» recull cinc de les idees prèvies de la taula de concepcions alternatives. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees», i el contrast entre la predicció i el que s’ha observat és el que fa canviar la idea.
@@ -143,12 +143,12 @@ La taula d’«Abans de començar» recull cinc de les idees prèvies de la taul
 
 | Apartat | Solució |
 | --- | --- |
-| Abans de començar | Totes falses. a) Amb la mateixa mida, la massa depèn del material (activitat 1). b) Surar depèn de la densitat, no de la massa (activitat 6). c) La densitat no depèn de la mida (activitat 2). d) El suro ocupa 63 vegades més (activitat 4). e) El gel és menys dens que l’aigua líquida (activitat 5) |
-| Activitat 1 | Fusta 0,6 kg; ferro 7,87 kg; alumini 2,7 kg; suro 0,18 kg. La balança s’inclina cap al ferro. Amb el mateix volum, cada material té una massa diferent: depèn del material |
-| Activitat 2 | 2,7; 5,4; 10,8 i 21,6 kg. m / V = 2,7 kg/L sempre. En duplicar el volum es duplica la massa i la densitat no canvia. «La densitat d’un material és la massa que hi ha a cada litre (unitat de volum). No depèn de la mida de l’objecte» |
+| Abans de començar | Totes falses. a) Amb la mateixa mida, la massa depén del material (activitat 1). b) Surar depén de la densitat, no de la massa (activitat 6). c) La densitat no depén de la mida (activitat 2). d) El suro ocupa 63 vegades més (activitat 4). e) El gel és menys dens que l’aigua líquida (activitat 5) |
+| Activitat 1 | Fusta 0,6 kg; ferro 7,87 kg; alumini 2,7 kg; suro 0,18 kg. La balança s’inclina cap al ferro. Amb el mateix volum, cada material té una massa diferent: depén del material |
+| Activitat 2 | 2,7; 5,4; 10,8 i 21,6 kg. m / V = 2,7 kg/L sempre. En duplicar el volum es duplica la massa i la densitat no canvia. «La densitat d’un material és la massa que hi ha a cada litre (unitat de volum). No depén de la mida de l’objecte» |
 | Activitat 3 | Suro 0,18, fusta 0,60 i gel 0,92 suren; PET 1,38, alumini 2,70 i ferro 7,87 s’enfonsen. Suren els menys densos que l’aigua; la frontera és 1 kg/L, la densitat de l’aigua |
 | Activitat 4 | La balança queda equilibrada perquè compara masses, i totes dues són d’1 kg. Suro 5,56 L; plom 0,0882 L (la simulació ho arrodonix a 0,09 L). 5,56 / 0,0882 ≈ 63 vegades (també 11,34 / 0,18 = 63). El plom és molt més dens: la mateixa massa cap en menys volum |
 | Activitat 5 | Gel 0,92 kg i 0,92 kg/L; aigua 1 kg i 1,00 kg/L. El gel sura perquè és menys dens que l’aigua líquida, no perquè tinga aire: el bloc de la simulació és gel massís |
 | Activitat 6 | ρ = 15 kg / 10 L = 1,5 kg/L: s’enfonsa. Amb 15 L diu «NI SURA NI S'ENFONSA» (1,00 kg/L); a partir de 15,1 L diu «SURA» (0,993 kg/L, que la simulació escriu 0,99). És fals: el que decidix és la densitat. Exemples: un tronc gros, un iceberg, un vaixell (en este cas compta la densitat mitjana del buc i l’aire que tanca) |
-| Aplica el que has après | 1) ρ = 1,84 kg / 2 L = 0,92 kg/L; queda per sobre de l’aigua. 2) ρ = 8,1 kg / 3 L = 2,7 kg/L: alumini. 3) m = ρ · V = 8,96 kg/L · 5 L = 44,8 kg. 4) V = m / ρ = 3 kg / 0,60 kg/L = 5 L |
+| Aplica el que has aprés | 1) ρ = 1,84 kg / 2 L = 0,92 kg/L; queda per sobre de l’aigua. 2) ρ = 8,1 kg / 3 L = 2,7 kg/L: alumini. 3) m = ρ · V = 8,96 kg/L · 5 L = 44,8 kg. 4) V = m / ρ = 3 kg / 0,60 kg/L = 5 L |
 | Per ampliar | 1) Tres rectes que passen per l’origen; la més inclinada és la del plom, perquè el seu pendent és la densitat. 2) 2,70 kg/L · (1000 g / 1 kg) · (1 L / 1000 cm³) = 2,70 g/cm³; 2,70 kg/L · (1000 L / 1 m³) = 2700 kg/m³ |

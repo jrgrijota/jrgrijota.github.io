@@ -14,7 +14,7 @@ Amb la simulació de caiguda lliure i tir parabòlic deixaràs anar i llançarà
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/caida-libre** i posa-hi el que diu «Prepara la simulació».
 
@@ -52,7 +52,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | Terra, sense aire |  |  |
 | Lluna |  |  |
 
-**Explica.** Què fa que la ploma caiga més a poc a poc a l’aula? Depèn de la massa el temps de caiguda quan no hi ha aire?
+**Explica.** Què fa que la ploma caiga més a poc a poc a l’aula? Depén de la massa el temps de caiguda quan no hi ha aire?
 
 | La meua explicació |
 | --- |
@@ -96,7 +96,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Observa.** Llança. Quan s’ature a dalt, mira les fletxes, l’anell d’«altura màxima» i les dades del tauler. Després prem «Continua».
 
-| Pregunta | El que observo |
+| Pregunta | El que observe |
 | --- | --- |
 | Altura màxima (m) i temps que triga a arribar-hi (s) |  |
 | Velocitat al punt més alt |  |
@@ -122,7 +122,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Observa.** Llança i mira les dues gràfiques. Prem ⤢ per ampliar cada una i arrossega la línia vertical de l’instant per llegir els valors.
 
-| Pregunta | El que observo |
+| Pregunta | El que observe |
 | --- | --- |
 | Forma de la gràfica «Altura en funció del temps» |  |
 | Forma de la gràfica «Velocitat en funció del temps» |  |
@@ -147,7 +147,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Observa.** Llança i mira les marques que va deixant la bola llançada a les dues cintes mètriques: l’horitzontal, a terra, i la vertical, a l’esquerra.
 
-| Pregunta | El que observo |
+| Pregunta | El que observe |
 | --- | --- |
 | Temps de la bola llançada i de la deixada anar (s) |  |
 | Com estan separades les marques de la cinta horitzontal? |  |
@@ -221,7 +221,7 @@ Al mode **Calcula i comprova** la simulació et dona un problema amb dades a l�
 |  |  |  |  |
 |  |  |  |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació (g = 9,8 m/s², sense aire). Escriu la fórmula, l’operació amb les unitats i el resultat. Després ho pots comprovar a la simulació.
 
@@ -241,7 +241,7 @@ Resol sense la simulació (g = 9,8 m/s², sense aire). Escriu la fórmula, l’o
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». En canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». En canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |
