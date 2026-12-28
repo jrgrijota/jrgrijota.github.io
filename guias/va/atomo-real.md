@@ -131,7 +131,7 @@ El currículum valencià situa el model de Rutherford, els isòtops, els cations
 3. Prémer «Na» a la taula: 11 protons, 12 neutrons, 11 electrons i capes K · 2, L · 8, M · 1. Prémer «−» d’«Electrons»: «IÓ POSITIU», «Té 11 protons i només 10 electrons: li falta 1 electró, així que és l'ió Na⁺.» Preguntar si el sodi ha perdut protons. Desaparix la capa M.
 4. Prémer «Cl» i «+» d’«Electrons»: l’ió Cl⁻, amb capes 2 · 8 · 8. Escriure ²³₁₁Na⁺ i ³⁵₁₇Cl⁻.
 5. Passar a «A escala real» amb carboni-12. Al tauler, «Àtom: 130 pm = 1,3 · 10⁻¹⁰ m» i «Nucli: 5,5 fm = 5,5 · 10⁻¹⁵ m». Dividir a la pissarra: 1,3 · 10⁻¹⁰ / 5,5 · 10⁻¹⁵ ≈ 2,4 · 10⁴ i comprovar-ho amb el tauler: «unes 24 000 vegades». Introduir el femtòmetre, 10⁻¹⁵ m.
-6. Tancar amb la regla de la barra de mesura: cada augment multiplicat per 10 divideixix entre 10 la longitud que representa la barra (50 pm, 5 pm, 500 fm…).
+6. Tancar amb la regla de la barra de mesura: cada augment multiplicat per 10 dividix entre 10 la longitud que representa la barra (50 pm, 5 pm, 500 fm…).
 
 ### 4t d’ESO: models atòmics i capes electròniques
 

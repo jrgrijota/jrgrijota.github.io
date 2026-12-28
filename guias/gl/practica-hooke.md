@@ -24,7 +24,7 @@ No banco hai un soporte cun resorte colgado, unha regra de 1 mm cun índice unid
 
 - A carga lévase arrastrándoa ata o gancho e queda na man. Hai que baixala amodo ata que o resorte a sosteña: o indicador «A túa man nota» baleirase.
 - Os discos póñense e quítanse un a un, tamén arrastrándoos.
-- Se a carga oscila, tócase co dedo para frenala.
+- Se a carga oscila, tócase co dedo para freala.
 - Para descolgala, súbese a carga e apártase do gancho.
 
 ### Dous niveis

@@ -142,7 +142,7 @@ A simulación ataca sobre todo a idea de que abonda con que as partículas choqu
 | «A temperatura acelera a reacción só porque hai máis choques» | O efecto principal é que máis choques superan a enerxía de activación | «Reacción» con «Comezar» e cambio de temperatura: a parte de choques de «pouca enerxía» pasa duns 6 de cada 10 (temperatura 2) a 1 de cada 8 (temperatura 8) |
 | «Ao reaccionar, os átomos desaparecen ou aparecen outros novos» | Os átomos reorganízanse | Unha molécula C do modelo ten os átomos de A e de B |
 | «O catalizador gástase ou pasa a formar parte do produto» | O catalizador recupérase intacto e volve actuar | «Reacción» con 4 catalizadores: o reconto segue en 4, C só ten átomos de A e de B e o panel di «O catalizador sae intacto.» |
-| «Con catalizador obtense máis produto» | O catalizador só acelera; o produto límitao o reactivo limitante | «Reacción» con 16 A, 10 B e 4 catalizadores: C detense en 10 en uns 5 s; sen catalizador tardaría moito máis, pero o teito sería o mesmo |
+| «Con catalizador obtense máis produto» | O catalizador só acelera; o produto limítao o reactivo limitante | «Reacción» con 16 A, 10 B e 4 catalizadores: C detense en 10 en uns 5 s; sen catalizador tardaría moito máis, pero o teito sería o mesmo |
 | «A forma da molécula non importa; só conta chocar» | Hai que chocar co sitio reactivo de fronte, e canto máis agochado está, menos choques serven | «Comparación» con «Forma» (esféricas fronte a complexas): aos 10 s van polo 70 % e polo 20 % |
 | «A velocidade de reacción é constante ata que se acaba» | A velocidade diminúe a medida que se consumen os reactivos | A gráfica «Reactivo transformado (%)» sobe axiña ao principio e aplánase: o pendente é a velocidade |
 

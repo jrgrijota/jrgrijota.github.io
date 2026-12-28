@@ -124,7 +124,7 @@ La simulació ataca sobretot la idea que l’energia «es gasta» o desaparix i 
 
 La simulació prioritza que es veja el balanç d’energia i, per això, simplifica la via, el fregament i el pèndol. Convé conèixer estes llicències per no reforçar idees incorrectes sense voler.
 
-1. **La vagoneta és un punt sobre el rail.** Es dibuixa més gran que a escala, sense rodes que girin a la física, i va subjecta a la via, com a les muntanyes russes reals: mai no se separa, per ràpid que vaja per un cim. No hi ha bucles.
+1. **La vagoneta és un punt sobre el raïl.** Es dibuixa més gran que a escala, sense rodes que girin a la física, i va subjecta a la via, com a les muntanyes russes reals: mai no se separa, per ràpid que vaja per un cim. No hi ha bucles.
 2. **Normal sense part centrípeta.** El fregament fa servir N = m · g · cos θ, com als problemes de classe. A les corbes reals la normal és més gran a les valls i més petita als cims; ací s’ignora. Per això el treball de fregament és exactament μ · m · g pel recorregut horitzontal.
 3. **Un únic coeficient μ.** El mateix coeficient val per al fregament estàtic i el dinàmic. La vagoneta s’atura quan la seua velocitat arriba a zero en un punt on el pendent complix tan θ ≤ μ, encara que no siga al fons d’una vall.
 4. **Fregaments diferents a cada mode.** A la muntanya russa la força és constant, μ · N. Al pèndol és una resistència de l’aire proporcional a la velocitat, b · v, sense fregament al punt de suspensió. Per això al pèndol la pèrdua relativa depèn de b/m i a la muntanya russa no depèn de la massa.
