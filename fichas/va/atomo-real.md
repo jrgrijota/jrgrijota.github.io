@@ -14,7 +14,7 @@ Amb la simulació «L'àtom per dins» construiràs àtoms amb protons, neutrons
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/atomo-real** i posa-hi el que diu «Prepara la simulació»: prem una casella de la taula periòdica o canvia les partícules amb «−» i «+». L’enllaç només prepara el punt de partida; el que es demana a «Observa» ho fas tu amb els botons.
 
@@ -97,7 +97,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Prepara la simulació:** sodi-23 neutre. [Obre el sodi](https://simulaciencia.es/va/simulacions/atomo-real/?p=11&n=12) Per al clor: clor-35 neutre. [Obre el clor](https://simulaciencia.es/va/simulacions/atomo-real/?p=17&n=18)
 
-**Prediu.** Perquè el sodi es converteixi en l’ió Na⁺, cal treure-li protons o posar-n’hi? I electrons? Què li passarà a l’última capa?
+**Prediu.** Perquè el sodi es convertesca en l’ió Na⁺, cal treure-li protons o posar-n’hi? I electrons? Què li passarà a l’última capa?
 
 | La meua predicció |
 | --- |
@@ -195,7 +195,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-**Observa.** Llegix la línia de l’isòtop (semivida). Prem «▶ Espera» i no toquis res fins que el nucli es transforme. Anota el que veus. Per repetir-ho, torna a obrir l’enllaç.
+**Observa.** Llegix la línia de l’isòtop (semivida). Prem «▶ Espera» i no toques res fins que el nucli es transforme. Anota el que veus. Per repetir-ho, torna a obrir l’enllaç.
 
 | Intent | Temps que marca el rellotge en desintegrar-se |
 | --- | --- |
@@ -246,7 +246,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Contesta sense la simulació.
 
@@ -266,7 +266,7 @@ Contesta sense la simulació.
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |

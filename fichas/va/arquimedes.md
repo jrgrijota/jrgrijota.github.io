@@ -6,7 +6,7 @@
 
 ## Què aprendràs
 
-Amb la simulació del principi d’Arquimedes descobriràs quines forces actuen sobre un cos dins d’un líquid, de què depèn l’empenta i per què uns cossos suren i uns altres s’enfonsen.
+Amb la simulació del principi d’Arquimedes descobriràs quines forces actuen sobre un cos dins d’un líquid, de què depén l’empenta i per què uns cossos suren i uns altres s’enfonsen.
 
 **Com es treballa.** Cada activitat té tres passos:
 
@@ -14,11 +14,11 @@ Amb la simulació del principi d’Arquimedes descobriràs quines forces actuen 
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/arquimedes** i posa-hi el que diu «Prepara la simulació». Les masses, els volums i la densitat del líquid es canvien amb els lliscadors.
 
-**Dades.** La simulació fa servir g = 9,8 N/kg. El volum va en litres (L), la massa en quilograms (kg), la densitat en kg/L i les forces en newtons (N). L’empenta es calcula amb **E = V<sub>submergit</sub> · ρ<sub>líquid</sub> · g** i el pes amb **P = m · g**. Amb l’interruptor «Forces» encès, el tauler de la dreta dona el pes i l’empenta en newtons. La caiguda va a càmera lenta: **després de cada canvi, espera que el bloc s’ature** (el rètol passa a «SURA», «AL FONS» o «NI SURA NI S'ENFONSA»). Si te’l perds, prem «Deixa-la caure de nou».
+**Dades.** La simulació fa servir g = 9,8 N/kg. El volum va en litres (L), la massa en quilograms (kg), la densitat en kg/L i les forces en newtons (N). L’empenta es calcula amb **E = V<sub>submergit</sub> · ρ<sub>líquid</sub> · g** i el pes amb **P = m · g**. Amb l’interruptor «Forces» encés, el tauler de la dreta dona el pes i l’empenta en newtons. La caiguda va a càmera lenta: **després de cada canvi, espera que el bloc s’ature** (el rètol passa a «SURA», «AL FONS» o «NI SURA NI S'ENFONSA»). Si te’l perds, prem «Deixa-la caure de nou».
 
 La simulació també es pot inserir a l’aula virtual de classe (Moodle, Google Sites…).
 
@@ -36,7 +36,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 ## Activitat 1. Per què sura el bloc?
 
-**Prepara la simulació:** mode **Valors lliures**, massa 50 kg, volum 100 L, densitat del líquid 1,00 kg/L i l’interruptor **Forces** encès. [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
+**Prepara la simulació:** mode **Valors lliures**, massa 50 kg, volum 100 L, densitat del líquid 1,00 kg/L i l’interruptor **Forces** encés. [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
 
 **Prediu.** El bloc sura quiet. Quina força és més gran, el seu pes o l’empenta de l’aigua? O són iguals?
 
@@ -64,7 +64,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 ## Activitat 2. Cada vegada més massa
 
-**Prepara la simulació:** mode **Valors lliures**, massa 50 kg, volum 100 L, aigua (1,00 kg/L) i l’interruptor **Forces** encès. [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
+**Prepara la simulació:** mode **Valors lliures**, massa 50 kg, volum 100 L, aigua (1,00 kg/L) i l’interruptor **Forces** encés. [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
 
 **Prediu.** Si puges la massa sense canviar la mida del bloc, s’enfonsarà més? Arribarà un moment en què se’n vaja al fons? Amb quina massa?
 
@@ -116,7 +116,7 @@ Ara agafa el bloc amb el ratolí o el dit i puja’l i baixa’l a poc a poc **s
 **Explica.**
 
 1. Calcula «cara de baix» − «cara de dalt». Amb quin altre valor coincidix?
-2. De què depèn l’empenta: de la profunditat o del volum submergit? Per què?
+2. De què depén l’empenta: de la profunditat o del volum submergit? Per què?
 
 | Les meues respostes |
 | --- |
@@ -196,13 +196,13 @@ Ara agafa el bloc amb el ratolí o el dit i puja’l i baixa’l a poc a poc **s
 | Ferro | Aigua dolça |  |  |
 | Ferro | Mercuri |  |  |
 
-**Explica.** És cert que un objecte «sura» o «s’enfonsa» per si mateix? De què depèn?
+**Explica.** És cert que un objecte «sura» o «s’enfonsa» per si mateix? De què depén?
 
 | La meua explicació |
 | --- |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol estos problemes sense la simulació. Escriu la fórmula, l’operació amb les unitats i el resultat. Fes servir g = 9,8 N/kg i la densitat de l’aigua dolça, 1,00 kg/L.
 
@@ -220,7 +220,7 @@ Resol estos problemes sense la simulació. Escriu la fórmula, l’operació amb
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |

@@ -40,7 +40,7 @@ const t = {
       'Almost there: I’ve sent you an email to confirm your subscription. If you can’t see it, check your spam folder.',
       'Gairebé està: t’he enviat un correu per confirmar la subscripció. Si no el veus, mira a la carpeta de correu brossa.',
       'Ia eginda: harpidetza baieztatzeko mezu bat bidali dizut. Ez baduzu ikusten, begiratu spam karpetan.',
-      'Case está: enviocheiche un correo para confirmar a subscrición. Se non o ves, mira no correo non desexado.', 'Gairebé està: t’he enviat un correu per confirmar la subscripció. Si no el veus, mira a la carpeta de correu brossa.', 'Quase lá: enviei um e-mail para confirmar sua inscrição. Se não o encontrar, olhe na caixa de spam.',
+      'Case está: envieiche un correo para confirmar a subscrición. Se non o ves, mira no correo non desexado.', 'Gairebé està: t’he enviat un correu per confirmar la subscripció. Si no el veus, mira a la carpeta de correu brossa.', 'Quase lá: enviei um e-mail para confirmar sua inscrição. Se não o encontrar, olhe na caixa de spam.',
     ),
   error: () =>
     L(

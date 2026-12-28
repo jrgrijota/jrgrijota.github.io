@@ -46,7 +46,7 @@ Els errors de procediment no es castiguen de manera arbitrària: cadascun espatl
 | --- | --- |
 | Pesar sense tarar | La balança buida marca unes dècimes de gram, que se sumen a la massa de la mostra. Al nivell guiat, la massa apuntada no es dona per bona |
 | Encendre o tarar la balança amb la mostra al damunt | La balança es posa a zero amb la mostra al damunt, no marca la seva massa i apareix un avís |
-| Deixar caure el tros amb la proveta vertical | L’aigua esquitxa a fora i cal repetir la mesura del volum. Es posa amb «Inclinar», perquè relliscui per la paret |
+| Deixar caure el tros amb la proveta vertical | L’aigua esquitxa a fora i cal repetir la mesura del volum. Es posa amb «Inclinar», perquè rellisqui per la paret |
 | Tirar tanta aigua que vessa en posar la mostra | L’aigua es vessa i cal repetir les mesures de volum |
 | Deixar l’aigua per sobre de l’última ratlla | No hi ha escala per llegir i cal repetir les mesures de volum |
 | Pesar la mostra acabada de treure de l’aigua | Porta aigua enganxada i la balança marca de més. Cal deixar-la assecar al paper de filtre |

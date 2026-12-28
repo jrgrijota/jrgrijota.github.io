@@ -14,7 +14,7 @@ Amb la simulació de densitat descobriràs per què dos objectes de la mateixa m
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/densidad** i posa-hi el que diu «Prepara la simulació». Prem «Deixa-la caure a l'aigua» (o la tecla S) per deixar caure la mostra a la cubeta, i el botó «?» per llegir què és la densitat.
 
@@ -80,7 +80,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). No passa res si no ho saps: 
 
 1. Què passa amb la massa quan el volum es duplica?
 2. Què passa amb l’última columna? Compara el teu resultat amb la densitat que dona la simulació.
-3. Completa la frase: «La densitat d’un material és la ……………… que hi ha en cada ……………… . No depèn de la ……………… de l’objecte».
+3. Completa la frase: «La densitat d’un material és la ……………… que hi ha en cada ……………… . No depén de la ……………… de l’objecte».
 
 | Les meues respostes |
 | --- |
@@ -94,7 +94,7 @@ El que has calculat a l’última columna és la **densitat** (ρ, la lletra gre
 
 ## Activitat 3. Sura o s’enfonsa?
 
-**Prepara la simulació:** mode **Un objecte**, material **suro**. [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/densidad/?modo=objeto&material=corcho&volumen=1)
+**Prepara la simulació:** mode **Un objecte**, material **sure**. [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/densidad/?modo=objeto&material=corcho&volumen=1)
 
 **Prediu.** Abans de triar cada material a la simulació, escriu si creus que surarà o s’enfonsarà a l’aigua.
 
@@ -193,7 +193,7 @@ El que has calculat a l’última columna és la **densitat** (ρ, la lletra gre
 | --- |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol estos problemes sense la simulació. Escriu la fórmula, l’operació amb les unitats i el resultat. Si ho necessites, fes servir les densitats de la taula.
 
@@ -222,7 +222,7 @@ Resol estos problemes sense la simulació. Escriu la fórmula, l’operació amb
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |
@@ -247,6 +247,6 @@ Marca amb una X com et veus en acabar.
 | --- | --- | --- | --- |
 | Explicar la diferència entre massa, volum i densitat |  |  |  |
 | Calcular una densitat amb ρ = m / V i donar el resultat amb la unitat |  |  |  |
-| Explicar per què la densitat d’un material no depèn de la mida del tros |  |  |  |
+| Explicar per què la densitat d’un material no depén de la mida del tros |  |  |  |
 | Predir si un material sura a l’aigua a partir de la seua densitat |  |  |  |
 | Fer servir una predicció i una observació per canviar una idea que tenia |  |  |  |

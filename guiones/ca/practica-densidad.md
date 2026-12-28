@@ -55,7 +55,7 @@ Contesta abans de mesurar.
 3. Arrossega el tros al plat de la balança. Espera que s’estabilitzi i apunta la massa a la taula de dades.
 4. Torna a deixar el tros a la safata. Tira aigua a la proveta amb el flascó rentador: **Raig** per omplir de pressa i **Gotes** per enrasar fins a una ratlla.
 5. Porta l’ull a l’altura de l’aigua i llegeix el volum inicial (V<sub>i</sub>) a la vista ampliada: la **part de baix del menisc**. Si mires des de dalt o des de baix, llegeixes malament (paral·laxi). Apunta-ho.
-6. Prediu fins on pujarà l’aigua. Després prem **Inclinar** i posa el tros perquè relliscui per la paret. Si el deixes caure amb la proveta vertical, l’aigua esquitxa i caldrà repetir la mesura del volum.
+6. Prediu fins on pujarà l’aigua. Després prem **Inclinar** i posa el tros perquè rellisqui per la paret. Si el deixes caure amb la proveta vertical, l’aigua esquitxa i caldrà repetir la mesura del volum.
 7. Si hi ha bombolles enganxades al tros, prem **Donar copets** fins que es deixin anar. Llegeix el volum final (V<sub>f</sub>) i apunta’l.
 8. Treu el tros i deixa’l al paper de filtre. Buida la proveta amb **BUIDAR**, torna a omplir-la amb **una altra quantitat d’aigua** i repeteix les mesures de volum. Fes-ne tres en total. No pesis el tros mullat: l’aigua que porta enganxada també pesa.
 9. Amb **Treure un altre tros** apareix el B i després el C. Mesura la massa i el volum de cadascun i calcula’n la densitat.

@@ -21,7 +21,7 @@ A pantalla é unha escena con catro zonas. Arriba, a cabeceira: o carril de modo
 | Modo | Que se ve |
 | --- | --- |
 | Transversal · corda | Unha corda longa e tensa, cunha cinta vermella atada (a cinta P). Á esquerda, o vibrador sobe e baixa o seu extremo; a corda debúxase a escala real sobre unha regra de 0 a 4 m. Cada punto sobe e baixa mentres a onda avanza cara á dereita |
-| Longitudinal · resorte | Un resorte longo e brando, debuxado coas súas espiras, e unha espira marcada en vermello (a espira P). O vibrador empúrrao e tira del. As espiras van e viñen na dirección de propagación e forman zonas máis xuntas («compresión», veo azul) e máis separadas («rarefacción», veo laranxa) |
+| Longitudinal · resorte | Un resorte longo e brando, debuxado coas súas espiras, e unha espira marcada en vermello (a espira P). O vibrador empúrrao e tira del. As espiras van e veñen na dirección de propagación e forman zonas máis xuntas («compresión», veo azul) e máis separadas («rarefacción», veo laranxa) |
 | Comparar | As dúas á vez, co mesmo foco e o mesmo medio: a corda arriba e o resorte abaixo, cunha soa P (a cinta e a espira están á mesma distancia do vibrador) |
 
 | Control | Rango e valor inicial | Que fai |
@@ -115,7 +115,7 @@ A simulación ataca sobre todo a idea de que a materia viaxa coa onda e a confus
 
 A simulación prioriza que se vexan con claridade as magnitudes da onda. Para iso trata o medio como ideal e escolle escalas que se poidan seguir coa vista. Convén coñecer estas licenzas para non reforzar ideas incorrectas sen querer.
 
-1. **Sen amortecemento nin reflexións.** A onda non perde enerxía ao avanzar e a corda («a corda segue →») continúa máis aló da regra sen devolvela: non hai ondas reflectidas nin estacionarias. Nunha corda real a onda aténuase e rebota no extremo.
+1. **Sen amortecemento nin reflexións.** A onda non perde enerxía ao avanzar e a corda («a corda segue →») continúa máis aló da regra sen devolvela: non hai ondas reflectidas nin estacionarias. Nunha corda real a onda atenúase e rebota no extremo.
 2. **Escalas de laboratorio lento.** As frecuencias (0,25–2 Hz) e as velocidades (0,5–3 m/s) escolléronse para seguir a onda coa vista. Son razoables para unha corda ou un resorte longos, pero o son no aire vai a uns 340 m/s e as súas frecuencias audibles van de 20 a 20 000 Hz.
 3. **Desprazamentos do resorte reducidos.** No resorte, cando A · k é grande, os desprazamentos debúxanse a escala reducida para que as espiras non se crucen, e a escena indícao («Desprazamentos debuxados ao 72 % para que as espiras non se crucen»; con A = 0,30 m e f = 1,00 Hz, ao 48 %). As cotas de λ seguen sendo exactas. A corda si se debuxa a escala real: A mídese coa mesma regra ca λ.
 4. **A enerxía é relativa.** A barra usa E ∝ A² · f² e non dá xulios, porque a enerxía real depende tamén da masa do medio e da velocidade. Está en escala lineal: ao dobre de amplitude, o cuádruplo de barra; o máximo é 9 E₀ (A = 0,30 m e f = 2,00 Hz).

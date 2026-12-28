@@ -103,7 +103,7 @@ En 2.º ESO la simulación sirve para presentar los modelos de Thomson y Rutherf
 
 *15–16 años · 10th grade en EE. UU. · Year 11 en Reino Unido*
 
-**Saberes básicos.** Bloque B: «Modelos atómicos: desarrollo histórico de los principales modelos atómicos clásicos y cuánticos y descripción de las partículas subatómicas» y «Evolución de los modelos atómicos hasta el modelo de Borh-Sommerfeld». Bloque A: «La investigación científica. La medida y su error. Análisis de datos experimentales» y «Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química». Bloque E: «Energía cinética y energía potencial».
+**Saberes básicos.** Bloque B: «Modelos atómicos: desarrollo histórico de los principales modelos atómicos clásicos y cuánticos y descripción de las partículas subatómicas» y «Evolución de los modelos atómicos hasta el modelo de Bohr-Sommerfeld». Bloque A: «La investigación científica. La medida y su error. Análisis de datos experimentales» y «Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química». Bloque E: «Energía cinética y energía potencial».
 
 **Objetivos.** Explicar el experimento de Geiger y Marsden como prueba de una hipótesis. Interpretar una distribución de ángulos. Justificar por qué el modelo nuclear sustituye al de Thomson y qué problemas deja abiertos para Bohr.
 

@@ -29,7 +29,7 @@ La barra de dalt té els tres modes, «?» (el tauler «Què es veu a les gràfi
 | Mode | Què es fa |
 | --- | --- |
 | Explorar | Triar «MRU» o «MRUA» i ajustar «Posició x₀» (−20 a 100 m), «Velocitat v» o «Velocitat v₀» (−10 a 10 m/s, de 0,5 en 0,5) i «Acceleració a» (−3 a 3 m/s², de 0,1 en 0,1), o triar un exemple a «Exemple:». En començar hi ha triat «Frena al semàfor». En MRUA, l’interruptor «S’atura a v = 0» fa que frene sense fer marxa enrere. Moure un control deixa l’exemple a «tria’n un». Els controls de reproducció són ⏮ «Inicia» ⏭ (el botó passa a «Pausa», «Continua» i «Repetix») i «Ritme» |
-| Copia la gràfica | 10 gràfiques que cal reproduir construint el moviment per trams. El carril «Nivell» passa de «MRU · 2n d’ESO» (reptes 1 a 5) a «MRUA · 4t d’ESO» (reptes 6 a 10) i el desplegable de reptes permet triar-ne un, o «Lliure: construïx el teu moviment», sense gràfica que copiar. Cada repte té una petita història, una «Pista» i, en prémer «▶ Comprova», un missatge que diu si coincidix o on i per què se separen les gràfiques. Després de tres comprovacions fallides, «Pista» passa a «Solució», que omple els trams |
+| Copia la gràfica | 10 gràfiques que cal reproduir construint el moviment per trams. El carril «Nivell» passa de «MRU · 2n d’ESO» (reptes 1 a 5) a «MRUA · 4t d’ESO» (reptes 6 a 10) i el desplegable de reptes permet triar-ne un, o «Lliure: construïx el teu moviment», sense gràfica que copiar. Cada repte té una petita història, una «Pista» i, en prémer «▶ Comprova», un missatge que diu si coincidix o on i per què se separen les gràfiques. Després de tres comprovacions fallides, «Pista» passa a «Solució», que ompli els trams |
 | Mou-lo tu | L’alumnat arrossega el mòbil pel carrer amb el ratolí o el dit, o amb ← → (amb Maj, més de pressa), durant 20 s, i veu la x‑t i la v‑t del seu propi moviment. A «Gràfica que cal seguir:» pot triar «1. Espera, avança i atura’t», «2. Anada i tornada» o «3. A poc a poc, de pressa i tornada» i provar de mantenir el mòbil dins d’una franja de ±3 m; el tauler dona el percentatge de temps «dins la franja». «Enregistra» (després, «Enregistra de nou») prepara un altre enregistrament, que comença sol tan bon punt es mou el mòbil |
 
 Els exemples d’«Explorar» són, en MRU, «Persona que passeja (1,5 m/s)» i «Persona que corre (4 m/s)» (totes dues surten de x = 0), «Cotxe per un carrer (8,5 m/s ≈ 30 km/h)» (surt de x = −20 m i arriba al final de la cinta a t = 14,1 s), «Persona que torna cap a l’origen» (x₀ = 60 m, v = −2 m/s) i «Cotxe que fa marxa enrere (−2 m/s)» (x₀ = 50 m). En MRUA són «Cotxe que arrenca a poc a poc» (x₀ = −20 m, v₀ = 0, a = 0,5 m/s²), «Frena al semàfor» (v₀ = 10 m/s, a = −2 m/s², «S’atura a v = 0» activat) i «Frena i torna» (una persona amb v₀ = 3 m/s i a = −0,5 m/s², sense «S’atura a v = 0»).
@@ -69,7 +69,7 @@ A 2n i 3r el currículum parla d’«Interpretació i construcció de gràfics e
 
 **Criteris d’avaluació.** Competèncias específicas CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE7 (interpretar la informació presentada en formats de representació gràfica i simbòlica).
 
-**Objectius.** Situar la posició respecte a un origen i un sentit positiu. Reconèixer que una gràfica x‑t no és el camí del mòbil. Llegir la velocitat d’un MRU com el pendent de la x‑t i com el valor d’una v‑t horitzontal. Interpretar els trams horitzontals (aturat) i descendents (torna, velocitat negativa). Distingir posició, desplaçament i distància recorreguda. Calcular la velocitat mitjana i comparar-la amb la instantània. Introduir l’acceleració com el canvi de velocitat a cada segon.
+**Objectius.** Situar la posició respecte a un origen i un sentit positiu. Reconéixer que una gràfica x‑t no és el camí del mòbil. Llegir la velocitat d’un MRU com el pendent de la x‑t i com el valor d’una v‑t horitzontal. Interpretar els trams horitzontals (aturat) i descendents (torna, velocitat negativa). Distingir posició, desplaçament i distància recorreguda. Calcular la velocitat mitjana i comparar-la amb la instantània. Introduir l’acceleració com el canvi de velocitat a cada segon.
 
 **Seqüència d’explicació, 1a sessió: gràfiques del MRU (15–20 min).**
 
@@ -105,7 +105,7 @@ A 2n i 3r el currículum parla d’«Interpretació i construcció de gràfics e
 3. Triar «Frena i torna» (una persona amb v₀ = 3 m/s i a = −0,5 m/s²; l’interruptor «S’atura a v = 0» queda apagat). Amb «Pausa en els moments clau» activada, a t = 6 s s’atura: «S’ATURA UN INSTANT», segell «GIRA CUA!» i «v = 0, però a = −0,5 m/s²». La velocitat és 0 un instant, però l’acceleració no. El cim de la paràbola és a x = 9 m.
 4. Signes: després de la pausa, la persona torna amb v negativa i a negativa: el tauler diu «ACCELERA» i recorda que acceleració negativa no sempre és frenar. Passa per x = 0 a t = 12 s i arriba al final de la cinta a t = 16,8 s. Frena quan v i a tenen signes contraris. Comprovar-ho amb el repte 10 «Marxa enrere» a «Copia la gràfica», que frena amb acceleració positiva, o a «Explorar» (MRUA, amb «S’atura a v = 0» activat) amb x₀ = 60 m, v₀ = −6 m/s i a = 1 m/s² («FRENA»: s’atura a t = 6 s, a x = 42 m).
 5. Reptes 6 a 9 de «Copia la gràfica» per a l’alumnat, per parelles. El 6 «El cotxe arrenca» dona la v‑t: el pendent del primer tram és l’acceleració (1 m/s²). El 8 «La muntanya» desmunta la idea que la gràfica és una pujada.
-6. Mode «Mou-lo tu» com a tancament: un alumne mou el mòbil a la pissarra digital intentant seguir la gràfica «2. Anada i tornada» i la resta comenta què ha de fer a cada tram. Per a qui acabi abans, el tauler «★ Reptes» proposa «Negativa i cada cop més de pressa» i «Pols ferm».
+6. Mode «Mou-lo tu» com a tancament: un alumne mou el mòbil a la pissarra digital intentant seguir la gràfica «2. Anada i tornada» i la resta comenta què ha de fer a cada tram. Per a qui acabe abans, el tauler «★ Reptes» proposa «Negativa i cada cop més de pressa» i «Pols ferm».
 
 ## Concepcions alternatives que ajuda a corregir
 
@@ -123,9 +123,9 @@ La simulació ataca sobretot la confusió entre la gràfica i el camí del mòbi
 | «Velocitat i rapidesa són el mateix» | La velocitat té signe i sentit; la rapidesa és el seu valor sense signe | «Cotxe que fa marxa enrere (−2 m/s)»: v = −2,0 m/s al tauler i 7 km/h al velocímetre «rapidesa» |
 | «Les dues gràfiques d’un mateix moviment han de tenir la mateixa forma» | La v‑t és el pendent de la x‑t: una recta a la x‑t és horitzontal a la v‑t; una paràbola, una recta inclinada | Veure les tres gràfiques alhora en qualsevol exemple del MRUA, per exemple «Frena al semàfor» |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
-La simulació prioritza que les gràfiques es llegeixin amb claredat i es puguen comparar. Per això fa estes simplificacions; convé conèixer-les per no reforçar idees incorrectes sense voler.
+La simulació prioritza que les gràfiques es llegesquen amb claredat i es puguen comparar. Per això fa estes simplificacions; convé conéixer-les per no reforçar idees incorrectes sense voler.
 
 1. **Moviment en una dimensió i mòbil puntual.** La posició és la d’un punt del mòbil (el centre del cotxe o els peus de la persona). No hi ha corbes ni trajectòries en el pla. El cotxe i la persona es dibuixen més grans que a escala, i l’escena ho avisa.
 2. **Canvis de velocitat instantanis en el MRU per trams.** A «Copia la gràfica», en MRU amb diversos trams, la velocitat salta d’un valor a un altre sense temps de transició, cosa impossible a la realitat (caldria una acceleració enorme). Per això en estos casos no es dibuixa la a‑t i la simulació ho explica en lloc seu.
@@ -142,7 +142,7 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/cinematica/) seguix
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 2n i 3r d’ESO | Activitats 1 a 5, reptes 1 a 5 i problemes 1 a 3 d’Aplica el que has après | Una o dues sessions de 50–55 minuts |
+| 2n i 3r d’ESO | Activitats 1 a 5, reptes 1 a 5 i problemes 1 a 3 d’Aplica el que has aprés | Una o dues sessions de 50–55 minuts |
 | 4t d’ESO | Fitxa completa, amb els reptes 6 a 10, els reptes ★ i Per ampliar | Dues sessions |
 
 La taula d’«Abans de començar» recull cinc idees prèvies sobre les gràfiques del moviment. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». Els reptes de «Copia la gràfica» desen al navegador quins s’han superat (aparixen amb ✓ al desplegable de reptes) i el tauler «★ Reptes» desa els de l’escena, cosa que permet al professorat comprovar l’avanç a l’ordinador de cada alumne.
@@ -161,5 +161,5 @@ La taula d’«Abans de començar» recull cinc idees prèvies sobre les gràfiq
 | Activitat 7 | Frena i torna: s’atura un instant a t = 6 s, a x = 9 m, amb v = 0 i a = −0,5 m/s². Després torna amb v negativa i cada cop més de pressa, perquè v i a tenen el mateix signe. Torna a x = 0 a t = 12 s. La x‑t sembla una muntanya però el moviment és rectilini |
 | Reptes (trams) | 1: 20 s a 2 m/s. 2: 10 s a 4 m/s i 10 s a −4 m/s. 3: 6 s a 5 m/s, 6 s a 0, 8 s a 2,5 m/s. 4 (x₀ = 80 m): 6 s a −10 m/s, 4 s a 0, 10 s a −3 m/s. 5 (x₀ = 10 m): 5 s a 6 m/s, 5 s a 0, 10 s a −3 m/s. 6 (v₀ = 0): 8 s a 1 m/s², 8 s a 0. 7 (v₀ = 10 m/s): 5 s a −2 m/s², 15 s a 0. 8 (v₀ = 4 m/s): 16 s a −0,5 m/s². 9 (v₀ = 0): 4 s a 2 m/s², 6 s a 0, 4 s a −2 m/s², 6 s a 0. 10 (x₀ = 60 m, v₀ = 0): 4 s a −1 m/s², 4 s a 0, 4 s a 1 m/s², 8 s a 0 |
 | Reptes ★ | «Just a la línia»: v₀ = 8 m/s i a = −1 m/s² amb «S’atura a v = 0». «Gira cua»: «Frena i torna» (o qualsevol MRUA amb v₀ i a de signes contraris i sense «S’atura a v = 0»). «Negativa i cada cop més de pressa»: v₀ negativa i a negativa, per exemple v₀ = −2 m/s i a = −0,5 m/s²; també l’aconseguix «Frena i torna» quan v passa a negativa. «Pols ferm»: mantenir el mòbil dins de la franja més del 80 % del temps |
-| Aplica el que has après | 1) v = (35 − 5) / 10 = 3 m/s; x = 5 + 3 · t; a t = 20 s, x = 65 m. 2) 72 km/h = 20 m/s; t = 500 / 20 = 25 s. 3) Tram A: v = 2 m/s; B: aturat; C: v = −4 m/s, torna cap a l’origen. 4) a = (0 − 20) / 4 = −5 m/s²; Δx = ½ · 4 · 20 = 40 m. 5) v = 0 + 3 · 6 = 18 m/s; x = ½ · 3 · 36 = 54 m |
+| Aplica el que has aprés | 1) v = (35 − 5) / 10 = 3 m/s; x = 5 + 3 · t; a t = 20 s, x = 65 m. 2) 72 km/h = 20 m/s; t = 500 / 20 = 25 s. 3) Tram A: v = 2 m/s; B: aturat; C: v = −4 m/s, torna cap a l’origen. 4) a = (0 − 20) / 4 = −5 m/s²; Δx = ½ · 4 · 20 = 40 m. 5) v = 0 + 3 · 6 = 18 m/s; x = ½ · 3 · 36 = 54 m |
 | Per ampliar | 1) Amb v₀ = 4 m/s i a = −0,5 m/s² (repte 8), el pendent de la x‑t és 4 m/s a t = 0, 0 a t = 8 s i −2 m/s a t = 12 s (el cim, a 16 m de l’origen, és el moment de v = 0). 2) Àrea sota la v‑t del repte 9: 16 + 48 + 16 = 80 m, la posició final del cotxe. 3) Repte 10: entre 8 i 12 s, v < 0 i a > 0: frena encara que l’acceleració siga positiva |

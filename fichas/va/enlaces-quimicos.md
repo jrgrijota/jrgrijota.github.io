@@ -14,7 +14,7 @@ Amb la simulació d’enllaços químics uniràs àtoms un a un: veuràs com ced
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/enlaces-quimicos** i posa-hi el que diu «Prepara la simulació».
 
@@ -70,7 +70,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Observa.** Passa electrons amb els botons fins que tots els àtoms arriben a l’octet i el panell diga «ENLLAÇ IÒNIC». Si te’n passes, el panell diu «S’HA PASSAT»: retorna l’electró amb l’altra fletxa. Apunta els ions i la fórmula que aparixen al panell.
 
-| Àtoms | Quants e⁻ cedirà cada metall? (predicció) | Fórmula que espero | Ions que es formen | Fórmula del panell |
+| Àtoms | Quants e⁻ cedirà cada metall? (predicció) | Fórmula que espere | Ions que es formen | Fórmula del panell |
 | --- | --- | --- | --- | --- |
 | Cl, Mg, Cl |  |  |  |  |
 | Na, O, Na |  |  |  |  |
@@ -110,7 +110,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 1. Hi ha molècules de NaCl a la sal? Què vol dir, doncs, la fórmula NaCl?
 2. Per què la sal sòlida no conduïx l’electricitat encara que estiga feta d’ions?
-3. Comprova a «Ajustos» que «Forces entre els dos blocs (en empènyer la sal)» està marcada, prem «↺ Recompon» i torna a pujar la força. Per què es trenca el cristall en lliscar una capa? Fixa’t en les fletxes vermelles.
+3. Comprova a «Ajustos» que «Forces entre els dos blocs (en empényer la sal)» està marcada, prem «↺ Recompon» i torna a pujar la força. Per què es trenca el cristall en lliscar una capa? Fixa’t en les fletxes vermelles.
 
 | Les meues respostes |
 | --- |
@@ -212,7 +212,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 |  |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació. Justifica cada resposta amb el nombre d’electrons de l’última capa o amb l’estructura.
 
@@ -230,7 +230,7 @@ Resol sense la simulació. Justifica cada resposta amb el nombre d’electrons d
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |

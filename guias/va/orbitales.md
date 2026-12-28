@@ -81,14 +81,14 @@ Al nivell Universitat es poden comprovar les fórmules de R(r) i Y(θ, φ) amb l
 | «Un subnivell d ple té forma de flor» | La suma de les cinc orientacions és esfèrica | m «tots» a Densitat |
 | «Els orbitals d’un àtom pesant són com els de l’hidrogen» | El nucli atreu més i els electrons interns apantallen: cada orbital té la seua mida | Vista Àtom, «Escala · H», i la llista de Z_ef |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
-1. **Un electró, sense relativitat.** La vista Orbital és la solució exacta d’un electró i un nucli fix de càrrega Z, sense espín-òrbita ni correccions relativistes. Per això l’energia només depèn de *n*.
+1. **Un electró, sense relativitat.** La vista Orbital és la solució exacta d’un electró i un nucli fix de càrrega Z, sense espín-òrbita ni correccions relativistes. Per això l’energia només depén de *n*.
 2. **Orbitals reals, no complexos.** Es dibuixen les combinacions reals (pₓ, d_xy…) dels harmònics esfèrics amb +m i −m. Els orbitals amb m definit (complexos) no tenen estos lòbuls: es veuran en una versió posterior.
 3. **La vista Àtom és aproximada.** Cada electró es descriu amb un orbital de tipus Slater: la part angular de l’hidrogen i una part radial amb una càrrega efectiva. Reproduïx bé la mida i les capes, però un orbital de Slater no té nodes radials. El tauler ho marca com a «aproximat».
 4. **Dos jocs de Z_ef.** Les regles de Slater són empíriques i senzilles; els valors de Clementi-Raimondi surten de càlculs més precisos. El radi atòmic que es dibuixa és el calculat per Clementi, Raimondi i Reinhardt, que no coincidix amb els radis d’enllaç de les taules.
 5. **Isosuperfície d’un percentatge.** El 90 % és una convenció. Amb un altre valor l’orbital es veu més gran o més petit, però la forma és la mateixa.
-6. **Punts amb vida limitada.** Si no s’acumulen, cada punt dura uns segons perquè el núvol no se saturi. Són posicions sortejades d’una en una, no una pel·lícula de l’electró.
+6. **Punts amb vida limitada.** Si no s’acumulen, cada punt dura uns segons perquè el núvol no se sature. Són posicions sortejades d’una en una, no una pel·lícula de l’electró.
 
 ## Fitxa d’activitats de l’alumnat
 
@@ -96,8 +96,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/orbitales/) seguix 
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| Química de 2n de Batxillerat | Activitats 1 a 6 i Aplica el que has après | Una sessió de 50–55 minuts |
-| Física i Química de 1r de Batxillerat | Activitats 1, 2 i 4, i Aplica el que has après (1 i 2) | Mitja sessió |
+| Química de 2n de Batxillerat | Activitats 1 a 6 i Aplica el que has aprés | Una sessió de 50–55 minuts |
+| Física i Química de 1r de Batxillerat | Activitats 1, 2 i 4, i Aplica el que has aprés (1 i 2) | Mitja sessió |
 
 La taula d’«Abans de començar» recull sis idees prèvies. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees».
 
@@ -112,4 +112,4 @@ La taula d’«Abans de començar» recull sis idees prèvies. Convé no corregi
 | Activitat 4 | Tres orientacions p, cinc d i set f (2l + 1). Amb «tots» a Densitat la suma és esfèrica. Per això hi caben 6, 10 i 14 electrons: dos per orbital (Pauli) |
 | Activitat 5 | H: 1 a₀ i −13,6 eV. He⁺: 0,500 a₀ i −54,4 eV. Li²⁺: 0,333 a₀ i −122 eV. El radi es dividix per Z i l’energia es multiplica per Z²: el nucli atreu més l’electró |
 | Activitat 6 | Al potassi el 4s té Z_ef = 2,20 (Slater) i l’1s, 18,7: els electrons interns apantallen el nucli. La distribució radial té quatre màxims, un per capa (K, L, M, N). El 4s arriba molt més lluny que la resta i marca la mida de l’àtom (radi calculat 243 pm). A l’hidrogen el 4s tindria el màxim a 24,6 a₀ (1303 pm); al potassi és a 6,22 a₀ amb Slater i a 4,58 a₀ amb Clementi-Raimondi |
-| Aplica el que has après | 1) 4f: n = 4, l = 3; 0 nodes radials i 3 angulars; 7 orientacions. 2) 3p: 1 node radial i 1 angular; −1,51 eV a l’hidrogen. 3) El 2s del Li²⁺ (Z = 3): radi més probable 5,24/3 ≈ 1,75 a₀ i energia −3,40 · 9 ≈ −30,6 eV. 4) Perquè els electrons interns apantallen: l’electró 3s del sodi sent una càrrega efectiva de 2,20, no d’11 |
+| Aplica el que has aprés | 1) 4f: n = 4, l = 3; 0 nodes radials i 3 angulars; 7 orientacions. 2) 3p: 1 node radial i 1 angular; −1,51 eV a l’hidrogen. 3) El 2s del Li²⁺ (Z = 3): radi més probable 5,24/3 ≈ 1,75 a₀ i energia −3,40 · 9 ≈ −30,6 eV. 4) Perquè els electrons interns apantallen: l’electró 3s del sodi sent una càrrega efectiva de 2,20, no d’11 |

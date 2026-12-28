@@ -12,7 +12,7 @@ Pràctica de laboratori simulada en què l’alumnat tanca aire en un matràs am
 | Matèria | Física i Química; Química |
 | Durada orientativa | Una sessió de 50 minuts: 20 amb el nivell guiat i 20 amb el nivell lliure i el guió |
 | Agrupament | Individual o per parelles, amb un ordinador, tauleta o mòbil per grup |
-| Material | Navegador, sense instal·lar res. El guió imprès o en digital per al nivell lliure, paper mil·limetrat i un regle |
+| Material | Navegador, sense instal·lar res. El guió imprés o en digital per al nivell lliure, paper mil·limetrat i un regle |
 | Coneixements previs | Pressió i les seues unitats (kPa), temperatura en °C, model de partícules d’un gas. L’escala Kelvin es pot introduir amb la mateixa pràctica |
 | Accessibilitat | Tema fosc, clar i d’alt contrast (botó de l’engranatge). Es fa servir amb ratolí, amb el dit o amb el teclat, i «Descriure els instruments» diu entre quines ratlles és el líquid del termòmetre, què marca el manòmetre i com són la clau, la placa i el bany |
 
@@ -137,7 +137,7 @@ Cada muntatge té la seua pròpia constant, i al nivell lliure l’alumnat tria 
 
 | Criteri | Què es mira |
 | --- | --- |
-| Procediment | Tanca la clau a temperatura ambient i no la torna a obrir, cobrix el matràs, remena, apaga la placa abans de la temperatura buscada i espera que tot s’ature. Si ha hagut de començar de nou per un error, que expliqui quin va ser |
+| Procediment | Tanca la clau a temperatura ambient i no la torna a obrir, cobrix el matràs, remena, apaga la placa abans de la temperatura buscada i espera que tot s’ature. Si ha hagut de començar de nou per un error, que explique quin va ser |
 | Mesura | Temperatures amb la divisió del termòmetre (1 °C) i pressions amb la del manòmetre (0,1 kPa), amb unitats |
 | Càlcul | Pas a kelvin ben fet i P / T amb tres decimals, amb unitats |
 | Gràfica | Eixos amb magnitud i unitat, eix de temperatures fins a −300 °C, recta ben traçada i tall amb P = 0 llegit |
@@ -155,7 +155,7 @@ Cada muntatge té la seua pròpia constant, i al nivell lliure l’alumnat tria 
 | «Un termòmetre marca a l’instant» | El termòmetre i l’aire triguen a arribar a la temperatura de l’aigua | Llegir just en apagar la placa i llegir al cap d’una estona: no coincidixen |
 | «Per sota de −273 °C es pot continuar refredant» | −273 °C és el zero absolut: la pressió del gas seria zero | El regle del pas 7 i les gràfiques de tota la classe, que tallen al mateix punt |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Volum constant perfecte.** No es té en compte la dilatació del vidre del matràs.
 2. **Sense volum mort.** L’aire del tub i del manòmetre, que no s’escalfa, no compta. Al laboratori, este aire fa que el zero absolut sorte una mica desplaçat.

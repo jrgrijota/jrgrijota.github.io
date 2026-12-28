@@ -223,7 +223,7 @@ Volve á táboa de «Antes de comezar». Cambiarías algunha resposta? Escribe c
 ## Para ampliar (1.º de Bacharelato)
 
 1. Na actividade 3, calcula a velocidade inicial mínima para pasar o outeiro de 27 m saíndo desde 25 m. Comproba coa simulación que o teu resultado queda entre os casos de 6,0 e 6,5 m/s.
-2. Coa vía clásica e μ = 0,05, pausa no primeiro val e le a enerxía térmica. Calcula o traballo de rozamento con Wroz = μ · m · g · Δx, onde Δx ≈ 9,7 m é o percorrido en horizontal desde a saída ata o val, e compáraao.
+2. Coa vía clásica e μ = 0,05, pausa no primeiro val e le a enerxía térmica. Calcula o traballo de rozamento con Wroz = μ · m · g · Δx, onde Δx ≈ 9,7 m é o percorrido en horizontal desde a saída ata o val, e compárao.
 3. No péndulo con rozamento (b = 0,10 kg/s), compara que porcentaxe de enerxía mecánica queda despois de 10 s cunha bóla de 1 kg e cunha de 2 kg. Por que non é igual?
 4. Arrastra a liña h = 0 ata os 5 m e mira a saída e o primeiro val. Que valores cambian (Ep, Em) e cales non (a velocidade)? Por que?
 

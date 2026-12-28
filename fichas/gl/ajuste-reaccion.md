@@ -64,7 +64,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 **Prepara a simulación:** modo **Axustar**, reacción **Síntese do amoníaco**, con «Reconto á vista» **apagado**. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/ajuste-reaccion/?modo=ajuste&reaccion=amoniaco&recuento=0)
 
-**Predí e observa.** Axusta cada ecuación no papel. Despois ponla na simulación e preme «✓ Comprobar». Cambia de reacción con «Escoller…».
+**Predí e observa.** Axusta cada ecuación no papel. Despois pona na simulación e preme «✓ Comprobar». Cambia de reacción con «Escoller…».
 
 | Reacción | Os meus coeficientes | Axustada? |
 | --- | --- | --- |

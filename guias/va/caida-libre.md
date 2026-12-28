@@ -65,7 +65,7 @@ Els sabers i els criteris d’avaluació citats són els del currículum de la C
 
 **Criteris d’avaluació.** Competèncias específicas CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE7 (interpretar la informació presentada en formats de representació gràfica i simbòlica).
 
-**Objectius.** Reconèixer la caiguda lliure i el tir vertical com a moviments rectilinis uniformement accelerats amb a = g cap avall. Explicar que, sense aire, tots els cossos cauen amb la mateixa acceleració, siga quina siga la seua massa. Calcular el temps de caiguda, l’altura màxima i la rapidesa en arribar a terra. Interpretar les gràfiques posició-temps i velocitat-temps d’un llançament vertical.
+**Objectius.** Reconéixer la caiguda lliure i el tir vertical com a moviments rectilinis uniformement accelerats amb a = g cap avall. Explicar que, sense aire, tots els cossos cauen amb la mateixa acceleració, siga quina siga la seua massa. Calcular el temps de caiguda, l’altura màxima i la rapidesa en arribar a terra. Interpretar les gràfiques posició-temps i velocitat-temps d’un llançament vertical.
 
 **Seqüència d’explicació (15–20 min).**
 
@@ -90,7 +90,7 @@ Els sabers i els criteris d’avaluació citats són els del currículum de la C
 **Seqüència d’explicació (15–20 min).**
 
 1. Mode «Parabòlic», exemple «Tir horitzontal» (20 m, 10 m/s, 0°). Mirar les dues cintes mètriques: les marques de la cinta del terra queden igual de separades (MRU, 10 m/s, és a dir, 2 m cada 0,2 s) i les de la cinta vertical, cada vegada més separades (MRUA), igual que en una caiguda lliure.
-2. Marcar «Deixar anar una altra bola alhora». Preguntar abans quina arribarà primer. Arriben juntes, en 2,02 s («ALHORA!»), perquè el temps de caiguda només depèn de l’altura; les línies de punts uneixen les dues boles a la mateixa altura a cada instant. La bola llançada cau a 20,2 m del peu de l’edifici.
+2. Marcar «Deixar anar una altra bola alhora». Preguntar abans quina arribarà primer. Arriben juntes, en 2,02 s («ALHORA!»), perquè el temps de caiguda només depén de l’altura; les línies de punts uneixen les dues boles a la mateixa altura a cada instant. La bola llançada cau a 20,2 m del peu de l’edifici.
 3. Amb els vectors i els components: vₓ no canvia en tot el vol; vᵧ creix cap avall 9,8 m/s cada segon. En arribar, vₓ = 10,0 m/s i vᵧ = −19,8 m/s (cap avall), i la rapidesa és |v| = √(10² + 19,8²) = 22,2 m/s.
 4. Exemple «Des del terra» (0 m, 20 m/s, 45°), amb «Pausar al punt més alt». A la cima la velocitat no és zero: queda vₓ = 14,1 m/s, horitzontal. Només al tir vertical s’atura del tot. Altura màxima 10,2 m, abast 40,8 m, temps de vol 2,89 s.
 5. Marcar «Conservar les trajectòries anteriors» i llançar a 30°, 45° i 60° amb 20 m/s. 30° i 60° cauen al mateix punt, 35,3 m: són angles complementaris i sin(2α) és igual per als dos. 45° arriba més lluny. Comprovar-ho amb x = v₀² · sin(2α) / g. És el repte «Angles bessons» del tauler «Reptes».
@@ -107,14 +107,14 @@ La simulació ataca sobretot la idea que els cossos pesants cauen abans i la con
 | «Al punt més alt l’acceleració és zero, perquè l’objecte està aturat» | L’acceleració és g cap avall en tot el vol, també a dalt; el que s’anul·la és la velocitat vertical | «Pausar al punt més alt» amb els vectors: la fletxa de l’acceleració no canvia, i a la gràfica «Velocitat en funció del temps» la recta té el mateix pendent abans i després |
 | «Mentre puja, la força del llançament l’empeny cap amunt» | En deixar-lo anar, l’única força (sense aire) és el pes; puja perquè porta velocitat, i frena perquè l’acceleració va en contra | Vectors a «Llançar cap amunt»: velocitat cap amunt cada vegada més curta i acceleració sempre cap avall |
 | «Al tir parabòlic, al punt més alt la velocitat és zero» | Només s’anul·la vᵧ; vₓ continua igual | «Des del terra» amb pausa a la cima: queda la fletxa horitzontal i el tauler marca vₓ = 14,1 m/s i «La velocitat no és zero» |
-| «Una bala disparada en horitzontal triga més a caure que una que es deixa anar» | Els dos moviments són independents: el temps de caiguda només depèn de l’altura | «Deixar anar una altra bola alhora»: les dues arriben juntes, i les línies de punts les uneixen a la mateixa altura a cada instant |
+| «Una bala disparada en horitzontal triga més a caure que una que es deixa anar» | Els dos moviments són independents: el temps de caiguda només depén de l’altura | «Deixar anar una altra bola alhora»: les dues arriben juntes, i les línies de punts les uneixen a la mateixa altura a cada instant |
 | «L’objecte va recte i després cau de cop» | La trajectòria és una paràbola des del primer instant, perquè g actua des del principi | Estela cada 0,1 s al tir horitzontal i marques de les cintes: la cinta vertical comença a marcar caiguda des del llançament |
 | «Amb 45° s’arriba sempre més lluny» | Només des del terra i sense aire; amb altura inicial o amb aire, l’angle òptim és menor | «Conservar les trajectòries anteriors»: amb aire, 40° arriba una mica més lluny que 45°; des del terrat, 30° supera 45° |
 | «La velocitat i la rapidesa són el mateix» | La velocitat té direcció i signe; la rapidesa és el seu valor sense signe | En una caiguda, v surt negativa (−29,7 m/s) i el tauler diu «amb una rapidesa de 29,7 m/s»; a Parabòlic, el tauler dona la rapidesa com el mòdul de v |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
-La simulació prioritza que els nombres coincideixin amb els d’un problema de classe i que es veja amb claredat la composició de moviments. Convé conèixer estes llicències per no reforçar idees incorrectes sense voler.
+La simulació prioritza que els nombres coincidesquen amb els d’un problema de classe i que es veja amb claredat la composició de moviments. Convé conéixer estes llicències per no reforçar idees incorrectes sense voler.
 
 1. **g constant i Terra plana.** Es pren g = 9,8 m/s² en tota la trajectòria i el terra és pla. Per a altures d’unes centenes de metres la diferència amb la realitat és inapreciable.
 2. **L’objecte és un punt i es dibuixa gran.** No gira ni rebota: s’atura en tocar el terra. No hi ha efecte Magnus (el que corba una pilota amb efecte). Els objectes es dibuixen més grans que a escala, com avisa la franja de l’escena, perquè es vegen.
@@ -131,8 +131,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/caida-libre/) segui
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
 | 2n i 3r d’ESO | Abans de començar, activitats 1 i 2 (sense els càlculs), Revisa les teues idees | Mitja sessió |
-| 4t d’ESO | Activitats 1 a 4, Aplica el que has après (1 a 3) i els reptes «Fins al balcó» i «Quant triga?» | Una sessió de 50–55 minuts, o dues si es fan a classe els problemes |
-| Física i Química de 1r de Batxillerat | Activitat 1 com a repàs, activitats 5 a 7, Aplica el que has après (4 i 5) i Per ampliar | Una o dues sessions |
+| 4t d’ESO | Activitats 1 a 4, Aplica el que has aprés (1 a 3) i els reptes «Fins al balcó» i «Quant triga?» | Una sessió de 50–55 minuts, o dues si es fan a classe els problemes |
+| Física i Química de 1r de Batxillerat | Activitat 1 com a repàs, activitats 5 a 7, Aplica el que has aprés (4 i 5) i Per ampliar | Una o dues sessions |
 
 La taula d’«Abans de començar» recull cinc idees prèvies sobre la caiguda dels cossos. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». Amb aire, la ploma triga gairebé un minut a caure des de 45 m: quan ja s’ha vist que la bola arriba molt abans, es pot fer clic a la gràfica, al final de l’eix del temps, per saltar al final, o prémer «Reiniciar».
 
@@ -145,8 +145,8 @@ La taula d’«Abans de començar» recull cinc idees prèvies sobre la caiguda 
 | Activitat 2 | Els punts de l’estela són cada vegada més separats: en cada interval recorre més distància, així que la rapidesa augmenta. Velocitats: 0, −9,8, −19,6 i −29,4 m/s als 0, 1, 2 i 3 s (el signe menys indica que baixa). t = 3,03 s i rapidesa 29,7 m/s. 45 = ½ · 9,8 · t², t = √(90 / 9,8) = 3,03 s; rapidesa = 9,8 · 3,03 = 29,7 m/s. La rapidesa augmenta 9,8 m/s cada segon: això és g |
 | Activitat 3 | Altura màxima 20,4 m en 2,04 s; torna a terra en 4,08 s amb una rapidesa de 20,0 m/s. Al punt més alt v = 0 i l’acceleració continua sent 9,8 m/s² cap avall. Mentre puja, la velocitat va cap amunt i l’acceleració cap avall, per això frena. h = v₀² / (2g) = 400 / 19,6 = 20,4 m; t = v₀ / g = 2,04 s |
 | Activitat 4 | «Altura en funció del temps» és una paràbola (corba) amb el màxim als 2,04 s. «Velocitat en funció del temps» és una recta que baixa: passa de +20 a −20 m/s i talla l’eix als 2,04 s. El pendent és −9,8 m/s², l’acceleració, i és el mateix en pujar i en baixar |
-| Activitat 5 | Arriben alhora, en 2,02 s. Les marques de la cinta horitzontal són igual de separades (MRU) i les de la cinta vertical, cada vegada més separades (MRUA). La bola llançada cau a 20,2 m. El moviment horitzontal no afecta el vertical: el temps de caiguda només depèn de l’altura |
+| Activitat 5 | Arriben alhora, en 2,02 s. Les marques de la cinta horitzontal són igual de separades (MRU) i les de la cinta vertical, cada vegada més separades (MRUA). La bola llançada cau a 20,2 m. El moviment horitzontal no afecta el vertical: el temps de caiguda només depén de l’altura |
 | Activitat 6 | A la cima, vᵧ = 0 i vₓ = 14,1 m/s: la velocitat no és zero, és horitzontal. vₓ és igual en tot el vol. L’acceleració continua sent g cap avall. Altura màxima 10,2 m, temps de vol 2,89 s i abast 40,8 m |
 | Activitat 7 | Sense aire: 15°, 30° i 45° donen 20,4 m, 35,3 m i 40,8 m; 60° i 75°, 35,3 m i 20,4 m. Els angles complementaris donen el mateix abast perquè sin(2α) = sin(180° − 2α). El màxim, a 45°. Amb aire i la pilota de tennis: 35°, 25,4 m; 40°, 25,9 m; 45°, 25,7 m. Els abasts baixen molt i el millor angle és menor, uns 40° |
-| Aplica el que has après | 1) t = √(2 · 80 / 9,8) = 4,04 s; rapidesa 9,8 · 4,04 = 39,6 m/s (v = −39,6 m/s). 2) h = 15² / 19,6 = 11,5 m; t de pujada = 15 / 9,8 = 1,53 s; vol 3,06 s. 3) A la Lluna, t = √(2 · 45 / 1,6) = 7,5 s, davant de 3,03 s a la Terra: g és unes sis vegades menor. 4) t = √(2 · 1,25 / 9,8) = 0,505 s; v₀ = 6 / 0,505 = 11,9 m/s. 5) vₓ = 25 · 0,80 = 20 m/s; vᵧ = 25 · 0,60 = 15 m/s; h = 15² / 19,6 = 11,5 m; t = 2 · 15 / 9,8 = 3,06 s; x = 20 · 3,06 = 61,2 m (la simulació, amb l’angle exacte de 37°, dona 61,3 m) |
+| Aplica el que has aprés | 1) t = √(2 · 80 / 9,8) = 4,04 s; rapidesa 9,8 · 4,04 = 39,6 m/s (v = −39,6 m/s). 2) h = 15² / 19,6 = 11,5 m; t de pujada = 15 / 9,8 = 1,53 s; vol 3,06 s. 3) A la Lluna, t = √(2 · 45 / 1,6) = 7,5 s, davant de 3,03 s a la Terra: g és unes sis vegades menor. 4) t = √(2 · 1,25 / 9,8) = 0,505 s; v₀ = 6 / 0,505 = 11,9 m/s. 5) vₓ = 25 · 0,80 = 20 m/s; vᵧ = 25 · 0,60 = 15 m/s; h = 15² / 19,6 = 11,5 m; t = 2 · 15 / 9,8 = 3,06 s; x = 20 · 3,06 = 61,2 m (la simulació, amb l’angle exacte de 37°, dona 61,3 m) |
 | Per ampliar | 1) x = 15 · cos 30° · t = 13,0 · t; y = 20 + 7,5 · t − 4,9 · t². 2) y = 0 → 4,9 t² − 7,5 t − 20 = 0, t = 2,93 s; x = 38,0 m; altura màxima 20 + 7,5² / 19,6 = 22,9 m. 3) En arribar, vₓ = 13,0 m/s i vᵧ = 7,5 − 9,8 · 2,93 = −21,2 m/s; rapidesa 24,8 m/s, la mateixa que dona la conservació de l’energia: √(15² + 2 · 9,8 · 20) = 24,8 m/s. 4) Des de 20 m, a 45° l’abast és 35,8 m, menys que a 30°: amb altura inicial l’angle òptim és menor de 45° |

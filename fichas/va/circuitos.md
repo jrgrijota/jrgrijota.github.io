@@ -14,7 +14,7 @@ Amb la simulació de circuits muntaràs circuits amb una font d’alimentació, 
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/circuitos** i posa-hi el que diu «Prepara la simulació».
 
@@ -28,8 +28,8 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- | --- |
 | a) El corrent es gasta a les bombetes: a l’última bombeta hi arriba menys corrent. |  |
 | b) Els electrons surten de la font i triguen una estona a arribar a la bombeta. |  |
-| c) Una font d’alimentació dona sempre la mateixa intensitat, hi connectis el que hi connectis. |  |
-| d) Com més bombetes posis en un circuit, més resistència té. |  |
+| c) Una font d’alimentació dona sempre la mateixa intensitat, hi connectes el que hi connectes. |  |
+| d) Com més bombetes poses en un circuit, més resistència té. |  |
 | e) Si es fon una bombeta, s’apaguen totes les del circuit. |  |
 | f) Tensió i intensitat són el mateix: si hi ha tensió, hi ha corrent. |  |
 
@@ -115,7 +115,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | 30 |  |  |  |
 | 60 |  |  |  |
 
-**Explica.** La font dona sempre la mateixa intensitat? De què depèn la intensitat que circula?
+**Explica.** La font dona sempre la mateixa intensitat? De què depén la intensitat que circula?
 
 | La meua explicació |
 | --- |
@@ -213,7 +213,7 @@ Per a l’última columna, treu una bombeta a cada muntatge i mira el segell que
 | --- |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol estos problemes sense la simulació. Escriu la fórmula, l’operació amb les unitats i el resultat.
 
@@ -233,7 +233,7 @@ Després, comprova els resultats amb la simulació: [problema 1](https://simulac
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |
