@@ -12,7 +12,7 @@ Pràctica de laboratori simulada en què l’alumnat prepara una dissolució de 
 | Matèria | Física i Química |
 | Durada orientativa | Una sessió de 50 minuts |
 | Agrupament | Individual o per parelles, amb un ordinador o tauleta per grup |
-| Material | Navegador, sense instal·lar res. El guió imprès o en digital i calculadora |
+| Material | Navegador, sense instal·lar res. El guió imprés o en digital i calculadora |
 | Coneixements previs | Concentració en g/L; a Batxillerat, mol i massa molar |
 | Accessibilitat | Es fa servir amb ratolí o amb el dit; amb el teclat apareixen botons per a cada acció. Al mòbil el banc es veu per parts (Pesar i Matràs) i es fa lliscar amb el dit |
 
@@ -110,7 +110,7 @@ Els sabers citats són els del currículum LOMLOE de la Comunitat de Madrid, en 
 
 **Sabers bàsics.** Bloc B, «La matèria»: «Realització d’experiments de forma guiada relacionats amb els sistemes materials […]. Mescles i dissolucions. Concentració».
 
-**Proposta (50 min), amb `curso=eso`.** Pregunta inicial: «Si vull 100 mL de dissolució amb 25 g/L, tiro 2,5 g de sal en 100 mL d’aigua?». Nivell guiat amb l’encàrrec A per parelles. Tancament amb la pregunta de la meitat de la dissolució: si se n’aboca la meitat en un altre vas, quina concentració té?
+**Proposta (50 min), amb `curso=eso`.** Pregunta inicial: «Si vull 100 mL de dissolució amb 25 g/L, tire 2,5 g de sal en 100 mL d’aigua?». Nivell guiat amb l’encàrrec A per parelles. Tancament amb la pregunta de la meitat de la dissolució: si se n’aboca la meitat en un altre vas, quina concentració té?
 
 ### 4t d’ESO: preparar dissolucions amb precisió
 
@@ -148,7 +148,7 @@ Amb `curso=bach`, la massa ix de m = c · V · M amb la massa molar de la sal hi
 | «La massa molar és la del CuSO₄» | La sal porta cinc aigües d’hidratació: 249,69 g/mol | L’etiqueta del pot |
 | «Si en prenc la meitat, la concentració és la meitat» | La concentració no canvia | Pregunta de tancament |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Sense soroll amagat.** La concentració final és la massa de solut que ha arribat al matràs entre el volum que hi ha.
 2. **Pèrdues modelades.** En abocar queda entre el 2 i el 4 % del solut enganxat al vidre de rellotge; en abocar el vas, 1,2 mL de líquid mullen el vas, i cada esbandida n’arrossega la major part.

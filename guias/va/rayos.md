@@ -12,7 +12,7 @@ La simulació de llamps i tempestes mostra, en una vista lateral de nit, com es 
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada; la fitxa d’activitats dona per a una sessió |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res. Per al mode del tro convé tenir altaveus |
 | Coneixements previs | Càrregues positives i negatives, atracció i repulsió. Per al tro, velocitat = distància / temps |
-| Accessibilitat | Quatre temes visuals a l’engranatge (SimulaCiencia, Fosc, Clar i Alt contrast) i pantalla completa. **Centelleigs segurs:** mai no hi ha pantalla blanca, el cel s’aclareix com a màxim un 10 % i a l’engranatge hi ha «Sense centelleigs», que s’activa sola si l’equip demana reduir el moviment. Tecles: ← → mouen el núvol i R llança el llamp següent; en el mode del tro, L llampec, O «Ho sento!» i ← → la distància |
+| Accessibilitat | Quatre temes visuals a l’engranatge (SimulaCiencia, Fosc, Clar i Alt contrast) i pantalla completa. **Centelleigs segurs:** mai no hi ha pantalla blanca, el cel s’aclareix com a màxim un 10 % i a l’engranatge hi ha «Sense centelleigs», que s’activa sola si l’equip demana reduir el moviment. Tecles: ← → mouen el núvol i R llança el llamp següent; en el mode del tro, L llampec, O «Ho sent!» i ← → la distància |
 
 Insereix-la a la teua aula virtual: [passos per a Moodle, Google Sites, Teams i més](https://simulaciencia.es/va/inserir/)
 
@@ -37,18 +37,18 @@ Un cumulonimbus sura sobre un paisatge amb una torre de 60 m, un arbre, una casa
 Una alumna mira la tempesta des de la finestra. En prémer «Llampec», la llum arriba gairebé a l’instant (línia groga discontínua) i el so avança en arcs verds a 343 m/s.
 
 - **Distància de la tempesta:** de 0,5 a 15 km.
-- **Mesurar el retard:** amb «Compto jo» es prem «Ho sento!» en sentir el tro; amb «Només cronòmetre», el mesura la simulació.
+- **Mesurar el retard:** amb «Compte jo» es prem «Ho sent!» en sentir el tro; amb «Només cronòmetre», el mesura la simulació.
 - **«Amagar km»** sorteja una distància que no es veu («🎲 Una altra tempesta») i cal calcular-la a «El teu càlcul» a partir del retard mesurat.
 - **So** encén o apaga el tro.
 - Les gràfiques mostren l’arribada de la llum i del so, i la distància davant del retard amb les mesures preses.
 
 ### Reptes
 
-1. Fes que caigui a l’arbre encara que la torre siga més alta.
+1. Fes que caiga a l’arbre encara que la torre siga més alta.
 2. Aconsegueix dos llamps seguits a la torre.
 3. Troba un llamp amb 4 descàrregues pel mateix canal.
 4. Amb «Amagar km», calcula la distància de la tempesta amb menys de 0,3 km d’error.
-5. Troba el límit de la regla dels 30 s: mesura un tro que trigui entre 28 i 30 s.
+5. Troba el límit de la regla dels 30 s: mesura un tro que trigue entre 28 i 30 s.
 
 Es desen al navegador, sense enviar res.
 
@@ -78,14 +78,14 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 
 **Sabers bàsics.** Bloc E, «L’energia»: «Naturalesa elèctrica de la matèria: electrització dels cossos i els circuits elèctrics». Bloc D: «Fenòmens gravitatoris, elèctrics i magnètics: experiments senzills que evidencien la relació amb les forces de la naturalesa».
 
-**Objectius.** Explicar que el núvol es carrega per fregament (xocs entre calamarsa i cristalls de gel) i el terra per inducció. Descriure les fases del llamp i saber que el llampec brillant puja. Calcular la distància d’una tempesta amb la velocitat del so. Conèixer les normes de seguretat davant d’una tempesta.
+**Objectius.** Explicar que el núvol es carrega per fregament (xocs entre calamarsa i cristalls de gel) i el terra per inducció. Descriure les fases del llamp i saber que el llampec brillant puja. Calcular la distància d’una tempesta amb la velocitat del so. Conéixer les normes de seguretat davant d’una tempesta.
 
 **Proposta de sessió (50 min).**
 
 1. **Pregunta inicial (5 min).** «El llamp baixa del núvol o puja del terra?». Votació a mà alçada.
 2. **El núvol es carrega (10 min).** Amb «Càrregues» i «Model», pujar el corrent ascendent i mirar la gràfica del camp al terra. Arrossegar el núvol: les càrregues + del terra el seguixen. Relacionar-ho amb el globus fregat que atrau paperets.
-3. **El llamp a càmera lenta (10 min).** Amb «Molt lenta», veure el líder, els traçadors i la descàrrega de retorn. Resoldre la pregunta inicial. Portar el núvol entre la torre i l’arbre fins que caigui a l’arbre.
-4. **Llampec i tro (15 min).** A 3 km, mesurar el retard amb «Compto jo» diverses vegades i calcular la distància. Després, amb «Amagar km», cada parella calcula la seua.
+3. **El llamp a càmera lenta (10 min).** Amb «Molt lenta», veure el líder, els traçadors i la descàrrega de retorn. Resoldre la pregunta inicial. Portar el núvol entre la torre i l’arbre fins que caiga a l’arbre.
+4. **Llampec i tro (15 min).** A 3 km, mesurar el retard amb «Compte jo» diverses vegades i calcular la distància. Després, amb «Amagar km», cada parella calcula la seua.
 5. **Seguretat (10 min).** «Pensa i comprova»: el cotxe, el parallamps i la regla dels 30 s.
 
 ### 4t d’ESO: la llum i el so com a ones
@@ -109,7 +109,7 @@ Com a motivació al començament del tema: el mesurador marca uns 0,1 kV/m amb b
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
 | «El llamp baixa del núvol al terra» | El líder baixa, però gairebé no brilla; el llampec brillant, la descàrrega de retorn, puja del terra al núvol | Càmera «Molt lenta»: el blanc comença a baix |
-| «El llamp cau sempre al punt més alt» | L’altura ajuda, però el llamp s’uneix a la primera espurna que l’assoleix, i això depèn d’on és el núvol | Arrossegar el núvol sobre l’arbre: hi cau amb la torre al costat. Repte 1 |
+| «El llamp cau sempre al punt més alt» | L’altura ajuda, però el llamp s’uneix a la primera espurna que l’assoleix, i això depén d’on és el núvol | Arrossegar el núvol sobre l’arbre: hi cau amb la torre al costat. Repte 1 |
 | «Un llamp no cau mai dues vegades al mateix lloc» | Cau moltes vegades als objectes alts, i cada llamp baixa diverses vegades pel mateix canal | El recompte de la torre creix; el tauler compta les descàrregues de cada llamp. Reptes 2 i 3 |
 | «El tro és el xoc dels núvols» | És l’aire del canal, escalfat de cop a uns 30 000 °C, que s’expandeix com un esclat | «Pensa i comprova» |
 | «Els segons que comptes són els quilòmetres» | El so triga uns 3 s a recórrer 1 km: cal dividir els segons entre 3 | Mesurar a 3 km: el retard és de gairebé 9 s |
@@ -117,7 +117,7 @@ Com a motivació al començament del tema: el mesurador marca uns 0,1 kV/m amb b
 | «El parallamps atrau els llamps des de lluny» | Només oferix un camí segur al llamp que ja havia de caure molt a prop | El llamp cau al camp o a l’arbre quan el núvol és lluny de la casa |
 | «La càrrega del núvol és en boletes» | Cada cercle representa molta càrrega repartida en milions de calamarses i cristalls | «Com llegir l’escena» |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Escena comprimida en altura.** La base del núvol és, de debò, a uns 1,5 km i la torre fa 60 m. Per això el llamp es veu curt. L’escena ho avisa.
 2. **Model de càrrega senzill.** Es representa el mecanisme més acceptat (xocs entre calamarsa tova i cristalls de gel en presència d’aigua sobrefosa) amb tres zones de càrrega. L’electrificació real dels núvols encara s’investiga.
@@ -132,8 +132,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/rayos/) seguix l’
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 3r d’ESO | Activitats 1 a 5, reptes i Aplica el que has après (1 a 3) | Una sessió de 50 minuts |
-| 4t d’ESO | Activitats 4 i 5, Aplica el que has après i Per ampliar | Mitja sessió |
+| 3r d’ESO | Activitats 1 a 5, reptes i Aplica el que has aprés (1 a 3) | Una sessió de 50 minuts |
+| 4t d’ESO | Activitats 4 i 5, Aplica el que has aprés i Per ampliar | Mitja sessió |
 
 Convé no corregir la taula d’«Abans de començar» al principi: l’alumnat hi torna a «Revisa les teues idees». Els moments del llamp depenen de l’atzar, així que els recomptes de l’activitat 2 canvien d’una parella a una altra: l’important és la tendència.
 

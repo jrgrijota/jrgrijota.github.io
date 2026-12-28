@@ -12,7 +12,7 @@ Pràctica de laboratori simulada en què un làser vermell de 650 nm travessa un
 | Matèria | Física i Química, Física |
 | Durada orientativa | Una sessió de 50 minuts amb el nivell guiat; una altra amb el nivell lliure i el guió |
 | Agrupament | Individual o per parelles, amb un ordinador o tauleta per grup |
-| Material | Navegador, sense instal·lar res. El guió imprès o en digital i calculadora científica (sinus i arcsinus) |
+| Material | Navegador, sense instal·lar res. El guió imprés o en digital i calculadora científica (sinus i arcsinus) |
 | Coneixements previs | Mesurar angles amb un transportador i la funció sinus |
 | Accessibilitat | Es fa servir amb el ratolí, amb el dit o amb el teclat (focus a cada objecte); el disc gira de mig en mig grau |
 
@@ -42,7 +42,7 @@ Els deu passos del nivell guiat són:
 7. Calcular l’índex de refracció: a l’ESO, la mitjana dels quocients sin i / sin r; al Batxillerat, el pendent de la recta sin i davant de sin r.
 8. Girar el semicilindre i buscar l’angle límit L.
 9. Calcular n = 1 / sin L i comparar-lo amb el pas 7.
-10. Repte: mesurar l’índex de la peça B, amb el mètode que es triï.
+10. Repte: mesurar l’índex de la peça B, amb el mètode que es trie.
 
 ### Errors amb conseqüències
 
@@ -66,7 +66,7 @@ Els deu passos del nivell guiat són:
 
 ## Clau de les peces
 
-Per corregir el nivell lliure. Índexs a 650 nm, d’1,41 a 1,72, sense dos d’iguals. Es donen els angles de refracció per a i = 30° i 60° i l’angle límit, L = arcsin (1 / n). Com que els angles es llegixen amb ± 0,5°, n ha de eixir dins de ± 0,02.
+Per corregir el nivell lliure. Índexs a 650 nm, d’1,41 a 1,72, sense dos d’iguals. Es donen els angles de refracció per a i = 30° i 60° i l’angle límit, L = arcsin (1 / n). Com que els angles es llegixen amb ± 0,5°, n ha d’eixir dins de ± 0,02.
 
 | Peça | n | r amb i = 30° | r amb i = 60° | Angle límit L |
 | --- | --- | --- | --- | --- |
@@ -134,7 +134,7 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 | «En un material dens la llum va més de pressa» o «canvia de color» | Va més a poc a poc i la seua longitud d’ona s’escurça; el color (la freqüència) no canvia | «El que no es veu»: les crestes s’ajunten |
 | «En la reflexió total la llum es queda dins» | Ix sencera per la cara corba | El raig reflectit passat l’angle límit |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Llum monocromàtica** de 650 nm: no hi ha dispersió.
 2. **Semicilindre perfecte i centrat:** la llum travessa la cara corba sense desviar-se, sempre per la normal.

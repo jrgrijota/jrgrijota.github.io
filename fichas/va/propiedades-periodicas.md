@@ -14,7 +14,7 @@ Amb la simulació de propietats periòdiques compararàs àtoms per dins: la seu
 2. **Observa.** Prepara la simulació, mira què passa i apunta les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/propiedades-periodicas** i posa el que diu «Prepara la simulació».
 
@@ -197,14 +197,14 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 ## Reptes
 
-Obre el tauler de [Reptes](https://simulaciencia.es/va/simulacions/propiedades-periodicas/?retos=1) (botó ★) i aconsegueix els que puguis. Es desen només al teu navegador.
+Obre el tauler de [Reptes](https://simulaciencia.es/va/simulacions/propiedades-periodicas/?retos=1) (botó ★) i aconsegueix els que pugues. Es desen només al teu navegador.
 
 | Repte | Com l’he aconseguit? |
 | --- | --- |
 |  |  |
 |  |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació i justifica cada resposta amb la capa de l’electró i la càrrega nuclear efectiva.
 
@@ -224,7 +224,7 @@ Resol sense la simulació i justifica cada resposta amb la capa de l’electró 
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |

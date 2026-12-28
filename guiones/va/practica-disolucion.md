@@ -30,7 +30,7 @@ La pràctica es fa al laboratori simulat de [simulaciencia.es/va/simulacions/pra
 
 ## Seguretat i residus
 
-Posa’t les ulleres i els guants: el sulfat de coure(II) és nociu i perillós per al medi aquàtic. El que sobri no va a la pica.
+Posa’t les ulleres i els guants: el sulfat de coure(II) és nociu i perillós per al medi aquàtic. El que sobre no va a la pica.
 
 ## Abans de començar
 
@@ -89,11 +89,11 @@ Escriu cada operació amb els seus nombres i les seues unitats.
 ## Qüestions
 
 1. Per què es tara el vidre de rellotge?
-2. Per què cal esbandir el vas tres vegades? Què passaria amb la concentració si no ho fessis?
+2. Per què cal esbandir el vas tres vegades? Què passaria amb la concentració si no ho feres?
 3. Què veus a la vista ampliada si mires l’aforament amb l’ull més alt que la marca? Com afectaria el volum?
 4. Què passa si no inverteixes el matràs? Per què?
 5. Si tires la meitat de la teua dissolució en un altre vas, quina concentració té?
-6. (Batxillerat) Quina concentració t’hauria sortit si haguessis fet servir la massa molar del CuSO₄ sense aigua (159,6 g/mol)?
+6. (Batxillerat) Quina concentració t’hauria sortit si hagueres fet servir la massa molar del CuSO₄ sense aigua (159,6 g/mol)?
 
 | Respostes |
 | --- |

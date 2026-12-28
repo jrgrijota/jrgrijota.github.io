@@ -16,7 +16,7 @@ Preparar una dissolució diluïda de sulfat de coure(II) a partir d’una dissol
 - Este solut és en un volum de mare **V₁ = m / c₁**.
 - Ajuntant-les: **c₁ · V₁ = c₂ · V₂**. El **factor de dilució** és V₂ / V₁: diu quantes vegades més diluïda queda.
 
-No s’afegix «tanta aigua»: s’omple el matràs fins a l’**aforament**, que és el que fixa el volum final. Una **pipeta aforada** mesura un sol volum amb molta precisió, quan el fons del menisc toca la seua marca.
+No s’afegix «tanta aigua»: s’ompli el matràs fins a l’**aforament**, que és el que fixa el volum final. Una **pipeta aforada** mesura un sol volum amb molta precisió, quan el fons del menisc toca la seua marca.
 
 ## Material
 
@@ -59,9 +59,9 @@ Contesta també:
 ## Procediment
 
 1. Posa’t les ulleres i els guants. Obre el pot i aboca al vas una mica més de mare de la que pipetejaràs. El vas ha d’estar net i sec.
-2. Agafa del suport la pipeta que mesura just el teu volum de mare. Porta-la al vas amb la punta ben enfonsada i arrossega cap amunt la roda de l’aspirador fins a passar la marca. La punta no ha de eixir del líquid.
+2. Agafa del suport la pipeta que mesura just el teu volum de mare. Porta-la al vas amb la punta ben enfonsada i arrossega cap amunt la roda de l’aspirador fins a passar la marca. La punta no ha d’eixir del líquid.
 3. Arrossega la roda cap avall, a poc a poc, fins que el fons del menisc toque la marca. Mira la vista ampliada.
-4. Destapa el matràs, porta la pipeta a la seua boca i toca-la perquè es buidi sola. **No bufis l’última gota.**
+4. Destapa el matràs, porta la pipeta a la seua boca i toca-la perquè es buide sola. **No bufes l’última gota.**
 5. Afegix aigua amb el setrill fins a prop de l’aforament i acaba amb el comptagotes, gota a gota, amb l’ull a l’altura de l’aforament. Si et passes, no es pot treure aigua: cal començar de nou.
 6. Posa el tap i **inverteix el matràs deu vegades**. Fixa’t abans en el color.
 7. Prem «Lliurar al tècnic» i apunta la concentració que mesura.

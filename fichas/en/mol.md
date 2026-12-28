@@ -18,7 +18,7 @@ If your prediction does not come true, do not rub it out: getting it wrong and u
 
 Each activity has a link that opens the simulation ready set up. If you have the worksheet on paper, go to **simulaciencia.es/en/simulations/mol** and set what it says in «Set up the simulation».
 
-**How to read the scene.** At the top you choose the mode: **Counting by weighing**, **One mole of each** or **Gases**. The balance measures to two decimal places (0.01 g). On the right, the **The calculation** column links mass (m), amount of substance (n, in mol) and number of particles (N).
+**How to read the scene.** At the top you choose the mode: **Counting by weighing**, **One mole of each** or **Gases**. The balance measures to two decimal places (0.01 g). On the right, the column **The calculation** links mass (m), amount of substance (n, in mol) and number of particles (N).
 
 ## Before you start
 

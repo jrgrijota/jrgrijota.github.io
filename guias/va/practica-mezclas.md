@@ -2,7 +2,7 @@
 
 ## Fitxa ràpida
 
-Pràctica de laboratori simulada en què l’alumnat rep una mescla numerada de **sorra, sal i llimadures de ferro** i l’ha de separar i quadrar les masses: imant dins d’una bossa, dissoldre la sal en la quantitat justa d’aigua, filtrar, comprovar el filtrat amb un làser (efecte Tyndall), evaporar en una càpsula i assecar la sorra. Tot el material s’agafa i s’arrossega, com al laboratori. Els errors no s’impedeixen: deixen empremta (cristalls sense dissoldre, filtrat tèrbol, sal que salta, sorra humida que pesa de més) i l’informe final els explica. El seu ús principal és 2n i 3r d’ESO.
+Pràctica de laboratori simulada en què l’alumnat rep una mescla numerada de **sorra, sal i llimadures de ferro** i l’ha de separar i quadrar les masses: imant dins d’una bossa, dissoldre la sal en la quantitat justa d’aigua, filtrar, comprovar el filtrat amb un làser (efecte Tyndall), evaporar en una càpsula i assecar la sorra. Tot el material s’agafa i s’arrossega, com al laboratori. Els errors no s’impedeixen: deixen empremta (cristalls sense dissoldre, filtrat térbol, sal que salta, sorra humida que pesa de més) i l’informe final els explica. El seu ús principal és 2n i 3r d’ESO.
 
 | Dada | Detall |
 | --- | --- |
@@ -12,7 +12,7 @@ Pràctica de laboratori simulada en què l’alumnat rep una mescla numerada de 
 | Matèria | Física i Química |
 | Durada orientativa | Una sessió de 50 minuts |
 | Agrupament | Individual o per parelles, amb un ordinador o tauleta per grup |
-| Material | Navegador, sense instal·lar res. El guió imprès o en digital i calculadora |
+| Material | Navegador, sense instal·lar res. El guió imprés o en digital i calculadora |
 | Coneixements previs | Mescla i substància pura; per a 3r d’ESO, solubilitat i tant per cent |
 | Accessibilitat | Es fa servir amb el ratolí, amb el dit o amb el teclat (focus a cada objecte) |
 
@@ -99,7 +99,7 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 
 *13–14 anys · 8th grade als EUA · Year 9 al Regne Unit*
 
-**Sabers bàsics.** Bloc B, «La matèria»: «Substàncies pures i mescles. Mescles d’especial interès: dissolucions aquoses, aliatges i col·loides. Mètodes de separació de mescles».
+**Sabers bàsics.** Bloc B, «La matèria»: «Substàncies pures i mescles. Mescles d’especial interés: dissolucions aquoses, aliatges i col·loides. Mètodes de separació de mescles».
 
 **Proposta (50 min), amb `curso=2`.** Pregunta inicial: «Com separaries sorra, sal i ferro?». Nivell guiat per parelles. Tancament: per què la suma de les masses no dona exactament el total?
 
@@ -131,7 +131,7 @@ Amb `curso=3`: l’aigua es calcula amb la solubilitat, per al pitjor cas, i la 
 | «El filtre separa la sal» | La sal dissolta passa el filtre; només s’hi queda la sorra | En evaporar el filtrat apareix la sal |
 | «Les masses sempre quadren» | Hi ha pèrdues i errors: cadascun té una causa | Informe del tècnic |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Solubilitat** fixa de la sal comuna, 36 g per 100 g d’aigua a 20 °C; 1 mL d’aigua = 1 g.
 2. **Sense soroll ocult.** Les diferències en les masses vénen dels errors de procediment.

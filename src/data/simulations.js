@@ -163,7 +163,7 @@ export const simulations = [
     va: {
       title: 'Cinètica dels gasos',
       description:
-      "Mira per dins un globus i un cilindre amb èmbol: les molècules xoquen contra les parets i estos xocs són la pressió. Comprova les lleis de Boyle, Charles, Gay-Lussac i Avogadro.",
+      "Mira per dins un globus i un cilindre amb émbol: les molècules xoquen contra les parets i estos xocs són la pressió. Comprova les lleis de Boyle, Charles, Gay-Lussac i Avogadro.",
     },
     pt: {
       title: "Teoria cinética dos gases",
@@ -904,7 +904,7 @@ export const simulations = [
     va: {
       title: "Llei de Boyle-Mariotte",
       description:
-        "Pràctica de laboratori: tanca aire en una xeringa, canvia el seu volum amb l’èmbol, llegix la pressió al manòmetre i comprova que P · V és constant. Nivell guiat i nivell lliure.",
+        "Pràctica de laboratori: tanca aire en una xeringa, canvia el seu volum amb l’émbol, llegix la pressió al manòmetre i comprova que P · V és constant. Nivell guiat i nivell lliure.",
     },
     pt: {
       title: "Lei de Boyle-Mariotte",
@@ -1439,7 +1439,7 @@ export const simulations = [
     va: {
       title: "Pèndol simple",
       description:
-        "Pràctica de laboratori: munta un pèndol, mesura’n la longitud i cronometra tu mateix deu oscil·lacions. Comprova si el període depèn de la massa i de l’amplitud, obtén g amb la gràfica T²–L i mesura sense regle un pèndol llarg. Nivell guiat i nivell lliure.",
+        "Pràctica de laboratori: munta un pèndol, mesura’n la longitud i cronometra tu mateix deu oscil·lacions. Comprova si el període depén de la massa i de l’amplitud, obtén g amb la gràfica T²–L i mesura sense regle un pèndol llarg. Nivell guiat i nivell lliure.",
     },
     pt: {
       title: "Pêndulo simples",
@@ -1649,7 +1649,7 @@ export const simulations = [
     va: {
       title: "Valoració àcid-base",
       description:
-        "Pràctica de laboratori: omple una bureta amb NaOH, mesura l’àcid amb una pipeta aforada i valora’l amb fenolftaleïna fins al rosa pàl·lid. Al Batxillerat, la corba de pH d’un vinagre amb el pH-metre. Nivell guiat i nivell lliure.",
+        "Pràctica de laboratori: ompli una bureta amb NaOH, mesura l’àcid amb una pipeta aforada i valora’l amb fenolftaleïna fins al rosa pàl·lid. Al Batxillerat, la corba de pH d’un vinagre amb el pH-metre. Nivell guiat i nivell lliure.",
     },
     pt: {
       title: "Titulação ácido-base",
@@ -1775,7 +1775,7 @@ export const simulations = [
     va: {
       title: "Diluir una dissolució",
       description:
-        "Pràctica de laboratori: calcula quanta dissolució mare necessites, tria la pipeta aforada, omple-la amb l’aspirador i enrasa-la, passa-la al matràs i enrasa gota a gota. «Veure el solut» mostra que el solut es conserva. Nivell guiat i nivell lliure.",
+        "Pràctica de laboratori: calcula quanta dissolució mare necessites, tria la pipeta aforada, ompli-la amb l’aspirador i enrasa-la, passa-la al matràs i enrasa gota a gota. «Veure el solut» mostra que el solut es conserva. Nivell guiat i nivell lliure.",
     },
     pt: {
       title: "Diluir uma solução",

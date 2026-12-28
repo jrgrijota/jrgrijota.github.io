@@ -40,7 +40,7 @@ El botó ? obre «Com fer servir la taula» i «Pensa i comprova», amb quatre p
 
 1. Obre l’explicació d’un grup i la d’un període.
 2. Troba una temperatura a la qual el brom ja és gas i el mercuri continua líquid.
-3. Viatja al 1869 i toca els buits que va deixar Mendeléiev.
+3. Viatja a l’any 1869 i toca els buits que va deixar Mendeléiev.
 
 Es desen al navegador, sense enviar res.
 

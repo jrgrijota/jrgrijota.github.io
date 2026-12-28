@@ -14,7 +14,7 @@ Amb la simulació «El mol: comptar pesant» descobriràs com es poden comptar c
 2. **Observa.** Prepara la simulació, mira què passa i apunta les dades.
 3. **Explica.** Compara el que ha passat amb el que vas predir i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/mol** i posa el que diu «Prepara la simulació».
 
@@ -119,7 +119,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | Àtoms en total |  |
 | Àtoms d’hidrogen |  |
 
-| Quantitat demanada | El meu càlcul de n (mol) | El meu càlcul de N | L’encerto? |
+| Quantitat demanada | El meu càlcul de n (mol) | El meu càlcul de N | L’encerte? |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
@@ -154,7 +154,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació. Escriu l’operació amb les unitats i el resultat. Masses molars: Cu 63,55 g/mol; NaCl 58,44 g/mol; CO₂ 44,01 g/mol. N<sub>A</sub> = 6,022 · 10²³.
 
@@ -172,7 +172,7 @@ Resol sense la simulació. Escriu l’operació amb les unitats i el resultat. M
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |

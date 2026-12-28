@@ -102,7 +102,7 @@ Els sabers citats són els del currículum LOMLOE de la Comunitat de Madrid, en 
 | «El fluor és el que allibera més energia en captar un electró» | El clor n’allibera més (348,6 davant de 328,2 kJ/mol): en el fluor, tan petit, l’electró nou es repel·leix amb els altres | Mode Afinitat, F davant de Cl |
 | «Els gasos nobles tenen l’afinitat més alta perquè són estables» | No capten electrons: l’anió no és estable | Repte 5 amb l’argó |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Slater explica, no calcula.** Les regles de Slater donen una idea de la càrrega efectiva, però no distingeixen un electró p d’un s de la mateixa capa ni la repulsió entre dos electrons al mateix orbital. Per això no expliquen les excepcions B/Be i O/N, i l’escena ho diu.
 2. **Radis d’origen diferent.** El radi atòmic és calculat (Clementi); a Radi iònic s’usen radis de cristall (Shannon) i l’àtom es dibuixa amb el seu radi covalent, per no barrejar orígens. En les energies successives, l’ió es dibuixa amb un radi estimat («≈»).
@@ -117,8 +117,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/propiedades-periodi
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 1r de Batxillerat | Activitats 1 a 4 i Aplica el que has après (1 i 2) | Una sessió de 50 minuts |
-| 2n de Batxillerat | Totes, amb Aplica el que has après i Per ampliar | Dues sessions |
+| 1r de Batxillerat | Activitats 1 a 4 i Aplica el que has aprés (1 i 2) | Una sessió de 50 minuts |
+| 2n de Batxillerat | Totes, amb Aplica el que has aprés i Per ampliar | Dues sessions |
 
 ### Solucions
 

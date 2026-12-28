@@ -2,7 +2,7 @@
 
 ## Fitxa ràpida
 
-La taula de SimulaCiencia és una taula periòdica interactiva pensada per projectar-la a classe: es toca un grup, un període o una casella i la taula apaga la resta i explica, en gran i amb dibuixos, per què és així. Té cinc vistes: **Famílies** (amb els blocs s, p, d i f i l’escala de metalls i no-metalls), **Estat** a qualsevol temperatura, **Descobriment** any a any amb els buits de Mendeléiev, **En la vida diària** (usos, el mòbil per dins i el risc de subministrament) i **Altres taules** (la taula llarga, els isòtops, l’origen dels elements i sis taules històriques). No substituix les simulacions de configuració electrònica o de propietats periòdiques: n’és la porta d’entrada. El seu ús principal és 2n i 3r d’ESO, i acompanya fins al Batxillerat.
+La taula de SimulaCiencia és una taula periòdica interactiva pensada per projectar-la a classe: es toca un grup, un període o una casella i la taula apaga la resta i explica, en gran i amb dibuixos, per què és així. Té cinc vistes: **Famílies** (amb els blocs s, p, d i f i l’escala de metalls i no-metalls), **Estat** a qualsevol temperatura, **Descobriment** any a any amb els buits de Mendeléiev, **En la vida diària** (usos, el mòbil per dins i el risc de subministrament) i **Altres taules** (la taula llarga, els isòtops, l’origen dels elements i sis taules històriques). No substituïx les simulacions de configuració electrònica o de propietats periòdiques: n’és la porta d’entrada. El seu ús principal és 2n i 3r d’ESO, i acompanya fins al Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
@@ -11,7 +11,7 @@ La taula de SimulaCiencia és una taula periòdica interactiva pensada per proje
 | Matèria | Física i Química |
 | Durada orientativa | Uns minuts cada vegada que calga a classe; la fitxa d’activitats dona per a una sessió |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res. Al mòbil la taula es parteix en dues meitats |
-| Coneixements previs | Cap per a 2n d’ESO: protons, neutrons i electrons s’introduixen en tocar el nombre atòmic |
+| Coneixements previs | Cap per a 2n d’ESO: protons, neutrons i electrons s’introduïxen en tocar el nombre atòmic |
 | Accessibilitat | Quatre temes visuals a l’engranatge (SimulaCiencia, Fosc, Clar i Alt contrast) i pantalla completa. Caselles grans, pensades per llegir-se des del fons de l’aula. Les explicacions es tanquen amb ✕ o Esc. Els girs en canviar de vista respecten «reduir el moviment» |
 
 Insereix-la a la teua aula virtual: [passos per a Moodle, Google Sites, Teams i més](https://simulaciencia.es/va/inserir/)
@@ -30,9 +30,9 @@ Els nombres de dalt són els **grups** i els de l’esquerra, els **períodes**.
 | --- | --- |
 | Famílies | Colors per famílies. «Blocs s, p, d, f» acoloreix per l’orbital que s’està omplint, amb els colors de Configuració electrònica. La línia en escala separa metalls i no-metalls. Disposició de la IUPAC: luteci i laurenci al grup 3. Del 104 endavant, vora discontínua: propietats previstes, no mesurades |
 | Estat | Sòlid, líquid o gas a la temperatura del termòmetre (de −273 a 6000 °C) i a 1 atm, amb partícules que es mouen més de pressa en escalfar. Dreceres a 25, 37, 100 i 1538 °C. Escala comprimida. L’heli no se solidifica a 1 atm; el carboni i l’arsènic sublimen; l’àstat, el franci i els del 100 endavant no s’han pogut mesurar mai |
-| Descobriment | Es mou l’any i apareixen els elements segons es van descobrir o aïllar. El 1869, els buits que va deixar Mendeléiev (escandi, gal·li, germani i tecneci). Cada casella porta la bandera del país d’avui on es va descobrir; a Espanya, el tungstè (germans Elhuyar, 1783) i el platí (Antonio de Ulloa, 1748) |
+| Descobriment | Es mou l’any i apareixen els elements segons es van descobrir o aïllar. El 1869, els buits que va deixar Mendeléiev (escandi, gal·li, germani i tecneci). Cada casella porta la bandera del país d’avui on es va descobrir; a Espanya, el tungsté (germans Elhuyar, 1783) i el platí (Antonio de Ulloa, 1748) |
 | En la vida diària | Un ús quotidià de cada element (usos), què hi ha dins d’un mòbil (mòbil) i el risc de subministrament d’1 a 10 (risc, del Servei Geològic Britànic, recollit per la Royal Society of Chemistry) |
-| Altres taules | En miniatura, i s’amplien amb ⤢: la taula llarga de 32 columnes, la dels isòtops (uns 3100 nuclis amb la seua semivida), l’origen dels elements (Big Bang, estrelles, supernoves, col·lisions d’estrelles de neutrons…) i sis taules històriques: tríades de Döbereiner, cargol de Chancourtois, octaves de Newlands, Mendeléiev 1869, Meyer i Moseley |
+| Altres taules | En miniatura, i s’amplien amb ⤢: la taula llarga de 32 columnes, la dels isòtops (uns 3100 nuclis amb la seua semivida), l’origen dels elements (Big Bang, estrelles, supernoves, col·lisions d’estrelles de neutrons…) i sis taules històriques: tríades de Döbereiner, caragol de Chancourtois, octaves de Newlands, Mendeléiev 1869, Meyer i Moseley |
 
 El botó ? obre «Com fer servir la taula» i «Pensa i comprova», amb quatre preguntes: si està ordenada per massa, si l’hidrogen és un metall alcalí, si tots els metalls són sòlids i si un isòtop és un altre element.
 
@@ -40,7 +40,7 @@ El botó ? obre «Com fer servir la taula» i «Pensa i comprova», amb quatre p
 
 1. Obre l’explicació d’un grup i la d’un període.
 2. Troba una temperatura a la qual el brom ja és gas i el mercuri continua líquid.
-3. Viatja al 1869 i toca els buits que va deixar Mendeléiev.
+3. Viatja a l’any 1869 i toca els buits que va deixar Mendeléiev.
 
 Es desen al navegador, sense enviar res.
 
@@ -85,7 +85,7 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-Tocar un període per veure que és la capa més alta ocupada, i «Blocs s, p, d, f» per relacionar la posició amb l’última subcapa que s’omple. Continuar amb la simulació de Configuració electrònica.
+Tocar un període per veure que és la capa més alta ocupada, i «Blocs s, p, d, f» per relacionar la posició amb l’última subcapa que s’ompli. Continuar amb la simulació de Configuració electrònica.
 
 ### 1r de Batxillerat: història de la taula
 
@@ -108,7 +108,7 @@ Tocar un període per veure que és la capa més alta ocupada, i «Blocs s, p, d
 | «Els electrons giren en òrbites» | Estan repartits en núvols; les corones són zones de probabilitat | Els àtoms de la targeta del període |
 | «Els elements es van inventar tots alhora» | Es van anar descobrint durant segles, i la taula tenia buits | Descobriment, movent l’any |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Estat a 1 atm.** Els punts de fusió i d’ebullició són a pressió normal. L’escala de temperatura està comprimida.
 2. **Partícules a Estat.** Les partícules són una il·lustració del model cinètic amb xocs elàstics, no les de l’element concret.
@@ -123,8 +123,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/tabla-periodica/) s
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 2n d’ESO | Activitats 1 a 4 i Aplica el que has après (1 a 3) | Una sessió de 50 minuts |
-| 3r d’ESO | Activitats 1 a 6, reptes i Aplica el que has après | Una sessió de 50 minuts |
+| 2n d’ESO | Activitats 1 a 4 i Aplica el que has aprés (1 a 3) | Una sessió de 50 minuts |
+| 3r d’ESO | Activitats 1 a 6, reptes i Aplica el que has aprés | Una sessió de 50 minuts |
 | 1r de Batxillerat | Per ampliar | 20 minuts |
 
 ### Solucions

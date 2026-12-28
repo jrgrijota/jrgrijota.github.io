@@ -42,7 +42,7 @@ Una rampa d’1 m amb un bloc. L’**extrem alt** (cercle cian) s’arrossega pe
 5. Mesura el μe de la superfície misteriosa.
 6. Llança el bloc de goma rampa amunt a 30°: torna a baixar?
 7. Puja el bloc de fusta a velocitat constant amb el dinamòmetre.
-8. Llança el bloc perquè s’aturi just al final de la rampa, a menys de 3 cm.
+8. Llança el bloc perquè s’ature just al final de la rampa, a menys de 3 cm.
 
 ### Repartir la simulació ja preparada
 
@@ -67,7 +67,7 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 
 **Sabers bàsics.** Bloc D: «Caràcter vectorial de les forces: ús de l’àlgebra vectorial bàsica per a la realització gràfica i numèrica d’operacions amb forces […]» i «Principals forces de l’entorn quotidià: reconeixement del pes, la normal, el fregament, la tensió o l’empenyiment».
 
-Només **Descompondre el pes** i els casos límit, sense fregament i després amb fusta. Per què un camió puja a poc a poc una pujada i per què és més fàcil empènyer una càrrega per una rampa que aixecar-la. Uns 25 minuts.
+Només **Descompondre el pes** i els casos límit, sense fregament i després amb fusta. Per què un camió puja a poc a poc una pujada i per què és més fàcil empényer una càrrega per una rampa que aixecar-la. Uns 25 minuts.
 
 ### 1r de Batxillerat: dinàmica al pla inclinat
 
@@ -88,18 +88,18 @@ Només **Descompondre el pes** i els casos límit, sense fregament i després am
 | --- | --- | --- |
 | «En inclinar la rampa, el pes disminueix» | El pes no canvia; canvia com es repartix | La fletxa P no canvia en inclinar |
 | «Les components són forces que se sumen al pes» | Són el mateix pes partit en dos | Les fletxes discontínues i l’ajuda |
-| «Px sempre va amb cosinus» | Depèn de quin angle es mesure; amb α el de la rampa, Px = P · sin α | Casos límit i «Veure per què és α» |
+| «Px sempre va amb cosinus» | Depén de quin angle es mesure; amb α el de la rampa, Px = P · sin α | Casos límit i «Veure per què és α» |
 | «La normal sempre val m · g» | A la rampa, N = P · cos α | A 60°, N és la meitat del pes |
 | «La normal és la reacció del pes» | Totes dues actuen sobre el bloc; la reacció del pes és la força amb què el bloc atreu la Terra | L’ajuda |
 | «El fregament estàtic sempre val μe · N» | Val el que calga, fins a este màxim | El tauler amb el valor real i el màxim entre parèntesis |
 | «Un bloc més pesant llisca abans» | Llisca al mateix angle: tan α = μe, la massa se’n va | Canviar la massa a «Quan llisca?» |
-| «Si llanço el bloc cap amunt, sempre torna a baixar» | Només si tan α > μe | Repte 6 amb la goma a 30° |
+| «Si llance el bloc cap amunt, sempre torna a baixar» | Només si tan α > μe | Repte 6 amb la goma a 30° |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
-1. **Bloc que no gira.** Per al seu moviment és igual on es dibuixin les forces.
+1. **Bloc que no gira.** Per al seu moviment és igual on es dibuixen les forces.
 2. **Coeficients orientatius.** Depenen de l’acabat de les superfícies. g = 9,8 m/s².
-3. **Fregament de Coulomb.** El dinàmic és constant i no depèn de la velocitat. En passar l’angle límit, el bloc només baixa en prémer «Deixar anar el bloc», per poder llegir els valors.
+3. **Fregament de Coulomb.** El dinàmic és constant i no depén de la velocitat. En passar l’angle límit, el bloc només baixa en prémer «Deixar anar el bloc», per poder llegir els valors.
 4. **Rampa d’1 m.** Els llançaments es limiten a la llargada de la rampa.
 
 ## Fitxa d’activitats de l’alumnat
@@ -108,8 +108,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/plano-inclinado/) s
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 4t d’ESO | Activitats 1 i 2 i Aplica el que has après (1) | Mitja sessió |
-| 1r de Batxillerat | Activitats 1 a 5, reptes i Aplica el que has après | Una sessió de 50 minuts |
+| 4t d’ESO | Activitats 1 i 2 i Aplica el que has aprés (1) | Mitja sessió |
+| 1r de Batxillerat | Activitats 1 a 5, reptes i Aplica el que has aprés | Una sessió de 50 minuts |
 
 ### Solucions
 

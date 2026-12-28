@@ -17,7 +17,7 @@ Os compoñentes dunha mestura pódense separar aproveitando as propiedades que o
 - **Filtración:** o papel de filtro deixa pasar a auga co sal disolto (o **filtrado**) e retén a area.
 - **Evaporación:** ao quentar o filtrado, a auga evapórase e o sal queda na cápsula.
 
-Un líquido que parece transparente pode levar partículas moi pequenas en suspensión: se un raio láser se ve ao atravesalo, haias (**efecto Tyndall**).
+Un líquido que parece transparente pode levar partículas moi pequenas en suspensión: se un raio láser se ve ao atravesalo, haina (**efecto Tyndall**).
 
 ## Material
 

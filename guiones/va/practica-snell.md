@@ -53,7 +53,7 @@ Respon abans de mesurar.
 3. Gira el disc des del pom fins que el raig que entra marque 10°. Porta la vista ampliada al raig que ix i llegix-ne l’angle. **Els dos angles es compten des de la línia vermella del 0 (la normal), no des de la cara plana.**
 4. Repeteix-ho de 10 en 10° fins a 70°.
 5. Busca el raig que es reflecteix a la cara plana i apunta’n l’angle.
-6. Gira el semicilindre perquè la llum entre per la cara corba. Puja l’angle fins que deixe de eixir llum per la cara plana: este és l’angle límit, L.
+6. Gira el semicilindre perquè la llum entre per la cara corba. Puja l’angle fins que deixe d’eixir llum per la cara plana: este és l’angle límit, L.
 7. Canvia el metacrilat per la teua peça numerada i repeteix els passos 3, 4 i 6.
 
 ## Taula de dades

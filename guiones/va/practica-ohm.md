@@ -29,7 +29,7 @@ El valor d’una resistència ve en **bandes de colors**: les dues primeres són
 La pràctica es fa al laboratori simulat de [simulaciencia.es/va/simulacions/practica-ohm](https://simulaciencia.es/va/simulacions/practica-ohm/?nivel=libre), al nivell **Lliure**.
 
 - Font d’alimentació de 0 a 12 V.
-- Portaresistències i la resistència que t’indiqui el teu professor o professora (de l’1 al 30), d’1/4 W.
+- Portaresistències i la resistència que t’indique el teu professor o professora (de l’1 al 30), d’1/4 W.
 - Dos multímetres amb selector i borns COM, VΩ i mA.
 - Cables i lupa de 5 augments.
 - Bombeta de llanterna de 6 V per al repte final.
@@ -103,7 +103,7 @@ Escriu cada operació amb els seus nombres i les seues unitats.
 1. Els teus punts són en una recta que passa per l’origen? Què significa?
 2. Coincideixen R del pendent, R de l’ohmímetre i el valor nominal? Per què no han de coincidir exactament amb el nominal?
 3. Per què cal mesurar amb l’ohmímetre amb la font apagada i la resistència fora del circuit?
-4. Què passaria si connectessis l’amperímetre en paral·lel?
+4. Què passaria si connectares l’amperímetre en paral·lel?
 5. Calcula la potència de la teua resistència amb 4 V (P = V · I). És per sota d’1/4 W?
 6. La bombeta complix la llei d’Ohm? Com canvia V / I en pujar la tensió? Per què?
 

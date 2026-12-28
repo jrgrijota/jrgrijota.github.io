@@ -6,7 +6,7 @@
 
 ## Què aprendràs
 
-Amb la simulació de magnetisme veuràs el camp magnètic dels imants, de la Terra i dels corrents amb limalles i brúixoles. Descobriràs que un corrent crea un camp magnètic, com es corba un feix d’electrons dins d’un camp i com un imant en moviment produix corrent en una bobina.
+Amb la simulació de magnetisme veuràs el camp magnètic dels imants, de la Terra i dels corrents amb limalles i brúixoles. Descobriràs que un corrent crea un camp magnètic, com es corba un feix d’electrons dins d’un camp i com un imant en moviment produïx corrent en una bobina.
 
 **Com es treballa.** Cada activitat té tres passos:
 
@@ -14,7 +14,7 @@ Amb la simulació de magnetisme veuràs el camp magnètic dels imants, de la Ter
 2. **Observa.** Prepara la simulació, mira què passa i apunta les dades.
 3. **Explica.** Compara el que ha passat amb el que vas predir i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/magnetismo** i posa el que diu «Prepara la simulació».
 
@@ -30,7 +30,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | b) El pol nord geogràfic de la Terra és un pol nord magnètic. |  |
 | c) Un imant atreu tots els metalls. |  |
 | d) Per un cable amb corrent hi passa alguna cosa que mou una brúixola propera. |  |
-| e) Un imant quiet dins d’una bobina produix corrent. |  |
+| e) Un imant quiet dins d’una bobina produïx corrent. |  |
 
 ## Activitat 1. Els pols d’un imant
 
@@ -95,7 +95,7 @@ Canvia la forma de l’imant a **Terra**. Cap a on apunta la punta vermella de l
 | --- |
 |  |
 
-**Observa.** Arrossega la brúixola gran fins que marqui 45° i llegix la gràfica «Camp del fil i distància» per completar la taula.
+**Observa.** Arrossega la brúixola gran fins que marque 45° i llegix la gràfica «Camp del fil i distància» per completar la taula.
 
 | Distància r (cm) | B del fil (µT) | B · r (µT · cm) |
 | --- | --- | --- |
@@ -103,7 +103,7 @@ Canvia la forma de l’imant a **Terra**. Cap a on apunta la punta vermella de l
 | 4,6 |  |  |
 | 10 |  |  |
 
-**Explica.** Com depèn B de la distància? Comprova les teues dades amb B = 2 · 10⁻⁷ · I / r.
+**Explica.** Com depén B de la distància? Comprova les teues dades amb B = 2 · 10⁻⁷ · I / r.
 
 | La meua explicació |
 | --- |
@@ -161,14 +161,14 @@ Canvia la forma de l’imant a **Terra**. Cap a on apunta la punta vermella de l
 
 ## Reptes
 
-Obre el tauler de [Reptes](https://simulaciencia.es/va/simulacions/magnetismo/?retos=1) (botó ★) i aconsegueix els que puguis. Només es desen al teu navegador.
+Obre el tauler de [Reptes](https://simulaciencia.es/va/simulacions/magnetismo/?retos=1) (botó ★) i aconsegueix els que pugues. Només es desen al teu navegador.
 
 | Repte | Com l’he aconseguit? |
 | --- | --- |
 |  |  |
 |  |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació. Escriu l’operació amb les unitats quan hi haja càlcul.
 
@@ -198,7 +198,7 @@ Resol sense la simulació. Escriu l’operació amb les unitats quan hi haja cà
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |
@@ -216,5 +216,5 @@ Marca amb una X com et veus en acabar.
 | Explicar que un corrent crea un camp magnètic |  |  |  |
 | Calcular el camp d’un fil recte |  |  |  |
 | Explicar com es mou una càrrega en un camp magnètic |  |  |  |
-| Explicar quan un imant produix corrent en una bobina |  |  |  |
+| Explicar quan un imant produïx corrent en una bobina |  |  |  |
 | Fer servir una predicció i una observació per canviar una idea que tenia |  |  |  |

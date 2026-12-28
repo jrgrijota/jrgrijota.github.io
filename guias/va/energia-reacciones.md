@@ -2,7 +2,7 @@
 
 ## Fitxa ràpida
 
-La simulació de l’energia de les reaccions convertix la termoquímica en nivells i camins dibuixats a escala: pujar absorbeix energia (taronja) i baixar en desprèn (blau). Té quatre modes. A **Entalpia i enllaços** es trenquen i es formen els enllaços un per un i l’escala d’entalpia es dibuixa a escala fins a tancar el balanç en ΔH. A **Llei de Hess** s’inverteixen i es multipliquen reaccions dada fins a sumar la reacció objectiu. A **Born-Haber** es recorre el cicle de formació d’una sal pas a pas per trobar l’energia reticular. A **Gibbs** un comandament de temperatura mostra les fletxes ΔH, −T · ΔS i ΔG i el punt en què canvia l’espontaneïtat. El seu ús principal és 1r de Batxillerat (entalpia i Hess) i Química de 2n de Batxillerat (Born-Haber i Gibbs).
+La simulació de l’energia de les reaccions convertix la termoquímica en nivells i camins dibuixats a escala: pujar absorbeix energia (taronja) i baixar en desprén (blau). Té quatre modes. A **Entalpia i enllaços** es trenquen i es formen els enllaços un per un i l’escala d’entalpia es dibuixa a escala fins a tancar el balanç en ΔH. A **Llei de Hess** s’inverteixen i es multipliquen reaccions dada fins a sumar la reacció objectiu. A **Born-Haber** es recorre el cicle de formació d’una sal pas a pas per trobar l’energia reticular. A **Gibbs** un comandament de temperatura mostra les fletxes ΔH, −T · ΔS i ΔG i el punt en què canvia l’espontaneïtat. El seu ús principal és 1r de Batxillerat (entalpia i Hess) i Química de 2n de Batxillerat (Born-Haber i Gibbs).
 
 | Dada | Detall |
 | --- | --- |
@@ -22,13 +22,13 @@ En tots els modes, a la dreta, **El càlcul** escriu la suma amb els seus nombre
 
 ### Entalpia i enllaços
 
-Sis reaccions: H₂ + Cl₂, combustió del metà, formació d’aigua, N₂ + O₂, síntesi de l’amoníac i hidrogenació de l’etè. Es prem per trencar cada enllaç dels reactius (l’escala puja, taronja) i per formar cada enllaç dels productes (baixa, blau). En tancar el balanç apareix ΔH, un termòmetre de l’entorn (que s’escalfa en les exotèrmiques) i la comparació amb la dada experimental, amb una nota que explica per què no coincideix del tot. Amb l’aigua líquida (botó de condensar), es veu quant més se’n desprèn.
+Sis reaccions: H₂ + Cl₂, combustió del metà, formació d’aigua, N₂ + O₂, síntesi de l’amoníac i hidrogenació de l’eté. Es prem per trencar cada enllaç dels reactius (l’escala puja, taronja) i per formar cada enllaç dels productes (baixa, blau). En tancar el balanç apareix ΔH, un termòmetre de l’entorn (que s’escalfa en les exotèrmiques) i la comparació amb la dada experimental, amb una nota que explica per què no coincideix del tot. Amb l’aigua líquida (botó de condensar), es veu quant més se’n desprén.
 
 Energies d’enllaç (kJ/mol): H–H 436, Cl–Cl 243, H–Cl 432, O=O 498, N≡N 945, N=O 631, C–H 413, O–H 463, C=O 799, N–H 391, C–C 348, C=C 614.
 
 ### Llei de Hess
 
-Una reacció objectiu i dues o tres reaccions dada. Cada dada es pot **invertir** (canvia el signe de ΔH) i **multiplicar** fins que, sumades, donen la reacció objectiu; les espècies que sobren es ratllen. Problemes: C → CO, formar metà, grafit → diamant, cremar metà amb entalpies de formació i la termita. El diagrama dibuixa els dos camins i que ΔH no depèn del camí.
+Una reacció objectiu i dues o tres reaccions dada. Cada dada es pot **invertir** (canvia el signe de ΔH) i **multiplicar** fins que, sumades, donen la reacció objectiu; les espècies que sobren es ratllen. Problemes: C → CO, formar metà, grafit → diamant, cremar metà amb entalpies de formació i la termita. El diagrama dibuixa els dos camins i que ΔH no depén del camí.
 
 ### Born-Haber
 
@@ -63,11 +63,11 @@ Els sabers citats són els del currículum LOMLOE de la Comunitat de Madrid, en 
 
 **Proposta (50 min).**
 
-1. **Pregunta inicial (5 min).** «Trencar un enllaç, absorbeix o desprèn energia?». Molts diuen que en desprèn.
+1. **Pregunta inicial (5 min).** «Trencar un enllaç, absorbeix o desprén energia?». Molts diuen que en desprén.
 2. **H₂ + Cl₂ (10 min).** Trencar i formar, pas a pas. ΔH = 679 − 864 = −185 kJ, gairebé l’experimental.
 3. **Combustió del metà (10 min).** Amb l’aigua gas i després líquida. Per què el càlcul amb energies mitjanes no dona el valor exacte.
 4. **Llei de Hess (20 min).** C → CO i formar metà, per parelles: invertir, multiplicar i sumar.
-5. **Tancament (5 min).** ΔH només depèn del principi i del final.
+5. **Tancament (5 min).** ΔH només depén del principi i del final.
 
 ### Química de 2n de Batxillerat: Born-Haber i espontaneïtat
 
@@ -81,17 +81,17 @@ Els sabers citats són els del currículum LOMLOE de la Comunitat de Madrid, en 
 
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
-| «Trencar enllaços desprèn energia» | Trencar sempre absorbeix; formar en desprèn | L’escala puja (taronja) en trencar |
-| «L’energia es guarda als enllaços i s’allibera en trencar-los» | Es desprèn en formar enllaços més forts que els que es trenquen | El balanç de la combustió del metà |
+| «Trencar enllaços desprén energia» | Trencar sempre absorbeix; formar en desprén | L’escala puja (taronja) en trencar |
+| «L’energia es guarda als enllaços i s’allibera en trencar-los» | Es desprén en formar enllaços més forts que els que es trenquen | El balanç de la combustió del metà |
 | «El càlcul amb energies d’enllaç dona el valor exacte» | Fa servir valors mitjans; la dada experimental és una altra | La comparació amb l’experimental i la seua nota |
-| «Si inverteixo una reacció, ΔH no canvia» | Canvia de signe | Invertir a Llei de Hess |
-| «Per un camí més llarg se’n desprèn més» | ΔH només depèn de l’estat inicial i final | Els dos camins del diagrama de Hess |
+| «Si invertesc una reacció, ΔH no canvia» | Canvia de signe | Invertir a Llei de Hess |
+| «Per un camí més llarg se’n desprén més» | ΔH només depén de l’estat inicial i final | Els dos camins del diagrama de Hess |
 | «ΔH negativa vol dir que és espontània» | Ho decideix ΔG = ΔH − T · ΔS | El gel es fon a 25 °C encara que ΔH > 0 |
 | «Espontània vol dir ràpida» | Espontània no diu res de la velocitat | El propà: ΔG < 0 sempre, però cal una espurna |
 | «Totes les afinitats electròniques desprenen energia» | La segona afinitat de l’oxigen absorbeix 744 kJ/mol | Born-Haber del MgO |
 | «Es pot restar ΔH en kJ i ΔS en J/K» | Cal passar a les mateixes unitats | Pregunta de «Pensa i comprova» a Gibbs |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Dades arrodonides** del CRC Handbook (97a ed.), a 25 °C i condicions estàndard.
 2. **Energies d’enllaç mitjanes**, excepte les de les molècules diatòmiques, que ixen de les entalpies de formació dels àtoms gasosos.
@@ -105,15 +105,15 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/energia-reacciones/
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 1r de Batxillerat | Activitats 1 a 3 i Aplica el que has après (1 a 3) | Una sessió de 50 minuts |
-| 2n de Batxillerat | Activitats 3 a 5, Aplica el que has après (4 i 5) i Per ampliar | Una sessió de 50 minuts |
+| 1r de Batxillerat | Activitats 1 a 3 i Aplica el que has aprés (1 a 3) | Una sessió de 50 minuts |
+| 2n de Batxillerat | Activitats 3 a 5, Aplica el que has aprés (4 i 5) i Per ampliar | Una sessió de 50 minuts |
 
 ### Solucions
 
 | Apartat | Solució |
 | --- | --- |
-| Abans de començar | a) Falsa: trencar absorbeix (activitat 1). b) Falsa: canvia de signe (activitat 3). c) Falsa: no depèn del camí (activitat 3). d) Falsa: el gel es fon a 25 °C amb ΔH > 0 (activitat 5). e) Falsa: es desprèn en formar enllaços (activitat 1) |
-| Activitat 1 | Trencar H–H i Cl–Cl: +436 + 243 = +679 kJ. Formar 2 H–Cl: −2 · 432 = −864 kJ. ΔH = −185 kJ, exotèrmica; experimental −184,6 kJ. Formar desprèn més del que va costar trencar |
+| Abans de començar | a) Falsa: trencar absorbeix (activitat 1). b) Falsa: canvia de signe (activitat 3). c) Falsa: no depén del camí (activitat 3). d) Falsa: el gel es fon a 25 °C amb ΔH > 0 (activitat 5). e) Falsa: es desprén en formar enllaços (activitat 1) |
+| Activitat 1 | Trencar H–H i Cl–Cl: +436 + 243 = +679 kJ. Formar 2 H–Cl: −2 · 432 = −864 kJ. ΔH = −185 kJ, exotèrmica; experimental −184,6 kJ. Formar desprén més del que va costar trencar |
 | Activitat 2 | Trencar: 4 · 413 + 2 · 498 = 2648 kJ. Formar: 2 · 799 + 4 · 463 = 3450 kJ. ΔH = −802 kJ (experimental −802,5). Amb aigua líquida se’n desprenen 88 kJ més: −890,5 kJ. El càlcul fa servir energies mitjanes i en general no és exacte |
 | Activitat 3 | C(grafit) + O₂ → CO₂, −393,5 kJ, tal qual. CO + ½ O₂ → CO₂ invertida: CO₂ → CO + ½ O₂, +283,0 kJ. Suma: C + ½ O₂ → CO, ΔH = −110,5 kJ. No es pot mesurar directament perquè sempre es forma una mica de CO₂ |
 | Activitat 4 | NaCl: −411 = 108 + 121 + 496 − 349 + U; U = −787 kJ/mol. MgO: −602 = 147 + 249 + 738 + 1451 − 141 + 744 + U; U = −3790 kJ/mol. La xarxa del MgO és gairebé cinc vegades més estable: càrregues dobles i ions petits. Esta energia compensa la segona ionització i la segona afinitat |

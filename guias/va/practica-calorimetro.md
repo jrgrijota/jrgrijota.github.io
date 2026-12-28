@@ -12,7 +12,7 @@ Pràctica de laboratori simulada en què l’alumnat escalfa un **cilindre de me
 | Matèria | Física i Química |
 | Durada orientativa | Una sessió de 50 minuts: uns 15 de mesura i la resta de càlcul i discussió |
 | Agrupament | Individual o per parelles, amb un ordinador o tauleta per grup |
-| Material | Navegador, sense instal·lar res. El guió imprès o en digital i calculadora |
+| Material | Navegador, sense instal·lar res. El guió imprés o en digital i calculadora |
 | Coneixements previs | Temperatura i calor, Q = m · c · ΔT, pas de grams a quilograms |
 | Accessibilitat | Es fa servir amb el ratolí, amb el dit o amb el teclat (focus a cada objecte). Els avisos es llegixen amb lector de pantalla |
 
@@ -77,7 +77,7 @@ Dues errades no deixen continuar sense corregir-les. La balança acabada d’enc
 | `curso=eso` o `bach` | A Batxillerat, la corba s’apunta amb HOLD i s’extrapola | …/practica-calorimetro/?nivel=guiada&curso=bach |
 | `tema=claro`, `oscuro` o `contraste` | Tema visual (clar, fosc o contrast) | …/practica-calorimetro/?tema=claro |
 
-Al nivell lliure els 30 cilindres es dibuixen iguals, niquelats, perquè l’aspecte no delati el metall.
+Al nivell lliure els 30 cilindres es dibuixen iguals, niquelats, perquè l’aspecte no delate el metall.
 
 ## Clau dels cilindres
 
@@ -131,13 +131,13 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 
 **Sabers bàsics.** Bloc E, «L’energia»: «Transferències d’energia: el treball i la calor com a formes de transferència d’energia entre sistemes relacionats amb les forces o la diferència de temperatura», «Efecte de la calor sobre els cossos». Bloc A: «La mesura i el seu error», «Utilització adequada del material de laboratori i instruments de mesura».
 
-**Proposta (50 min), amb `curso=eso`.** Pregunta inicial: «Si poso un metall a 98 °C en aigua a 21 °C, a quina temperatura quedarà la mescla?» (molts diuen la mitjana). Nivell guiat amb el cilindre A a la pantalla de classe o per parelles, i després el nivell lliure amb un cilindre diferent per a cada parella. Posada en comú: valors de tota la classe i quins metalls es distingeixen.
+**Proposta (50 min), amb `curso=eso`.** Pregunta inicial: «Si pose un metall a 98 °C en aigua a 21 °C, a quina temperatura quedarà la mescla?» (molts diuen la mitjana). Nivell guiat amb el cilindre A a la pantalla de classe o per parelles, i després el nivell lliure amb un cilindre diferent per a cada parella. Posada en comú: valors de tota la classe i quins metalls es distingeixen.
 
 ### 1r de Batxillerat: balanç d’energia i incertesa
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
-**Sabers bàsics.** Bloc F, «Energia»: «Variables termodinàmiques d’un sistema en funció de les condicions: determinació de les variacions de temperatura que experimenta i les transferències d’energia que es produixen amb el seu entorn. La calor com a mecanisme de transferència d’energia entre dos cossos».
+**Sabers bàsics.** Bloc F, «Energia»: «Variables termodinàmiques d’un sistema en funció de les condicions: determinació de les variacions de temperatura que experimenta i les transferències d’energia que es produïxen amb el seu entorn. La calor com a mecanisme de transferència d’energia entre dos cossos».
 
 Amb `curso=bach`, la corba de temperatura s’apunta amb HOLD cada 15 s i s’extrapola el tram de baixada fins a l’instant de la mescla. Es treballa la incertesa de la pujada de temperatura (± 0,2 °C, un ± 3 % amb 6 o 7 °C de pujada) i la compatibilitat amb els valors de la taula.
 
@@ -154,7 +154,7 @@ Amb `curso=bach`, la corba de temperatura s’apunta amb HOLD cada 15 s i s’ex
 
 1. Són compatibles els metalls el valor de taula dels quals cau dins de l’interval de l’alumne. L’alumini, l’acer i l’estany es distingeixen sols.
 2. El zinc (388), el coure (385) i el llautó (380) no es distingeixen amb esta mesura: difereixen menys que la incertesa. Per decidir caldria una altra propietat, com la densitat: coure 8,96 g/cm³, llautó 8,50 g/cm³ i zinc 7,14 g/cm³.
-3. L’aigua necessita molta més energia que el metall per canviar un grau: n’hi ha més massa i la seua calor específica és entre 5 i 18 vegades més gran. La mitjana només sortiria si tots dos tinguessin la mateixa capacitat calorífica.
+3. L’aigua necessita molta més energia que el metall per canviar un grau: n’hi ha més massa i la seua calor específica és entre 5 i 18 vegades més gran. La mitjana només sortiria si tots dos tingueren la mateixa capacitat calorífica.
 4. Les gotes porten una calor que no és del metall i el resultat puja. Si triga, el metall entra més fred del que s’ha apuntat i el resultat baixa.
 5. Sense agitar, l’aigua tèbia es queda a dalt, al costat del metall, i la sonda mesura l’aigua freda de baix: la lectura ix baixa.
 6. L’extrapolació puja la temperatura d’equilibri una o dues dècimes i la calor específica entre un 1 i un 3 %. En una prova amb el cilindre C va passar de 26,9 a 27,0 °C i de 372 a 378 J/(kg · K).
@@ -163,13 +163,13 @@ Amb `curso=bach`, la corba de temperatura s’apunta amb HOLD cada 15 s i s’ex
 
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
-| «La mescla queda a la temperatura mitjana» | Depèn de la massa i de la calor específica de cadascun | L’aigua puja 6 o 8 °C i el metall baixa 70 |
-| «L’aigua bull sempre a 100 °C» | Depèn de la pressió: ací, a 94,2 kPa, bull a 97,9 °C | El termòmetre del bany |
+| «La mescla queda a la temperatura mitjana» | Depén de la massa i de la calor específica de cadascun | L’aigua puja 6 o 8 °C i el metall baixa 70 |
+| «L’aigua bull sempre a 100 °C» | Depén de la pressió: ací, a 94,2 kPa, bull a 97,9 °C | El termòmetre del bany |
 | «Calor i temperatura són el mateix» | La calor és energia que passa; la temperatura diu cap a on passa | El mateix ΔT de l’aigua amb metalls diferents dona calors diferents |
 | «El recipient no compta» | El vas, l’agitador i la sonda també s’escalfen: 12 g d’aigua equivalent | Oblidar-ho baixa el resultat un 7 % |
 | «Els metalls semblants es distingeixen sempre per la calor específica» | Zinc, coure i llautó difereixen menys que la incertesa | Pregunta final del nivell guiat |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Calors específiques de taula.** Cada metall té exactament el valor de la taula de la paret, sense variar amb la temperatura.
 2. **Pèrdues senzilles.** El metall perd calor a l’aire mentres es trasllada i el calorímetre tapat en perd molt poca (constant de temps de 12 000 s); destapat, més.

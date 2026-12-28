@@ -106,7 +106,7 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/nucleo/) follows
 | Section | Answer |
 | --- | --- |
 | Before you start | a) False: the mass hardly changes (activity 2). b) False: a quarter is left (activity 2). c) False: paper stops it, but inside the body it is very damaging (activity 1). d) False: C-14 is only useful for remains of living things less than about 50 000 years old (activity 3). e) True: the products are lower down the curve (activity 4) |
-| Activity 1 | U-238 gives off α: ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He. C-14 gives off β⁻: ¹⁴₆C → ¹⁴₇N + e⁻ + antineutrino. α: A − 4, Z − 2. β⁻: A the same, Z + 1. Paper stops α; aluminium stops β; lead reduces γ |
+| Activity 1 | U-238 gives off α: ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He. C-14 gives off β⁻: ¹⁴₆C → ¹⁴₇N + e⁻ + antineutrino. α: A − 4, Z − 2. β⁻: A stays the same, Z + 1. Paper stops α; aluminium stops β; lead reduces γ |
 | Activity 2 | After 1 half-life half is left; after 2, a quarter; after 3, an eighth. With 16 nuclei the curve strays a long way from the law; with 10 000 it almost matches. The mass of the sample hardly changes: C-14 turns into N-14 |
 | Activity 3 | Wood: 25 %, two half-lives, 2 · 5730 = 11 460 years. Bone: 70 %, about 2950 years (t = 5730 · log₂(1/0.70)). Rock: not possible, it was never alive. Dinosaur: too old, no C-14 left. Meteorite: 50 % of U-238, 4.47 · 10⁹ years |
 | Activity 4 | The helium-4 nucleus has less mass than its 2 separate protons and 2 separate neutrons: about 0.030 u, which is about 28 MeV, 7.1 MeV per nucleon. The peak of the curve, about 8.8 MeV per nucleon, is at iron-56 and nickel-62. The fusion of light nuclei and the fission of heavy ones lead to more stable nuclei and release energy |

@@ -18,7 +18,7 @@ Se a túa predición non se cumpre, non a borres: equivocarse e entender por que
 
 Cada actividade ten unha ligazón que abre a simulación xa preparada. Se tes a ficha en papel, entra en **simulaciencia.es/gl/simulacions/efecto-invernadero** e pon o que di «Prepara a simulación».
 
-**Como ler a escena.** As ondas **amarelas e curtas** son luz visible do Sol; as **vermellas e longas**, infravermello, a luz que emite calquera cousa quente e que non vemos. A **balanza** compara a enerxía que entra (esquerda) e a que sae (dereita). Co control desprazable «CO₂ no aire» cambias a cantidade de CO₂. O tempo vai depresa: uns 6 anos cada segundo.
+**Como ler a escena.** As ondas **amarelas e curtas** son luz visible do Sol; as **vermellas e longas**, infravermello, a luz que emite calquera cousa quente e que non vemos. A **balanza** compara a enerxía que entra (esquerda) e a que sae (dereita). Co control desprazable «CO₂ no aire» cambias a cantidade de CO₂. O tempo vai de présa: uns 6 anos cada segundo.
 
 ## Antes de comezar
 

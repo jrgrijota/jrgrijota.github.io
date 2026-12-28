@@ -12,7 +12,7 @@ Mesurar la calor específica d’un cilindre de metall amb un calorímetre i esb
 
 Si poses un metall calent en aigua freda dins d’un recipient aïllat, el metall es refreda i l’aigua s’escalfa fins que tots dos queden a la mateixa temperatura: la **temperatura d’equilibri**. L’energia es conserva, així que la calor que cedeix el metall és la que guanyen l’aigua i el calorímetre.
 
-La calor que guanya o cedeix un cos depèn de la seua massa, de la seua **calor específica** i de quant canvia la seua temperatura:
+La calor que guanya o cedeix un cos depén de la seua massa, de la seua **calor específica** i de quant canvia la seua temperatura:
 
 **Q = m · c · ΔT**
 
@@ -28,7 +28,7 @@ i la calor específica del metall:
 
 La pràctica es fa al laboratori simulat de [simulaciencia.es/va/simulacions/practica-calorimetro](https://simulaciencia.es/va/simulacions/practica-calorimetro/?nivel=libre), al nivell **Lliure**.
 
-- Cilindre de metall amb fil (el que t’indiqui el teu professor o professora, de l’1 al 30).
+- Cilindre de metall amb fil (el que t’indique el teu professor o professora, de l’1 al 30).
 - Balança de 0,1 g.
 - Setrill amb aigua destil·lada.
 - Placa calefactora i vas de 600 mL amb aigua.
@@ -60,11 +60,11 @@ Contesta abans de mesurar.
 
 1. Encén la balança. Si no marca zero amb el plat buit, prem TARA. Pesa el cilindre **sec** i apunta’n la massa. El cilindre no es pesa mai mullat.
 2. Encén la placa al màxim i penja el cilindre dins de l’aigua, sense que toque el fons. Ha de passar **almenys 5 minuts** en aigua bullent.
-3. Mentrestant, prepara l’aigua freda. L’aigua es pesa amb el setrill: el que perdi el setrill és el que has tirat. Posa el setrill al plat i prem TARA. Treu el tap del calorímetre, tira aigua per la boca durant uns 5 segons (uns 150 g) i torna a posar el setrill al plat: la balança marca, amb signe menys, l’aigua que has tirat. Apunta-la sense el signe.
-4. Encén el termòmetre digital i apunta la temperatura de l’aigua freda quan aparegui FIX.
-5. Llegix la temperatura de l’aigua bullent al termòmetre de vidre, amb l’ull a l’altura del final de la columna. No donis per fet que són 100 °C. El metall fa minuts que és dins de l’aigua, així que és a esta mateixa temperatura.
+3. Mentrestant, prepara l’aigua freda. L’aigua es pesa amb el setrill: el que perda el setrill és el que has tirat. Posa el setrill al plat i prem TARA. Treu el tap del calorímetre, tira aigua per la boca durant uns 5 segons (uns 150 g) i torna a posar el setrill al plat: la balança marca, amb signe menys, l’aigua que has tirat. Apunta-la sense el signe.
+4. Encén el termòmetre digital i apunta la temperatura de l’aigua freda quan aparega FIX.
+5. Llegix la temperatura de l’aigua bullent al termòmetre de vidre, amb l’ull a l’altura del final de la columna. No dones per fet que són 100 °C. El metall fa minuts que és dins de l’aigua, així que és a esta mateixa temperatura.
 6. Treu el cilindre, sacseja’l amb un vaivé perquè deixe anar les gotes i baixa’l **de seguida** per la boca fins al fons del calorímetre, sense deixar-lo caure.
-7. Posa el tap i puja i baixa l’agitador. Apunta la temperatura més alta que marqui el termòmetre digital.
+7. Posa el tap i puja i baixa l’agitador. Apunta la temperatura més alta que marque el termòmetre digital.
 
 ## Taula de dades
 

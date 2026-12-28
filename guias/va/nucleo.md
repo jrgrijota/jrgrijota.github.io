@@ -32,7 +32,7 @@ Una balança compara la massa dels protons i neutrons solts amb la del nucli: hi
 
 ### Reacció en cadena
 
-Una fissió de prop (urani-235 + n → urani-236 → dos fragments + 2 o 3 neutrons + energia) i el nucli d’un reactor. Les **barres de control** absorbeixen neutrons; el **moderador** (aigua) els frena perquè provoquin fissions. El factor k i les fissions per generació diuen si la reacció s’apaga (k < 1), es manté (k = 1) o es descontrola (k > 1); si es descontrola, el reactor s’atura sol. Situacions: Engegar, Potència estable, Aturada i Un sol nucli.
+Una fissió de prop (urani-235 + n → urani-236 → dos fragments + 2 o 3 neutrons + energia) i el nucli d’un reactor. Les **barres de control** absorbeixen neutrons; el **moderador** (aigua) els frena perquè provoquen fissions. El factor k i les fissions per generació diuen si la reacció s’apaga (k < 1), es manté (k = 1) o es descontrola (k > 1); si es descontrola, el reactor s’atura sol. Situacions: Engegar, Potència estable, Aturada i Un sol nucli.
 
 ### Repartir la simulació ja preparada
 
@@ -76,7 +76,7 @@ El currículum de Madrid de 4t d’ESO no anomena l’energia nuclear de manera 
 | «Després d’un període la mostra pesa la meitat» | La massa gairebé no canvia: els nuclis es transformen (el C-14 passa a N-14) | «Pensa i comprova» de Semidesintegració |
 | «Després de dos períodes no en queda res» | En queda una quarta part; la llei és exponencial | La corba a 2 períodes |
 | «Es pot saber quan es desintegra un nucli» | Cada nucli és atzar; només la mostra gran seguix la llei | Mostra de 16 nuclis davant de 10 000 |
-| «Escalfar una mostra accelera la desintegració» | El període no depèn de la temperatura ni de la pressió | «Pensa i comprova» |
+| «Escalfar una mostra accelera la desintegració» | El període no depén de la temperatura ni de la pressió | «Pensa i comprova» |
 | «La radiació α és sempre la més perillosa» | Fora del cos l’atura la pell o un paper; dins del cos és la més nociva | «Què l’atura?» i la seua pregunta |
 | «El carboni-14 servix per datar dinosaures i roques» | Només éssers que han estat vius i fins a uns 50 000 anys | Les trampes de «Datar una mostra» |
 | «En la fissió el nucli es trenca de cop» | L’U-235 captura un neutró, es forma U-236 i després es parteix | La fissió de prop |
@@ -84,11 +84,11 @@ El currículum de Madrid de 4t d’ESO no anomena l’energia nuclear de manera 
 | «El que ix de les torres de refrigeració és fum radioactiu» | És vapor d’aigua | «Pensa i comprova» de Reacció en cadena |
 | «La radioactivitat és sempre artificial» | Hi ha radioactivitat natural; al cos hi ha uns 3000 Bq de C-14 | L’ajuda |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Períodes dels llibres.** C-14 5730 anys i U-238 4,47 · 10⁹ anys (NUBASE dona 5700 i 4,46 · 10⁹), com als llibres de text.
 2. **Massa nuclear** calculada com a massa atòmica menys la dels electrons, sense la petita energia d’enllaç dels electrons.
-3. **Reactor senzill.** El factor k depèn només de les barres i del moderador; no hi ha verins, temperatura ni neutrons retardats.
+3. **Reactor senzill.** El factor k depén només de les barres i del moderador; no hi ha verins, temperatura ni neutrons retardats.
 4. **Sèrie radioactiva resumida.** Es recorre la branca principal.
 5. **Colors com a codi.** Protons i neutrons es dibuixen amb colors que no tenen.
 
@@ -98,8 +98,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/nucleo/) seguix l�
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 4t d’ESO | Activitats 1, 2 i 5 i Aplica el que has après (1 i 2) | Una sessió de 50 minuts |
-| 2n de Batxillerat | Activitats 1 a 5, Aplica el que has après i Per ampliar | Dues sessions |
+| 4t d’ESO | Activitats 1, 2 i 5 i Aplica el que has aprés (1 i 2) | Una sessió de 50 minuts |
+| 2n de Batxillerat | Activitats 1 a 5, Aplica el que has aprés i Per ampliar | Dues sessions |
 
 ### Solucions
 
@@ -107,7 +107,7 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/nucleo/) seguix l�
 | --- | --- |
 | Abans de començar | a) Falsa: la massa gairebé no canvia (activitat 2). b) Falsa: en queda una quarta part (activitat 2). c) Falsa: l’atura un paper, però dins del cos és molt nociva (activitat 1). d) Falsa: el C-14 només servix per a restes d’éssers vius de menys d’uns 50 000 anys (activitat 3). e) Vertadera: els productes són més avall a la corba (activitat 4) |
 | Activitat 1 | L’U-238 emet α: ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He. El C-14 emet β⁻: ¹⁴₆C → ¹⁴₇N + e⁻ + antineutrí. α: A − 4, Z − 2. β⁻: A igual, Z + 1. L’α l’atura el paper; la β, l’alumini; la γ s’atenua amb plom |
-| Activitat 2 | Després d’1 període en queda la meitat; després de 2, un quart; després de 3, un vuitè. Amb 16 nuclis la corba s’allunya molt de la llei; amb 10 000 gairebé coincideix. La massa de la mostra gairebé no canvia: el C-14 es convertix en N-14 |
+| Activitat 2 | Després d’1 període en queda la meitat; després de 2, un quart; després de 3, un vuité. Amb 16 nuclis la corba s’allunya molt de la llei; amb 10 000 gairebé coincideix. La massa de la mostra gairebé no canvia: el C-14 es convertix en N-14 |
 | Activitat 3 | Fusta: 25 %, dos períodes, 2 · 5730 = 11 460 anys. Os: 70 %, uns 2950 anys (t = 5730 · log₂(1/0,70)). Roca: no es pot, no ha estat mai viva. Dinosaure: massa antic, no queda C-14. Meteorit: 50 % d’U-238, 4,47 · 10⁹ anys |
 | Activitat 4 | El nucli d’heli-4 té menys massa que els seus 2 protons i 2 neutrons solts: uns 0,030 u, que són uns 28 MeV, 7,1 MeV per nucleó. El màxim de la corba, uns 8,8 MeV per nucleó, és al ferro-56 i al níquel-62. La fusió de nuclis lleugers i la fissió de pesants porten a nuclis més estables i alliberen energia |
 | Activitat 5 | Amb les barres a dins k < 1 i la reacció s’apaga; traient-les k puja; a k = 1 la potència és estable; amb k > 1 es descontrola i el reactor s’atura sol. Sense moderador els neutrons van massa ràpid i gairebé no provoquen fissions |

@@ -14,7 +14,7 @@ Amb la taula de SimulaCiencia descobriràs què vol dir cada nombre de la taula 
 2. **Observa.** Prepara la simulació, mira què passa i apunta les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/tabla-periodica** i posa el que diu «Prepara la simulació».
 
@@ -74,7 +74,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | 17 |  |  |  |
 | 14 |  |  |  |
 
-**Explica.** Què és el que es repeteix sempre en un grup, encara que els seus elements no s’assemblin gaire? Per què?
+**Explica.** Què és el que es repeteix sempre en un grup, encara que els seus elements no s’assemblen gaire? Per què?
 
 | La meua explicació |
 | --- |
@@ -195,7 +195,7 @@ Obre el tauler de [Reptes](https://simulaciencia.es/va/simulacions/tabla-periodi
 |  |  |
 |  |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació i després comprova-ho.
 
@@ -213,7 +213,7 @@ Resol sense la simulació i després comprova-ho.
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |
@@ -222,7 +222,7 @@ Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu 
 
 ## Per ampliar (1r de Batxillerat)
 
-A **Altres taules** hi ha sis taules històriques: tríades de Döbereiner, cargol de Chancourtois, octaves de Newlands, Mendeléiev (1869), Meyer i Moseley. [Obrir la simulació preparada](https://simulaciencia.es/va/simulacions/tabla-periodica/?vista=otras)
+A **Altres taules** hi ha sis taules històriques: tríades de Döbereiner, caragol de Chancourtois, octaves de Newlands, Mendeléiev (1869), Meyer i Moseley. [Obrir la simulació preparada](https://simulaciencia.es/va/simulacions/tabla-periodica/?vista=otras)
 
 Amplia-les una per una amb ⤢ i escriu en una línia què va aportar cadascuna i què li faltava.
 

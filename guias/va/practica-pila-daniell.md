@@ -2,7 +2,7 @@
 
 ## Fitxa ràpida
 
-Pràctica de laboratori simulada en què l’alumnat llima les làmines, omple els vasos, munta la pila Daniell (Zn | ZnSO₄ ‖ CuSO₄ | Cu) amb un pont salí de KNO₃ i la mesura amb un polímetre: voltatge sense pont i amb pont, amb els cables canviats de costat, i corrent amb una resistència de 100 Ω. Al Batxillerat munta, a més, les piles Cu | Ag i Zn | Ag i les compara amb els potencials de reducció. Amb **«El que no es veu»** apareixen els electrons avançant (a poc a poc) pels cables, els ions K⁺ i NO₃⁻ travessant el gel del pont i, amb una lupa sobre cada làmina, l’àtom de zinc que ix com a ió i l’ió de coure que arriba i en pren els electrons. El seu ús principal és 4t d’ESO (qualitativa) i Química de 2n de Batxillerat.
+Pràctica de laboratori simulada en què l’alumnat llima les làmines, ompli els vasos, munta la pila Daniell (Zn | ZnSO₄ ‖ CuSO₄ | Cu) amb un pont salí de KNO₃ i la mesura amb un polímetre: voltatge sense pont i amb pont, amb els cables canviats de costat, i corrent amb una resistència de 100 Ω. Al Batxillerat munta, a més, les piles Cu | Ag i Zn | Ag i les compara amb els potencials de reducció. Amb **«El que no es veu»** apareixen els electrons avançant (a poc a poc) pels cables, els ions K⁺ i NO₃⁻ travessant el gel del pont i, amb una lupa sobre cada làmina, l’àtom de zinc que ix com a ió i l’ió de coure que arriba i en pren els electrons. El seu ús principal és 4t d’ESO (qualitativa) i Química de 2n de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
@@ -12,7 +12,7 @@ Pràctica de laboratori simulada en què l’alumnat llima les làmines, omple e
 | Matèria | Física i Química, Química |
 | Durada orientativa | Una sessió de 50 minuts |
 | Agrupament | Individual o per parelles, amb un ordinador o tauleta per grup |
-| Material | Navegador, sense instal·lar res. El guió imprès o en digital |
+| Material | Navegador, sense instal·lar res. El guió imprés o en digital |
 | Coneixements previs | Ions i corrent elèctric; per al Batxillerat, oxidació, reducció i potencials estàndard |
 | Accessibilitat | Es fa servir amb el ratolí, amb el dit o amb el teclat (focus a cada objecte) |
 
@@ -75,7 +75,7 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers bàsics.** Bloc C, «El canvi»: «Descripció qualitativa de reaccions químiques d’interès: reaccions de combustió, neutralització i processos electroquímics senzills, valorant-ne les implicacions en la tecnologia, la societat o el medi ambient».
+**Sabers bàsics.** Bloc C, «El canvi»: «Descripció qualitativa de reaccions químiques d’interés: reaccions de combustió, neutralització i processos electroquímics senzills, valorant-ne les implicacions en la tecnologia, la societat o el medi ambient».
 
 **Proposta (50 min), amb `curso=eso`.** Pregunta inicial abans de posar el pont: «Què creus que travessa el pont salí: electrons, ions o res?». Nivell guiat per parelles. Tancament amb «El que no es veu»: pel fil van electrons, pel pont van ions, i a cada làmina un metall es dissol i l’altre creix.
 
@@ -103,12 +103,12 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 | --- | --- | --- |
 | «Els electrons travessen el pont» | Pel pont van ions; els electrons van pels cables | Predicció abans de posar el pont i «El que no es veu» |
 | «El pont no cal» | Sense ell no hi ha circuit tancat: 0,00 V | Mesurar sense pont |
-| «El coure és sempre el pol +» | Depèn del metall amb què faça parella: davant de la plata és el pol − | Pila Cu \| Ag |
-| «El voltatge depèn de la mida de la làmina» | La fem no; el corrent, una mica | Làmina petita: mateix voltatge, menys corrent |
+| «El coure és sempre el pol +» | Depén del metall amb què faça parella: davant de la plata és el pol − | Pila Cu \| Ag |
+| «El voltatge depén de la mida de la làmina» | La fem no; el corrent, una mica | Làmina petita: mateix voltatge, menys corrent |
 | «Els electrons corren pel cable a gran velocitat» | Avancen al voltant d’1 mm per hora | «El que no es veu» amb la llegenda |
 | «Els ions del pont reaccionen» | Només compensen la càrrega dels vasos | Els K⁺ i NO₃⁻ no canvien |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Potencials ajustats** al que es mesura en un institut a 0,1 mol/L: Zn | Cu 1,09 V, Cu | Ag 0,42 V i Zn | Ag 1,51 V.
 2. **Resistència interna** fixa de 316 Ω (420 Ω amb la làmina petita); la pila no s’esgota durant la pràctica.

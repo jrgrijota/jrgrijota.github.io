@@ -6,7 +6,7 @@
 
 ## Objectiu
 
-Mesurar el període d’un pèndol simple amb diferents longituds, comprovar de què depèn i de què no, obtenir l’acceleració de la gravetat g amb una gràfica i fer-la servir per mesurar, sense regle, la longitud d’un pèndol llarg.
+Mesurar el període d’un pèndol simple amb diferents longituds, comprovar de què depén i de què no, obtenir l’acceleració de la gravetat g amb una gràfica i fer-la servir per mesurar, sense regle, la longitud d’un pèndol llarg.
 
 ## Fonament
 
@@ -50,7 +50,7 @@ Respon abans de mesurar.
 ## Procediment
 
 1. Penja l’esfera d’acer. Amb la bola vermella deixa el pèndol entre 30 i 36 cm. Arrossega l’ull i llegix a la vista ampliada la posició del **centre** de l’esfera: és L.
-2. Aparta l’esfera menys de 10° i deixa-la anar sense empènyer. Cronometra **una** oscil·lació (anada i tornada) tres vegades i apunta els temps.
+2. Aparta l’esfera menys de 10° i deixa-la anar sense empényer. Cronometra **una** oscil·lació (anada i tornada) tres vegades i apunta els temps.
 3. Cronometra **deu** oscil·lacions seguides. En engegar el cronòmetre digues «zero», no «un», i atura’l quan comptes «deu». S’encerta millor quan l’esfera passa pel centre.
 4. Sense tocar la longitud, canvia a l’esfera d’alumini i després a la de fusta, i cronometra deu oscil·lacions amb cadascuna.
 5. Torna a la d’acer, aparta-la fins a 40° i cronometra un altre cop deu oscil·lacions.
@@ -103,12 +103,12 @@ Escriu cada operació amb els seus nombres i les seues unitats.
 ## Qüestions
 
 1. Quant es diferencien entre si les tres mesures d’una sola oscil·lació? Per què és millor cronometrar-ne deu?
-2. Depèn el període de la massa de l’esfera? Justifica-ho amb les teues dades.
-3. Depèn de l’amplitud? Compara el període des de menys de 10° i des de 40°.
+2. Depén el període de la massa de l’esfera? Justifica-ho amb les teues dades.
+3. Depén de l’amplitud? Compara el període des de menys de 10° i des de 40°.
 4. Per què la gràfica T–L no és una recta i la de T²–L sí?
 5. Què hauria passat amb la teua gràfica si hagueres mesurat la longitud només fins al nus del fil? I amb g?
 6. Si en engegar el cronòmetre hagueres dit «un» en lloc de «zero», quantes oscil·lacions hauries mesurat? Com afectaria g?
-7. Per què la teua g no ix exactament 9,80 m/s²? Quina mesura és la que introduix més error?
+7. Per què la teua g no ix exactament 9,80 m/s²? Quina mesura és la que introduïx més error?
 
 | Respostes |
 | --- |
@@ -122,7 +122,7 @@ Escriu cada operació amb els seus nombres i les seues unitats.
 
 ## Conclusió
 
-Explica en poques línies quant val g segons les teues mesures, com l’has obtinguda, de què depèn el període d’un pèndol i de què no, i quant mesura el pèndol llarg.
+Explica en poques línies quant val g segons les teues mesures, com l’has obtinguda, de què depén el període d’un pèndol i de què no, i quant mesura el pèndol llarg.
 
 | Conclusió |
 | --- |

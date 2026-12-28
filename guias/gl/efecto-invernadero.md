@@ -22,7 +22,7 @@ Insírea na túa aula virtual: [pasos para Moodle, Google Sites, Teams e máis](
 
 - **CO₂ no aire.** Un control desprazable grande de 150 a 1000 ppm, con catro exemplos debaixo: **Sen gases** (sen ningún gas de efecto invernadoiro, −18 °C), **1750** (280 ppm, 14,0 °C), **Hoxe** (430 ppm) e **Dobre** (560 ppm). A simulación arrinca en hoxe: 15,0 °C e sobra 1 W/m², así que a Terra aínda se está a quentar.
 - **A luz.** Ondas finas: amarelas e curtas, a luz visible do Sol; vermellas e longas, o infravermello que emite calquera cousa quente. As moléculas de CO₂ resáltanse cun halo cando absorben.
-- **A balanza e as gráficas.** Á esquerda, a enerxía que entra (uns 240 W/m² de luz absorbida); á dereita, a que sae. Se sae menos da que entra, a Terra quéntase ata que se igualan (selo «EQUILIBRIO!»). Unha gráfica dá a temperatura fronte aos anos. O tempo vai depresa: uns 6 anos cada segundo. «⏩ Ir ao equilibrio» salta ao final.
+- **A balanza e as gráficas.** Á esquerda, a enerxía que entra (uns 240 W/m² de luz absorbida); á dereita, a que sae. Se sae menos da que entra, a Terra quéntase ata que se igualan (selo «EQUILIBRIO!»). Unha gráfica dá a temperatura fronte aos anos. O tempo vai de présa: uns 6 anos cada segundo. «⏩ Ir ao equilibrio» salta ao final.
 - **Seguir un fotón** percorre o camiño completo dun fotón de infravermello, paso a paso: cantas veces se absorbe e se volve emitir antes de saír ao espazo.
 - **Modelo** acende un círculo que mostra unha molécula de CO₂ vibrando ao absorber.
 - **Luz UV e ozono** engade o ultravioleta e a capa de ozono: o ozono fréao, pero a temperatura non cambia.
@@ -91,7 +91,7 @@ Traballar o desequilibrio de 1 W/m² e relacionalo coa potencia absorbida por to
 
 | Idea do alumnado | Idea correcta | Como mostralo |
 | --- | --- | --- |
-| «O efecto invernadoiro é malo» | Sen el a Terra estaría a −18 °C; o problema é reforzalo depresa | «Sen gases» fronte a «1750» |
+| «O efecto invernadoiro é malo» | Sen el a Terra estaría a −18 °C; o problema é reforzalo de présa | «Sen gases» fronte a «1750» |
 | «O burato da capa de ozono quenta a Terra» | Son dous asuntos distintos: o ozono frea o ultravioleta, que dana a pel, pero non cambia a temperatura | «Luz UV e ozono» e reto 3 |
 | «O CO₂ atrapa a calor para sempre» | O infravermello acaba saíndo, só que tarda máis; a Terra quéntase ata que sae tanta enerxía como entra | «Seguir un fotón» e a balanza |
 | «O CO₂ frea tamén a luz do Sol» | O CO₂ é transparente á luz visible; só absorbe infravermello | Tubo con CO₂ e luz visible: chega o 100 % |

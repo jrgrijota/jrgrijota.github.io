@@ -23,7 +23,7 @@ Un líquid que sembla transparent pot portar partícules molt petites en suspens
 
 La pràctica es fa al laboratori simulat de [simulaciencia.es/va/simulacions/practica-mezclas](https://simulaciencia.es/va/simulacions/practica-mezclas/?nivel=libre), al nivell **Lliure**.
 
-- La mescla que t’indiqui el teu professor o professora (de l’1 al 30).
+- La mescla que t’indique el teu professor o professora (de l’1 al 30).
 - Balança i vidre de rellotge.
 - Imant i bossa.
 - Vas, vareta i setrill amb aigua destil·lada.
@@ -55,7 +55,7 @@ Contesta abans de començar.
 5. Filtra: porta el vas fins a l’embut i aboca a poc a poc, **sense passar de la vora del paper**. Esbandeix el vas i tira-ho també.
 6. Comprova el filtrat amb el làser: primer al tub amb llet i després al filtrat. Si es veu el feix al filtrat, s’hi ha colat sorra fina.
 7. Tara la càpsula buida, tira-hi el filtrat i escalfa. **Al final, escalfor suau:** la sal gairebé seca salta. Pesa la sal.
-8. Asseca la sorra a la placa amb escalfor suau fins que s’aclareixi. Tara el vidre de rellotge buit i pesa la sorra seca.
+8. Asseca la sorra a la placa amb escalfor suau fins que s’aclaresca. Tara el vidre de rellotge buit i pesa la sorra seca.
 
 ## Taula de dades
 
@@ -86,11 +86,11 @@ Escriu cada operació amb els seus nombres i les seues unitats.
 ## Qüestions
 
 1. Per què es fica l’imant en una bossa?
-2. Què passaria si tiressis poca aigua? Quina massa sortiria de més i quina de menys?
+2. Què passaria si tirares poca aigua? Quina massa sortiria de més i quina de menys?
 3. Per què la sal passa el paper de filtre i la sorra no?
 4. Què et diu el làser sobre el filtrat? Per què cal comparar amb el tub de llet?
 5. Per què cal escalfar suau al final de l’evaporació?
-6. Què passaria si pesessis la sorra humida?
+6. Què passaria si pesares la sorra humida?
 
 | Respostes |
 | --- |

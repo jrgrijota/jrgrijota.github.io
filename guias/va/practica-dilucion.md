@@ -2,7 +2,7 @@
 
 ## Fitxa ràpida
 
-Pràctica de laboratori simulada, segona part de «Preparar una dissolució», en què l’alumnat prepara una dissolució diluïda de sulfat de coure(II) a partir d’una **dissolució mare**: calcula quanta mare necessita, n’aboca una mica en un vas, tria la **pipeta aforada** que mesura just este volum, l’omple amb un aspirador de roda, l’enrasa mirant el menisc, la buida en un **matràs aforat**, enrasa amb aigua gota a gota i homogeneïtza. La idea central és que **el solut es conserva**: el comandament «Veure el solut» dibuixa punts comptables al vas, a la pipeta i al matràs, i els mateixos punts que ixen de la pipeta se separen al matràs sense canviar de nombre. Els errors no es bloquegen: pipetejar del flascó, agafar aire, bufar l’última gota o passar-se de l’aforament tenen conseqüències. El seu ús principal és 3r i 4t d’ESO (concentració en g/L) i 1r de Batxillerat (molaritat i incertesa).
+Pràctica de laboratori simulada, segona part de «Preparar una dissolució», en què l’alumnat prepara una dissolució diluïda de sulfat de coure(II) a partir d’una **dissolució mare**: calcula quanta mare necessita, n’aboca una mica en un vas, tria la **pipeta aforada** que mesura just este volum, l’ompli amb un aspirador de roda, l’enrasa mirant el menisc, la buida en un **matràs aforat**, enrasa amb aigua gota a gota i homogeneïtza. La idea central és que **el solut es conserva**: el comandament «Veure el solut» dibuixa punts comptables al vas, a la pipeta i al matràs, i els mateixos punts que ixen de la pipeta se separen al matràs sense canviar de nombre. Els errors no es bloquegen: pipetejar del flascó, agafar aire, bufar l’última gota o passar-se de l’aforament tenen conseqüències. El seu ús principal és 3r i 4t d’ESO (concentració en g/L) i 1r de Batxillerat (molaritat i incertesa).
 
 | Dada | Detall |
 | --- | --- |
@@ -12,7 +12,7 @@ Pràctica de laboratori simulada, segona part de «Preparar una dissolució», e
 | Matèria | Física i Química |
 | Durada orientativa | Una sessió de 50 minuts. Encaixa just després de «Preparar una dissolució» |
 | Agrupament | Individual o per parelles, amb un ordinador o tauleta per grup |
-| Material | Navegador, sense instal·lar res. El guió imprès o en digital i calculadora |
+| Material | Navegador, sense instal·lar res. El guió imprés o en digital i calculadora |
 | Coneixements previs | Concentració en g/L; a Batxillerat, mol i molaritat. Convé haver fet abans «Preparar una dissolució» |
 | Accessibilitat | Es fa servir amb el ratolí o amb el dit. L’ull de l’aforament es mou amb les fletxes del teclat. Al mòbil el banc es desplaça amb el dit |
 
@@ -21,7 +21,7 @@ Pràctica de laboratori simulada, segona part de «Preparar una dissolució», e
 El banc és el de «Preparar una dissolució», sense la balança. Hi ha unes ulleres, el pot de la **mare** (CuSO₄·5H₂O, amb la seua concentració a l’etiqueta i els seus pictogrames), un vas de 100 mL, un **suport amb tres pipetes aforades** de 5, 10 i 25 mL (classe A: ± 0,015, ± 0,02 i ± 0,03 mL), un **aspirador de roda**, un matràs aforat tapat (50, 100 o 250 mL, classe A: ± 0,06, ± 0,10 i ± 0,15 mL), un setrill, un comptagotes i un ull que s’arrossega. La **vista ampliada 5 vegades** mira la marca de la pipeta mentres es pipeteja i l’aforament del matràs després.
 
 - El **pot** s’obre tocant-lo i s’aboca portant-lo fins al vas. Del pot no es pipeteja.
-- La **pipeta** s’agafa del suport i es porta al vas amb la punta enfonsada. La **roda de l’aspirador** s’arrossega cap amunt perquè pugi el líquid i cap avall, a poc a poc, per enrasar. Mai no s’aspira amb la boca.
+- La **pipeta** s’agafa del suport i es porta al vas amb la punta enfonsada. La **roda de l’aspirador** s’arrossega cap amunt perquè puge el líquid i cap avall, a poc a poc, per enrasar. Mai no s’aspira amb la boca.
 - Sobre la boca del matràs, la pipeta es toca i **es buida sola**. La gota de la punta no es bufa: la pipeta està calibrada comptant-hi.
 - El **setrill** tira aigua fins a prop de l’aforament i el **comptagotes** es deixa sobre la boca i deixa anar una gota cada vegada que es toca.
 - Amb el tap posat, el matràs s’inverteix arrossegant-lo cap a un costat. Abans d’invertir es veu el color en capes: a baix hi ha el que ha sortit de la pipeta.
@@ -128,7 +128,7 @@ Les mares són quatre: 125 g/L (0,500 mol/L), 100 g/L (0,400 mol/L), 75,0 g/L (0
 
 - Fer-la just després de «Preparar una dissolució»: el pot de la mare porta l’etiqueta d’una dissolució ja preparada.
 - Abans de començar, preguntar quina pipeta caldrà per a l’encàrrec: triar el material és part de la pràctica.
-- Projectar «Veure el solut» amb la pipeta plena i després amb el matràs enrasat, i demanar que comptin els punts.
+- Projectar «Veure el solut» amb la pipeta plena i després amb el matràs enrasat, i demanar que compten els punts.
 - A Batxillerat, comparar l’informe «Quant te’n fies?» de diversos encàrrecs: amb la pipeta de 5 mL pesa més el vidre; amb la de 25 mL, la mare.
 - Per ampliar: dilucions en sèrie (1:10 i una altra vegada 1:10) al laboratori real, per a rectes de calibratge.
 

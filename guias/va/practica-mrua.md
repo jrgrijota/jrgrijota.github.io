@@ -2,7 +2,7 @@
 
 ## Fitxa ràpida
 
-Pràctica de laboratori simulada en què un carretó baixa per un carril inclinat: el deixa anar un electroimant i una **fotoporta** amb comptador digital mesura quant triga a arribar-hi (t) i quant triga la seua bandera de 10,0 mm a creuar el feix (Δt). L’alumnat col·loca la fotoporta en diverses posicions, construix les gràfiques x–t, x–t² i v–t, calcula l’acceleració i comprova que el moviment és uniformement accelerat. Al final posa a prova el seu resultat col·locant la fotoporta on el carretó trigue exactament 1,500 s. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella: la simulació no dona la posició ni l’acceleració, i l’únic soroll és el de l’electroimant, com al laboratori. El seu ús principal és 4t d’ESO i 1r de Batxillerat.
+Pràctica de laboratori simulada en què un carretó baixa per un carril inclinat: el deixa anar un electroimant i una **fotoporta** amb comptador digital mesura quant triga a arribar-hi (t) i quant triga la seua bandera de 10,0 mm a creuar el feix (Δt). L’alumnat col·loca la fotoporta en diverses posicions, construïx les gràfiques x–t, x–t² i v–t, calcula l’acceleració i comprova que el moviment és uniformement accelerat. Al final posa a prova el seu resultat col·locant la fotoporta on el carretó trigue exactament 1,500 s. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella: la simulació no dona la posició ni l’acceleració, i l’únic soroll és el de l’electroimant, com al laboratori. El seu ús principal és 4t d’ESO i 1r de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
@@ -12,7 +12,7 @@ Pràctica de laboratori simulada en què un carretó baixa per un carril inclina
 | Matèria | Física i Química |
 | Durada orientativa | Una sessió de 50 minuts amb el nivell guiat; una altra amb el nivell lliure i el guió |
 | Agrupament | Individual o per parelles, amb un ordinador o tauleta per grup |
-| Material | Navegador, sense instal·lar res. El guió imprès o en digital, calculadora i paper mil·limetrat per al nivell lliure |
+| Material | Navegador, sense instal·lar res. El guió imprés o en digital, calculadora i paper mil·limetrat per al nivell lliure |
 | Coneixements previs | Velocitat mitjana, equacions del MRUA, aïllar en una fórmula i gràfiques de proporcionalitat directa |
 | Accessibilitat | Es fa servir amb el ratolí, amb el dit o amb el teclat (focus a cada objecte); DEIXA ANAR també amb la barra espaiadora |
 
@@ -151,7 +151,7 @@ Amb `curso=bach` l’ajust és per mínims quadrats amb a ± u(a), la velocitat 
 | «Si v = 0, a = 0» | En eixir v = 0, però ja accelera | La recta v–t té el mateix pendent des del principi |
 | «Cada dècima recorre el mateix» | Cada dècima recorre més que l’anterior, i sempre el mateix de més | Fotos cada 0,1 s |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Fregament de rodolament constant** (μ ≈ 0,0025) i sense fregament amb l’aire.
 2. **Inèrcia de les rodes** com una massa equivalent d’1,5 g.

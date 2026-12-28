@@ -14,7 +14,7 @@ Amb la simulació del pla inclinat inclinaràs una rampa amb un bloc a sobre i v
 2. **Observa.** Prepara la simulació, mira què passa i apunta les dades.
 3. **Explica.** Compara el que ha passat amb el que vas predir i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/plano-inclinado** i posa el que diu «Prepara la simulació».
 
@@ -69,7 +69,7 @@ Prem **«Veure per què és α»** i mira els dos triangles.
 | --- |
 |  |
 
-**Observa.** Mou la rampa fins que N valgui la meitat de P. Apunta l’angle.
+**Observa.** Mou la rampa fins que N valga la meitat de P. Apunta l’angle.
 
 | Angle | N (N) | Py (N) |
 | --- | --- | --- |
@@ -91,7 +91,7 @@ Prem **«Veure per què és α»** i mira els dos triangles.
 | --- |
 |  |
 
-**Observa.** Inclina a poc a poc i apunta el fregament (i el seu màxim, entre parèntesis) fins que el bloc tremoli. Repeteix-ho amb 5 kg.
+**Observa.** Inclina a poc a poc i apunta el fregament (i el seu màxim, entre parèntesis) fins que el bloc tremole. Repeteix-ho amb 5 kg.
 
 | Angle | Px (N) | Fregament (N) | Fregament màxim (N) |
 | --- | --- | --- | --- |
@@ -116,7 +116,7 @@ Prova ara la **superfície misteriosa** i calcula’n el μe: [enllaç](https://
 
 **Prepara la simulació:** **Pujar i baixar**, goma, 30°, llançat a 2,5 m/s. [Obrir la simulació preparada](https://simulaciencia.es/va/simulacions/plano-inclinado/?modo=subir&sup=goma&a=30&m=2&v=2.5)
 
-**Prediu.** Llances el bloc de goma rampa amunt. Quan s’aturi, tornarà a baixar? I si és de fusta?
+**Prediu.** Llances el bloc de goma rampa amunt. Quan s’ature, tornarà a baixar? I si és de fusta?
 
 | La meua predicció |
 | --- |
@@ -159,14 +159,14 @@ Prova ara la **superfície misteriosa** i calcula’n el μe: [enllaç](https://
 
 ## Reptes
 
-Obre el tauler de [Reptes](https://simulaciencia.es/va/simulacions/plano-inclinado/?retos=1) (botó ★) i aconsegueix els que puguis. Només es desen al teu navegador.
+Obre el tauler de [Reptes](https://simulaciencia.es/va/simulacions/plano-inclinado/?retos=1) (botó ★) i aconsegueix els que pugues. Només es desen al teu navegador.
 
 | Repte | Com l’he aconseguit? |
 | --- | --- |
 |  |  |
 |  |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació (g = 9,8 m/s²). Fes el dibuix de les forces i escriu l’operació amb les unitats.
 
@@ -184,7 +184,7 @@ Resol sense la simulació (g = 9,8 m/s²). Fes el dibuix de les forces i escriu 
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |

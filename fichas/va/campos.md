@@ -6,7 +6,7 @@
 
 ## Què aprendràs
 
-Amb la simulació de camps dibuixaràs el camp elèctric de diverses càrregues i el camp gravitatori de la Terra i la Lluna, els mesuraràs punt a punt i veuràs el seu potencial com un mapa de colors. Descobriràs que camp i potencial no són el mateix, que el treball no depèn del camí i que un electró entre dues plaques fa un tir horitzontal.
+Amb la simulació de camps dibuixaràs el camp elèctric de diverses càrregues i el camp gravitatori de la Terra i la Lluna, els mesuraràs punt a punt i veuràs el seu potencial com un mapa de colors. Descobriràs que camp i potencial no són el mateix, que el treball no depén del camí i que un electró entre dues plaques fa un tir horitzontal.
 
 **Com es treballa.** Cada activitat té tres passos:
 
@@ -14,7 +14,7 @@ Amb la simulació de camps dibuixaràs el camp elèctric de diverses càrregues 
 2. **Observa.** Prepara la simulació, mira què passa i apunta les dades.
 3. **Explica.** Compara el que ha passat amb el que vas predir i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/campos** i posa el que diu «Prepara la simulació».
 
@@ -52,7 +52,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 Compta les línies que ixen de la càrrega. Canvia a **Oposades** (+4 / −2) i compta les que arriben a la −2.
 
-**Explica.** Com depèn E de la distància? On van les línies que no arriben a la −2?
+**Explica.** Com depén E de la distància? On van les línies que no arriben a la −2?
 
 | La meua explicació |
 | --- |
@@ -62,7 +62,7 @@ Compta les línies que ixen de la càrrega. Canvia a **Oposades** (+4 / −2) i 
 
 **Prepara la simulació:** **El mapa del camp**, dues càrregues iguals de +2 nC, amb equipotencials. [Obrir la simulació preparada](https://simulaciencia.es/va/simulacions/campos/?modo=mapa&campo=e&fuentes=iguales&equi=1)
 
-**Prediu.** Hi ha algun punt on el camp s’anul·li? Si n’hi ha, hi valdrà zero també el potencial?
+**Prediu.** Hi ha algun punt on el camp s’anul·le? Si n’hi ha, hi valdrà zero també el potencial?
 
 | La meua predicció |
 | --- |
@@ -176,14 +176,14 @@ Obre el requadre **«El mateix amb g»**.
 
 ## Reptes
 
-Obre el tauler de [Reptes](https://simulaciencia.es/va/simulacions/campos/?retos=1) (botó ★) i aconsegueix els que puguis. Només es desen al teu navegador.
+Obre el tauler de [Reptes](https://simulaciencia.es/va/simulacions/campos/?retos=1) (botó ★) i aconsegueix els que pugues. Només es desen al teu navegador.
 
 | Repte | Com l’he aconseguit? |
 | --- | --- |
 |  |  |
 |  |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació (k = 8,99 · 10⁹ N · m²/C², g₀ = 9,8 N/kg, e = 1,6 · 10⁻¹⁹ C, mₑ = 9,1 · 10⁻³¹ kg). Escriu l’operació amb les unitats.
 
@@ -191,7 +191,7 @@ Resol sense la simulació (k = 8,99 · 10⁹ N · m²/C², g₀ = 9,8 N/kg, e = 
 2. Quant val g a una altura sobre el terra igual al radi de la Terra?
 3. Quin treball cal fer per portar una càrrega de +2 nC d’un punt a 100 V a un altre a 400 V?
 4. Dues plaques separades 4 cm tenen 200 V entre elles. Calcula el camp, la força sobre un electró i la seua acceleració.
-5. El potencial gravitatori a la superfície de la Terra és −62,6 MJ/kg. Amb quina velocitat mínima cal llançar un objecte perquè escapi?
+5. El potencial gravitatori a la superfície de la Terra és −62,6 MJ/kg. Amb quina velocitat mínima cal llançar un objecte perquè escape?
 
 | Problema | Operació i resultat |
 | --- | --- |
@@ -215,7 +215,7 @@ Resol sense la simulació (k = 8,99 · 10⁹ N · m²/C², g₀ = 9,8 N/kg, e = 
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |
@@ -231,6 +231,6 @@ Marca amb una X com et veus en acabar.
 | Calcular el camp de diverses càrregues o masses sumant vectors |  |  |  |
 | Explicar què representen les línies de camp i les equipotencials |  |  |  |
 | Distingir camp i potencial |  |  |  |
-| Explicar per què el treball no depèn del camí |  |  |  |
+| Explicar per què el treball no depén del camí |  |  |  |
 | Descriure el moviment d’una càrrega entre dues plaques |  |  |  |
 | Fer servir una predicció i una observació per canviar una idea que tenia |  |  |  |

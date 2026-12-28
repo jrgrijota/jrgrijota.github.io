@@ -12,7 +12,7 @@ Pràctica de laboratori simulada en què, en un banc òptic d’un metre, l’al
 | Matèria | Física i Química, Física |
 | Durada orientativa | Una sessió de 50 minuts amb el nivell guiat; una altra amb el nivell lliure i el guió |
 | Agrupament | Individual o per parelles, amb un ordinador o tauleta per grup |
-| Material | Navegador, sense instal·lar res. El guió imprès o en digital, calculadora i paper mil·limetrat per al nivell lliure |
+| Material | Navegador, sense instal·lar res. El guió imprés o en digital, calculadora i paper mil·limetrat per al nivell lliure |
 | Coneixements previs | Per a l’ESO, que la llum viatja en línia recta i es desvia en canviar de medi. Per al Batxillerat, l’equació de les lents primes i el conveni de signes DIN |
 | Accessibilitat | Es fa servir amb el ratolí, amb el dit o amb el teclat: amb el focus en un cavallet, les fletxes el mouen 1 mm (amb Maj, 1 cm) |
 
@@ -115,7 +115,7 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 
 **Sabers bàsics.** El currículum de Madrid per a 4t d’ESO no anomena les lents; la pràctica encaixa al bloc A, «Les destreses científiques bàsiques» («La mesura i el seu error. Anàlisi de dades experimentals», «Utilització adequada del material de laboratori i instruments de mesura»), i al bloc E, «La llum i el so com a ones que transfereixen energia».
 
-**Proposta (50 min), amb `curso=eso`.** Pregunta inicial: «Si tapo mitja lent, què li passa a la imatge?». Nivell guiat per parelles amb la boira i la cartolina; la recta de pendent −1 a ull i el repte de predir on sortirà la imatge.
+**Proposta (50 min), amb `curso=eso`.** Pregunta inicial: «Si tape mitja lent, què li passa a la imatge?». Nivell guiat per parelles amb la boira i la cartolina; la recta de pendent −1 a ull i el repte de predir on sortirà la imatge.
 
 ### Física de 2n de Batxillerat: lents primes
 
@@ -139,14 +139,14 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
-| «Si tapo mitja lent, ix mitja imatge» | La imatge continua sencera, amb menys llum: cada part de la lent forma la imatge completa | Cartolina sobre la meitat de dalt |
+| «Si tape mitja lent, ix mitja imatge» | La imatge continua sencera, amb menys llum: cada part de la lent forma la imatge completa | Cartolina sobre la meitat de dalt |
 | «Sense pantalla no hi ha imatge» | La llum s’ajunta al mateix lloc encara que no hi haja pantalla | Boira amb la pantalla apartada |
 | «La imatge la formen tres raigs» | Els tres raigs són una manera de dibuixar-la; arriba llum per tota la lent | Raigs dels llibres i cartolina que en tapa algun |
 | «La imatge només està invertida de dalt a baix» | Està girada mitja volta: també d’esquerra a dreta | La R no és simètrica; el requadre diu des d’on es mira |
 | «Com més lluny la pantalla, més gran i nítida» | Passat l’encreuament, la pantalla recull taques | Allunyar la pantalla amb boira |
 | «Tan a prop no hi ha imatge» | Hi ha imatge virtual, que es veu mirant per la lent | Lent a 7 cm i «Mirar per la lent» |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Lent prima** sense aberracions: tots els punts de la R s’enfoquen alhora.
 2. **Zona nítida.** Es considera nítida mentres la taca de llum de cada punt fa menys d’1,6 mm.

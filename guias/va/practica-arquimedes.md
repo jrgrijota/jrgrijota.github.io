@@ -12,7 +12,7 @@ Pràctica de laboratori simulada en què l’alumnat penja un cilindre d’un di
 | Matèria | Física i Química |
 | Durada orientativa | Una sessió de 50 minuts |
 | Agrupament | Individual o per parelles, amb un ordinador o tauleta per grup |
-| Material | Navegador, sense instal·lar res. El guió imprès o en digital i calculadora |
+| Material | Navegador, sense instal·lar res. El guió imprés o en digital i calculadora |
 | Coneixements previs | Pes (P = m · g), lectura d’un dinamòmetre, pas de grams a quilograms |
 | Accessibilitat | Es fa servir amb el ratolí, amb el dit o amb el teclat: el dinamòmetre i l’ull són lliscadors (fletxes; Maj per a passos llargs) |
 
@@ -20,9 +20,9 @@ Pràctica de laboratori simulada en què l’alumnat penja un cilindre d’un di
 
 Al banc hi ha un suport amb un dinamòmetre de tub (k = 25,0 N/m, divisió de 0,05 N), els cilindres de Ø 36 mm amb ratlles gravades cada 10 mm, un vas de sobreeiximent de Ø 60 mm amb el seu bec, un vas de precipitats amb el líquid, un vas petit sobre una balança amb ON i TARA, i un ull que s’arrossega pel seu carril per llegir el dinamòmetre a la vista ampliada 5 vegades (l’índex és 3 mm per dins de la banda: fora de la seua altura hi ha paral·laxi). Al nivell lliure hi ha a més el **líquid problema** i una **proveta de 50 mL**.
 
-- El vas de precipitats s’arrossega sobre el de sobreeiximent i s’inclina sol per abocar. Cal omplir-lo fins que vessi i esperar que deixe de degotar.
+- El vas de precipitats s’arrossega sobre el de sobreeiximent i s’inclina sol per abocar. Cal omplir-lo fins que vesse i esperar que deixe de degotar.
 - El cilindre es porta al ganxo; el dinamòmetre s’arrossega cap avall per submergir-lo. **Si es baixa de cop, el líquid ix per la vora** i la balança no el recull.
-- El cilindre oscil·la (més esmorteït dins del líquid) i cal esperar que s’aturi per llegir.
+- El cilindre oscil·la (més esmorteït dins del líquid) i cal esperar que s’ature per llegir.
 - Si el cilindre sura, l’armella se separa del ganxo i el dinamòmetre marca 0.
 
 ### Dos nivells
@@ -32,7 +32,7 @@ Al banc hi ha un suport amb un dinamòmetre de tub (k = 25,0 N/m, divisió de 0,
 | Guiada (pas a pas) | Seguix vuit passos amb el seu perquè. Cilindres A (alumini), B (PVC, mateix volum), C (alumini, meitat de volum) i D (faig, sura) | Un quadern revisa cada lectura i cada càlcul (valor, xifres i unitat) |
 | Lliure (amb guió) | Seguix el guió de l’alumnat amb el seu cilindre numerat (de l’1 al 30) i el líquid problema | Res. Corregix el professorat amb la clau d’esta guia |
 
-A ESO: P, P′ i m, amb E = P − P′ i m · g; predicció prèvia i «canvia l’empenyiment si l’enfonso més?». A Batxillerat: taula per trams de 10 mm (les ratlles del cilindre), gràfica E–h amb barres d’incertesa davant de m · g, «quant te’n fies?» i densitat del cilindre ρ = ρ<sub>líquid</sub> · P / (m · g).
+A ESO: P, P′ i m, amb E = P − P′ i m · g; predicció prèvia i «canvia l’empenyiment si l’enfonse més?». A Batxillerat: taula per trams de 10 mm (les ratlles del cilindre), gràfica E–h amb barres d’incertesa davant de m · g, «quant te’n fies?» i densitat del cilindre ρ = ρ<sub>líquid</sub> · P / (m · g).
 
 ### Errors amb conseqüències
 
@@ -107,7 +107,7 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 
 **Sabers bàsics.** Bloc D, «La interacció»: «Forces i pressió en els fluids: efectes de les forces i la pressió sobre els líquids i els gasos, estudiant els principis fonamentals que les descriuen. […] Principi d’Arquimedes i Principi de Pascal».
 
-**Proposta (50 min), amb `curso=eso`.** Pregunta inicial: «L’aigua empeny més un cilindre d’alumini o un de plàstic de la mateixa mida?». Nivell guiat per parelles amb A, B i C: l’empenyiment depèn del volum, no del material. D, que sura, per tancar. «Canvia l’empenyiment si l’enfonso més?», un cop submergit sencer.
+**Proposta (50 min), amb `curso=eso`.** Pregunta inicial: «L’aigua empeny més un cilindre d’alumini o un de plàstic de la mateixa mida?». Nivell guiat per parelles amb A, B i C: l’empenyiment depén del volum, no del material. D, que sura, per tancar. «Canvia l’empenyiment si l’enfonse més?», un cop submergit sencer.
 
 ### 1r de Batxillerat: empenyiment i incertesa
 
@@ -129,13 +129,13 @@ Amb `curso=bach`: E davant de l’altura submergida, tram a tram amb les ratlles
 
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
-| «Els cossos pesants reben més empenyiment» | L’empenyiment depèn del volum submergit, no del pes | A i B: mateix volum, mateix empenyiment |
+| «Els cossos pesants reben més empenyiment» | L’empenyiment depén del volum submergit, no del pes | A i B: mateix volum, mateix empenyiment |
 | «Com més fondo, més empenyiment» | Un cop submergit sencer, l’empenyiment no canvia | Baixar més el cilindre A |
 | «L’empenyiment només actua sobre el que sura» | Actua sobre tot cos submergit | L’alumini pesa menys dins de l’aigua |
 | «El líquid desallotjat és el que puja» | És el que ocupa el volum submergit; ací ix pel bec | El vas petit sobre la balança |
 | «El que sura no rep empenyiment» o «sura perquè no pesa» | Sura perquè l’empenyiment iguala el seu pes | Cilindre D: el dinamòmetre marca 0 |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Moll ideal** de k = 25,0 N/m; el cilindre és un oscil·lador esmorteït, més dins del líquid i més com més viscós és.
 2. **Sobreeiximent** calculat amb el volum submergit; pel bec en ix més com més alt és el líquid i, per sota de 0,05 mm, la tensió superficial el reté.

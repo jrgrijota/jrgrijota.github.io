@@ -23,7 +23,7 @@ Insereix-la a la teua aula virtual: [passos per a Moodle, Google Sites, Teams i 
 - **CO₂ a l’aire.** Un control lliscant gran de 150 a 1000 ppm, amb quatre exemples a sota: **Sense gasos** (sense cap gas d’efecte d’hivernacle, −18 °C), **1750** (280 ppm, 14,0 °C), **Hui** (430 ppm) i **Doble** (560 ppm). La simulació comença a hui: 15,0 °C i sobra 1 W/m², així que la Terra encara s’està escalfant.
 - **La llum.** Ones fines: grogues i curtes, la llum visible del Sol; vermelles i llargues, l’infraroig que emet qualsevol cosa calenta. Les molècules de CO₂ es ressalten amb un halo quan absorbeixen.
 - **La balança i les gràfiques.** A l’esquerra, l’energia que entra (uns 240 W/m² de llum absorbida); a la dreta, la que ix. Si en ix menys de la que n’entra, la Terra s’escalfa fins que s’igualen (segell «EQUILIBRI!»). Una gràfica dona la temperatura en funció dels anys. El temps va de pressa: uns 6 anys cada segon. «⏩ Ves a l’equilibri» salta al final.
-- **Seguix un fotó** recorre el camí complet d’un fotó d’infraroig, pas a pas: quantes vegades s’absorbeix i es torna a emetre abans de eixir a l’espai.
+- **Seguix un fotó** recorre el camí complet d’un fotó d’infraroig, pas a pas: quantes vegades s’absorbeix i es torna a emetre abans d’eixir a l’espai.
 - **Model** encén un cercle que mostra una molècula de CO₂ vibrant en absorbir.
 - **Llum UV i ozó** afegix l’ultraviolat i la capa d’ozó: l’ozó el frena, però la temperatura no canvia.
 
@@ -71,7 +71,7 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 
 **Sabers bàsics.** Bloc E, «L’energia»: «Reconeixement del transport d’energia mitjançant ones mecàniques i electromagnètiques. La llum i el so com a ones que transfereixen energia» i «L’energia al nostre món». Física de l’atmosfera, al bloc D: «Forces i pressió en els fluids […] Física de l’atmosfera».
 
-**Objectius.** Explicar l’efecte d’hivernacle com un balanç entre l’energia que entra i la que ix. Distingir la llum visible que entra de l’infraroig que ix. Reconèixer quins gasos absorbeixen infraroig i per què el nitrogen i l’oxigen no. Separar l’efecte d’hivernacle natural del seu reforç, i tots dos de l’ozó.
+**Objectius.** Explicar l’efecte d’hivernacle com un balanç entre l’energia que entra i la que ix. Distingir la llum visible que entra de l’infraroig que ix. Reconéixer quins gasos absorbeixen infraroig i per què el nitrogen i l’oxigen no. Separar l’efecte d’hivernacle natural del seu reforç, i tots dos de l’ozó.
 
 **Proposta de sessió (50 min).**
 
@@ -100,7 +100,7 @@ Treballar el desequilibri d’1 W/m² i relacionar-lo amb la potència absorbida
 | «La Terra s’escalfa perquè arriba més llum del Sol» | N’arriba la mateixa; el que canvia és la que ix | La barra de l’esquerra de la balança no canvia amb el CO₂ |
 | «En pujar el CO₂ la temperatura puja a l’instant» | Triga dècades a arribar a l’equilibri (segles, a l’oceà profund) | Amb «Hui», la Terra encara puja: sobra 1 W/m² |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **El dibuix no és a escala.** L’atmosfera real és una capa finíssima i les molècules són milions de vegades més petites.
 2. **Ones i fotons.** La llum es dibuixa com a ones i «Seguix un fotó» parla de paquets; és una llicència per explicar el camí.
@@ -115,7 +115,7 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/efecto-invernadero/
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 4t d’ESO | Activitats 1 a 5, reptes i Aplica el que has après | Una sessió de 50 minuts |
+| 4t d’ESO | Activitats 1 a 5, reptes i Aplica el que has aprés | Una sessió de 50 minuts |
 | 1r de Batxillerat | Activitats 3 a 5 i Per ampliar | Mitja sessió |
 
 ### Solucions
@@ -128,5 +128,5 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/efecto-invernadero/
 | Activitat 3 | Infraroig: N₂ 100 %, O₂ 100 %, aire 99 %, CO₂ 86 %, vapor 90 %, metà 90 %. Visible: arriba gairebé tot amb tots els gasos. El N₂ i l’O₂ (el 99 % de l’aire) no absorbeixen infraroig; el CO₂, el vapor i el metà sí. Per això la llum del Sol entra i a l’infraroig li costa més eixir |
 | Activitat 4 | La temperatura no canvia en encendre «Llum UV i ozó». Al tub, l’ozó deixa passar gairebé tot l’infraroig (99 %) i gairebé res de l’ultraviolat. L’ozó ens protegeix de l’UV; l’escalfament es deu al CO₂ i a altres gasos que absorbeixen infraroig |
 | Activitat 5 | Hui (430 ppm): equilibri a uns 15,9 °C, gairebé 1,9 °C més que el 1750. Doble (560 ppm): uns 17,0 °C, 3 °C més. Al principi en ix menys energia de la que n’entra i la temperatura puja; la balança s’iguala en arribar a l’equilibri. Triga dècades |
-| Aplica el que has après | 1) Perquè sense gasos d’efecte d’hivernacle l’infraroig sortiria directament: −18 °C. 2) No: la llum visible passa; el que canvia és l’energia que ix. 3) De 280 a 1120 ppm hi ha dues duplicacions: uns 6 °C. 4) El N₂ no absorbeix infraroig; encara que siga el 78 % de l’aire, no hi contribuix |
+| Aplica el que has après | 1) Perquè sense gasos d’efecte d’hivernacle l’infraroig sortiria directament: −18 °C. 2) No: la llum visible passa; el que canvia és l’energia que ix. 3) De 280 a 1120 ppm hi ha dues duplicacions: uns 6 °C. 4) El N₂ no absorbeix infraroig; encara que siga el 78 % de l’aire, no hi contribuïx |
 | Per ampliar | 1) 1 W/m² · 5,1 · 10¹⁴ m² = 5,1 · 10¹⁴ W, unes 25 vegades la potència que consumeix la humanitat (uns 2 · 10¹³ W). 2) Cada molècula nova absorbeix en bandes que ja són gairebé saturades: l’efecte creix amb el logaritme de la concentració. 3) En baixar la quantitat de gas del tub, arriba més infraroig |

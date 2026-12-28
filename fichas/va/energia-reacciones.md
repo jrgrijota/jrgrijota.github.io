@@ -6,7 +6,7 @@
 
 ## Què aprendràs
 
-Amb la simulació de l’energia de les reaccions veuràs l’energia d’una reacció com una escala: pujar absorbeix energia i baixar en desprèn. Trencaràs i formaràs enllaços un per un, sumaràs reaccions amb la llei de Hess, recorreràs el cicle de Born-Haber d’una sal i descobriràs de què depèn que una reacció siga espontània.
+Amb la simulació de l’energia de les reaccions veuràs l’energia d’una reacció com una escala: pujar absorbeix energia i baixar en desprén. Trencaràs i formaràs enllaços un per un, sumaràs reaccions amb la llei de Hess, recorreràs el cicle de Born-Haber d’una sal i descobriràs de què depén que una reacció siga espontània.
 
 **Com es treballa.** Cada activitat té tres passos:
 
@@ -14,11 +14,11 @@ Amb la simulació de l’energia de les reaccions veuràs l’energia d’una re
 2. **Observa.** Prepara la simulació, mira què passa i apunta les dades.
 3. **Explica.** Compara el que ha passat amb el que vas predir i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/energia-reacciones** i posa el que diu «Prepara la simulació».
 
-**Com llegir l’escena.** A dalt tries el mode: **Entalpia i enllaços**, **Llei de Hess**, **Born-Haber** o **Gibbs**. En tots, **pujar és taronja** (absorbeix energia) i **baixar és blau** (en desprèn). A la dreta, **El càlcul** escriu la suma i **Pensa i comprova** et fa preguntes.
+**Com llegir l’escena.** A dalt tries el mode: **Entalpia i enllaços**, **Llei de Hess**, **Born-Haber** o **Gibbs**. En tots, **pujar és taronja** (absorbeix energia) i **baixar és blau** (en desprén). A la dreta, **El càlcul** escriu la suma i **Pensa i comprova** et fa preguntes.
 
 ## Abans de començar
 
@@ -26,9 +26,9 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 | Afirmació | V o F |
 | --- | --- |
-| a) Trencar un enllaç desprèn energia. |  |
+| a) Trencar un enllaç desprén energia. |  |
 | b) Si gires una reacció, la seua ΔH no canvia. |  |
-| c) Per un camí més llarg es desprèn més energia. |  |
+| c) Per un camí més llarg es desprén més energia. |  |
 | d) Si una reacció absorbeix calor (ΔH > 0), no pot ser espontània. |  |
 | e) L’energia d’una combustió estava guardada als enllaços i ix en trencar-los. |  |
 
@@ -36,7 +36,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Prepara la simulació:** **Entalpia i enllaços**, H₂ + Cl₂. [Obrir la simulació preparada](https://simulaciencia.es/va/simulacions/energia-reacciones/?modo=entalpia&r=hcl)
 
-**Prediu.** Perquè H₂ i Cl₂ donen 2 HCl cal trencar uns enllaços i formar-ne d’altres. Quin pas absorbeix energia i quin en desprèn? La reacció serà exotèrmica o endotèrmica?
+**Prediu.** Perquè H₂ i Cl₂ donen 2 HCl cal trencar uns enllaços i formar-ne d’altres. Quin pas absorbeix energia i quin en desprén? La reacció serà exotèrmica o endotèrmica?
 
 | La meua predicció |
 | --- |
@@ -55,7 +55,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- | --- |
 |  |  |
 
-**Explica.** Per què la reacció desprèn energia si trencar enllaços costa? Què li passa a l’entorn?
+**Explica.** Per què la reacció desprén energia si trencar enllaços costa? Què li passa a l’entorn?
 
 | La meua explicació |
 | --- |
@@ -77,7 +77,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 
-**Explica.** Per què el càlcul amb energies d’enllaç no dona exactament el valor experimental? Per què es desprèn més energia si l’aigua ix líquida?
+**Explica.** Per què el càlcul amb energies d’enllaç no dona exactament el valor experimental? Per què es desprén més energia si l’aigua ix líquida?
 
 | La meua explicació |
 | --- |
@@ -93,7 +93,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-**Observa.** Inverteix i multiplica les reaccions dada fins que sumin la reacció objectiu. Apunta què has fet.
+**Observa.** Inverteix i multiplica les reaccions dada fins que sumen la reacció objectiu. Apunta què has fet.
 
 | Reacció dada | ΔH dada (kJ) | La inverteixes? Per quant la multipliques? | ΔH que fas servir (kJ) |
 | --- | --- | --- | --- |
@@ -102,7 +102,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **ΔH de C + ½ O₂ → CO:** ……………… kJ
 
-**Explica.** Què li passa a ΔH en invertir una reacció? I en multiplicar-la? Per què ΔH no depèn del camí?
+**Explica.** Què li passa a ΔH en invertir una reacció? I en multiplicar-la? Per què ΔH no depén del camí?
 
 | La meua explicació |
 | --- |
@@ -112,7 +112,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Prepara la simulació:** **Born-Haber**, NaCl. [Obrir la simulació preparada](https://simulaciencia.es/va/simulacions/energia-reacciones/?modo=born&sal=NaCl)
 
-**Prediu.** Formar ions Na⁺ i Cl⁻ a partir de sodi i clor gasosos, absorbeix o desprèn energia en total? D’on ix l’energia que fa estable el cristall?
+**Prediu.** Formar ions Na⁺ i Cl⁻ a partir de sodi i clor gasosos, absorbeix o desprén energia en total? D’on ix l’energia que fa estable el cristall?
 
 | La meua predicció |
 | --- |
@@ -160,7 +160,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació. Energies d’enllaç (kJ/mol): H–H 436, O=O 498, N≡N 945, N–H 391, O–H 463.
 
@@ -180,7 +180,7 @@ Resol sense la simulació. Energies d’enllaç (kJ/mol): H–H 436, O=O 498, N�
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |
@@ -205,7 +205,7 @@ Marca amb una X com et veus en acabar.
 
 | Sé… | Sí | Gairebé | Encara no |
 | --- | --- | --- | --- |
-| Explicar per què trencar enllaços absorbeix energia i formar-los en desprèn |  |  |  |
+| Explicar per què trencar enllaços absorbeix energia i formar-los en desprén |  |  |  |
 | Calcular ΔH amb energies d’enllaç |  |  |  |
 | Aplicar la llei de Hess invertint i multiplicant reaccions |  |  |  |
 | Recórrer un cicle de Born-Haber |  |  |  |

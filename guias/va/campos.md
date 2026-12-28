@@ -24,7 +24,7 @@ A dalt es tria el camp, **Elèctric** o **Gravitatori**, i els tres modes servix
 
 - **Càrregues o masses** que s’arrosseguen i es treuen de la safata (fins a quatre). Configuracions de partida: en elèctric, **Una càrrega** (+4 nC), **Oposades** (+4 / −2), **Iguals** (+2 / +2) i **Tres càrregues**; en gravitatori, la Terra sola, la Terra i la Lluna, dues masses iguals i tres masses. No hi ha masses negatives a la safata, perquè no se’n coneix cap.
 - **Línies de camp** calculades de debò. El seu nombre és un conveni proporcional a la càrrega: 4 per cada nC (16 ixen de +4 nC) i 20 per cada massa terrestre.
-- **Reixeta de vectors**, encesa en obrir, perquè no sembli que només hi ha camp sobre les línies. **Equipotencials** opcionals.
+- **Reixeta de vectors**, encesa en obrir, perquè no semble que només hi ha camp sobre les línies. **Equipotencials** opcionals.
 - **Punt de mesura** amb mànec: no és una càrrega i no canvia el camp. Dibuixa el camp de cada font i la seua suma, també al paper de la dreta com a suma de vectors. Si una fletxa és massa llarga, es talla amb dues ratlletes i el seu valor continua sent el correcte.
 - **Deixar anar la càrrega de prova**: una càrrega deixada anar en repòs no seguix la seua línia de camp quan la línia es corba.
 - En gravitatori obre amb la Terra sola i el punt de mesura a l’Estació Espacial Internacional (EEI): 8,7 N/kg, el 89 % que a terra.
@@ -47,11 +47,11 @@ A dalt es tria el camp, **Elèctric** o **Gravitatori**, i els tres modes servix
 ### Reptes
 
 1. En gravitatori, mesura el camp a l’Estació Espacial Internacional, a 400 km d’altura. És zero?
-2. Amb dues càrregues, troba un punt on el camp elèctric s’anul·li.
+2. Amb dues càrregues, troba un punt on el camp elèctric s’anul·le.
 3. Deixa anar una càrrega de prova i comprova que no seguix la seua línia de camp.
 4. Porta la nau al punt entre la Terra i la Lluna on g = 0. Quant hi val el potencial?
 5. Compara el treball d’anar d’A a B per dos camins diferents.
-6. Fes que la partícula xoqui amb una de les plaques.
+6. Fes que la partícula xoque amb una de les plaques.
 7. Llança un protó fins a la pantalla. Cap a on es desvia?
 
 ### Repartir la simulació ja preparada
@@ -85,12 +85,12 @@ Els sabers citats són els del currículum LOMLOE de la Comunitat de Madrid, en 
 - Calcular el camp d’una o diverses càrregues o masses per superposició i comprovar-ho amb el punt de mesura.
 - Distingir camp i potencial: un punt amb camp nul no ha de tenir necessàriament potencial nul.
 - Relacionar línies de camp i equipotencials (sempre perpendiculars) i saber que el nombre de línies és un conveni proporcional a la càrrega.
-- Aplicar el caràcter conservatiu: el treball d’A a B no depèn del camí.
+- Aplicar el caràcter conservatiu: el treball d’A a B no depén del camí.
 - Descriure el moviment d’una càrrega entre plaques com un tir horitzontal amb una altra acceleració.
 
 **Proposta (dues sessions).**
 
-1. **Pregunta inicial (5 min).** «Si deixo anar una càrrega en repòs, es mou per la línia de camp?».
+1. **Pregunta inicial (5 min).** «Si deixe anar una càrrega en repòs, es mou per la línia de camp?».
 2. **El mapa del camp, elèctric (20 min).** Una càrrega: el camp baixa amb el quadrat de la distància. Oposades: quantes línies s’escapen. Iguals: el punt mitjà amb E = 0 i V ≠ 0. Deixar anar la càrrega de prova.
 3. **El mapa del camp, gravitatori (10 min).** La Terra sola i l’EEI: hi ha gravetat, els astronautes suren perquè són en caiguda lliure.
 4. **Potencial i energia (25 min).** El pou de potencial, el punt neutre Terra-Lluna, comparar camins i la velocitat d’escapament.
@@ -104,15 +104,15 @@ Els sabers citats són els del currículum LOMLOE de la Comunitat de Madrid, en 
 | «Una càrrega deixada anar seguix la línia de camp» | La línia dona la direcció de la força; la càrrega, per inèrcia, se n’allunya tan bon punt es corba | Deixar anar la càrrega de prova entre dues càrregues |
 | «Només hi ha camp on hi ha línies» | El camp és a tot l’espai; les línies són una manera de dibuixar-lo | Reixeta de vectors encesa en obrir |
 | «El nombre de línies és una propietat física» | És un conveni proporcional a la càrrega (llei de Gauss) | 16 línies ixen de +4 nC i 8 arriben a −2 nC |
-| «Si el camp és zero, el potencial també» | El camp depèn de com canvia el potencial, no del seu valor | Punt mitjà de dues càrregues iguals; punt neutre Terra-Lluna (V = −1,28 MJ/kg) |
+| «Si el camp és zero, el potencial també» | El camp depén de com canvia el potencial, no del seu valor | Punt mitjà de dues càrregues iguals; punt neutre Terra-Lluna (V = −1,28 MJ/kg) |
 | «A l’estació espacial no hi ha gravetat» | Hi ha 8,7 N/kg; els astronautes suren perquè són en caiguda lliure | Punt de mesura a l’EEI |
 | «El punt neutre Terra-Lluna és L1» | El punt neutre és a 346 000 km; L1, a uns 326 000 km, perquè allà també compta l’òrbita | Les dues marques a Potencial i energia |
-| «El treball depèn del camí» | En un camp conservatiu només depèn dels punts inicial i final | Comparar camins: 61,3 MJ pels dos |
+| «El treball depén del camí» | En un camp conservatiu només depén dels punts inicial i final | Comparar camins: 61,3 MJ pels dos |
 | «El punt de mesura és una càrrega més» | Mesura el camp sense canviar-lo | Es dibuixa amb mànec, diferent d’una càrrega |
 | «El potencial gravitatori negatiu és un error» | És negatiu perquè es pren V = 0 molt lluny | Mapa de potencial amb «0 V (referència)» |
 | «Un protó es desvia igual que un electró» | Va cap al costat contrari i, amb la mateixa velocitat, molt menys, perquè té 1836 vegades més massa | Llançar un protó |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Pla.** Les càrregues i les masses són puntuals i tot es dibuixa en un pla; les línies i les equipotencials són els talls de les superfícies reals.
 2. **Nombre de línies.** Conveni de 4 per nC i 20 per massa terrestre; la Lluna en porta 2 encara que li’n tocaria menys d’una.
@@ -127,8 +127,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/campos/) seguix l�
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 2n de Batxillerat | Activitats 1 a 3 (camp elèctric) i Aplica el que has après (1 i 3) | Una sessió de 50 minuts |
-| 2n de Batxillerat | Activitats 4 a 6 (gravitatori i llançar), Aplica el que has après (2, 4 i 5) i Per ampliar | Una sessió de 50 minuts |
+| 2n de Batxillerat | Activitats 1 a 3 (camp elèctric) i Aplica el que has aprés (1 i 3) | Una sessió de 50 minuts |
+| 2n de Batxillerat | Activitats 4 a 6 (gravitatori i llançar), Aplica el que has aprés (2, 4 i 5) i Per ampliar | Una sessió de 50 minuts |
 
 ### Solucions
 

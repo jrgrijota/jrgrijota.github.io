@@ -52,7 +52,7 @@ La força magnètica (groga) és sempre perpendicular a la velocitat (verda): co
 2. Amb dos imants que es repel·leixen, troba el punt on la brúixola no sap cap a on apuntar.
 3. Col·loca la brúixola gran on el fil i la Terra empaten: l’agulla marca 45°.
 4. Fes que el feix d’electrons faça voltes de 3,0 cm de radi.
-5. Ajusta B perquè el neó-22 caigui a la ranura del detector.
+5. Ajusta B perquè el neó-22 caiga a la ranura del detector.
 6. Treu l’imant de la bobina amb «Pols de la bobina» activat. Quin pol posa la bobina?
 7. Gira el generador el just perquè la bombeta faça bona llum durant 3 segons, sense fondre’s.
 
@@ -80,7 +80,7 @@ Els sabers citats són els del currículum LOMLOE de la Comunitat de Madrid, en 
 
 **Proposta (50 min), amb `formulas=0`.**
 
-1. **Pregunta inicial (5 min).** «Si parteixo un imant per la meitat, tindré un tros N i un altre S?».
+1. **Pregunta inicial (5 min).** «Si partesc un imant per la meitat, tindré un tros N i un altre S?».
 2. **Imants (20 min).** Limalles i brúixoles; dos imants; partir l’imant; quins objectes atreu; la Terra com a imant.
 3. **L’imant amagat (5 min).** Repte 1, per parelles.
 4. **El corrent imanta (15 min).** Ørsted: en tancar el circuit, la brúixola es mou. Invertir el corrent. La bobina com a electroimant.
@@ -98,7 +98,7 @@ Els sabers citats són els del currículum LOMLOE de la Comunitat de Madrid, en 
 
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
-| «Si parteixo un imant, separo el N del S» | Cada tros té el seu N i el seu S; no hi ha pols solts | ✂ Parteix l’imant i la lupa amb dominis |
+| «Si partesc un imant, separe el N del S» | Cada tros té el seu N i el seu S; no hi ha pols solts | ✂ Parteix l’imant i la lupa amb dominis |
 | «El pol nord geogràfic és un N magnètic» | És un pol S magnètic: atreu la punta vermella | La Terra i el seu model |
 | «Un imant atreu qualsevol metall» | Només el ferro, el níquel, el cobalt i els seus aliatges | La safata d’objectes |
 | «Un imant atreu els paperets, com un globus fregat» | Això és atracció elèctrica | «Pensa i comprova» |
@@ -109,14 +109,14 @@ Els sabers citats són els del currículum LOMLOE de la Comunitat de Madrid, en 
 | «Un imant quiet dins d’una bobina dona corrent» | Només hi ha corrent si el flux canvia | Imant aturat: el galvanòmetre marca zero |
 | «Amb pila, el transformador funciona» | Només en tancar i obrir l’interruptor | Dues bobines amb pila davant d’alterna |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Vista zenital.** Tot es veu des de dalt; el cable del laboratori que puja un metre es dibuixa més curt.
 2. **Limalles amb llindar.** Només s’ordenen amb camps grans (més d’uns 260 µT, o 55 µT amb copets), com a la realitat; amb 6 A amb prou feines es veuen cercles.
 3. **Camp de la Terra** de 26 µT horitzontals.
 4. **L’espira** es calcula de manera exacta; la bobina, com a suma d’espires.
 5. **Generador i bombeta** amb valors orientatius (bombeta de 3,5 V que es fon per sobre de 4,4 V eficaços).
-6. **Sentit del galvanòmetre.** Depèn de com es connectin els cables; l’important és que en treure l’imant va al revés que en ficar-lo.
+6. **Sentit del galvanòmetre.** Depén de com es connecten els cables; l’important és que en treure l’imant va al revés que en ficar-lo.
 
 ## Fitxa d’activitats de l’alumnat
 
@@ -124,15 +124,15 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/magnetismo/) seguix
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 3r d’ESO | Activitats 1 a 3 i Aplica el que has après (1 i 2) | Una sessió de 50 minuts |
-| 2n de Batxillerat | Activitats 3 a 5, Aplica el que has après (3 i 4) i Per ampliar | Una o dues sessions |
+| 3r d’ESO | Activitats 1 a 3 i Aplica el que has aprés (1 i 2) | Una sessió de 50 minuts |
+| 2n de Batxillerat | Activitats 3 a 5, Aplica el que has aprés (3 i 4) i Per ampliar | Una o dues sessions |
 
 ### Solucions
 
 | Apartat | Solució |
 | --- | --- |
 | Abans de començar | a) Falsa: cada tros té N i S (activitat 1). b) Falsa: és un S magnètic (activitat 1). c) Falsa: només ferro, níquel, cobalt i els seus aliatges (activitat 1). d) Vertadera (activitat 2). e) Falsa: només si l’imant es mou (activitat 5) |
-| Activitat 1 | Limalles més juntes a prop dels pols. En partir l’imant, cada tros té el seu N i el seu S. Atreu: clau, clip, cargol d’acer, níquel; no: alumini, coure, plàstic, paper. El nord geogràfic és un S magnètic: atreu la punta vermella (N) de la brúixola |
+| Activitat 1 | Limalles més juntes a prop dels pols. En partir l’imant, cada tros té el seu N i el seu S. Atreu: clau, clip, caragol d’acer, níquel; no: alumini, coure, plàstic, paper. El nord geogràfic és un S magnètic: atreu la punta vermella (N) de la brúixola |
 | Activitat 2 | Amb el circuit obert les brúixoles apunten al nord; en tancar-lo, les properes al fil giren i es col·loquen en cercles al voltant del fil. En invertir el corrent giren mitja volta. Les llunyanes continuen gairebé al nord, perquè guanya la Terra. Un corrent crea un camp magnètic |
 | Activitat 3 | Amb 6 A, B = 2 · 10⁻⁷ · 6 / r; empata amb 26 µT a r = 4,6 cm; allà l’agulla marca 45°. A 2 cm, 60 µT; a 10 cm, 12 µT. B ∝ 1 / r |
 | Activitat 4 | 200 V i 1 mT: r = 4,8 cm. En pujar B, el radi disminueix; en pujar U, augmenta. Per a r = 3,0 cm amb 200 V, B ≈ 1,6 mT. La força és perpendicular a la velocitat: la rapidesa no canvia. L’electró quiet no nota força |

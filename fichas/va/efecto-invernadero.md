@@ -14,7 +14,7 @@ Amb la simulació de l’efecte d’hivernacle veuràs per què la Terra no est�
 2. **Observa.** Prepara la simulació, mira què passa i apunta les dades.
 3. **Explica.** Compara el que ha passat amb el que vas predir i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/efecto-invernadero** i posa el que diu «Prepara la simulació».
 
@@ -65,11 +65,11 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-**Observa.** Seguix el camí del fotó pas a pas. Repeteix-ho tres vegades i apunta quantes vegades s’absorbeix abans de eixir.
+**Observa.** Seguix el camí del fotó pas a pas. Repeteix-ho tres vegades i apunta quantes vegades s’absorbeix abans d’eixir.
 
 | Fotó | 1 | 2 | 3 |
 | --- | --- | --- | --- |
-| Absorcions abans de eixir |  |  |  |
+| Absorcions abans d’eixir |  |  |  |
 | Ha tornat alguna vegada al terra? |  |  |  |
 
 **Explica.** Què fa una molècula de CO₂ quan absorbeix infraroig? Per què s’escalfa la Terra si el fotó acaba sortint?
@@ -148,21 +148,21 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 ## Reptes
 
-Obre el tauler de [Reptes](https://simulaciencia.es/va/simulacions/efecto-invernadero/?retos=1) (botó ★) i aconsegueix els que puguis. Només es desen al teu navegador.
+Obre el tauler de [Reptes](https://simulaciencia.es/va/simulacions/efecto-invernadero/?retos=1) (botó ★) i aconsegueix els que pugues. Només es desen al teu navegador.
 
 | Repte | Com l’he aconseguit? |
 | --- | --- |
 |  |  |
 |  |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Contesta sense la simulació.
 
 1. La Lluna és a la mateixa distància del Sol que la Terra, però no té atmosfera. Per què la seua temperatura mitjana és molt més baixa?
 2. Si augmenta el CO₂, arriba més llum del Sol al terra? Què és el que canvia?
 3. Cada vegada que es dobla el CO₂, la temperatura puja uns 3 °C. Quant pujaria si passés de 280 ppm a 1120 ppm?
-4. El nitrogen és el 78 % de l’aire. Per què no contribuix a l’efecte d’hivernacle?
+4. El nitrogen és el 78 % de l’aire. Per què no contribuïx a l’efecte d’hivernacle?
 
 | Pregunta | Resposta |
 | --- | --- |
@@ -173,7 +173,7 @@ Contesta sense la simulació.
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |
@@ -200,7 +200,7 @@ Marca amb una X com et veus en acabar.
 | --- | --- | --- | --- |
 | Explicar per què sense efecte d’hivernacle la Terra estaria glaçada |  |  |  |
 | Explicar què fan el CO₂ i el vapor d’aigua amb l’infraroig |  |  |  |
-| Explicar per què el nitrogen i l’oxigen no hi contribuixen |  |  |  |
+| Explicar per què el nitrogen i l’oxigen no hi contribuïxen |  |  |  |
 | Distingir l’efecte d’hivernacle del forat de la capa d’ozó |  |  |  |
 | Explicar l’equilibri entre l’energia que entra i la que ix |  |  |  |
 | Fer servir una predicció i una observació per canviar una idea que tenia |  |  |  |

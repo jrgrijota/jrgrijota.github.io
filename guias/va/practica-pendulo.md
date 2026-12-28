@@ -2,7 +2,7 @@
 
 ## Fitxa ràpida
 
-Pràctica de laboratori simulada en què l’alumnat munta un pèndol simple, en mesura la longitud amb un regle, **cronometra ell mateix** deu oscil·lacions amb un cronòmetre de centèsimes i obté l’acceleració de la gravetat amb el pendent de la recta T² davant de L. Pel camí comprova si el període depèn de la massa i de l’amplitud, i al final fa servir la seua g per mesurar sense regle la longitud d’un pèndol llarg. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella: la simulació no dona ni la longitud ni el període, i el temps corre al seu ritme real, així que l’error és el del dit i el compte de qui mesura. El seu ús principal és 4t d’ESO i 1r de Batxillerat, amb aplicació a Física de 2n de Batxillerat.
+Pràctica de laboratori simulada en què l’alumnat munta un pèndol simple, en mesura la longitud amb un regle, **cronometra ell mateix** deu oscil·lacions amb un cronòmetre de centèsimes i obté l’acceleració de la gravetat amb el pendent de la recta T² davant de L. Pel camí comprova si el període depén de la massa i de l’amplitud, i al final fa servir la seua g per mesurar sense regle la longitud d’un pèndol llarg. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella: la simulació no dona ni la longitud ni el període, i el temps corre al seu ritme real, així que l’error és el del dit i el compte de qui mesura. El seu ús principal és 4t d’ESO i 1r de Batxillerat, amb aplicació a Física de 2n de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
@@ -12,7 +12,7 @@ Pràctica de laboratori simulada en què l’alumnat munta un pèndol simple, en
 | Matèria | Física i Química, Física |
 | Durada orientativa | Una sessió de 50 minuts amb el nivell guiat; una altra amb el nivell lliure i el guió |
 | Agrupament | Individual o per parelles (un deixa anar l’esfera i l’altre cronometra), amb un ordinador o tauleta per grup |
-| Material | Navegador, sense instal·lar res. El guió imprès o en digital, calculadora i paper mil·limetrat per al nivell lliure |
+| Material | Navegador, sense instal·lar res. El guió imprés o en digital, calculadora i paper mil·limetrat per al nivell lliure |
 | Coneixements previs | Període i freqüència, aïllar en una fórmula, gràfiques de proporcionalitat directa |
 | Accessibilitat | Es fa servir amb el ratolí, amb el dit o amb el teclat (focus a cada objecte); el cronòmetre també es prem amb la barra espaiadora |
 
@@ -52,7 +52,7 @@ Els nou passos del nivell guiat són:
 - **La longitud va del punt de gir al centre de l’esfera.** Llegir fins al nus o fins a la vora de l’esfera dona un error d’1,5 cm. La gràfica té un interruptor «I si només mesures el fil?»: el pendent és el mateix, però la recta no passa per l’origen.
 - **Una oscil·lació és anada i tornada.** Comptar anades dona la meitat del període; dir «un» en engegar el cronòmetre dona nou oscil·lacions en lloc de deu.
 - **Deu oscil·lacions millor que una.** Amb una sola, el temps de reacció del dit (unes dècimes) pesa molt; amb deu es repartix entre deu. El pas 2 ho ensenya amb tres mesures que ballen.
-- **Amplitud petita.** Des de menys de 10° el període gairebé no depèn de l’amplitud; des de 40° creix un 3 %.
+- **Amplitud petita.** Des de menys de 10° el període gairebé no depén de l’amplitud; des de 40° creix un 3 %.
 - **Massa.** Les tres esferes donen el mateix període amb la mateixa longitud; la de fusta es frena abans per l’aire.
 - **Cronometrar al centre.** S’encerta millor quan l’esfera passa pel punt més baix, on va més de pressa.
 
@@ -64,7 +64,7 @@ Els nou passos del nivell guiat són:
 | Dir «un» en engegar el cronòmetre | En arribar a «deu» només han passat 9 oscil·lacions: T ix un 10 % curt i g, un 23 % més gran. La tira del cronòmetre ho mostra |
 | Comptar anades en lloc d’oscil·lacions | T ix la meitat i g, quatre vegades més gran |
 | Deixar anar des de 40° en les mesures de la gràfica | T ix un 3 % llarg i g, un 6 % curta |
-| Empènyer l’esfera en deixar-la anar | Oscil·la amb una altra amplitud o en el·lipse; el tècnic demana deixar-la anar sense empènyer |
+| Empényer l’esfera en deixar-la anar | Oscil·la amb una altra amplitud o en el·lipse; el tècnic demana deixar-la anar sense empényer |
 | Mesurar una sola oscil·lació | L’error del dit (0,1–0,3 s) és un 5–15 % de T |
 
 ### Repartir la pràctica ja preparada
@@ -126,11 +126,11 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 
 **Sabers bàsics.** Bloc A, «Les destreses científiques bàsiques»: «La mesura i el seu error», «Anàlisi de dades experimentals», «Utilització adequada del material de laboratori i instruments de mesura».
 
-**Objectius.** Distingir una oscil·lació d’una anada. Veure per què es cronometren deu oscil·lacions. Comprovar que el període no depèn de la massa ni (en amplituds petites) de l’amplitud, però sí de la longitud. Veure que la gràfica T–L no és una recta i la de T²–L sí, i obtenir g del pendent.
+**Objectius.** Distingir una oscil·lació d’una anada. Veure per què es cronometren deu oscil·lacions. Comprovar que el període no depén de la massa ni (en amplituds petites) de l’amplitud, però sí de la longitud. Veure que la gràfica T–L no és una recta i la de T²–L sí, i obtenir g del pendent.
 
 **Proposta (50 min), amb `curso=eso`.**
 
-1. **Pregunta inicial (5 min).** «Si penjo una esfera més pesant, oscil·larà més de pressa?». Recollir idees sense corregir.
+1. **Pregunta inicial (5 min).** «Si penge una esfera més pesant, oscil·larà més de pressa?». Recollir idees sense corregir.
 2. **Nivell guiat per parelles (35 min).** Passos 1 a 8. Un deixa anar i l’altre cronometra; es canvien a cada longitud.
 3. **Posada en comú (10 min).** Valors de g de tota la classe a la pissarra: quin és el més fiable? Per què no ixen tots 9,80?
 
@@ -152,24 +152,24 @@ Servix per justificar T = 2π · √(L / g) com a aproximació d’angle petit (
 
 | Criteri | Què s’observa |
 | --- | --- |
-| Procediment | Mesura L fins al centre de l’esfera, deixa anar des de menys de 10° sense empènyer, compta des de «zero» i cronometra deu oscil·lacions |
+| Procediment | Mesura L fins al centre de l’esfera, deixa anar des de menys de 10° sense empényer, compta des de «zero» i cronometra deu oscil·lacions |
 | Dades | Taula amb unitats, temps amb centèsimes i períodes amb el nombre de xifres adequat |
 | Gràfica | T²–L amb eixos retolats, escala ben triada i recta per l’origen |
 | Resultat | g entre 9,6 i 10,0 m/s² i longitud del pèndol llarg dins d’uns 2 cm de la clau |
-| Conclusió | Explica de què depèn el període i de què no, i quin error pesa més |
+| Conclusió | Explica de què depén el període i de què no, i quin error pesa més |
 
 ## Concepcions alternatives que ajuda a corregir
 
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
-| «El període depèn de la massa» | No en depèn: les tres esferes donen el mateix període | Pas 4: acer, alumini i fusta amb la mateixa longitud |
-| «El període mai no depèn de l’amplitud» o «sempre en depèn» | En angles petits gairebé no; a 40°, un 3 % més | Pas 5 |
+| «El període depén de la massa» | No en depén: les tres esferes donen el mateix període | Pas 4: acer, alumini i fusta amb la mateixa longitud |
+| «El període mai no depén de l’amplitud» o «sempre en depén» | En angles petits gairebé no; a 40°, un 3 % més | Pas 5 |
 | «N’hi ha prou de mesurar una oscil·lació» | L’error del dit pesa molt; amb deu es dividix entre deu | Pas 2 davant del pas 3 i la tira del cronòmetre |
 | «La longitud és la del fil» | Va del punt de gir al centre de l’esfera | Interruptor «I si només mesures el fil?» |
 | «Una oscil·lació és una anada» | És anada i tornada | La tira del cronòmetre compta les oscil·lacions reals |
 | «Doble longitud, doble període» | El període creix amb l’arrel de la longitud | La gràfica T–L es corba; la de T²–L és una recta |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **g = 9,80 m/s² exacta.** El cartell del laboratori dona la latitud i l’altitud, no g; el valor ix a l’informe.
 2. **Pèndol integrat de veritat.** No és la fórmula d’angle petit: el moviment es calcula pas a pas, amb esmorteïment diferent per a cada esfera (l’amplitud cau a 1/e en 300 s l’acer, 150 s l’alumini i 70 s la fusta).

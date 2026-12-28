@@ -12,7 +12,7 @@ Pràctica de laboratori simulada en què l’alumnat llegix el codi de colors d�
 | Matèria | Física i Química |
 | Durada orientativa | Una sessió de 50 minuts |
 | Agrupament | Individual o per parelles, amb un ordinador o tauleta per grup |
-| Material | Navegador, sense instal·lar res. El guió imprès o en digital, calculadora i paper mil·limetrat per al nivell lliure |
+| Material | Navegador, sense instal·lar res. El guió imprés o en digital, calculadora i paper mil·limetrat per al nivell lliure |
 | Coneixements previs | Circuit, tensió, intensitat i resistència; pas de mA a A |
 | Accessibilitat | Es fa servir amb el ratolí, amb el dit o amb el teclat (focus a cada born i a cada comandament) |
 
@@ -97,7 +97,7 @@ Per corregir el nivell lliure. Totes són d’1/4 W. «Valor real» és el que t
 
 Resistències del nivell guiat: A (marró, negre, marró, or; 100 Ω ± 5 %; real 101,3 Ω), B (vermell, vermell, marró, or; 220 Ω; real 223,0 Ω) i C (groc, violeta, marró, or; 470 Ω; real 462,5 Ω).
 
-**Repte de la bombeta (nivell lliure).** La bombeta de llanterna de 6 V i 100 mA no complix la llei d’Ohm: el seu filament de tungstè augmenta la resistència en escalfar-se. En fred mesura uns 8 Ω amb l’ohmímetre; amb 1 V hi passen uns 34 mA (R ≈ 29 Ω) i amb 6 V, 100 mA (R = 60 Ω). La gràfica V–I es corba cap amunt.
+**Repte de la bombeta (nivell lliure).** La bombeta de llanterna de 6 V i 100 mA no complix la llei d’Ohm: el seu filament de tungsté augmenta la resistència en escalfar-se. En fred mesura uns 8 Ω amb l’ohmímetre; amb 1 V hi passen uns 34 mA (R ≈ 29 Ω) i amb 6 V, 100 mA (R = 60 Ω). La gràfica V–I es corba cap amunt.
 
 ## Ús a cada curs
 
@@ -137,7 +137,7 @@ Amb `curso=bach`, cada lectura porta la incertesa del multímetre (V: 0,5 % + 2 
 | «Més tensió sempre és millor» | Una resistència té una potència màxima | La d’1/4 W s’escalfa i es crema |
 | «El valor del codi és l’exacte» | És el nominal, amb una tolerància | Valor real mesurat davant del nominal |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Circuit resolt per anàlisi nodal** amb les resistències internes de cada aparell.
 2. **Resistències** de valor fix que no canvia amb la temperatura (fins que es cremen).

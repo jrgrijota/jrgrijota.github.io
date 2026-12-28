@@ -10,7 +10,7 @@ Muntar una pila Daniell amb zinc, coure i un pont salí, mesurar-ne el voltatge 
 
 ## Fonament
 
-En una **pila** una reacció química produix corrent elèctric. A la **pila Daniell** hi ha una làmina de zinc en una dissolució de sulfat de zinc (ZnSO₄) i una làmina de coure en una de sulfat de coure(II) (CuSO₄). El zinc cedeix electrons amb més facilitat que el coure:
+En una **pila** una reacció química produïx corrent elèctric. A la **pila Daniell** hi ha una làmina de zinc en una dissolució de sulfat de zinc (ZnSO₄) i una làmina de coure en una de sulfat de coure(II) (CuSO₄). El zinc cedeix electrons amb més facilitat que el coure:
 
 - Al zinc (**ànode**, pol −) hi ha **oxidació**: Zn → Zn²⁺ + 2 e⁻
 - Al coure (**càtode**, pol +) hi ha **reducció**: Cu²⁺ + 2 e⁻ → Cu
@@ -52,14 +52,14 @@ Respon abans de mesurar.
 ## Procediment
 
 1. Posa’t les ulleres i els guants. Llima les làmines de zinc i de coure: l’òxid de la superfície falseja la mesura.
-2. Omple un vas amb ZnSO₄ i fica-hi la làmina de zinc; omple’n un altre amb CuSO₄ i fica-hi la de coure.
+2. Ompli un vas amb ZnSO₄ i fica-hi la làmina de zinc; ompli’n un altre amb CuSO₄ i fica-hi la de coure.
 3. Posa el polímetre a l’escala de 20 V. Connecta el cable negre (COM) al zinc i el vermell (VΩ) al coure, **sense pont salí**. Apunta la lectura.
 4. Posa el pont salí unint els dos vasos. Apunta la lectura.
 5. Canvia els cables de costat i apunta la lectura.
 6. Tanca el circuit amb la resistència de 100 Ω i el polímetre a l’escala de 20 mA, al born mA i **en sèrie**. Apunta el corrent.
 7. Prem «El que no es veu» amb el corrent passant i mira les dues làmines amb la lupa.
 8. Canvia la làmina de zinc per una de més petita i torna a mesurar el voltatge i el corrent.
-9. (Batxillerat) Llima la làmina de plata, omple un vas amb AgNO₃ i munta la pila Cu | Ag. Esbrina quin és el pol −. Després prediu i mesura la pila Zn | Ag.
+9. (Batxillerat) Llima la làmina de plata, ompli un vas amb AgNO₃ i munta la pila Cu | Ag. Esbrina quin és el pol −. Després prediu i mesura la pila Zn | Ag.
 10. Recull: les dissolucions, al bidó de metalls.
 
 ## Taula de dades

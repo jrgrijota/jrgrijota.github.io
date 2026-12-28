@@ -53,7 +53,7 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 
 *14–15 anys · 9th grade als EUA · Year 10 al Regne Unit*
 
-**Sabers bàsics.** Bloc B: «Elements i compostos d’especial interès amb aplicacions industrials, tecnològiques i biomèdiques. Aproximació al concepte de mol» i «Massa atòmica i massa molecular».
+**Sabers bàsics.** Bloc B: «Elements i compostos d’especial interés amb aplicacions industrials, tecnològiques i biomèdiques. Aproximació al concepte de mol» i «Massa atòmica i massa molecular».
 
 **Proposta (30 min).** Comptar pesant amb llenties: quantes n’hi ha al grapat? Passar a cigrons i arròs i discutir per què 500 de cadascun no pesen igual. Acabar a la taula de la paret: el mol és només un paquet, com la dotzena, però enorme.
 
@@ -91,7 +91,7 @@ Mode Gasos: comprovar que a la mateixa temperatura i pressió un mol d’H₂ i 
 | «Un mol d’un gas pesant ocupa més» | A igual pressió i temperatura, ocupa el mateix: gairebé tot és buit | Gasos, H₂ davant de CO₂, i el model a escala |
 | «El gas té color» | Els gasos de la simulació són incolors; els colors del model són un codi | Peu del model |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Vials amb volum aparent.** Els sòlids en gra ocupen més que el sòlid compacte; el vial ho reflecteix amb un factor fix.
 2. **Espàtula senzilla.** Una cullerada és aproximadament 1/12 de la massa molar i una mica, un 0,6 %.
@@ -105,8 +105,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/mol/) seguix l’es
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 3r d’ESO | Activitats 1 i 2 i Aplica el que has après (1) | Mitja sessió |
-| 4t d’ESO | Activitats 1 a 4 i Aplica el que has après (1 a 4) | Una sessió de 50 minuts |
+| 3r d’ESO | Activitats 1 i 2 i Aplica el que has aprés (1) | Mitja sessió |
+| 4t d’ESO | Activitats 1 a 4 i Aplica el que has aprés (1 a 4) | Una sessió de 50 minuts |
 | 1r de Batxillerat | Activitats 3 a 5 i Per ampliar | Una sessió |
 
 ### Solucions
@@ -118,6 +118,6 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/mol/) seguix l’es
 | Activitat 2 | 500 grans d’arròs: 10,0 g; 500 llenties: 31,0 g; 500 cigrons: 260 g. Mateix nombre, massa diferent: la massa de cada unitat és diferent. Un cigró pesa unes 8,4 vegades una llentia |
 | Activitat 3 | Cu 63,55 g; NaCl 58,44 g; aigua 18,02 g; CaCO₃ 100,09 g. Cadascun conté 6,022 · 10²³ partícules. Ocupen volums diferents: la densitat és diferent |
 | Activitat 4 | En 1 mol d’aigua: 6,022 · 10²³ molècules, 1,807 · 10²⁴ àtoms i 1,204 · 10²⁴ àtoms d’H. 9,0 g d’aigua: n = 9,0 / 18,02 = 0,50 mol; N = 0,50 · 6,022 · 10²³ = 3,0 · 10²³ molècules |
-| Activitat 5 | A 0 °C i 1 atm, qualsevol gas ocupa 22,4 L per mol; a 25 °C, 24,5 L. L’H₂ i el CO₂ ocupen el mateix encara que el CO₂ pesi 22 vegades més: les molècules són diminutes comparades amb la distància entre elles |
+| Activitat 5 | A 0 °C i 1 atm, qualsevol gas ocupa 22,4 L per mol; a 25 °C, 24,5 L. L’H₂ i el CO₂ ocupen el mateix encara que el CO₂ pese 22 vegades més: les molècules són diminutes comparades amb la distància entre elles |
 | Aplica el que has après | 1) 45 g / 0,52 g = uns 87 cigrons. 2) n = 127 / 63,55 = 2,0 mol de Cu; N = 1,2 · 10²⁴ àtoms. 3) m = 0,25 · 58,44 = 14,6 g de NaCl. 4) M(CO₂) = 44,01 g/mol; 88 g són 2,0 mol i 1,2 · 10²⁴ molècules, 3,6 · 10²⁴ àtoms |
 | Per ampliar | 1) V = n · R · T / p = 1 · 0,082 · 298 / 1 = 24,4 L. 2) A 2 atm, la meitat: 12,2 L. 3) n = p · V / (R · T) = 1 · 5 / (0,082 · 293) = 0,21 mol d’O₂, 6,7 g |

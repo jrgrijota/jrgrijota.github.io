@@ -57,7 +57,7 @@ Respon abans de mesurar.
 ## Procediment
 
 1. Posa’t les ulleres. Posa el vas de residus sota la bureta i esbandeix-la amb una mica de NaOH: l’aigua que hi quedara diluiria el NaOH.
-2. Omple la bureta, **treu l’embut** i obre del tot la clau un moment sobre el vas de residus per **purgar la punta**: l’aire de sota la clau es comptaria com a volum gastat. Deixa el menisc al 0 o una mica per sota.
+2. Ompli la bureta, **treu l’embut** i obre del tot la clau un moment sobre el vas de residus per **purgar la punta**: l’aire de sota la clau es comptaria com a volum gastat. Deixa el menisc al 0 o una mica per sota.
 3. Esbandeix la pipeta amb l’àcid i mesura’n 10,00 mL en un matràs (el matràs, esbandit només amb aigua). No bufes l’última gota.
 4. Afegix-hi uns 25 mL d’aigua i tres gotes de fenolftaleïna.
 5. **Valoració de tempteig:** posa el matràs sota la bureta i apunta la lectura inicial. Obre la clau agitant el matràs en cercles i tanca-la tan bon punt el rosa no se’n vaja. Apunta la lectura final.

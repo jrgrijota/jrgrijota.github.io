@@ -2,7 +2,7 @@
 
 ## Fitxa ràpida
 
-Pràctica de laboratori simulada en què l’alumnat esbandeix i omple una bureta de 25 mL amb NaOH 0,1000 mol/L, mesura 10,00 mL d’àcid amb una pipeta aforada i el valora amb fenolftaleïna fins al rosa pàl·lid, per calcular la concentració de l’àcid. Al Batxillerat seguix, a més, la valoració d’un vinagre amb un pH-metre, dibuixa la corba de pH i en calcula l’acidesa. Les vistes ampliades ensenyen el que a la pissarra no es veu: el menisc amb l’ull a la seua altura, la bombolla sota la clau, la gota que penja de la punta i l’estela rosa que s’esborra en agitar. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella, amb els errors de tècnica i les seues conseqüències. El seu ús principal és 4t d’ESO i Química de 2n de Batxillerat.
+Pràctica de laboratori simulada en què l’alumnat esbandeix i ompli una bureta de 25 mL amb NaOH 0,1000 mol/L, mesura 10,00 mL d’àcid amb una pipeta aforada i el valora amb fenolftaleïna fins al rosa pàl·lid, per calcular la concentració de l’àcid. Al Batxillerat seguix, a més, la valoració d’un vinagre amb un pH-metre, dibuixa la corba de pH i en calcula l’acidesa. Les vistes ampliades ensenyen el que a la pissarra no es veu: el menisc amb l’ull a la seua altura, la bombolla sota la clau, la gota que penja de la punta i l’estela rosa que s’esborra en agitar. No és una explicació projectada, sinó una pràctica que fa cada alumne o cada parella, amb els errors de tècnica i les seues conseqüències. El seu ús principal és 4t d’ESO i Química de 2n de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
@@ -12,7 +12,7 @@ Pràctica de laboratori simulada en què l’alumnat esbandeix i omple una buret
 | Matèria | Física i Química, Química |
 | Durada orientativa | Una sessió de 50 minuts per nivell |
 | Agrupament | Individual o per parelles, amb un ordinador o tauleta per grup |
-| Material | Navegador, sense instal·lar res. El guió imprès o en digital i calculadora |
+| Material | Navegador, sense instal·lar res. El guió imprés o en digital i calculadora |
 | Coneixements previs | Concentració molar, ajust de reaccions i càlculs amb mols. Al Batxillerat, pH i àcids forts i febles |
 | Accessibilitat | Es fa servir amb el ratolí, amb el dit o amb el teclat (focus a cada objecte) |
 
@@ -105,7 +105,7 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 
 *15–16 anys · 10th grade als EUA · Year 11 al Regne Unit*
 
-**Sabers bàsics.** Bloc C, «El canvi»: «Càlculs estequiomètrics», «Descripció qualitativa de reaccions químiques d’interès: reaccions de combustió, neutralització […]». Bloc A: «Utilització adequada del material de laboratori i instruments de mesura».
+**Sabers bàsics.** Bloc C, «El canvi»: «Càlculs estequiomètrics», «Descripció qualitativa de reaccions químiques d’interés: reaccions de combustió, neutralització […]». Bloc A: «Utilització adequada del material de laboratori i instruments de mesura».
 
 **Proposta (50 min), amb `curso=eso`.** Pregunta inicial: «Si el matràs es posa rosa, m’he passat?». Nivell guiat amb el problema A per parelles, amb la valoració de tempteig i dues de fines. Tancament: canvia el resultat l’aigua afegida al matràs?
 
@@ -119,7 +119,7 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 
 *17–18 anys · 12th grade als EUA · Year 13 al Regne Unit*
 
-**Sabers bàsics.** Bloc B, «Reaccions químiques», 4. Reaccions àcid-base: «Àcids i bases forts i febles», «Caràcter àcid o bàsic de dissolucions en què es produix la hidròlisi d’una sal», «Reaccions entre àcids i bases. Concepte de neutralització. Volumetries àcid-base».
+**Sabers bàsics.** Bloc B, «Reaccions químiques», 4. Reaccions àcid-base: «Àcids i bases forts i febles», «Caràcter àcid o bàsic de dissolucions en què es produïx la hidròlisi d’una sal», «Reaccions entre àcids i bases. Concepte de neutralització. Volumetries àcid-base».
 
 **Proposta.** Problema B amb el pH-metre: la corba del vinagre, el punt d’equivalència a pH ≈ 8,5 (hidròlisi de l’acetat) i la fenolftaleïna, que canvia a pH 8,2 dins del salt. Es compara amb la corba d’un àcid fort (equivalència a pH 7). L’acidesa del vinagre: 1,023 mol/L · 60,05 g/mol = 61,4 g/L = 6,14 g/100 mL, que quadra amb l’etiqueta de 6°.
 
@@ -144,7 +144,7 @@ Els sabers citats són els del currículum LOMLOE de Física i Química de la Co
 | «N’hi ha prou amb una mesura» | Cal repetir fins a tenir-ne dues que diferisquen menys de 0,10 mL | Pas 7 |
 | «L’àcid sulfúric gasta el mateix que el clorhídric» | És dipròtic: cada mol en gasta dos de NaOH | Problema C |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **pH per balanç de càrregues** resolt numèricament, amb K<sub>a</sub> = 1,75 · 10⁻⁵ per a l’acètic i K<sub>a2</sub> = 1,2 · 10⁻² per al sulfúric, sense coeficients d’activitat.
 2. **Fenolftaleïna** amb pK aparent 9,3; el color seguix la fracció de forma bàsica i la quantitat d’indicador.

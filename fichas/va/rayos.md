@@ -14,7 +14,7 @@ Amb la simulació de llamps i tempestes carregaràs un núvol, veuràs un llamp 
 2. **Observa.** Prepara la simulació, mira què passa i apunta les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/rayos** i posa el que diu «Prepara la simulació».
 
@@ -110,7 +110,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 ## Activitat 4. A quina distància és la tempesta?
 
-**Prepara la simulació:** mode **Llampec i tro**, a **3 km**, «Compto jo». [Obrir la simulació preparada](https://simulaciencia.es/va/simulacions/rayos/?modo=trueno&distancia=3&medir=yo)
+**Prepara la simulació:** mode **Llampec i tro**, a **3 km**, «Compte jo». [Obrir la simulació preparada](https://simulaciencia.es/va/simulacions/rayos/?modo=trueno&distancia=3&medir=yo)
 
 **Prediu.** Si la tempesta és a 3 km, quants segons passaran entre el llampec i el tro?
 
@@ -118,7 +118,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-**Observa.** Prem «Llampec» i, quan sentis el tro o arriben els arcs verds, prem «Ho sento!». Fes-ho tres vegades i apunta el retard. Després canvia a «Només cronòmetre» i apunta el que mesura la simulació.
+**Observa.** Prem «Llampec» i, quan sentes el tro o arriben els arcs verds, prem «Ho sent!». Fes-ho tres vegades i apunta el retard. Després canvia a «Només cronòmetre» i apunta el que mesura la simulació.
 
 | Mesura | 1a | 2a | 3a | Mitjana | Només cronòmetre |
 | --- | --- | --- | --- | --- | --- |
@@ -156,20 +156,20 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 ## Reptes
 
-Obre el tauler de [Reptes](https://simulaciencia.es/va/simulacions/rayos/?modo=tormenta&corriente=4&retos=1) (botó ★) i aconsegueix els que puguis. Es desen només al teu navegador.
+Obre el tauler de [Reptes](https://simulaciencia.es/va/simulacions/rayos/?modo=tormenta&corriente=4&retos=1) (botó ★) i aconsegueix els que pugues. Es desen només al teu navegador.
 
-- Fes que caigui a l’arbre encara que la torre siga més alta.
+- Fes que caiga a l’arbre encara que la torre siga més alta.
 - Aconsegueix dos llamps seguits a la torre.
 - Troba un llamp amb 4 descàrregues pel mateix canal.
 - Amb «Amagar km», calcula la distància de la tempesta amb menys de 0,3 km d’error.
-- Mesura un tro que trigui entre 28 i 30 s.
+- Mesura un tro que trigue entre 28 i 30 s.
 
 | Repte | Com l’he aconseguit? |
 | --- | --- |
 |  |  |
 |  |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació (velocitat del so 343 m/s). Escriu la fórmula, l’operació amb les unitats i el resultat.
 
@@ -187,7 +187,7 @@ Resol sense la simulació (velocitat del so 343 m/s). Escriu la fórmula, l’op
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |
