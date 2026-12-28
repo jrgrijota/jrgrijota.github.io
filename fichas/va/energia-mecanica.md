@@ -14,7 +14,7 @@ Amb la simulació d’energia mecànica pujaràs a una muntanya russa i deixarà
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/energia-mecanica** i posa-hi el que diu «Prepara la simulació».
 
@@ -195,7 +195,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol estos problemes sense la simulació. Escriu la fórmula, l’operació amb les unitats i el resultat. Fes servir g = 9,8 m/s².
 
@@ -213,7 +213,7 @@ Resol estos problemes sense la simulació. Escriu la fórmula, l’operació amb
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |

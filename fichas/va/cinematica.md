@@ -14,7 +14,7 @@ Amb la simulació Gràfiques del moviment veuràs com es mou un cotxe o una pers
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/cinematica** i posa-hi el que diu «Prepara la simulació».
 
@@ -43,7 +43,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 |  |
 |  |
 
-**Observa.** Prem «Inicia». Quan acabi, tria l’exemple «Persona que corre (4 m/s)» a «Exemple:» i prem «Inicia» una altra vegada: la gràfica del passeig queda en gris.
+**Observa.** Prem «Inicia». Quan acabe, tria l’exemple «Persona que corre (4 m/s)» a «Exemple:» i prem «Inicia» una altra vegada: la gràfica del passeig queda en gris.
 
 | Pregunta | Passeig | Cursa |
 | --- | --- | --- |
@@ -94,7 +94,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Observa.** Prem «Inicia» i mira el carrer, les gràfiques i la fletxa verda de la velocitat.
 
-| Pregunta | El que observo |
+| Pregunta | El que observe |
 | --- | --- |
 | La gràfica x‑t puja o baixa? |  |
 | On és la gràfica v‑t: per sobre o per sota de l’eix? Quin valor marca? |  |
@@ -167,7 +167,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Observa.** Prem «Inicia»: la simulació es pausa sola quan el cotxe s’atura.
 
-| Pregunta | El que observo |
+| Pregunta | El que observe |
 | --- | --- |
 | En quin instant s’atura? |  |
 | Quant val l’àrea sota la v‑t fins a este instant? |  |
@@ -199,7 +199,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Observa.** Prem «Inicia». La simulació es pausa sola en el moment clau; prem «Continua» per seguir.
 
-| Pregunta | El que observo |
+| Pregunta | El que observe |
 | --- | --- |
 | En quin instant i en quina posició canvia de sentit? |  |
 | v i a en este instant |  |
@@ -239,7 +239,7 @@ Obre el mode **Copia la gràfica**. [Obre els reptes](https://simulaciencia.es/v
 | Negativa i cada cop més de pressa |  |  |
 | Pols ferm |  |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació. Escriu la fórmula, l’operació amb les unitats i el resultat.
 
@@ -259,7 +259,7 @@ Resol sense la simulació. Escriu la fórmula, l’operació amb les unitats i e
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |
@@ -289,6 +289,6 @@ Marca amb una X com et veus en acabar.
 | Interpretar un tram horitzontal i un tram que baixa en una gràfica x‑t |  |  |  |
 | Distingir distància recorreguda i desplaçament |  |  |  |
 | Distingir velocitat (amb signe) i rapidesa (sense signe) |  |  |  |
-| Reconèixer les gràfiques del MRU i del MRUA |  |  |  |
+| Reconéixer les gràfiques del MRU i del MRUA |  |  |  |
 | Saber si un mòbil frena o accelera mirant els signes de v i a |  |  |  |
 | Fer servir una predicció i una observació per canviar una idea que tenia |  |  |  |

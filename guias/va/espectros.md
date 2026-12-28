@@ -50,7 +50,7 @@ El botó «★ Reptes» desplega cinc reptes amb un anell de progrés i un «Àl
 | Repte | Com s’aconseguix |
 | --- | --- |
 | «Amb llum d'un sol color, fes que l'hidrogen absorbisca les seues tres ratlles visibles» | Fotons, hidrogen, «Un sol color»: 656, 486 i 434 nm, en qualsevol ordre |
-| «Dispara 100 fotons seguits d'un color que l'hidrogen no absorbisca cap vegada» | Fotons, hidrogen, «Un sol color» i «Contínua» amb una longitud d’ona que no coincideixi amb cap salt (per exemple, 550 nm). Si es canvia de longitud d’ona o l’àtom absorbix un fotó, el compte torna a 0 |
+| «Dispara 100 fotons seguits d'un color que l'hidrogen no absorbisca cap vegada» | Fotons, hidrogen, «Un sol color» i «Contínua» amb una longitud d’ona que no coincidesca amb cap salt (per exemple, 550 nm). Si es canvia de longitud d’ona o l’àtom absorbix un fotó, el compte torna a 0 |
 | «Encén el sodi amb l'electró de menys energia possible» | Col·lisió, sodi, 2,1 eV (el primer salt costa 2,10 eV) |
 | «Aconseguix que el sodi emeta una llum que no es veu (infraroig)» | El sodi emet 819 nm: a Col·lisió a partir de 3,7 eV o a Gas ionitzat a partir de 3,8 eV |
 | «Gas misteriós: encerta-ne tres seguits per la seua empremta» | «? Prova un gas misteriós» passa a Gas ionitzat (amb almenys 4 eV) i amaga el nom del gas, el color del nucli, l’escala de nivells i la taula de salts. L’alumnat mira les ratlles i prem l’element que creu que és. Encertar fa pujar la ratxa («Ratxa: 1 de 3»); fallar la deixa a 0. «✕ Sortir del repte» l’abandona |
@@ -59,7 +59,7 @@ L’«Àlbum d'empremtes» (botó «Veure l'àlbum») té una tira per element a
 
 ## Ús a cada curs
 
-A 4t d’ESO la simulació servix per donar contingut als models atòmics. A Física i Química de 1r de Batxillerat és l’eina central per relacionar la interacció amb la radiació i l’estructura electrònica. A Química de 2n de Batxillerat dona suport als espectres atòmics i al pas des del model de Bohr. A 2n i 3r d’ESO no hi ha sabers on encaixi, més enllà de la llum com a transferència d’energia.
+A 4t d’ESO la simulació servix per donar contingut als models atòmics. A Física i Química de 1r de Batxillerat és l’eina central per relacionar la interacció amb la radiació i l’estructura electrònica. A Química de 2n de Batxillerat dona suport als espectres atòmics i al pas des del model de Bohr. A 2n i 3r d’ESO no hi ha sabers on encaixe, més enllà de la llum com a transferència d’energia.
 
 Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
@@ -71,7 +71,7 @@ Els sabers i els criteris d’avaluació citats són els del currículum de la C
 
 **Criteris d’avaluació.** Competèncias específicas CE5 (analitzar fenòmens naturals i predir-ne el comportament amb models de la física i la química), CE6 (usar adequadament el llenguatge científic propi de la física i la química).
 
-**Objectius.** Reconèixer que l’electró només ocupa nivells d’energia concrets. Associar absorbir amb pujar de nivell i emetre amb baixar-ne. Relacionar el color de la llum amb l’energia del salt. Entendre l’espectre com l’empremta de cada element.
+**Objectius.** Reconéixer que l’electró només ocupa nivells d’energia concrets. Associar absorbir amb pujar de nivell i emetre amb baixar-ne. Relacionar el color de la llum amb l’energia del salt. Entendre l’espectre com l’empremta de cada element.
 
 **Seqüència d’explicació (15–20 min).**
 
@@ -108,11 +108,11 @@ El currículum de 1r no anomena els espectres atòmics; entren en l’«anàlisi
 
 **Sabers.** Enllaç químic i estructura de la matèria › Espectres atòmics i tècniques espectroscòpiques: «Caracterització dels espectres atòmics com a evidència experimental responsable de la necessitat de la revisió del model atòmic…» i «Interpretació dels espectres d’emissió i absorció dels elements i de la seua contribució en el coneixement de l’Univers. Relació amb l’estructura electrònica de l’àtom». Enllaç químic i estructura de la matèria › Principis quàntics de l’estructura atòmica: «Relació entre el fenomen dels espectres atòmics i la quantització de l’energia. Del model de Bohr als models mecano-quàntics: necessitat d’una estructura electrònica a diferents nivells…».
 
-**Criteris d’avaluació.** 5.5 (representar i visualitzar els conceptes de química que presentin més dificultats amb eines digitals, incloent-hi experiències de laboratori virtual) i 6.1 (explicar i raonar els conceptes fonamentals de la química aplicant conceptes, lleis i teories d’altres disciplines, especialment de la física).
+**Criteris d’avaluació.** 5.5 (representar i visualitzar els conceptes de química que presenten més dificultats amb eines digitals, incloent-hi experiències de laboratori virtual) i 6.1 (explicar i raonar els conceptes fonamentals de la química aplicant conceptes, lleis i teories d’altres disciplines, especialment de la física).
 
 El currículum no anomena els postulats de Bohr ni la sèrie de Balmer; entren en el pas «del model de Bohr als models mecano-quàntics».
 
-**Objectius.** Interpretar l’espectre visible de l’hidrogen com la sèrie de Balmer. Lligar els postulats de Bohr amb el que es veu. Mostrar la quantització amb llindars d’energia. Reconèixer les limitacions del model en àtoms amb diversos electrons.
+**Objectius.** Interpretar l’espectre visible de l’hidrogen com la sèrie de Balmer. Lligar els postulats de Bohr amb el que es veu. Mostrar la quantització amb llindars d’energia. Reconéixer les limitacions del model en àtoms amb diversos electrons.
 
 **Seqüència d’explicació (15–20 min).**
 
@@ -120,7 +120,7 @@ El currículum no anomena els postulats de Bohr ni la sèrie de Balmer; entren e
 2. Comprovar-ho amb E_n = −13,6 / n² eV: E₃ − E₂ = 1,89 eV, E₄ − E₂ = 2,55 eV i E₅ − E₂ = 2,86 eV. Coincidixen amb «Nivells d'energia». Amb la fórmula de Balmer surten 656, 486 i 434 nm.
 3. «Gas ionitzat» amb hidrogen a 2,0 eV: només aparix la línia de 656 nm. Pujar a 2,6 eV: aparix també 486 nm. A 3,0 eV aparix 434 nm. Prémer «Netejar» abans de cada canvi i esperar uns 30 s: cada línia té un llindar, l’energia està quantitzada.
 4. Assenyalar les línies IR de 1879 i 1278 nm a la caixa «IR». Corresponen a salts que acaben a n = 3, la sèrie de Paschen.
-5. Tornar a «Fotons» amb «Llum blanca», «Contínua» i «Màxim». Les ratlles fosques d’«absorció · de cara» queden just a sobre de les línies d’«emissió · de costat» i aparix «Coincidixen!»: les longituds d’ona absorbides són les mateixes que les emeses. Relacionar els dos espectres del mateix element i la seua utilitat per conèixer la composició de les estrelles.
+5. Tornar a «Fotons» amb «Llum blanca», «Contínua» i «Màxim». Les ratlles fosques d’«absorció · de cara» queden just a sobre de les línies d’«emissió · de costat» i aparix «Coincidixen!»: les longituds d’ona absorbides són les mateixes que les emeses. Relacionar els dos espectres del mateix element i la seua utilitat per conéixer la composició de les estrelles.
 6. Canviar a sodi. Les etiquetes 3s i 3p remeten a subnivells que Bohr no explica. Fer-ho servir per presentar les limitacions del model i la necessitat dels nombres quàntics.
 
 ### Física de 2n de Batxillerat: repàs puntual
@@ -131,7 +131,7 @@ No hi ha un saber específic d’espectres. La simulació pot donar suport a Fí
 
 ## Concepcions alternatives que ajuda a corregir
 
-La simulació ataca sobretot la idea que l’energia de la llum és contínua i depèn només de la seua intensitat. Cada fila indica la idea prèvia freqüent i com desmuntar-la amb la simulació.
+La simulació ataca sobretot la idea que l’energia de la llum és contínua i depén només de la seua intensitat. Cada fila indica la idea prèvia freqüent i com desmuntar-la amb la simulació.
 
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
@@ -145,9 +145,9 @@ La simulació ataca sobretot la idea que l’energia de la llum és contínua i 
 | «Tots els gasos donen la mateixa llum» | Cada element té el seu espectre, com una empremta | «Gas ionitzat» a 5,0 eV: canviar entre hidrogen, heli, sodi i neó. Cadascun acaba amb el seu segell «EMPREMTA DE…!». Després, «? Prova un gas misteriós» |
 | «Només existix la llum que veiem» | Hi ha emissions ultraviolades i infraroges | «Gas ionitzat» amb sodi a 3,8 eV: aparix 819 nm a la caixa «IR». Amb hidrogen a 5,0 eV, 1879 i 1278 nm |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
-La simulació prioritza la idea «nivells discrets, salts amb energia concreta» i per això simplifica els àtoms i els temps. Convé conèixer estes llicències per no reforçar idees incorrectes sense voler.
+La simulació prioritza la idea «nivells discrets, salts amb energia concreta» i per això simplifica els àtoms i els temps. Convé conéixer estes llicències per no reforçar idees incorrectes sense voler.
 
 1. **L’hidrogen comença a n = 2.** Els nivells són de n = 2 a n = 5 i valen 0; 1,89; 2,55 i 2,86 eV, mesurats des de n = 2: les línies són les de Balmer. El fonamental, n = 1, queda fora, i la nota de «Veure salts» ho avisa. A 4t d’ESO n’hi ha prou de parlar de «nivell inferior».
 2. **Energies positives i pocs nivells.** Totes les energies es mesuren des del nivell inferior, amb valor 0, i no hi ha energies negatives ni ionització. Cada àtom té entre 3 i 5 nivells. A 2n de Batxillerat convé recordar que E_n = −13,6 / n² eV.
@@ -166,8 +166,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/espectros/) seguix 
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 4t d’ESO | Abans de començar, activitats 1 a 4, preguntes 3 i 4 d’Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió |
-| Física i Química de 1r de Batxillerat | Abans de començar, activitats 1 a 6 (la 7 és opcional), Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts, o dues |
+| 4t d’ESO | Abans de començar, activitats 1 a 4, preguntes 3 i 4 d’Aplica el que has aprés, Revisa les teues idees i Autoavaluació | Una sessió |
+| Física i Química de 1r de Batxillerat | Abans de començar, activitats 1 a 6 (la 7 és opcional), Aplica el que has aprés, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts, o dues |
 | Química de 2n de Batxillerat | Activitats 3, 5 i 6 i Per ampliar | Una sessió |
 
 La taula d’«Abans de començar» recull cinc idees prèvies sobre la llum i els àtoms. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees». L’activitat 7 (el gas misteriós) servix de tancament o de tasca per a casa, després de l’activitat 4. Algunes activitats porten temps d’espera (l’àtom triga uns 5 s a tornar a baix i les ratlles del gas, de 10 a 40 s a sortir): convé avisar l’alumnat.
@@ -184,5 +184,5 @@ La taula d’«Abans de començar» recull cinc idees prèvies sobre la llum i e
 | Activitat 5 | 1,5 eV: «XOC SENSE SALT», cap nivell («✗ no hi arriba»), l’electró rebota amb 1,5 eV. 2,0 eV: «EXCITAT» i «SALTA!»; arriba al nivell d’1,89 eV i continua amb 0,1 eV. 3,0 eV: arriba als nivells d’1,89, 2,55 i 2,86 eV, excita el més alt i continua amb 0,1 eV. L’electró no necessita l’energia exacta: basta que en tinga almenys la del salt, i s’endú la resta |
 | Activitat 6 | Ratlles fosques a 656, 486 i 434 nm, just a sobre de les línies brillants; segell «Coincidixen!». L’àtom absorbix i emet en els mateixos salts entre els mateixos nivells: de cara falta esta llum, i de costat sobra |
 | Activitat 7 | Resposta oberta. Pistes: 656, 486 i 434 nm, hidrogen; 588 i 447 nm, heli; només 589 nm, sodi; 703, 639, 585 i 454 nm, neó. L’heli i el sodi tenen una ratlla groga gairebé igual (588 i 589 nm): es distingixen per la de 447 nm de l’heli i per l’infraroig (1851 nm a l’heli, 819 nm al sodi). No cal esperar totes les ratlles |
-| Aplica el que has après | 1) E = 6,63 · 10⁻³⁴ · 3,00 · 10⁸ / 656 · 10⁻⁹ = 3,03 · 10⁻¹⁹ J = 1,89 eV. 2) λ = h · c / E = 1,99 · 10⁻²⁵ / (2,10 · 1,60 · 10⁻¹⁹) ≈ 592 nm, groc: el sodi (589 nm). 3) El sodi emet gairebé només a 589 nm (groc) i el neó té les línies visibles més intenses al vermell i al taronja. 4) La seua energia (2,07 eV) no coincidix amb cap salt: tant se val quants n’arriben |
+| Aplica el que has aprés | 1) E = 6,63 · 10⁻³⁴ · 3,00 · 10⁸ / 656 · 10⁻⁹ = 3,03 · 10⁻¹⁹ J = 1,89 eV. 2) λ = h · c / E = 1,99 · 10⁻²⁵ / (2,10 · 1,60 · 10⁻¹⁹) ≈ 592 nm, groc: el sodi (589 nm). 3) El sodi emet gairebé només a 589 nm (groc) i el neó té les línies visibles més intenses al vermell i al taronja. 4) La seua energia (2,07 eV) no coincidix amb cap salt: tant se val quants n’arriben |
 | Per ampliar | 1) E₃ − E₂ = 13,6 · (1/4 − 1/9) = 1,89 eV; E₄ − E₂ = 2,55 eV; E₅ − E₂ = 2,86 eV. Coincidixen. 2) 656 nm aparix amb 2,0 eV (el primer valor del lliscador per sobre d’1,89 eV), 486 nm amb 2,6 eV (2,55 eV) i 434 nm amb 3,0 eV (2,86 eV): cada línia té un llindar perquè l’energia està quantitzada |

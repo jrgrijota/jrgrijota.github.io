@@ -14,7 +14,7 @@ Amb el visor «Orbitals atòmics» veuràs què és de debò un orbital: on és 
 2. **Observa.** Prepara el visor, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que vas predir i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre el visor ja preparat. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/orbitales** i posa-hi el que diu «Prepara el visor».
 
@@ -65,7 +65,7 @@ Què penses ara? Escriu V (veritable) o F (fals). Al final tornaràs a esta taul
 | --- |
 |  |
 
-**Observa.** Posa n = 1, 2 i 3 (amb l = 0) i omple la taula amb el tauler de la dreta. Passa el dit o el ratolí per la gràfica per llegir-la.
+**Observa.** Posa n = 1, 2 i 3 (amb l = 0) i ompli la taula amb el tauler de la dreta. Passa el dit o el ratolí per la gràfica per llegir-la.
 
 | Orbital | Radi més probable | Nodes radials | Energia |
 | --- | --- | --- | --- |
@@ -137,7 +137,7 @@ Què penses ara? Escriu V (veritable) o F (fals). Al final tornaràs a esta taul
 | --- |
 |  |
 
-**Observa.** Canvia Z a 1, 2 i 3 i omple la taula.
+**Observa.** Canvia Z a 1, 2 i 3 i ompli la taula.
 
 | Espècie | Z | Radi més probable | Energia |
 | --- | --- | --- | --- |
@@ -176,7 +176,7 @@ Què penses ara? Escriu V (veritable) o F (fals). Al final tornaràs a esta taul
 | --- |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense el visor. Després ho pots comprovar.
 
@@ -194,7 +194,7 @@ Resol sense el visor. Després ho pots comprovar.
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». En canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist al visor.
+Torna a la taula d’«Abans de començar». En canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist al visor.
 
 | El que ha canviat en les meues idees |
 | --- |

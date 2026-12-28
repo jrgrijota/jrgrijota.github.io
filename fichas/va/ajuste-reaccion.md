@@ -14,7 +14,7 @@ Amb la simulació d’ajust de reaccions veuràs que en una reacció química el
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/ajuste-reaccion** i posa-hi el que diu «Prepara la simulació».
 
@@ -28,7 +28,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- | --- |
 | a) Per ajustar una equació es poden canviar els subíndexs de les fórmules. |  |
 | b) En una reacció química es conserva el nombre de molècules. |  |
-| c) Si una reacció desprèn un gas, la massa total disminuïx. |  |
+| c) Si una reacció desprén un gas, la massa total disminuïx. |  |
 | d) L’aigua d’un riu i l’aigua de l’aixeta tenen una proporció diferent d’hidrogen i oxigen. |  |
 | e) En una reacció, els reactius sempre es gasten tots dos alhora. |  |
 
@@ -107,7 +107,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Prepara la simulació:** mode **Proporcions (Proust)**, compost **Aigua (H₂O)**, 4 H₂ i 4 O₂. [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/ajuste-reaccion/?modo=proust&reaccion=agua&reactivo1=4&reactivo2=4)
 
-**Prediu.** Si poses molt més hidrogen, l’aigua que es formi tindrà més proporció d’hidrogen?
+**Prediu.** Si poses molt més hidrogen, l’aigua que es forme tindrà més proporció d’hidrogen?
 
 | La meua predicció |
 | --- |
@@ -171,7 +171,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació.
 
@@ -189,7 +189,7 @@ Resol sense la simulació.
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |

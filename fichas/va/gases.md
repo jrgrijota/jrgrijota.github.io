@@ -14,7 +14,7 @@ Amb la simulació de gasos veuràs un gas tal com és: moltes molècules que es 
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/gases** i posa-hi el que diu «Prepara la simulació». Els valors es poden canviar amb els comandaments o escrivint-los.
 
@@ -148,7 +148,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-**Observa.** Mou l’èmbol amb el comandament «Volum» i calcula P · V. Amb «⤢» veus la gràfica gran i el valor exacte de l’últim punt.
+**Observa.** Mou l’émbol amb el comandament «Volum» i calcula P · V. Amb «⤢» veus la gràfica gran i el valor exacte de l’últim punt.
 
 | Volum V (L) | Pressió P (atm) | P · V (atm·L) |
 | --- | --- | --- |
@@ -241,7 +241,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació. Escriu la llei, l’operació amb les unitats i el resultat.
 
@@ -259,7 +259,7 @@ Resol sense la simulació. Escriu la llei, l’operació amb les unitats i el re
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |

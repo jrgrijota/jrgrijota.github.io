@@ -14,7 +14,7 @@ Amb la simulació d’ones faràs vibrar una corda i una molla. Descobriràs que
 2. **Observa.** Prepara la simulació, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/ondas** i posa-hi el que diu «Prepara la simulació».
 
@@ -46,7 +46,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Observa.** En obrir la simulació ja surt un pols; prem «Emet un pols» diverses vegades i seguix la cinta P. Mira les files «El pols ha avançat» i «La cinta P s’ha mogut cap a la dreta» del requadre «Energia, sí; matèria, no». Quan el pols passa per P aparix el segell «ENERGIA SÍ, MATÈRIA NO».
 
-| Pregunta | El que observo |
+| Pregunta | El que observe |
 | --- | --- |
 | Com es mou P quan arriba el pols? |  |
 | On acaba P quan el pols ha passat? |  |
@@ -117,7 +117,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Prepara la simulació:** **Transversal**, ona contínua amb freqüència 1,00 Hz i velocitat **1,0 m/s**. [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/ondas/?modo=transversal&onda=continua&f=1&v=1)
 
-**Prediu.** La velocitat de l’ona depèn del medi; per exemple, de com de tensa està la corda. Si l’ona va més ràpid i el focus vibra igual, què passarà amb la longitud d’ona?
+**Prediu.** La velocitat de l’ona depén del medi; per exemple, de com de tensa està la corda. Si l’ona va més ràpid i el focus vibra igual, què passarà amb la longitud d’ona?
 
 | La meua predicció |
 | --- |
@@ -133,7 +133,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Repte (opcional).** Obre «Reptes» i aconseguix «Aconseguix una ona de λ = 0,50 m.» Canvia la freqüència i la velocitat fins que el tauler marque λ = 0,50 m i anota els valors que has fet servir.
 
-**Explica.** Què depèn del focus i què depèn del medi? Posa un exemple de la vida real en què una ona canvie de medi.
+**Explica.** Què depén del focus i què depén del medi? Posa un exemple de la vida real en què una ona canvie de medi.
 
 | La meua explicació |
 | --- |
@@ -163,7 +163,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 **Explica.**
 
 1. Canvien la velocitat o la longitud d’ona en canviar l’amplitud? Què canvia?
-2. En duplicar l’amplitud, quantes vegades augmenta l’energia? Relaciona-ho amb el volum d’un altaveu o amb un terratrèmol.
+2. En duplicar l’amplitud, quantes vegades augmenta l’energia? Relaciona-ho amb el volum d’un altaveu o amb un terratrémol.
 
 | Les meues respostes |
 | --- |
@@ -196,7 +196,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense la simulació. Escriu la fórmula, l’operació amb les unitats i el resultat.
 
@@ -214,7 +214,7 @@ Resol sense la simulació. Escriu la fórmula, l’operació amb les unitats i e
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |
@@ -245,5 +245,5 @@ Marca amb una X com et veus en acabar.
 | Distingir ones transversals i longitudinals i posar-ne exemples |  |  |  |
 | Identificar l’amplitud, la longitud d’ona, les crestes i les valls |  |  |  |
 | Fer servir T = 1 / f i v = λ · f |  |  |  |
-| Explicar què depèn del focus i què depèn del medi |  |  |  |
+| Explicar què depén del focus i què depén del medi |  |  |  |
 | Fer servir una predicció i una observació per canviar una idea que tenia |  |  |  |

@@ -31,7 +31,7 @@ La pràctica es fa al laboratori simulat de [simulaciencia.es/va/simulacions/pra
 - Termòmetre de −10 a 110 °C (cada ratlla val 1 °C), amb una vista ampliada per a llegir-lo.
 - Vas de precipitats d’1 L sobre una placa calefactora amb agitador.
 - Gerra amb 500 mL d’aigua i gel.
-- El número de muntatge que t’indiqui el teu professor o professora.
+- El número de muntatge que t’indique el teu professor o professora.
 
 ## Abans de començar
 
@@ -79,7 +79,7 @@ Escriu cada operació amb els seus nombres i les seues unitats.
 
 ## Gràfica
 
-En paper mil·limetrat, dibuixa la pressió (eix vertical, de 0 a 120 kPa) davant la temperatura en °C (eix horitzontal, de −300 a 100 °C). Marca els teus punts, traça amb un regle la recta que millor hi passe i allarga-la fins que talli l’eix de P = 0.
+En paper mil·limetrat, dibuixa la pressió (eix vertical, de 0 a 120 kPa) davant la temperatura en °C (eix horitzontal, de −300 a 100 °C). Marca els teus punts, traça amb un regle la recta que millor hi passe i allarga-la fins que talle l’eix de P = 0.
 
 **Temperatura a la qual la recta arriba a P = 0:** ……………… °C
 
@@ -88,7 +88,7 @@ En paper mil·limetrat, dibuixa la pressió (eix vertical, de 0 a 120 kPa) davan
 1. Surt el mateix P / t amb la temperatura en °C? I P / T en kelvin? Per què creus que cal fer servir kelvin?
 2. A quina temperatura talla la teua recta l’eix de P = 0? Què voldria dir refredar l’aire per sota d’esta temperatura?
 3. Mentre quedava gel, la placa donava calor, però l’aigua no passava de 0 °C. On anava esta calor?
-4. Què hauria passat amb les teues mesures si no haguessis esperat que el termòmetre i el manòmetre s’aturessin? I si hagueres abocat només la meitat de l’aigua de la gerra?
+4. Què hauria passat amb les teues mesures si no hagueres esperat que el termòmetre i el manòmetre s’aturaren? I si hagueres abocat només la meitat de l’aigua de la gerra?
 5. Explica amb el model de partícules per què puja la pressió de l’aire en escalfar-lo.
 
 | Respostes |

@@ -12,7 +12,7 @@ Pràctica de laboratori simulada en què l’alumnat penja pesos d’un moll, en
 | Matèria | Física i Química |
 | Durada orientativa | Una sessió de 50 minuts: 20 amb el nivell guiat i 25 amb el nivell lliure i el guió. També es pot partir en dues sessions |
 | Agrupament | Individual o per parelles, amb un ordinador, tauleta o mòbil per grup |
-| Material | Navegador, sense instal·lar res. El guió imprès o en digital i paper mil·limetrat per al nivell lliure |
+| Material | Navegador, sense instal·lar res. El guió imprés o en digital i paper mil·limetrat per al nivell lliure |
 | Coneixements previs | Pes (F = m · g), pas de grams a quilograms i de mil·límetres a metres, gràfiques de proporcionalitat directa |
 | Accessibilitat | Es fa servir amb ratolí, amb el dit o amb el teclat: amb el focus del teclat aparixen els botons «+ Pesa», «− Pesa», «Subjectar» i «Penjar objecte», i l’ull es mou amb les fletxes. Els avisos es llegixen amb lector de pantalla |
 
@@ -53,7 +53,7 @@ La taula del quadern té set files: sense càrrega, 20, 40, 60, 80 i 100 g, i un
 - **S’aprecia mig mil·límetre.** Les lectures acaben en ,0 o en ,5. A l’ESO es pren Δl ± 1 mm (dues lectures de ± 0,5) i a Batxillerat ± 0,7 mm (les dues incerteses combinades en quadratura).
 - **El portapesos compta.** Pesa 10 g, de manera que amb ell i un disc la càrrega és de 20 g. Oblidar-lo desplaça tots els punts i la recta deixa de passar per l’origen.
 - **Deixar anar de cop té conseqüències.** Si la càrrega es deixa anar abans que el moll la sostinga, cau, baixa fins al doble del que li correspon i oscil·la. Amb molta càrrega passa el límit elàstic: el moll queda deformat, ja no torna a l₀ i cal demanar-ne un de nou. Això no surt d’un botó, sinó del gest.
-- **Al nivell guiat es fan servir els molls de pràctica A, B i C,** diferents dels 30 numerats, que només surten al nivell lliure. Així, assajar al guiat no descobrix la constant de cap moll que vagis a avaluar.
+- **Al nivell guiat es fan servir els molls de pràctica A, B i C,** diferents dels 30 numerats, que només surten al nivell lliure. Així, assajar al guiat no descobrix la constant de cap moll que vages a avaluar.
 
 ### Errors amb conseqüències
 
@@ -137,7 +137,7 @@ A 2n i 3r d’ESO la pràctica servix per relacionar força i deformació i per 
 
 **Proposta de segona sessió (50 min).**
 
-1. **Pregunta inicial (5 min).** «Si penjo el doble de pes, el moll fa el doble de llarg?». Recollir idees: molts confonen la longitud amb l’allargament.
+1. **Pregunta inicial (5 min).** «Si penge el doble de pes, el moll fa el doble de llarg?». Recollir idees: molts confonen la longitud amb l’allargament.
 2. **Nivell guiat, per parelles (20 min).** Amb el moll A, B o C. Servix per aprendre el gest de penjar amb suavitat, la lectura sense paral·laxi i la gràfica. Convé deixar que alguna parella deixe anar la càrrega de cop per veure-ho.
 3. **Nivell lliure amb el guió (20 min).** Repartir a cada alumne un moll diferent amb `muelle=N`. Fan la taula, la gràfica en paper mil·limetrat, k i el repte de l’objecte misteriós.
 4. **Posada en comú (5 min).** Quin moll és més rígid? Quin té la k més gran? Al nivell lliure es pot penjar un moll de la regleta amb la mateixa càrrega per comprovar-ho.
@@ -168,7 +168,7 @@ Al nivell lliure cada moll té una k diferent, de manera que la clau dona el val
 
 | Criteri | Què es mira |
 | --- | --- |
-| Procediment | Penja amb suavitat, espera que s’ature, llegix amb l’ull a l’altura de l’índex i comprova la descàrrega. Si va haver de demanar un moll nou, que n’expliqui el perquè |
+| Procediment | Penja amb suavitat, espera que s’ature, llegix amb l’ull a l’altura de l’índex i comprova la descàrrega. Si va haver de demanar un moll nou, que n’explique el perquè |
 | Mesura | Lectures acabades en ,0 o ,5, amb la seua unitat, i coincidents amb la clau a ± 0,5 mm |
 | Càlcul | F = m · g amb m en quilograms (portapesos inclòs), Δl = l − l₀ i k amb Δl en metres |
 | Gràfica | Eixos amb magnitud i unitat, escala ben triada, punts ben col·locats i una recta per l’origen que deixa punts a banda i banda |
@@ -187,7 +187,7 @@ Al nivell lliure cada moll té una k diferent, de manera que la clau dona el val
 | «El pes és la massa» | El pes és una força, F = m · g, en newtons | El quadern demana F en newtons i detecta la massa escrita en quilograms |
 | «La regla es pot llegir des de qualsevol lloc» | Es llegix amb l’ull a l’altura de l’índex | La lupa i l’ull arrossegable: es veu com canvia la ratlla llegida |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **Moll ideal dins del límit.** La força és exactament proporcional a l’allargament fins al límit elàstic. Els molls reals d’espires juntes tenen una tensió inicial que ací no es tracta.
 2. **Deformació plàstica senzilla.** Passat el límit, el moll conserva la seua k i només guanya longitud en repòs. En un moll real també canvia la k.

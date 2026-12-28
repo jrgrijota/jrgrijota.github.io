@@ -56,13 +56,13 @@ Les masses que se citen són les que mostra la simulació, amb les masses atòmi
 
 **Objectius.** Ajustar equacions senzilles canviant només els coeficients. Explicar la conservació de la massa amb la conservació dels àtoms. Comprovar que un compost té sempre la mateixa proporció en massa dels seus elements.
 
-**Seqüència d’explicació (15–20 min).** Si el centre fa un primer contacte amb les reaccions en un curs anterior, n’hi ha prou amb el pas 1 i el pas 3 amb «Formació d'aigua» ja ajustada (2, 1 i 2): «Mira la reacció» amb «Pas a pas» ensenya que els enllaços es trenquen, els àtoms d’hidrogen i oxigen queden solts i es tornen a unir formant una substància nova, sense aparèixer ni desaparèixer. La seqüència completa és esta:
+**Seqüència d’explicació (15–20 min).** Si el centre fa un primer contacte amb les reaccions en un curs anterior, n’hi ha prou amb el pas 1 i el pas 3 amb «Formació d'aigua» ja ajustada (2, 1 i 2): «Mira la reacció» amb «Pas a pas» ensenya que els enllaços es trenquen, els àtoms d’hidrogen i oxigen queden solts i es tornen a unir formant una substància nova, sense aparéixer ni desaparéixer. La seqüència completa és esta:
 
 1. Mode «Ajustar», «Formació d'aigua» amb tots els coeficients a 1. El recompte marca H 2 davant de 2 ✓ i O 2 davant d’1 ≠; la balança s’inclina: 34,01 u davant de 18,02 u. Prémer «Mira la reacció»: al final, «No quadra: sobren 1 O».
 2. Preguntar com arreglar-ho. Si algú proposa escriure H₂O₂, tocar la fórmula H₂O: els subíndexs tenen cadenat i l’escena respon «Això ja és peròxid d'hidrogen: una altra substància». Posar un 2 davant d’H₂O: ara l’oxigen quadra, però l’hidrogen no (2 davant de 4). «Mira la reacció»: «No quadra: falten 2 H».
 3. Posar un 2 davant d’H₂. Aparix el segell «AJUSTADA!» i la balança s’anivella: 36,03 u a cada costat. Mirar la reacció: «Cada àtom troba el seu lloc: no en sobra ni en falta cap». Enunciar la llei de Lavoisier.
 4. Comptar les molècules de cada caixa: 3 als reactius i 2 als productes. El panell ho resumix: «6 àtoms a cada costat… Les molècules canvien (3 → 2), els àtoms no: per això la massa es conserva».
-5. Apagar «Recompte a la vista» i demanar que ajustin «Síntesi de l'amoníac» (1, 3, 2) i «Oxidació del magnesi» (2, 1, 2) abans de prémer «✓ Comprova».
+5. Apagar «Recompte a la vista» i demanar que ajusten «Síntesi de l'amoníac» (1, 3, 2) i «Oxidació del magnesi» (2, 1, 2) abans de prémer «✓ Comprova».
 6. Mode «Proporcions (Proust)», «Aigua (H₂O)», amb els valors inicials (4 H₂ i 4 O₂). «Reacciona»: es formen 4 H₂O i sobren 2 O₂. La taula anota O/H = 7,94. Pujar H₂ a 24 i repetir: es formen 8 H₂O, sobren 16 H₂ i la proporció continua sent 7,94. Els punts de la gràfica cauen sobre la mateixa recta i, al segon experiment diferent, aparix el segell «SEMPRE 7,94!»: és la llei de Proust.
 
 ### 4t d’ESO: ajust d’equacions i estequiometria
@@ -118,23 +118,23 @@ La simulació ataca sobretot la idea que ajustar és un joc de nombres sense rel
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
 | «Per ajustar es poden canviar els subíndexs» | Canviar un subíndex canvia la substància; només es canvien els coeficients | Mode «Ajustar»: els subíndexs tenen cadenat i, en tocar-los, l’escena diu quina altra substància seria. Mode Proust: H₂O i H₂O₂ tenen proporcions diferents (7,94 i 15,87) perquè són substàncies diferents |
-| «En una reacció es perd massa (quan es crema una cosa, pesa menys)» | La massa total es conserva perquè es conserven els àtoms | «Combustió del metà» ajustada: 80,04 u a cada costat de la balança. Al matràs tancat, la balança electrònica marca el mateix abans i després, encara que es formin gasos |
+| «En una reacció es perd massa (quan es crema una cosa, pesa menys)» | La massa total es conserva perquè es conserven els àtoms | «Combustió del metà» ajustada: 80,04 u a cada costat de la balança. Al matràs tancat, la balança electrònica marca el mateix abans i després, encara que es formen gasos |
 | «Si l’equació està ajustada, hi ha les mateixes molècules a cada costat» | Es conserven els àtoms, no les molècules | 2 H₂ + O₂ → 2 H₂O: 3 molècules davant de 2, però 6 àtoms a cada costat. En el propà, 6 molècules davant de 7 i 21 àtoms a cada costat |
 | «Els coeficients indiquen la proporció en massa» | Indiquen la proporció en partícules o en mols | 2 H₂ + O₂: hi ha el doble de molècules d’H₂, però l’O₂ aporta 32,00 u davant de 4,03 u |
 | «El reactiu limitant és el que hi ha en menys quantitat» | És el que s’esgota abans segons la proporció de l’equació | Valors inicials del mode limitant: amb 6 H₂ i 4 O₂, el limitant és H₂ («i això que hi havia més H₂ que O₂») |
-| «Si afegeixo més d’un reactiu, sempre es forma més producte» | Si este reactiu és en excés, el producte no canvia | Mode Proust, aigua: amb 4 O₂ fixos, passar de 8 a 24 H₂ no canvia les 8 H₂O; només augmenta el que sobra |
+| «Si afegesc més d’un reactiu, sempre es forma més producte» | Si este reactiu és en excés, el producte no canvia | Mode Proust, aigua: amb 4 O₂ fixos, passar de 8 a 24 H₂ no canvia les 8 H₂O; només augmenta el que sobra |
 | «Amb un rendiment del 100 % no sobra res» | Amb el 100 % s’esgota el limitant; el reactiu en excés continua sobrant | Valors inicials del mode limitant: sobra 1 O₂ amb rendiment del 100 % |
 | «L’equació està més ben ajustada amb nombres més grans» | S’utilitzen els coeficients enters més petits | «Formació d'aigua» amb 4, 2 i 4: «ES POT SIMPLIFICAR» |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
-La simulació prioritza la conservació dels àtoms i la proporció de l’equació, i per això simplifica la forma de les molècules, el mecanisme i les quantitats. Convé conèixer estes llicències per no reforçar idees incorrectes sense voler.
+La simulació prioritza la conservació dels àtoms i la proporció de l’equació, i per això simplifica la forma de les molècules, el mecanisme i les quantitats. Convé conéixer estes llicències per no reforçar idees incorrectes sense voler.
 
 1. **Les molècules són models plans.** Les posicions dels àtoms són aproximades i en dues dimensions: el metà es dibuixa en creu i no com un tetraedre, i els angles d’enllaç no són els reals.
 2. **Sòlids iònics, metalls i no-metalls sòlids són partícules soltes.** NaCl, MgO, Fe₂O₃, Al₂O₃, CaCO₃, KClO₃, FeS, CaO i KCl es dibuixen com una unitat fórmula, tot i que són xarxes cristal·lines. Els metalls (Na, Mg, Al, Fe), el carboni i el sofre aparixen com a àtoms aïllats; el sofre real forma molècules S₈.
 3. **La reacció s’explica en tres passos.** Trencar tots els enllaços, deixar els àtoms solts i tornar-los a unir és una manera de comptar els àtoms, no el mecanisme real: no es representen xocs, intermedis ni energia. Per a això hi ha la simulació de velocitat de reacció.
 4. **No totes les equacions tenen lloc tal com s’escriuen.** Algunes s’han triat pel seu valor didàctic: el peròxid d’hidrogen no es fabrica unint H₂ i O₂, i l’NO₂ es forma en dos passos. Tampoc s’indiquen els estats físics ni les condicions.
-5. **Les quantitats van de coeficient en coeficient.** Als modes Proust i limitant, cada reactiu es tria en múltiples del seu coeficient (amb un màxim de 24 partícules), perquè el limitant s’esgoti sempre del tot. Al laboratori les quantitats són contínues.
+5. **Les quantitats van de coeficient en coeficient.** Als modes Proust i limitant, cada reactiu es tria en múltiples del seu coeficient (amb un màxim de 24 partícules), perquè el limitant s’esgote sempre del tot. Al laboratori les quantitats són contínues.
 6. **El rendiment es modela aturant la reacció.** Amb un rendiment inferior al 100 %, la reacció s’atura abans i queden sense reaccionar part dels dos reactius. En la realitat també hi influïxen les reaccions secundàries i les pèrdues en separar el producte.
 7. **Un mol per dibuix.** Amb «1 dibuix = mol» cada molècula dibuixada representa 6,022·10²³ molècules. Les quantitats són sempre nombres enters de mols.
 8. **Masses atòmiques amb més decimals que les del llibre.** S’utilitzen les de la IUPAC (H = 1,008; O = 15,999…). Per això m(O)/m(H) a l’aigua surt 7,94 i no 8, com amb H = 1 i O = 16. Convé avisar-ho si l’alumnat comprova els càlculs amb masses arrodonides.
@@ -146,8 +146,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/ajuste-reaccion/) s
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 2n i 3r d’ESO | Abans de començar, activitats 1 a 4, problemes 1 a 3 d’Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts |
-| 4t d’ESO | Activitats 2, 5 i 6 i Aplica el que has après complet | Una sessió |
+| 2n i 3r d’ESO | Abans de començar, activitats 1 a 4, problemes 1 a 3 d’Aplica el que has aprés, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts |
+| 4t d’ESO | Activitats 2, 5 i 6 i Aplica el que has aprés complet | Una sessió |
 | Física i Química de 1r de Batxillerat | Activitats 4 a 6 i Per ampliar | Una sessió |
 
 La taula d’«Abans de començar» recull cinc idees prèvies sobre les reaccions. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees».
@@ -161,7 +161,7 @@ La taula d’«Abans de començar» recull cinc idees prèvies sobre les reaccio
 | Activitat 2 | N₂ + 3 H₂ → 2 NH₃. 2 Mg + O₂ → 2 MgO. CH₄ + 2 O₂ → CO₂ + 2 H₂O. C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O. Ordre còmode: carboni, hidrogen i finalment oxigen, perquè l’O₂ és una substància simple i el seu coeficient no desquadra altres elements |
 | Activitat 3 | Reactius: 3 molècules, 6 àtoms, 36,03 u. Productes: 2 molècules, 6 àtoms, 36,03 u. Llei de Lavoisier: en una reacció química la massa total es conserva, perquè els àtoms només es reorganitzen |
 | Activitat 4 | 4 H₂ + 4 O₂: 4 H₂O, sobren 2 O₂. 24 H₂ + 4 O₂: 8 H₂O, sobren 16 H₂. 8 H₂ + 12 O₂: 8 H₂O, sobren 8 O₂. O/H = 7,94 sempre: llei de Proust. Sobra un reactiu quan no és en la proporció 2 : 1 en molècules |
-| Activitat 5 | Limitant: CH₄. Els 4 CH₄ necessiten 8 O₂ i n’hi ha 10, així que es gasta tot el CH₄ i sobren 2 O₂ (en excés). Es formen 4 CO₂ (176,04 u) i 8 H₂O. No n’hi ha prou: amb 4 CH₄ i 6 O₂ el limitant és l’O₂ encara que hi haja més molècules, perquè cada CH₄ necessita 2 O₂ (es formen 3 CO₂ i sobra 1 CH₄). El limitant depèn de la proporció de l’equació |
+| Activitat 5 | Limitant: CH₄. Els 4 CH₄ necessiten 8 O₂ i n’hi ha 10, així que es gasta tot el CH₄ i sobren 2 O₂ (en excés). Es formen 4 CO₂ (176,04 u) i 8 H₂O. No n’hi ha prou: amb 4 CH₄ i 6 O₂ el limitant és l’O₂ encara que hi haja més molècules, perquè cada CH₄ necessita 2 O₂ (es formen 3 CO₂ i sobra 1 CH₄). El limitant depén de la proporció de l’equació |
 | Activitat 6 | Limitant: H₂ (8 mol necessiten 4 mol d’O₂; en sobra 1 mol). Teòric: 8 mol d’H₂O = 144,12 g. Real: 6 mol = 108,09 g. Rendiment 75 %. Hi ha reaccions secundàries, pèrdues en separar i purificar, i reaccions que no es completen |
-| Aplica el que has après | 1) 4 Fe + 3 O₂ → 2 Fe₂O₃; 2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O. 2) 44 g, llei de Lavoisier. 3) 5 g, llei de Proust. 4) Limitant O₂ (2 mol necessiten 4 mol d’H₂); es formen 4 mol d’H₂O i sobren 2 mol d’H₂ |
+| Aplica el que has aprés | 1) 4 Fe + 3 O₂ → 2 Fe₂O₃; 2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O. 2) 44 g, llei de Lavoisier. 3) 5 g, llei de Proust. 4) Limitant O₂ (2 mol necessiten 4 mol d’H₂); es formen 4 mol d’H₂O i sobren 2 mol d’H₂ |
 | Per ampliar | 1) 11,2 % d’H i 88,8 % d’O. 2) A l’H₂O₂, m(O)/m(H) = 15,87, el doble que a l’aigua: relació 2 : 1, llei de les proporcions múltiples de Dalton |

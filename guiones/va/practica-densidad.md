@@ -28,11 +28,11 @@ La pràctica es fa al laboratori simulat de [simulaciencia.es/va/simulacions/pra
 
 - Balança electrònica que aprecia 0,1 g, amb els botons **ON** i **TARA**.
 - Provetes de 50 mL i de 100 mL (cada ratlla val 1 mL) i de 250 mL (cada ratlla val 2 mL).
-- Flascó rentador amb aigua, en mode **Raig** (omple de pressa) o **Gotes** (per enrasar).
+- Flascó rentador amb aigua, en mode **Raig** (ompli de pressa) o **Gotes** (per enrasar).
 - Vista ampliada ×5 de l’escala de la proveta, amb un ull que s’arrossega amunt i avall.
 - Taula de densitats, penjada a la paret del banc.
 - Paper de filtre a la safata, per assecar la mostra.
-- La mostra desconeguda que t’indiqui el teu professor o professora. Ve en tres trossos del mateix material (A, B i C).
+- La mostra desconeguda que t’indique el teu professor o professora. Ve en tres trossos del mateix material (A, B i C).
 
 ## Abans de començar
 
@@ -56,8 +56,8 @@ Contesta abans de mesurar.
 4. Torna a deixar el tros a la safata. Tira aigua a la proveta amb el flascó rentador: **Raig** per omplir de pressa i **Gotes** per enrasar fins a una ratlla.
 5. Porta l’ull a l’altura de l’aigua i llegix el volum inicial (V<sub>i</sub>) a la vista ampliada: la **part de baix del menisc**. Si mires des de dalt o des de baix, llegixes malament (paral·laxi). Apunta-ho.
 6. Prediu fins on pujarà l’aigua. Després prem **Inclinar** i posa el tros perquè llisque per la paret. Si el deixes caure amb la proveta vertical, l’aigua esquitxa i caldrà repetir la mesura del volum.
-7. Si hi ha bombolles enganxades al tros, prem **Donar copets** fins que es deixin anar. Llegix el volum final (V<sub>f</sub>) i apunta’l.
-8. Treu el tros i deixa’l al paper de filtre. Buida la proveta amb **BUIDAR**, torna a omplir-la amb **una altra quantitat d’aigua** i repetix les mesures de volum. Fes-ne tres en total. No pesis el tros mullat: l’aigua que porta enganxada també pesa.
+7. Si hi ha bombolles enganxades al tros, prem **Donar copets** fins que es deixen anar. Llegix el volum final (V<sub>f</sub>) i apunta’l.
+8. Treu el tros i deixa’l al paper de filtre. Buida la proveta amb **BUIDAR**, torna a omplir-la amb **una altra quantitat d’aigua** i repetix les mesures de volum. Fes-ne tres en total. No peses el tros mullat: l’aigua que porta enganxada també pesa.
 9. Amb **Treure un altre tros** aparix el B i després el C. Mesura la massa i el volum de cadascun i calcula’n la densitat.
 
 ## Taula de dades
@@ -111,7 +111,7 @@ Busca a la taula el material amb la densitat més semblant a la teua.
 1. Abans de ficar la mostra, fins on vas predir que pujaria l’aigua? Per què el que puja l’aigua és el volum de la mostra?
 2. Prem «Tornar a començar» amb la mateixa mostra: tindrà una altra massa i un altre volum. Mesura’n un altre cop la massa i el volum i calcula’n la densitat. Què ha canviat i què no? Per què?
 3. Quin instrument creus que aporta més error a la teua densitat, la balança o la proveta? Compara quant representa 0,1 g de la teua massa i quant representa una ratlla de la proveta del teu volum.
-4. Què hauria passat amb la teua densitat si haguessis pesat la mostra sense tarar la balança? I si l’haguessis pesada mullada?
+4. Què hauria passat amb la teua densitat si hagueres pesat la mostra sense tarar la balança? I si l’hagueres pesada mullada?
 5. Podries mesurar així el volum d’un tros de suro, que sura a l’aigua? Què faries?
 6. Dibuixa en paper la gràfica de la massa (eix vertical) en funció del volum (eix horitzontal) amb els teus tres trossos. Quina forma té? Què mesura el seu pendent?
 7. Mira la vista ampliada amb l’ull per sobre del menisc. Llegixes més o menys volum que amb l’ull a la seua altura? Com afecta la teua densitat?

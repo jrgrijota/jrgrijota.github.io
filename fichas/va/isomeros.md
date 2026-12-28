@@ -14,7 +14,7 @@ Amb el visor «Isòmers» compararàs molècules que tenen la mateixa fórmula m
 2. **Observa.** Prepara el visor, mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que vas predir i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre el visor ja preparat. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/isomeros** i posa-hi el que diu «Prepara el visor».
 
@@ -26,7 +26,7 @@ Què penses ara? Escriu V (veritable) o F (fals). Al final tornaràs a esta taul
 
 | Afirmació | V o F |
 | --- | --- |
-| a) Si giro un enllaç d’una molècula, obtinc un isòmer. |  |
+| a) Si gire un enllaç d’una molècula, obtinc un isòmer. |  |
 | b) Amb la fórmula semidesenvolupada sempre es distingixen dos isòmers. |  |
 | c) Dos isòmers tenen els mateixos àtoms, així que les seues propietats són gairebé iguals. |  |
 | d) Un doble enllaç C=C pot girar igual que un de senzill. |  |
@@ -43,7 +43,7 @@ Què penses ara? Escriu V (veritable) o F (fals). Al final tornaràs a esta taul
 | --- |
 |  |
 
-**Observa.** Posa a A i a B els tres isòmers (també pots fer servir «Mostra tota la família»). Omple la taula.
+**Observa.** Posa a A i a B els tres isòmers (també pots fer servir «Mostra tota la família»). Ompli la taula.
 
 | Isòmer | Semidesenvolupada | Ebullició | Estat a 20 °C |
 | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ Què penses ara? Escriu V (veritable) o F (fals). Al final tornaràs a esta taul
 | --- |
 |  |
 
-**Observa.** Anota on és el –OH en cadascuna i la seua temperatura d’ebullició. Després canvia a la fórmula **C₈H₁₀** i mira els tres xilens (1,2-, 1,3- i 1,4-dimetilbenzè).
+**Observa.** Anota on és el –OH en cadascuna i la seua temperatura d’ebullició. Després canvia a la fórmula **C₈H₁₀** i mira els tres xilens (1,2-, 1,3- i 1,4-dimetilbenzé).
 
 | Compost | Posició del grup | Ebullició |
 | --- | --- | --- |
@@ -90,7 +90,7 @@ Què penses ara? Escriu V (veritable) o F (fals). Al final tornaràs a esta taul
 | --- |
 |  |
 
-**Observa.** Omple la taula amb el tauler de la dreta.
+**Observa.** Ompli la taula amb el tauler de la dreta.
 
 | Compost | Grup funcional | Ebullició | Estat a 20 °C |
 | --- | --- | --- | --- |
@@ -174,7 +174,7 @@ Què penses ara? Escriu V (veritable) o F (fals). Al final tornaràs a esta taul
 
 ## Activitat 7. Polaritat i geometria
 
-**Prepara el visor:** fórmula **C₂H₂Cl₂**, (Z)-1,2-dicloroetè (cis) a A i (E)-1,2-dicloroetè (trans) a B, amb «Polaritat». [Obre el visor preparat](https://simulaciencia.es/va/simulacions/isomeros/?f=C2H2Cl2&pol=1)
+**Prepara el visor:** fórmula **C₂H₂Cl₂**, (Z)-1,2-dicloroeté (cis) a A i (E)-1,2-dicloroeté (trans) a B, amb «Polaritat». [Obre el visor preparat](https://simulaciencia.es/va/simulacions/isomeros/?f=C2H2Cl2&pol=1)
 
 **Prediu.** Les dues molècules tenen dos enllaços C–Cl, que són polars. Seran igual de polars? Quina bullirà a més temperatura?
 
@@ -186,8 +186,8 @@ Què penses ara? Escriu V (veritable) o F (fals). Al final tornaràs a esta taul
 
 | Compost | μ (D) | Ebullició |
 | --- | --- | --- |
-| (Z)-1,2-dicloroetè (cis) |  |  |
-| (E)-1,2-dicloroetè (trans) |  |  |
+| (Z)-1,2-dicloroeté (cis) |  |  |
+| (E)-1,2-dicloroeté (trans) |  |  |
 | Propanona |  |  |
 | Prop-2-en-1-ol |  |  |
 
@@ -210,7 +210,7 @@ Obre el mode [«Són isòmers?»](https://simulaciencia.es/va/simulacions/isomer
 | 5 |  |  | 11 |  |  |
 | 6 |  |  | 12 |  |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Resol sense el visor. Després ho pots comprovar.
 
@@ -228,7 +228,7 @@ Resol sense el visor. Després ho pots comprovar.
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». En canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist al visor.
+Torna a la taula d’«Abans de començar». En canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist al visor.
 
 | El que ha canviat en les meues idees |
 | --- |
@@ -241,7 +241,7 @@ Marca amb una X com et veus en acabar.
 
 | Sé… | Sí | Gairebé | Encara no |
 | --- | --- | --- | --- |
-| Reconèixer isòmers de cadena, de posició i de funció |  |  |  |
+| Reconéixer isòmers de cadena, de posició i de funció |  |  |  |
 | Explicar per què existixen els isòmers cis-trans |  |  |  |
 | Trobar un carboni asimètric (C*) |  |  |  |
 | Decidir quina fórmula cal per distingir dos isòmers |  |  |  |

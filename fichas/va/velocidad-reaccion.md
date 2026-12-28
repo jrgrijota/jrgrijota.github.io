@@ -6,7 +6,7 @@
 
 ## Què aprendràs
 
-Amb la simulació de velocitat de reacció veuràs una reacció química com a xocs entre molècules. Descobriràs què cal perquè un xoc produeixi una reacció i per què la temperatura, la concentració i els catalitzadors fan que una reacció vaja més de pressa.
+Amb la simulació de velocitat de reacció veuràs una reacció química com a xocs entre molècules. Descobriràs què cal perquè un xoc produesca una reacció i per què la temperatura, la concentració i els catalitzadors fan que una reacció vaja més de pressa.
 
 **Com es treballa.** Cada activitat té tres passos:
 
@@ -14,7 +14,7 @@ Amb la simulació de velocitat de reacció veuràs una reacció química com a x
 2. **Observa.** Prepara la simulació, prem «▶ Comença» (cada reacció comença aturada), mira què passa i anota les dades.
 3. **Explica.** Compara el que ha passat amb el que havies predit i explica per què.
 
-Si la teua predicció no es complix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
+Si la teua predicció no es complix, no l’esborres: equivocar-se i entendre per què és la millor manera d’aprendre.
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/va/simulacions/velocidad-reaccion** i posa-hi el que diu «Prepara la simulació».
 
@@ -64,13 +64,13 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Prepara la simulació:** **Mode «Xoc»**, molècules «Simples», «Energia del xoc» 5. [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/velocidad-reaccion/?modo=choque&energia=5)
 
-**Prediu.** Quines dues condicions creus que ha de complir un xoc perquè les molècules reaccionin?
+**Prediu.** Quines dues condicions creus que ha de complir un xoc perquè les molècules reaccionen?
 
 | La meua predicció |
 | --- |
 |  |
 
-**Observa.** Les molècules comencen girades a l’atzar. Arrossega-les amb el ratolí o amb el dit per fer-les girar i prem «▶ Llança» en cada cas. Abans del següent, prem «↺ Torna a col·locar» (conserva el gir) i canvia el que calgui.
+**Observa.** Les molècules comencen girades a l’atzar. Arrossega-les amb el ratolí o amb el dit per fer-les girar i prem «▶ Llança» en cada cas. Abans del següent, prem «↺ Torna a col·locar» (conserva el gir) i canvia el que calga.
 
 | Cas | Energia del xoc | Orientació | Rètol del tauler | Quina condició falla? |
 | --- | --- | --- | --- | --- |
@@ -100,7 +100,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | Costat | Temperatura | Reaccions als 10 s (de 16) | Segell: quin costat guanya i en quants segons arriba a la meitat? |
 | --- | --- | --- | --- |
 | Esquerra | 2 |  |  |
-| Dreta | 8 |  | (omple’l una sola vegada) |
+| Dreta | 8 |  | (ompli’l una sola vegada) |
 
 **Explica.** Per què una temperatura més alta accelera la reacció? Fes servir les dues condicions de l’activitat 2.
 
@@ -181,7 +181,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 
 **Prepara la simulació:** **Mode «Reacció»**, «Temperatura» 8 («Intensa»), 16 A, 16 B i 2 catalitzadors. [Obre la simulació preparada](https://simulaciencia.es/va/simulacions/velocidad-reaccion/?modo=reaccion&temperatura=8&a=16&b=16&catalizador=2)
 
-**Prediu.** Dibuixa com creus que serà la gràfica «Reactiu transformat (%)» (percentatge del reactiu que ja ha reaccionat) des del principi fins que s’acabin els reactius.
+**Prediu.** Dibuixa com creus que serà la gràfica «Reactiu transformat (%)» (percentatge del reactiu que ja ha reaccionat) des del principi fins que s’acaben els reactius.
 
 | La meua predicció (gràfica) |
 | --- |
@@ -225,7 +225,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a esta ta
 | --- |
 |  |
 
-## Aplica el que has après
+## Aplica el que has aprés
 
 Contesta sense la simulació. Fes servir la teoria de col·lisions en cada resposta.
 
@@ -243,7 +243,7 @@ Contesta sense la simulació. Fes servir la teoria de col·lisions en cada respo
 
 ## Revisa les teues idees
 
-Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hagis vist a la simulació.
+Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu quina i explica per què amb alguna cosa que hages vist a la simulació.
 
 | El que ha canviat en les meues idees |
 | --- |

@@ -39,7 +39,7 @@ La simulació té a més un tauler d’ajuda («?», «Què estem veient?») amb
 
 ### Valors de referència
 
-Mesurats a l’escena amb «Rutherford», «Veure un àtom» i «Rapidesa de les α» 10,0, tret que s’indiqui una altra cosa. Amb «Una a una» el resultat és sempre el mateix per a la mateixa altura. El control comença a −0,004 (es llegix 0,00): amb exactament 0,00, l’or tornaria l’α a 180°.
+Mesurats a l’escena amb «Rutherford», «Veure un àtom» i «Rapidesa de les α» 10,0, tret que s’indique una altra cosa. Amb «Una a una» el resultat és sempre el mateix per a la mateixa altura. El control comença a −0,004 (es llegix 0,00): amb exactament 0,00, l’or tornaria l’α a 180°.
 
 | Situació | Desviació |
 | --- | --- |
@@ -63,7 +63,7 @@ A la làmina de «Rutherford» les α desviades no es repartixen per totes les b
 
 ## Ús a cada curs
 
-A 2n i 3r d’ESO la simulació servix per presentar els models de Thomson i Rutherford i l’experiment que els separa, i per lligar l’estructura atòmica amb la naturalesa elèctrica de la matèria. A 4t d’ESO encaixa en el reconeixement dels principals models atòmics i en l’anàlisi de dades. A Física de 2n de Batxillerat servix per aplicar Coulomb, el flux del camp elèctric i la conservació de l’energia. A 1r de Batxillerat no hi ha un saber on encaixi.
+A 2n i 3r d’ESO la simulació servix per presentar els models de Thomson i Rutherford i l’experiment que els separa, i per lligar l’estructura atòmica amb la naturalesa elèctrica de la matèria. A 4t d’ESO encaixa en el reconeixement dels principals models atòmics i en l’anàlisi de dades. A Física de 2n de Batxillerat servix per aplicar Coulomb, el flux del camp elèctric i la conservació de l’energia. A 1r de Batxillerat no hi ha un saber on encaixe.
 
 Els sabers i els criteris d’avaluació citats són els del currículum de la Comunitat Valenciana: Decret 107/2022, de 5 d’agost, del Consell (DOGV núm. 9403, d’11 d’agost de 2022), per a l’ESO, i Decret 108/2022, de 5 d’agost (DOGV núm. 9404, de 12 d’agost de 2022), per al batxillerat, que per a Física i Química aplica el currículum del Reial decret 243/2022, de 5 d’abril (annex II); en este cas les cites de Batxillerat són una traducció pròpia del text castellà. A l’ESO, Física i Química es cursa a 2n i 3r i és optativa a 4t. Al batxillerat, Física i Química és una sola matèria a 1r i a 2n es desdobla en Física i Química.
 
@@ -79,7 +79,7 @@ La presentació dels dos models i el treball amb la força elèctrica van junts 
 
 El currículum valencià situa les experiències de Thomson i el model de Rutherford a 4t d’ESO («Models atòmics, sistema periòdic i enllaç químic»); a 2n i 3r d’ESO hi ha la interacció elèctrica («Interacció elèctrica i magnètica»). La seqüència de 2n i 3r és, doncs, una aproximació anticipada per a la força elèctrica i la naturalesa elèctrica de la matèria.
 
-**Objectius.** Descriure els models de Thomson i Rutherford. Entendre que un experiment pot descartar un model. Reconèixer que l’àtom és gairebé buit i té un nucli petit amb càrrega positiva. Explicar la desviació de les α com a repulsió elèctrica a distància i relacionar-la amb la càrrega del nucli i amb la velocitat de la partícula.
+**Objectius.** Descriure els models de Thomson i Rutherford. Entendre que un experiment pot descartar un model. Reconéixer que l’àtom és gairebé buit i té un nucli petit amb càrrega positiva. Explicar la desviació de les α com a repulsió elèctrica a distància i relacionar-la amb la càrrega del nucli i amb la velocitat de la partícula.
 
 **Seqüència d’explicació, primera part: de Thomson a Rutherford (15–20 min).**
 
@@ -113,7 +113,7 @@ El currículum valencià situa les experiències de Thomson i el model de Ruther
 1. «Thomson», «Veure la làmina», or, «Pluja» i «Ritme» 60. Formular la hipòtesi: si Thomson té raó, totes les α passaran gairebé rectes.
 2. Esperar unes 500 α (n = 500, a dalt a la dreta de la gràfica). Totes cauen a la barra de 0°–10° i el tauler marca 100 % a «Passen quasi rectes». Esta és la predicció del model. Amb «⤢» s’amplia la gràfica i es llegix el percentatge de cada barra.
 3. Prémer «Rutherford». Passar el ratolí per les barres: la primera té al voltant del 88 % i les vermelles sumen al voltant del 4 %. Explicar que Geiger i Marsden van veure rebots que Thomson no podia explicar, tot i que molts menys: 1 de cada 8000 (la mateixa gràfica avisa que ací en tornen més).
-4. Prémer «Veure un àtom» i «Una a una». Explicar que la desviació depèn de com s’acosti l’α al nucli: amb or, 169° amb altura 0,00, 41° amb 0,10 i 2° amb 0,80. Així es va deduir que el nucli és diminut.
+4. Prémer «Veure un àtom» i «Una a una». Explicar que la desviació depén de com s’acoste l’α al nucli: amb or, 169° amb altura 0,00, 41° amb 0,10 i 2° amb 0,80. Així es va deduir que el nucli és diminut.
 5. Amb altura 0,05, moure «Rapidesa de les α» de 4 a 16: la desviació passa d’uns 148° a uns 36°. El control fixa la velocitat; l’energia cinètica creix amb v², de manera que amb 16 és 16 vegades més gran que amb 4 i l’α es desvia molt menys.
 6. Assenyalar que la simulació dibuixa els electrons en capes (2, 8, 18, 32, 18 i 1 a l’or). Això no era al model de Rutherford: és l’aportació posterior de Bohr i Sommerfeld.
 
@@ -157,14 +157,14 @@ La simulació ataca sobretot la idea d’àtom massís i la idea que les partíc
 | «Totes les partícules α es desvien igual, tant se val l’àtom o la seua velocitat» | La desviació creix amb la càrrega del nucli i baixa amb l’energia de l’α | «Rutherford», «Veure un àtom», altura 0,00: Z = 1 (uns 6°) i or (rebota). Després, amb or i altura 0,05, «Rapidesa de les α» 4 i 16 |
 | «La partícula α és com un electró» | L’α és un nucli d’heli, amb dos protons i dos neutrons i càrrega positiva | Assenyalar una α en vol: es dibuixa amb dos punts vermells (protons) i dos de grisos (neutrons). Comparar-la amb els electrons blaus de l’àtom |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
-La simulació prioritza el contrast qualitatiu entre els dos models i per això exagera mides i freqüències. Convé conèixer estes llicències per no reforçar idees incorrectes sense voler.
+La simulació prioritza el contrast qualitatiu entre els dos models i per això exagera mides i freqüències. Convé conéixer estes llicències per no reforçar idees incorrectes sense voler.
 
-1. **El nucli és molt engrandit.** Al dibuix el nucli fa unes 15 vegades menys que l’àtom d’or; a la realitat, unes 100 000 vegades menys. El mateix cercle del model ho avisa: «Nucli dibuixat enorme: a escala seria invisible». Convé dir-ho sempre que es parli de mides.
+1. **El nucli és molt engrandit.** Al dibuix el nucli fa unes 15 vegades menys que l’àtom d’or; a la realitat, unes 100 000 vegades menys. El mateix cercle del model ho avisa: «Nucli dibuixat enorme: a escala seria invisible». Convé dir-ho sempre que es parle de mides.
 2. **Els rebots són exagerats.** A la làmina de Rutherford amb or i energia 10, unes 3 o 4 de cada 100 α es desvien més de 90°. Geiger i Marsden en van comptar una de cada 8000; amb esta proporció no es veuria cap rebot a classe. La gràfica ho avisa: «Ací tornen més α que a la realitat (allí, 1 de cada 8000) perquè es vegen».
 3. **La làmina només té 3 àtoms de gruix.** El rètol parla de «més de mil àtoms de gruix», però el càlcul fa servir 3 columnes d’àtoms, i cada α només nota l’àtom més proper. A més, a la làmina de Rutherford la força només actua si l’α passa a una unitat aproximadament del nucli, i per això les desviades no seguixen la corba real de Rutherford (1/sin⁴(θ/2)): s’amunteguen en una barra (70°–80° amb or) i en les vermelles.
-4. **Cada model fa servir una constant de força diferent.** Rutherford fa servir una constant 5 vegades més gran que Thomson (40 000 davant de 8000). Thomson té a més un límit a la força total, que depèn de la velocitat de l’α i assegura desviacions de menys de 5°. Al batxillerat convé dir que la comparació és qualitativa.
+4. **Cada model fa servir una constant de força diferent.** Rutherford fa servir una constant 5 vegades més gran que Thomson (40 000 davant de 8000). Thomson té a més un límit a la força total, que depén de la velocitat de l’α i assegura desviacions de menys de 5°. Al batxillerat convé dir que la comparació és qualitativa.
 5. **El límit de Thomson és artificial.** Les desviacions són sempre de menys de 5° amb qualsevol Z i energia (com a màxim 4,3°, amb Z = 118 i energia 4) perquè la força està limitada a propòsit. Al model de Thomson real les desviacions per àtom eren encara més petites, d’una fracció de grau.
 6. **La pantalla té una obertura.** Al costat de la font la pantalla verda queda oberta, uns 16° per dalt i per baix. Una α desviada més d’uns 164° no deixa espurneig ni marca, tot i que sí que es compta al tauler i a la gràfica. A l’experiment real no es mesurava en totes direccions alhora: es movia el microscopi amb què es comptaven els espurneigs.
 7. **El nucli és «tou» i no hi ha força nuclear.** La força se suavitza a prop del centre i s’anul·la més enllà d’1,2 radis atòmics, i l’energia es mesura en unitats de la simulació, no en MeV. Una α llançada exactament al centre d’un àtom amb Z baix i molta energia el travessa sense desviar-se (amb Z = 1 i altura 0,00 exacta, 0°).
@@ -178,8 +178,8 @@ La [fitxa d’activitats](https://simulaciencia.es/va/fitxes/modelos/) seguix l�
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 2n i 3r d’ESO | Abans de començar, activitats 1 a 5, Aplica el que has après, Revisa les teues idees i Autoavaluació | Una o dues sessions, segons si les dues parts de l’explicació es fan juntes o per separat |
-| 4t d’ESO | Abans de començar, activitats 1 a 6, Aplica el que has après, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts |
+| 2n i 3r d’ESO | Abans de començar, activitats 1 a 5, Aplica el que has aprés, Revisa les teues idees i Autoavaluació | Una o dues sessions, segons si les dues parts de l’explicació es fan juntes o per separat |
+| 4t d’ESO | Abans de començar, activitats 1 a 6, Aplica el que has aprés, Revisa les teues idees i Autoavaluació | Una sessió de 50–55 minuts |
 | Física de 2n de Batxillerat | Activitats 3 i 5 i Per ampliar | 30 minuts |
 
 La taula d’«Abans de començar» recull cinc de les idees prèvies de la taula de concepcions alternatives. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teues idees».
@@ -190,12 +190,12 @@ Els angles depenen de l’altura que es faça servir; els d’ací baix són amb
 
 | Apartat | Solució |
 | --- | --- |
-| Abans de començar | Totes falses. a) L’àtom és gairebé tot buit (activitats 2 i 3). b) La repulsió elèctrica actua a distància i corba la trajectòria abans d’arribar-hi (activitat 3). c) El nucli és diminut (activitat 3). d) Un model es canvia quan un experiment en contradiu la predicció (activitat 2). e) La desviació depèn de la càrrega del nucli i de la velocitat (activitats 4 i 5) |
+| Abans de començar | Totes falses. a) L’àtom és gairebé tot buit (activitats 2 i 3). b) La repulsió elèctrica actua a distància i corba la trajectòria abans d’arribar-hi (activitat 3). c) El nucli és diminut (activitat 3). d) Un model es canvia quan un experiment en contradiu la predicció (activitat 2). e) La desviació depén de la càrrega del nucli i de la velocitat (activitats 4 i 5) |
 | Activitat 1 | Totes travessen l’àtom, amb desviacions de menys de 2° (1,4° com a màxim); cap no torna. La càrrega positiva està repartida en una esfera gran i el seu efecte és feble a tot arreu |
 | Activitat 2 | Thomson: 100 % a «Passen quasi rectes» (primera barra) i 0 % a «Tornen enrere». Rutherford: al voltant del 88 % a «Passen quasi rectes», al voltant del 9 % a «Es desvien» i entre el 3 % i el 4 % a «Tornen enrere» (barres vermelles). Thomson no pot explicar cap rebot; cal una càrrega positiva molt concentrada (a l’experiment real rebotava 1 de cada 8000) |
 | Activitat 3 | Amb altura 0,00 torna enrere (uns 169°); amb 0,05 es corba molt (uns 76°); amb 0,80 passa gairebé recta (uns 2°). No toca el nucli: la desvia la repulsió elèctrica entre càrregues positives, que actua a distància. Gairebé totes passen rectes perquè l’àtom és gairebé tot buit i el nucli és diminut |
 | Activitat 4 | Z = 1: es desvia poc (uns 6°). Z = 14: es desvia molt (uns 122°). Z = 79: rebota (uns 169°). Més protons, més càrrega positiva i més repulsió |
 | Activitat 5 | Energia 4: molta (uns 148°). 10: mitjana (uns 76°). 16: poca (uns 36°). Amb més energia cinètica, l’α va més de pressa, la repulsió té menys temps i menys efecte per corbar-la |
 | Activitat 6 | Nucli: protons (vermells) i neutrons (grisos), molt junts; el silici té 14 protons i, el més habitual, 14 neutrons, però el dibuix no deixa comptar-los. Escorça: 14 electrons en tres capes de 2, 8 i 4. Bohr (1913): els electrons només poden estar en certes òrbites o nivells d’energia; així l’àtom és estable i s’expliquen els espectres |
-| Aplica el que has après | 1) Thomson: esfera positiva amb electrons incrustats. Rutherford: nucli positiu diminut al centre i electrons al voltant. 2) Uns 1000 m (1 km) de radi: com una bala de vidre al centre d’un cercle de 2 km d’ample. 3) El model de Thomson explicava el que se sabia aleshores; es va substituir quan un experiment nou el va contradir, que és com avança la ciència. 4) Serien atretes pel nucli: també es desviarien a prop seu, però corbant-se cap a ell |
+| Aplica el que has aprés | 1) Thomson: esfera positiva amb electrons incrustats. Rutherford: nucli positiu diminut al centre i electrons al voltant. 2) Uns 1000 m (1 km) de radi: com una bala de vidre al centre d’un cercle de 2 km d’ample. 3) El model de Thomson explicava el que se sabia aleshores; es va substituir quan un experiment nou el va contradir, que és com avança la ciència. 4) Serien atretes pel nucli: també es desviarien a prop seu, però corbant-se cap a ell |
 | Per ampliar | 1) r<sub>mín</sub> es reduïx a la quarta part; per quadruplicar l’energia cal doblar la velocitat (de 8 a 16 al control). A la simulació l’estela passa clarament més a prop del nucli amb 16 que amb 8. 2) r<sub>mín</sub> = 9 · 10⁹ · (2 · 1,6 · 10⁻¹⁹) · (79 · 1,6 · 10⁻¹⁹) / (5 · 10⁶ · 1,6 · 10⁻¹⁹ J) ≈ 4,5 · 10⁻¹⁴ m |

@@ -12,7 +12,7 @@ Pràctica de laboratori simulada en què l’alumnat rep una mostra desconeguda,
 | Matèria | Física i Química |
 | Durada orientativa | Una sessió de 50 minuts: 15 amb el nivell guiat i 20 amb el nivell lliure i el guió |
 | Agrupament | Individual o per parelles, amb un ordinador, tauleta o mòbil per grup |
-| Material | Navegador, sense instal·lar res. El guió imprès o en digital per al nivell lliure |
+| Material | Navegador, sense instal·lar res. El guió imprés o en digital per al nivell lliure |
 | Coneixements previs | Massa i volum, mL i cm³, divisió amb decimals |
 | Accessibilitat | Tema fosc, clar i d’alt contrast (botó de l’engranatge). Es fa servir amb ratolí, amb el dit o amb el teclat, i «Descriure l’escala» diu entre quines ratlles és l’aigua |
 
@@ -35,7 +35,7 @@ Els vuit passos del nivell guiat són: encendre i tarar la balança; pesar la mo
 - **La proveta comença buida.** El flascó rentador té dos modes: **raig**, per omplir de pressa, i **gotes**, per enrasar fins a una ratlla.
 - **Cada mostra són tres trossos del mateix material** (A, B i C), allargats perquè càpiguen a la proveta i dibuixats a escala. Tots s’enfonsen i tots estan pintats del mateix color mat, perquè l’aspecte no delate el material.
 - **Cada número de mostra és sempre del mateix material,** però el volum de cada tros, d’uns 7 a 25 cm³, surt a l’atzar cada vegada que es comença, i la seua massa amb ell. Així cada alumne té els seus números, i repetint amb la mateixa mostra es veu que la massa canvia i la densitat no.
-- **Al nivell guiat es fan servir les mostres de pràctica P1 a P8** (una per material), diferents de les 30 numerades, que només surten al nivell lliure. Així, assajar al guiat no descobrix el material de cap mostra que vulguis avaluar. En obrir la pràctica en surt una a l’atzar; se’n pot triar una altra al desplegable o amb «Una altra mostra a l’atzar».
+- **Al nivell guiat es fan servir les mostres de pràctica P1 a P8** (una per material), diferents de les 30 numerades, que només surten al nivell lliure. Així, assajar al guiat no descobrix el material de cap mostra que vulgues avaluar. En obrir la pràctica en surt una a l’atzar; se’n pot triar una altra al desplegable o amb «Una altra mostra a l’atzar».
 - **Les bombolles i la mostra mullada formen part de la mesura.** En posar el tros s’hi enganxen 2 o 3 bombolles que compten com a volum fins que es treuen amb «Donar copets». Un tros que acaba de sortir de l’aigua pesa de més fins que s’asseca uns 5 segons sobre el paper de filtre.
 
 ### Errors amb conseqüències
@@ -102,7 +102,7 @@ Els sabers i els criteris d’avaluació citats són els del currículum de la C
 
 **Criteris d’avaluació.** Competèncias específicas CE1 (resoldre problemes científics abordables en l’àmbit escolar a partir de treballs de recerca experimental), CE9 (identificar i caracteritzar substàncies a partir de les seues propietats físiques).
 
-**Objectius.** Seguir un procediment de laboratori en l’ordre correcte. Tarar una balança i llegir una proveta amb els ulls a l’altura del menisc. Mesurar el volum d’un sòlid irregular per immersió. Calcular la densitat com a mesura indirecta i identificar-hi un material. Comprovar que la densitat no depèn de la mida de la mostra.
+**Objectius.** Seguir un procediment de laboratori en l’ordre correcte. Tarar una balança i llegir una proveta amb els ulls a l’altura del menisc. Mesurar el volum d’un sòlid irregular per immersió. Calcular la densitat com a mesura indirecta i identificar-hi un material. Comprovar que la densitat no depén de la mida de la mostra.
 
 **Proposta de sessió (50 min).**
 
@@ -146,7 +146,7 @@ Al nivell lliure la massa i el volum canvien a cada intent, així que no hi ha u
 
 | Criteri | Què es mira |
 | --- | --- |
-| Procediment | Ordre correcte: tarar, pesar en sec, omplir i submergir amb compte. Si ha hagut de començar de nou per un error, que expliqui quin va ser i per què espatlla la mesura |
+| Procediment | Ordre correcte: tarar, pesar en sec, omplir i submergir amb compte. Si ha hagut de començar de nou per un error, que explique quin va ser i per què espatlla la mesura |
 | Mesura | Lectures amb la seua unitat i amb la precisió de l’instrument: la massa amb 0,1 g i el volum amb la divisió de la proveta |
 | Càlcul | V = Vf − Vi i ρ = m / V ben fets amb les seues pròpies dades i amb unitats |
 | Identificació | Material correcte segons la clau i error relatiu ben calculat |
@@ -156,19 +156,19 @@ Al nivell lliure la massa i el volum canvien a cada intent, així que no hi ha u
 
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
-| «Un tros més gran és més dens» | La densitat no depèn de la mida de la mostra | Repetir amb la mateixa mostra, que surt amb una altra mida, o comparar a la posada en comú dues mostres del mateix material |
+| «Un tros més gran és més dens» | La densitat no depén de la mida de la mostra | Repetir amb la mateixa mostra, que surt amb una altra mida, o comparar a la posada en comú dues mostres del mateix material |
 | «El que pesa més és més dens», «dens vol dir pesant» | La densitat és la massa de cada cm³, no la massa total | A la taula de la classe, una mostra d’alumini gran pot tenir més massa que una de ferro petita i ser molt menys densa |
 | «L’aigua que puja és l’aigua que pesa la mostra» | El que puja l’aigua és el volum de la mostra, no la seua massa | Abans de submergir-la, predir fins on pujarà l’aigua. Les mostres estan dibuixades a escala |
-| «La proveta es pot llegir des de qualsevol lloc» | Es llegix amb els ulls a l’altura de l’aigua i a la part baixa del menisc | La vista ampliada i l’ull arrossegable: es veu com es desplaça la ratlla. Demanar que expliquin què passaria si es mirés des de dalt |
+| «La proveta es pot llegir des de qualsevol lloc» | Es llegix amb els ulls a l’altura de l’aigua i a la part baixa del menisc | La vista ampliada i l’ull arrossegable: es veu com es desplaça la ratlla. Demanar que expliquen què passaria si es mirés des de dalt |
 | «Si la balança marca alguna cosa, este és el valor» | Cal posar a zero la balança, buida, abans de pesar | Encendre la balança: sense tarar ja marca unes dècimes. Encendre-la amb la mostra a sobre: la simulació avisa |
-| «L’error és haver-se equivocat» | Tota mesura té una incertesa que depèn de l’instrument | Mesurar la mateixa mostra amb les provetes de 50, 100 i 250 mL |
+| «L’error és haver-se equivocat» | Tota mesura té una incertesa que depén de l’instrument | Mesurar la mateixa mostra amb les provetes de 50, 100 i 250 mL |
 | «Tant fa pesar abans o després de ficar-la a l’aigua» | Una mostra mullada porta aigua enganxada, que també té massa | Pesar-la en treure-la de la proveta: la balança marca de més fins que s’asseca al paper de filtre |
 
-## Simplificacions que convé conèixer
+## Simplificacions que convé conéixer
 
 1. **El tros llisca sol fins al fons.** Es posa amb «Inclinar», com al laboratori, però la caiguda per la paret està simplificada i no hi ha vaivé de l’aigua.
 2. **Només sòlids que s’enfonsen.** El mètode d’immersió, tal com està, no servix per a un sòlid que sura ni per a un que es dissol o absorbix aigua. És una decisió presa: cap mostra sura.
-3. **Taula de densitats tancada.** Hi ha vuit materials, triats perquè es distingeixin amb una lectura ben feta. Els materials reals varien: hi ha moltes aliatges d’alumini i de ferro i diversos tipus de PVC.
+3. **Taula de densitats tancada.** Hi ha vuit materials, triats perquè es distingesquen amb una lectura ben feta. Els materials reals varien: hi ha moltes aliatges d’alumini i de ferro i diversos tipus de PVC.
 4. **Sense temperatura.** Les densitats són a 20 °C i no canvien. L’aigua no s’evapora; les bombolles són 2 o 3, de 0,8 a 1,4 mL en total, i se’n treuen amb copets.
 5. **Balança ideal.** Si es tara bé, marca la massa del tros arrodonida a 0,1 g, després d’uns segons d’estabilització, sense oscil·lacions ni empenta de l’aire. Un tros mullat marca de més fins que s’asseca.
 6. **Paral·laxi simplificat.** L’escala està dibuixada sense defectes. L’ull desplaça la ratlla aparent de manera proporcional a la seua distància al menisc, i al nivell guiat es donen per bones les lectures raonables de la ratlla més propera.
