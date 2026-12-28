@@ -444,6 +444,7 @@ const PHOTOS = new Set([
   'sim-arquimedes', 'sim-atomo-real', 'sim-caida-libre', 'sim-cambios-estado', 'sim-cinematica', 'sim-circuitos',
   'sim-configuracion-electronica', 'sim-densidad', 'sim-isomeros', 'sim-orbitales', 'sim-energia-mecanica', 'sim-enlaces-quimicos', 'sim-espectros', 'sim-gases', 'sim-modelos', 'sim-ondas', 'sim-orbitas',
   'sim-velocidad-reaccion', 'sim-practica-boyle', 'sim-practica-densidad', 'sim-practica-gay-lussac', 'sim-practica-hooke',
+  'sim-plano-inclinado', 'sim-practica-mrua', 'sim-practica-banco-optico', 'sim-practica-snell', 'sim-practica-valoracion', 'sim-practica-disolucion',
 ]);
 
 export function thumbMarkup(simId) {

@@ -158,12 +158,12 @@ export const simulations = [
     ca: {
       title: 'Cinètica dels gasos',
       description:
-      "Mira per dins un globus i un cilindre amb èmbol: les molècules xoquen contra les parets i aquests xocs són la pressió. Comprova les lleis de Boyle, Charles, Gay-Lussac i Avogadro.",
+      "Mira per dins un globus i un cilindre amb émbol: les molècules xoquen contra les parets i aquests xocs són la pressió. Comprova les lleis de Boyle, Charles, Gay-Lussac i Avogadro.",
     },
     va: {
       title: 'Cinètica dels gasos',
       description:
-      "Mira per dins un globus i un cilindre amb èmbol: les molècules xoquen contra les parets i estos xocs són la pressió. Comprova les lleis de Boyle, Charles, Gay-Lussac i Avogadro.",
+      "Mira per dins un globus i un cilindre amb émbol: les molècules xoquen contra les parets i estos xocs són la pressió. Comprova les lleis de Boyle, Charles, Gay-Lussac i Avogadro.",
     },
     pt: {
       title: "Teoria cinética dos gases",
@@ -904,7 +904,7 @@ export const simulations = [
     va: {
       title: "Llei de Boyle-Mariotte",
       description:
-        "Pràctica de laboratori: tanca aire en una xeringa, canvia el seu volum amb l’èmbol, llegix la pressió al manòmetre i comprova que P · V és constant. Nivell guiat i nivell lliure.",
+        "Pràctica de laboratori: tanca aire en una xeringa, canvia el seu volum amb l’émbol, llegix la pressió al manòmetre i comprova que P · V és constant. Nivell guiat i nivell lliure.",
     },
     pt: {
       title: "Lei de Boyle-Mariotte",
@@ -964,6 +964,259 @@ export const simulations = [
         "Práctica de laboratorio: quenta aire encerrado nun matraz, le a temperatura e a presión, comproba que P / T é constante en kelvin e chega ao cero absoluto. Nivel guiado e nivel libre.",
     },
   },
+  {
+    id: 'sim-plano-inclinado',
+    title: 'Plano inclinado',
+    description:
+      'Inclina una rampa y mira cómo se reparte el peso con seno y coseno, encuentra el ángulo al que el bloque empieza a deslizar y súbelo o lánzalo con y sin rozamiento.',
+    tags: ['Física', 'ESO', 'Bachillerato'],
+    url: 'https://simulaciencia.es/simulacion-plano-inclinado/',
+    responsive: true,
+    params: ['modo', 'sup', 'a', 'angulo', 'm', 'v', 'f', 'ejes', 'descomponer', 'retos', 'ritmo', 'pausa', 'tema'],
+    courses: ['4ESO', '1BACH'],
+    langs: ['es'],
+    en: {
+      title: "Inclined plane",
+      description:
+        "Tilt a ramp and see how the weight is split up with sine and cosine, find the angle at which the block starts to slide and push it up or launch it with and without friction.",
+    },
+    ca: {
+      title: "Pla inclinat",
+      description:
+        "Inclina una rampa i mira com es reparteix el pes amb sinus i cosinus, troba l’angle en què el bloc comença a lliscar i puja’l o llança’l amb fregament i sense.",
+    },
+    va: {
+      title: "Pla inclinat",
+      description:
+        "Inclina una rampa i mira com es repartix el pes amb sinus i cosinus, troba l’angle en què el bloc comença a lliscar i puja’l o llança’l amb fregament i sense.",
+    },
+    pt: {
+      title: "Plano inclinado",
+      description:
+        "Incline uma rampa e veja como o peso se divide com seno e cosseno, encontre o ângulo em que o bloco começa a deslizar e suba-o ou lance-o com e sem atrito.",
+    },
+    eu: {
+      title: "Plano inklinatua",
+      description:
+        "Inklinatu arrapala bat eta ikusi nola banatzen den pisua sinuarekin eta kosinuarekin, aurkitu blokea irristatzen hasten den angelua eta igo edo jaurti ezazu marruskadurarekin eta gabe.",
+    },
+    gl: {
+      title: "Plano inclinado",
+      description:
+        "Inclina unha rampla e mira como se reparte o peso con seno e coseno, atopa o ángulo ao que o bloque empeza a esvarar e súbeo ou lánzao con e sen rozamento.",
+    },
+  },
+  {
+    id: 'sim-practica-mrua',
+    kind: 'practica',
+    title: 'MRUA con fotopuertas',
+    description:
+      'Práctica de laboratorio: un carrito baja por un carril inclinado y una fotopuerta mide el tiempo y la velocidad. Construye las gráficas x–t, x–t² y v–t, calcula la aceleración y coloca la fotopuerta para que tarde 1,500 s. Nivel guiado y nivel libre.',
+    tags: ['Física', 'ESO', 'Bachillerato'],
+    url: 'https://simulaciencia.es/simulacion-practica-mrua/',
+    responsive: true,
+    params: ['nivel', 'curso', 'rampa', 'fijo', 'tema'],
+    courses: ['4ESO', '1BACH'],
+    en: {
+      title: "Uniformly accelerated motion with light gates",
+      description:
+        "Lab practical: a trolley rolls down an inclined track and a light gate measures the time and the speed. Build the x–t, x–t² and v–t graphs, calculate the acceleration and place the light gate so that it takes 1.500 s. Guided level and Open level.",
+    },
+    ca: {
+      title: "MRUA amb fotoportes",
+      description:
+        "Pràctica de laboratori: un carretó baixa per un carril inclinat i una fotoporta en mesura el temps i la velocitat. Construeix les gràfiques x–t, x–t² i v–t, calcula l’acceleració i col·loca la fotoporta perquè trigui 1,500 s. Nivell guiat i nivell lliure.",
+    },
+    va: {
+      title: "MRUA amb fotoportes",
+      description:
+        "Pràctica de laboratori: un carretó baixa per un carril inclinat i una fotoporta en mesura el temps i la velocitat. Construix les gràfiques x–t, x–t² i v–t, calcula l’acceleració i col·loca la fotoporta perquè trigue 1,500 s. Nivell guiat i nivell lliure.",
+    },
+    pt: {
+      title: "MRUV com fotossensores",
+      description:
+        "Prática de laboratório: um carrinho desce por um trilho inclinado e um fotossensor mede o tempo e a velocidade. Construa os gráficos x–t, x–t² e v–t, calcule a aceleração e posicione o fotossensor para que ele leve 1,500 s. Nível guiado e nível livre.",
+    },
+    eu: {
+      title: "HZUA fotoateekin",
+      description:
+        "Laborategiko praktika: orga bat errail inklinatu batean behera doa eta fotoate batek denbora eta abiadura neurtzen ditu. Egin x–t, x–t² eta v–t grafikoak, kalkulatu azelerazioa eta jarri fotoatea 1,500 s behar izateko moduan. Maila gidatua eta maila librea.",
+    },
+    gl: {
+      title: "MRUA con fotoportas",
+      description:
+        "Práctica de laboratorio: un carriño baixa por un carril inclinado e unha fotoporta mide o tempo e a velocidade. Constrúe as gráficas x–t, x–t² e v–t, calcula a aceleración e coloca a fotoporta para que tarde 1,500 s. Nivel guiado e nivel libre.",
+    },
+  },
+  {
+    id: 'sim-practica-banco-optico',
+    kind: 'practica',
+    title: 'Banco óptico: la lente convergente',
+    description:
+      'Práctica de laboratorio: busca con una pantalla la imagen de una R iluminada, mide las distancias en el banco y obtén la distancia focal y la potencia de la lente. Con niebla se ve por dónde va la luz. Nivel guiado y nivel libre.',
+    tags: ['Física', 'ESO', 'Bachillerato'],
+    url: 'https://simulaciencia.es/simulacion-practica-banco-optico/',
+    responsive: true,
+    params: ['nivel', 'curso', 'lente', 'fijo', 'tema'],
+    courses: ['4ESO', '2BACH'],
+    en: {
+      title: "Optical bench: the converging lens",
+      description:
+        "Lab practical: use a screen to find the image of an illuminated R, measure the distances on the bench and obtain the focal length and power of the lens. With fog you can see where the light goes. Guided level and Open level.",
+    },
+    ca: {
+      title: "Banc òptic: la lent convergent",
+      description:
+        "Pràctica de laboratori: busca amb una pantalla la imatge d’una R il·luminada, mesura les distàncies al banc i obtén la distància focal i la potència de la lent. Amb boira es veu per on va la llum. Nivell guiat i nivell lliure.",
+    },
+    va: {
+      title: "Banc òptic: la lent convergent",
+      description:
+        "Pràctica de laboratori: busca amb una pantalla la imatge d’una R il·luminada, mesura les distàncies al banc i obtén la distància focal i la potència de la lent. Amb boira es veu per on va la llum. Nivell guiat i nivell lliure.",
+    },
+    pt: {
+      title: "Banco óptico: a lente convergente",
+      description:
+        "Prática de laboratório: procure com um anteparo a imagem de um R iluminado, meça as distâncias no banco e obtenha a distância focal e a vergência da lente. Com névoa se vê por onde a luz passa. Nível guiado e nível livre.",
+    },
+    eu: {
+      title: "Banku optikoa: lente konbergentea",
+      description:
+        "Laborategiko praktika: bilatu pantaila batekin R argiztatu baten irudia, neurtu distantziak bankuan eta lortu lentearen foku-distantzia eta potentzia. Lainoarekin argia nondik doan ikusten da. Maila gidatua eta maila librea.",
+    },
+    gl: {
+      title: "Banco óptico: a lente converxente",
+      description:
+        "Práctica de laboratorio: busca cunha pantalla a imaxe dunha R iluminada, mide as distancias no banco e obtén a distancia focal e a potencia da lente. Con néboa vese por onde vai a luz. Nivel guiado e nivel libre.",
+    },
+  },
+  {
+    id: 'sim-practica-snell',
+    kind: 'practica',
+    title: 'Refracción: la ley de Snell',
+    description:
+      'Práctica de laboratorio: un láser atraviesa un semicilindro sobre un disco óptico graduado. Mide los ángulos de incidencia y de refracción, descubre qué se mantiene constante, encuentra el ángulo límite y calcula el índice de refracción. Nivel guiado y nivel libre.',
+    tags: ['Física', 'ESO', 'Bachillerato'],
+    url: 'https://simulaciencia.es/simulacion-practica-snell/',
+    responsive: true,
+    params: ['nivel', 'curso', 'pieza', 'fijo', 'tema'],
+    courses: ['4ESO', '2BACH'],
+    en: {
+      title: "Refraction: Snell's law",
+      description:
+        "Lab practical: a laser passes through a semicircular block on a graduated optical disc. Measure the angles of incidence and refraction, find out what stays constant, find the critical angle and calculate the refractive index. Guided level and Open level.",
+    },
+    ca: {
+      title: "Refracció: la llei de Snell",
+      description:
+        "Pràctica de laboratori: un làser travessa un semicilindre sobre un disc òptic graduat. Mesura els angles d’incidència i de refracció, descobreix què es manté constant, troba l’angle límit i calcula l’índex de refracció. Nivell guiat i nivell lliure.",
+    },
+    va: {
+      title: "Refracció: la llei de Snell",
+      description:
+        "Pràctica de laboratori: un làser travessa un semicilindre sobre un disc òptic graduat. Mesura els angles d’incidència i de refracció, descobrix què es manté constant, troba l’angle límit i calcula l’índex de refracció. Nivell guiat i nivell lliure.",
+    },
+    pt: {
+      title: "Refração: a lei de Snell",
+      description:
+        "Prática de laboratório: um laser atravessa um semicilindro sobre um disco óptico graduado. Meça os ângulos de incidência e de refração, descubra o que se mantém constante, encontre o ângulo-limite e calcule o índice de refração. Nível guiado e nível livre.",
+    },
+    eu: {
+      title: "Errefrakzioa: Snell-en legea",
+      description:
+        "Laborategiko praktika: laser batek disko optiko graduatu baten gaineko erdizilindro bat zeharkatzen du. Neurtu intzidentzia- eta errefrakzio-angeluak, aurkitu zer mantentzen den konstante, bilatu angelu limitea eta kalkulatu errefrakzio-indizea. Maila gidatua eta maila librea.",
+    },
+    gl: {
+      title: "Refracción: a lei de Snell",
+      description:
+        "Práctica de laboratorio: un láser atravesa un semicilindro sobre un disco óptico graduado. Mide os ángulos de incidencia e de refracción, descobre que se mantén constante, atopa o ángulo límite e calcula o índice de refracción. Nivel guiado e nivel libre.",
+    },
+  },
+  {
+    id: 'sim-practica-valoracion',
+    kind: 'practica',
+    title: 'Valoración ácido-base',
+    description:
+      'Práctica de laboratorio: llena una bureta con NaOH, mide el ácido con una pipeta aforada y valóralo con fenolftaleína hasta el rosa pálido. En Bachillerato, la curva de pH de un vinagre con el pH-metro. Nivel guiado y nivel libre.',
+    tags: ['Química', 'ESO', 'Bachillerato'],
+    url: 'https://simulaciencia.es/simulacion-practica-valoracion/',
+    responsive: true,
+    params: ['nivel', 'curso', 'problema', 'fijo', 'tema'],
+    courses: ['4ESO', '1BACH', '2BACH'],
+    en: {
+      title: "Acid–base titration",
+      description:
+        "Lab practical: fill a burette with NaOH, measure the acid with a volumetric pipette and titrate it with phenolphthalein to a pale pink. In Bachillerato, the pH curve of a vinegar with the pH meter. Guided level and Open level.",
+    },
+    ca: {
+      title: "Valoració àcid-base",
+      description:
+        "Pràctica de laboratori: omple una bureta amb NaOH, mesura l’àcid amb una pipeta aforada i valora’l amb fenolftaleïna fins al rosa pàl·lid. Al Batxillerat, la corba de pH d’un vinagre amb el pH-metre. Nivell guiat i nivell lliure.",
+    },
+    va: {
+      title: "Valoració àcid-base",
+      description:
+        "Pràctica de laboratori: ompli una bureta amb NaOH, mesura l’àcid amb una pipeta aforada i valora’l amb fenolftaleïna fins al rosa pàl·lid. Al Batxillerat, la corba de pH d’un vinagre amb el pH-metre. Nivell guiat i nivell lliure.",
+    },
+    pt: {
+      title: "Titulação ácido-base",
+      description:
+        "Prática de laboratório: encha uma bureta com NaOH, meça o ácido com uma pipeta volumétrica e titule-o com fenolftaleína até o rosa-claro. No nível mais avançado, a curva de pH de um vinagre com o pHmetro. Nível guiado e nível livre.",
+    },
+    eu: {
+      title: "Azido-base balorazioa",
+      description:
+        "Laborategiko praktika: bete bureta bat NaOH-z, neurtu azidoa pipeta aforatu batekin eta baloratu fenolftaleinarekin arrosa zurbila agertu arte. Batxilergoan, ozpin baten pH-kurba pH-metroarekin. Maila gidatua eta maila librea.",
+    },
+    gl: {
+      title: "Valoración ácido-base",
+      description:
+        "Práctica de laboratorio: enche unha bureta con NaOH, mide o ácido cunha pipeta aforada e valórao con fenolftaleína ata o rosa pálido. En Bacharelato, a curva de pH dun vinagre co pH-metro. Nivel guiado e nivel libre.",
+    },
+  },
+  {
+    id: 'sim-practica-disolucion',
+    kind: 'practica',
+    title: 'Preparar una disolución',
+    description:
+      'Práctica de laboratorio: calcula y pesa el sulfato de cobre, disuélvelo, pásalo a un matraz aforado enjuagando tres veces, enrasa gota a gota y homogeneiza. Cada error deja huella. Nivel guiado y nivel libre.',
+    tags: ['Química', 'ESO', 'Bachillerato'],
+    url: 'https://simulaciencia.es/simulacion-practica-disolucion/',
+    responsive: true,
+    params: ['nivel', 'curso', 'encargo'],
+    courses: ['3ESO', '4ESO', '1BACH'],
+    langs: ['es', 'en', 'ca', 'va', 'eu', 'gl'],
+    en: {
+      title: "Making a solution",
+      description:
+        "Lab practical: calculate and weigh the copper sulfate, dissolve it, transfer it to a volumetric flask rinsing three times, make up to the mark drop by drop and mix. Every mistake leaves a trace. Guided level and Open level.",
+    },
+    ca: {
+      title: "Preparar una dissolució",
+      description:
+        "Pràctica de laboratori: calcula i pesa el sulfat de coure, dissol-lo, passa’l a un matràs aforat esbandint tres vegades, enrasa gota a gota i homogeneïtza. Cada error deixa empremta. Nivell guiat i nivell lliure.",
+    },
+    va: {
+      title: "Preparar una dissolució",
+      description:
+        "Pràctica de laboratori: calcula i pesa el sulfat de coure, dissol-lo, passa’l a un matràs aforat esbandint tres vegades, enrasa gota a gota i homogeneïtza. Cada error deixa empremta. Nivell guiat i nivell lliure.",
+    },
+    pt: {
+      title: "Preparar uma solução",
+      description:
+        "Prática de laboratório: calcule e pese o sulfato de cobre, dissolva-o, passe-o para um balão volumétrico enxaguando três vezes, complete até o traço gota a gota e homogeneíze. Cada erro deixa marca. Nível guiado e nível livre.",
+    },
+    eu: {
+      title: "Disoluzio bat prestatu",
+      description:
+        "Laborategiko praktika: kalkulatu eta pisatu kobre sulfatoa, disolbatu, pasatu matraze aforatu batera hiru aldiz garbituz, berdindu tantaz tanta eta homogeneizatu. Akats bakoitzak arrastoa uzten du. Maila gidatua eta maila librea.",
+    },
+    gl: {
+      title: "Preparar unha disolución",
+      description:
+        "Práctica de laboratorio: calcula e pesa o sulfato de cobre, disólveo, pásao a un matraz aforado enxaugando tres veces, enrasa pinga a pinga e homoxeneiza. Cada erro deixa pegada. Nivel guiado e nivel libre.",
+    },
+  },
 ];
 
 // Bloques temáticos: las tarjetas «Por temas» de la portada y las páginas /temas/<tema>/.
@@ -973,12 +1226,12 @@ export const TOPICS = [
   {
     id: 'movimiento',
     label: { es: 'Movimiento', en: 'Motion', ca: 'Moviment', va: 'Moviment', pt: 'Movimento', eu: 'Mugimendua', gl: 'Movemento' },
-    sims: ['sim-cinematica', 'sim-caida-libre'],
+    sims: ['sim-cinematica', 'sim-caida-libre', 'sim-practica-mrua'],
   },
   {
     id: 'fuerzas',
     label: { es: 'Fuerzas y gravitación', en: 'Forces and gravity', ca: 'Forces i gravitació', va: 'Forces i gravitació', pt: 'Forças e gravitação', eu: 'Indarrak eta grabitazioa', gl: 'Forzas e gravitación' },
-    sims: ['sim-arquimedes', 'sim-practica-hooke', 'sim-orbitas'],
+    sims: ['sim-arquimedes', 'sim-practica-hooke', 'sim-orbitas', 'sim-plano-inclinado'],
   },
   {
     id: 'energia',
@@ -988,12 +1241,12 @@ export const TOPICS = [
   {
     id: 'ondas',
     label: { es: 'Ondas y luz', en: 'Waves and light', ca: 'Ones i llum', va: 'Ones i llum', pt: 'Ondas e luz', eu: 'Uhinak eta argia', gl: 'Ondas e luz' },
-    sims: ['sim-ondas', 'sim-espectros'],
+    sims: ['sim-ondas', 'sim-espectros', 'sim-practica-banco-optico', 'sim-practica-snell'],
   },
   {
     id: 'materia',
     label: { es: 'La materia y sus estados', en: 'Matter and its states', ca: 'La matèria i els seus estats', va: 'La matèria i els seus estats', pt: 'A matéria e seus estados', eu: 'Materia eta haren egoerak', gl: 'A materia e os seus estados' },
-    sims: ['sim-densidad', 'sim-practica-densidad', 'sim-cambios-estado', 'sim-gases', 'sim-practica-boyle', 'sim-practica-gay-lussac'],
+    sims: ['sim-densidad', 'sim-practica-densidad', 'sim-cambios-estado', 'sim-gases', 'sim-practica-boyle', 'sim-practica-gay-lussac', 'sim-practica-disolucion'],
   },
   {
     id: 'atomo',
@@ -1003,7 +1256,7 @@ export const TOPICS = [
   {
     id: 'reacciones',
     label: { es: 'Enlaces y reacciones', en: 'Bonds and reactions', ca: 'Enllaços i reaccions', va: 'Enllaços i reaccions', pt: 'Ligações e reações', eu: 'Loturak eta erreakzioak', gl: 'Enlaces e reaccións' },
-    sims: ['sim-enlaces-quimicos', 'sim-isomeros', 'sim-ajuste-reaccion', 'sim-velocidad-reaccion'],
+    sims: ['sim-enlaces-quimicos', 'sim-isomeros', 'sim-ajuste-reaccion', 'sim-velocidad-reaccion', 'sim-practica-valoracion'],
   },
 ];
 
